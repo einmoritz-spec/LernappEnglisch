@@ -14,16 +14,21 @@ js/
   shell.js              Kopfzeile, Unterleiste, Seitenleiste, Tastenkürzel, Suche, Einstellungen
   data.js               lädt die Inhalte aus data/
   store.js              Speichern im Browser (Fortschritt, Wortliste, Karteikarten …)
-  check.js              Antworten vergleichen (Kurzformen, BE/AE-Schreibweise …)
+  check.js              Antworten vergleichen (Kurzformen, BE/AE-Schreibweise, verschobene Zeitangaben …)
+  mistakes.js           „Meine Fehler“ und Regel-Hinweise bei falschen Antworten
   dictionary.js         Rechtsklick-Übersetzung
   ex/                   ein Modul pro Übungsformat
   views/                Seiten (Startseite, Grammatikthema, Texte, Werkzeuge, Prüfung)
 data/
   manifest.json         Inhaltsverzeichnis: Reiter → Unterbereiche → Einträge
+  suche.json            Suchindex (wird erzeugt)
+  dateien.json          Dateiliste für die Offline-Nutzung (wird erzeugt)
   grammatik/<bereich>/<thema>.json + .html   Übungen + Erklärung je Thema
   wortschatz/ lesen/ hoeren/ schreiben/ training/
   woerterbuch.json      Wörter für die Rechtsklick-Übersetzung
 assets/                 Icon und Schriften (selbst gehostet)
+sw.js, manifest.webmanifest   Offline-Nutzung und „Zum Startbildschirm hinzufügen“
+tools/index.mjs         zählt Übungen, baut Suchindex und Dateiliste neu
 tools/pruefen.mjs       prüft alle Inhaltsdateien auf typische Fehler
 ```
 
@@ -91,7 +96,7 @@ Mögliche Werte für `type`:
    { "id": "mein-thema", "title": "Mein Thema", "grade": 7, "type": "topic", "file": "grammatik/zeiten/mein-thema.json" }
    ```
    `type` ist `topic` (Grammatikthema), `exercise` (Übungssammlung), `vocab` (Vokabeln), `text` (Lese-/Hörtext), `open` (Schreibaufgabe), `verblist` oder `exam`.
-3. `node tools/pruefen.mjs` ausführen.
+3. `node tools/index.mjs` und danach `node tools/pruefen.mjs` ausführen. Das erste Skript muss nach **jeder** Änderung an `data/` laufen – sonst stimmen Fortschrittsbalken, Suche und Offline-Version nicht.
 
 Neue Reiter oder Unterbereiche entstehen ebenfalls nur über `manifest.json`.
 
@@ -104,6 +109,16 @@ python3 -m http.server 8000
 ```
 
 Dann im Browser `http://localhost:8000` öffnen.
+
+### Weitere Felder
+
+- Vokabeln: jedes Wort kann ein `example` haben; das Wort im Satz steht in eckigen Klammern (`"I'm going to [apply for] a place."`). Daraus entstehen die Lückensätze.
+- Lese- und Hörtexte: optional `trueFalse` – Aussagen mit den Antworten `richtig` / `falsch` / `nicht im Text` (`correctIndex` 0–2).
+- Lückentexte und Lückensätze: mehrere richtige Lösungen als Liste (`["didn't go", "did not go"]`). Verschobene Zeitangaben („Yesterday I …“ / „I … yesterday“) und ein fehlendes „that“ nach *said/told* werden automatisch akzeptiert.
+
+## Offline
+
+Beim ersten Besuch speichert `sw.js` die ganze App samt Inhalten im Browser; danach funktioniert sie ohne Internet und lässt sich auf dem Handy über „Zum Startbildschirm hinzufügen“ wie eine App starten. Änderungen kommen beim übernächsten Öffnen an (beim ersten Öffnen werden sie im Hintergrund geladen).
 
 ## Veröffentlichen mit GitHub Pages
 

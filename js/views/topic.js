@@ -54,13 +54,13 @@ export async function topicView(entry, mode, level, main){
     const sets = data.exercises[level];
     if(level === 'profi') main.append(el(`<p class="instruction">Profi: mehrere Lücken pro Satz, Signalwörter ohne Hilfe, typische Fallen.</p>`));
     sets.forEach((items, i) => main.append(renderSet('sentences', { items }, {
-      id: `${entry.key}/uebungen/${level}/${i}`, title: sets.length > 1 ? `Runde ${i + 1}` : (level === 'profi' ? 'Profi-Runde' : 'Übung')
+      id: `${entry.key}/uebungen/${level}/${i}`, rule: entry.key, src: entry.key, title: sets.length > 1 ? `Runde ${i + 1}` : (level === 'profi' ? 'Profi-Runde' : 'Übung')
     })));
   }
   if(mode === 'lueckentexte'){
-    data.gapTexts[level].forEach((gt, i) => main.append(renderSet('gaptext', gt, { id: `${entry.key}/lueckentexte/${level}/${i}` })));
+    data.gapTexts[level].forEach((gt, i) => main.append(renderSet('gaptext', gt, { id: `${entry.key}/lueckentexte/${level}/${i}`, rule: entry.key, src: entry.key })));
   }
   if(mode === 'multiple-choice'){
-    data.multipleChoice.forEach((set, i) => main.append(renderSet('mc', set, { id: `${entry.key}/multiple-choice/${i}`, title: `Runde ${i + 1}` })));
+    data.multipleChoice.forEach((set, i) => main.append(renderSet('mc', set, { id: `${entry.key}/multiple-choice/${i}`, rule: entry.key, src: entry.key, title: `Runde ${i + 1}` })));
   }
 }

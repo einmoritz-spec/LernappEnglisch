@@ -1,6 +1,7 @@
 // Auswahl-Aufgaben: Multiple Choice, Richtig/Falsch, Form + Begründung
 import { esc, words, shuffle } from '../util.js';
 import { makeCard } from './card.js';
+import { note } from '../mistakes.js';
 
 function optionGroup(options, attrs){
   return `<div class="opts">${options.map((o, k) =>
@@ -36,10 +37,14 @@ export function shuffleOptions(it){
 // {title, items:[{question, options, correctIndex}]}
 export function mc(set0, ctx){
   const set = ctx.keepOrder ? set0 : { ...set0, items: set0.items.map(shuffleOptions) };
-  const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
+  const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
       let c = 0;
-      card.body.querySelectorAll('.mc-q').forEach((q, i) => { if(mark(q.querySelector('.opts'), set.items[i].correctIndex)) c++; });
+      card.body.querySelectorAll('.mc-q').forEach((q, i) => {
+        const g = q.querySelector('.opts'), picked = chosen(g) >= 0, ok = mark(g, set.items[i].correctIndex);
+        if(ok) c++;
+        if(picked){ if(!ctx.keepOrder) note(ctx, 'm', set0.items[i], ok); ctx.onItem?.(set0.items[i], ok); }
+      });
       return { correct: c, total: set.items.length };
     },
     reset: () => clear(card.body)

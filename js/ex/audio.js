@@ -2,20 +2,36 @@
 import { esc, icon, tts, toast } from '../util.js';
 import { makeCard } from './card.js';
 
+const tidy = t => t.replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim();
+
+// Wortweiser Vergleich (längste gemeinsame Teilfolge): richtige Wörter grün, falsche rot,
+// fehlende unterstrichen, überflüssige durchgestrichen
+function wordDiff(target, given){
+  const a = tidy(target).split(' '), b = tidy(given).split(' ');
+  const L = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));
+  for(let i = a.length - 1; i >= 0; i--) for(let j = b.length - 1; j >= 0; j--)
+    L[i][j] = a[i] === b[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const out = []; let i = 0, j = 0;
+  while(i < a.length || j < b.length){
+    if(i < a.length && j < b.length && a[i] === b[j]){ out.push(`<span class="right">${esc(a[i])}</span>`); i++; j++; }
+    else if(i < a.length && j < b.length && L[i + 1][j + 1] === L[i][j]){ out.push(`<span class="wrong" title="geschrieben: ${esc(b[j])}">${esc(a[i])}</span>`); i++; j++; }
+    else if(j < b.length && (i >= a.length || L[i][j + 1] >= L[i + 1][j])){ out.push(`<span class="extra">${esc(b[j])}</span>`); j++; }
+    else { out.push(`<span class="miss">${esc(a[i])}</span>`); i++; }
+  }
+  return out.join(' ');
+}
+
 // {title, items:[{text}]}
 export function dictation(set, ctx){
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
     check(){
       let c = 0;
       card.body.querySelectorAll('.free').forEach((row, i) => {
-        const target = set.items[i].text, given = row.querySelector('input').value.trim();
-        const ok = given === target;
-        row.querySelector('input').classList.toggle('ok', ok); row.querySelector('input').classList.toggle('bad', !ok);
-        if(!ok && given){
-          let html = '';
-          for(let k = 0; k < target.length; k++) html += target[k] === given[k] ? `<span class="ok">${esc(target[k])}</span>` : `<span class="bad">${esc(target[k])}</span>`;
-          row.querySelector('.diff').innerHTML = html; row.querySelector('.diff').hidden = false;
-        } else row.querySelector('.diff').hidden = true;
+        const target = set.items[i].text, given = row.querySelector('input').value;
+        const ok = tidy(given) === tidy(target), empty = !given.trim();
+        row.querySelector('input').classList.toggle('ok', ok); row.querySelector('input').classList.toggle('bad', !ok && !empty);
+        if(!ok && given.trim()){ row.querySelector('.diff').innerHTML = wordDiff(target, given); row.querySelector('.diff').hidden = false; }
+        else row.querySelector('.diff').hidden = true;
         if(ok) c++;
       });
       return { correct: c, total: set.items.length };

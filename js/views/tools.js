@@ -1,10 +1,11 @@
 // Werkzeuge aus der Kopfzeile: Wortliste, Karteikarten, Fortschritt
 import { el, esc, icon, shuffle, tts, toast } from '../util.js';
-import { manifest, entries, load, href } from '../data.js';
+import { manifest, entries, load, href, entryByKey } from '../data.js';
 import { store } from '../store.js';
 import { renderSidebar } from '../shell.js';
 import { translate } from '../dictionary.js';
-import { pageHead } from './common.js';
+import { pageHead, sidebarFor } from './common.js';
+import { renderSet } from '../ex/index.js';
 
 // ------------------------------------------------------------------ Wortliste
 export function wordListView(main){
@@ -112,20 +113,50 @@ export async function flashcardsView(main, unitPath){
 // ------------------------------------------------------------------ Fortschritt
 export function statsView(main){
   renderSidebar(null);
-  main.innerHTML = pageHead({ title: 'Mein Fortschritt', meta: 'Ein Häkchen gibt es, wenn eine Übung einmal komplett richtig war.' });
+  main.innerHTML = pageHead({ title: 'Mein Fortschritt', meta: 'Balken = erledigte Übungen · Häkchen, wenn eine Übung einmal komplett richtig war' });
   let all = 0, done = 0;
   const grid = el(`<div class="stats"></div>`);
   manifest.tabs.forEach(tab => {
     const rows = tab.areas.map(a => {
-      const list = entries.filter(e => e.tab === tab.id && e.area === a.id);
+      const list = entries.filter(e => e.tab === tab.id && e.area === a.id && e.n);
+      if(!list.length) return '';
       const d = list.filter(e => store.prefixDone(e.key)).length;
       all += list.length; done += d;
-      const pct = list.length ? Math.round(d / list.length * 100) : 0;
+      const pct = Math.round(store.share(list) * 100);
       return `<a class="stat-row" href="#/${tab.id}/${a.id}" style="text-decoration:none"><span>${esc(a.title)}</span><span class="stat-bar"><i style="width:${pct}%"></i></span><span class="num">${d}/${list.length}</span></a>`;
     }).join('');
     grid.append(el(`<section class="card"><div class="ex-head"><h3>${esc(tab.title)}</h3></div>${rows}</section>`));
   });
-  const pct = all ? Math.round(done / all * 100) : 0;
+  const pct = Math.round(store.share(entries) * 100);
   main.append(el(`<section class="card"><div class="stat-row" style="grid-template-columns:1fr 2fr 70px;font-size:18px"><b>Insgesamt</b><span class="stat-bar" style="height:12px"><i style="width:${pct}%"></i></span><span class="num" style="font-size:16px">${pct} %</span></div>
     <p class="instruction" style="margin:6px 0 0">${done} von ${all} Einträgen vollständig erledigt · ${store.words().length} Wörter in der Wortliste</p></section>`), grid);
+}
+
+// ------------------------------------------------------------------ Meine Fehler
+// Falsch beantwortete Sätze und Fragen aus allen Übungen. Richtig gelöst → verschwindet aus der Liste.
+export function mistakesView(entry, main){
+  sidebarFor(entry, null);
+  const list = store.mistakes();
+  const sents = list.filter(m => m.f === 's'), mcs = list.filter(m => m.f === 'm');
+  main.innerHTML = pageHead({ title: 'Meine Fehler', meta: list.length ? `${list.length} offen · richtig gelöst verschwinden sie` : '' });
+  if(!list.length){
+    main.append(el(`<section class="card"><p style="margin:0">Keine offenen Fehler. Alles, was du in Übungen falsch beantwortest, landet hier zum Wiederholen.</p></section>`));
+    return;
+  }
+  const onItem = (it, ok) => { if(ok) store.removeMistake((it.sentence ? 's:' + it.sentence : 'm:' + it.question)); };
+  const sources = ms => [...new Set(ms.map(m => entryByKey(m.src)?.title).filter(Boolean))].slice(0, 6).join(', ');
+  if(sents.length){
+    const pick = shuffle(sents).slice(0, 10);
+    main.append(renderSet('sentences', { items: pick.map(m => m.it) }, { title: `Lückensätze (${Math.min(10, sents.length)} von ${sents.length})`, noMistakes: true, onItem }));
+    main.lastElementChild.querySelector('.ex-head').insertAdjacentHTML('beforeend', `<span class="from-tag">${esc(sources(pick))}</span>`);
+  }
+  if(mcs.length){
+    const pick = shuffle(mcs).slice(0, 10);
+    main.append(renderSet('mc', { items: pick.map(m => m.it) }, { title: `Multiple Choice (${Math.min(10, mcs.length)} von ${mcs.length})`, noMistakes: true, onItem }));
+    main.lastElementChild.querySelector('.ex-head').insertAdjacentHTML('beforeend', `<span class="from-tag">${esc(sources(pick))}</span>`);
+  }
+  const bar = el(`<div style="display:flex;gap:10px"><button class="btn" data-next>${icon('reset')} Neue Runde</button><button class="btn ghost" data-clear>${icon('trash')} Liste leeren</button></div>`);
+  bar.querySelector('[data-next]').onclick = () => { mistakesView(entry, main); window.scrollTo(0, 0); };
+  bar.querySelector('[data-clear]').onclick = () => { if(confirm('Alle gemerkten Fehler löschen?')){ store.clearMistakes(); mistakesView(entry, main); } };
+  main.append(bar);
 }

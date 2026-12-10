@@ -106,7 +106,7 @@ function onKey(e){
 }
 
 // ------------------------------------------------------------------ Overlay
-function openOverlay(html){
+export function openOverlay(html){
   const o = $('#overlay');
   o.innerHTML = html; o.hidden = false;
   return o.firstElementChild;
@@ -116,21 +116,9 @@ export function closeOverlay(){ const o = $('#overlay'); o.hidden = true; o.inne
 // ------------------------------------------------------------------ Suche
 let index = null;
 async function buildIndex(){
-  const docs = [];
-  const add = (title, where, link, text) => docs.push({ title, where, link, text, hay: (title + ' ' + text).toLowerCase() });
-  await Promise.all(entries.map(async e => {
-    const where = `${e.tabTitle} · ${e.areaTitle}`;
-    if(!e.file){ add(e.title, where, href(e), ''); return; }
-    let d; try { d = await load(e.file); } catch { return; }
-    const texts = [];
-    const walk = v => { if(typeof v === 'string') texts.push(v); else if(Array.isArray(v)) v.forEach(walk); else if(v && typeof v === 'object') Object.entries(v).forEach(([k, x]) => { if(!/^(file|id|type|mode|correctIndex|cat|grade)$/.test(k)) walk(x); }); };
-    walk(d);
-    if(e.type === 'topic'){
-      try { const html = await load(e.file.replace(/[^/]+$/, d.explanation)); texts.push(html.replace(/<[^>]+>/g, ' ')); } catch {}
-    }
-    add(e.title, where, href(e), texts.join(' ').replace(/\s+/g, ' '));
-  }));
-  return docs;
+  // fertiger Index aus data/suche.json (wird beim Erzeugen der Daten gebaut)
+  const docs = await load('suche.json');
+  return docs.map(d => ({ title: d.t, where: d.w, link: '#/' + d.k, text: d.x, hay: (d.t + ' ' + d.x).toLowerCase() }));
 }
 function snippet(text, q){
   const i = text.toLowerCase().indexOf(q);

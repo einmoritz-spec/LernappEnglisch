@@ -13,7 +13,7 @@ export function match(set, ctx){
   const res = foot.querySelector('.result');
 
   function start(){
-    state = { left: shuffle(set.pairs.map((_, i) => i)), right: shuffle(set.pairs.map((_, i) => i)), done: new Set(), selL: null, selR: null, misses: 0 };
+    state = { left: shuffle(set.pairs.map((_, i) => i)), right: shuffle(set.pairs.map((_, i) => i)), done: new Set(), selL: null, selR: null, misses: 0, wrong: new Set() };
     res.textContent = ''; res.className = 'result';
     draw();
   }
@@ -33,13 +33,15 @@ export function match(set, ctx){
       if(state.selL === state.selR){
         state.done.add(state.selL); state.selL = state.selR = null; draw();
         if(state.done.size === set.pairs.length){
-          const total = set.pairs.length, correct = Math.max(0, total - state.misses);
+          // Paare, bei denen man sich vertan hat, zählen nicht als richtig – ein Haken gibt es bis ca. 10 % Fehlversuche
+          const total = set.pairs.length, correct = total - state.wrong.size;
           card.result(correct, total);
+          if(state.misses <= Math.max(1, Math.floor(total / 10))) card.done();
           res.textContent = state.misses ? `Alle gefunden · ${state.misses} Fehlversuch${state.misses > 1 ? 'e' : ''}` : 'Alle gefunden, ohne Fehler!';
           res.className = 'result ' + (state.misses ? 'mid' : 'good');
         }
       } else {
-        state.misses++; draw();
+        state.misses++; state.wrong.add(state.selL); state.wrong.add(state.selR); draw();
         const m = card.body.querySelector('.match');
         m.classList.add('shake');
         setTimeout(() => { state.selL = state.selR = null; draw(); }, 420);

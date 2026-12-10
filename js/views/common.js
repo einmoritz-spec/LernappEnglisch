@@ -18,6 +18,8 @@ export const metaLine = (e, extra) => [gradeLabel(e.grade) && `ab ${gradeLabel(e
 // Seitenleiste eines Unterbereichs
 export function sidebarFor(entry, subs){
   const list = entries.filter(e => e.tab === entry.tab && e.area === entry.area);
+  // ein einzelner Eintrag ohne Abschnitte braucht keine Seitenleiste
+  if(list.length === 1 && !(subs && subs.length > 1)){ renderSidebar(null); return; }
   renderSidebar(list.map(e => ({
     key: e.key, title: e.title, grade: e.grade, href: href(e),
     active: e.key === entry.key, done: store.prefixDone(e.key),

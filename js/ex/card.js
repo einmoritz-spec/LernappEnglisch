@@ -1,8 +1,9 @@
 // Gemeinsamer Rahmen für jede Übung: Titel, Bestwert, Prüfen / Lösung / Neu
 import { el, esc, icon } from '../util.js';
 import { store } from '../store.js';
+import { ruleHint } from '../mistakes.js';
 
-export function makeCard({ id, title, check, solve, reset, anchor }){
+export function makeCard({ id, title, check, solve, reset, anchor, rule }){
   const foot = check ? `
     <div class="ex-foot">
       <button class="btn" data-a="check">${icon('check')} Prüfen</button>
@@ -17,6 +18,8 @@ export function makeCard({ id, title, check, solve, reset, anchor }){
   const body = card.querySelector('.ex-body');
   const scoreEl = card.querySelector('.score');
   const resultEl = card.querySelector('.result');
+  const hint = rule && check ? ruleHint(rule) : null;
+  if(hint) card.append(hint);
 
   const showScore = () => {
     const r = store.result(id);
@@ -43,9 +46,9 @@ export function makeCard({ id, title, check, solve, reset, anchor }){
   card.addEventListener('click', e => {
     const b = e.target.closest('[data-a]');
     if(!b || !card.contains(b)) return;
-    if(b.dataset.a === 'check' && check){ const r = check(); if(r) api.result(r.correct, r.total); }
+    if(b.dataset.a === 'check' && check){ const r = check(); if(r){ api.result(r.correct, r.total); if(hint) hint.hidden = r.correct === r.total; } }
     if(b.dataset.a === 'solve' && solve) solve();
-    if(b.dataset.a === 'reset' && reset){ reset(); api.clearResult(); }
+    if(b.dataset.a === 'reset' && reset){ reset(); api.clearResult(); if(hint) hint.hidden = true; }
   });
   // Enter springt zur nächsten Lücke, in der letzten wird geprüft
   card.addEventListener('keydown', e => {

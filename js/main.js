@@ -8,7 +8,7 @@ import { homeView } from './views/home.js';
 import { topicView } from './views/topic.js';
 import { exerciseView, vocabView, textView, openView, verbListView } from './views/pages.js';
 import { examView } from './views/exam.js';
-import { wordListView, flashcardsView, statsView } from './views/tools.js';
+import { wordListView, flashcardsView, statsView, mistakesView } from './views/tools.js';
 import { errorBox } from './views/common.js';
 
 const main = $('#main');
@@ -46,6 +46,7 @@ async function route(){
     else if(entry.type === 'open') await openView(entry, main);
     else if(entry.type === 'verblist') await verbListView(entry, main);
     else if(entry.type === 'exam') await examView(entry, main);
+    else if(entry.type === 'mistakes') mistakesView(entry, main);
   } catch(err){
     console.error(err);
     main.innerHTML = errorBox(err.message);
@@ -78,6 +79,8 @@ window.addEventListener('progress', () => {
     await initDictionary().catch(() => {});
     window.addEventListener('hashchange', route);
     route();
+    // offline nutzbar (nur über https bzw. localhost)
+    if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
   } catch(err){
     main.innerHTML = errorBox('Die Inhalte konnten nicht geladen werden. Die App muss über einen Webserver geöffnet werden (z. B. GitHub Pages), nicht direkt als Datei. ' + err.message);
   }

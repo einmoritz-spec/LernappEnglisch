@@ -1,4 +1,5 @@
 // Lädt Inhalte aus dem Ordner data/. Jede Datei wird nur einmal geladen.
+import { store } from './store.js';
 const cache = new Map();
 
 export function load(path){
@@ -18,7 +19,11 @@ export async function init(){
   manifest = await load('manifest.json');
   entries = [];
   manifest.tabs.forEach(tab => tab.areas.forEach(area => area.entries.forEach(e => {
-    entries.push({ ...e, tab: tab.id, area: area.id, tabTitle: tab.title, areaTitle: area.title, key: `${tab.id}/${area.id}/${e.id}` });
+    const key = `${tab.id}/${area.id}/${e.id}`;
+    entries.push({ ...e, tab: tab.id, area: area.id, tabTitle: tab.title, areaTitle: area.title, key });
+    // Anzahl der Übungen steht im Manifest – so stimmen Häkchen und Balken auch für noch nicht besuchte Seiten
+    if(e.n) store.setTotal(key, e.n);
+    Object.entries(e.parts || {}).forEach(([m, n]) => store.setTotal(`${key}/${m}`, n));
   })));
   return manifest;
 }

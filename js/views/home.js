@@ -55,8 +55,7 @@ export function homeView(main){
   renderSidebar(null);
   const last = store.last();
   const pct = tab => {
-    const list = entries.filter(e => e.tab === tab);
-    return list.length ? Math.round(list.filter(e => store.prefixDone(e.key)).length / list.length * 100) : 0;
+    return Math.round(store.share(entries.filter(e => e.tab === tab)) * 100);
   };
   const count = tab => entries.filter(e => e.tab === tab).length;
   main.innerHTML = '';
@@ -72,9 +71,10 @@ export function homeView(main){
           <span class="area-body"><h2>${esc(t.title)}</h2><p>${esc(TEXT[t.id] || '')}</p>
           <span class="bar" title="${pct(t.id)} % erledigt"><i style="width:${pct(t.id)}%"></i></span></span></a>`).join('')}</div>
       <div class="home-strip">
-        <a class="mini" href="#/training/pruefung/mc">${icon('check')}<span><b>Prüfung</b><small>20 Fragen, 12 Minuten</small></span></a>
-        <a class="mini" href="#/wortliste">${icon('list')}<span><b>Wortliste</b><small>${store.words().length} gesammelte Wörter</small></span></a>
+        <a class="mini" href="#/training/pruefung">${icon('check')}<span><b>Prüfung</b><small>3 Prüfungen</small></span></a>
+        <a class="mini" href="#/wortliste">${icon('list')}<span><b>Wortliste</b><small>${store.words().length} Wörter</small></span></a>
         <a class="mini" href="#/karteikarten">${icon('cards')}<span><b>Karteikarten</b><small>Leitner-System</small></span></a>
+        <a class="mini" href="#/training/wiederholen/meine-fehler">${icon('reset')}<span><b>Meine Fehler</b><small>${store.mistakes().length} offen</small></span></a>
         <a class="mini" href="#/statistik">${icon('chart')}<span><b>Fortschritt</b><small>${entries.length} Einträge</small></span></a>
       </div>
     </div></div>`));

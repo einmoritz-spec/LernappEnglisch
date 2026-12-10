@@ -2,7 +2,7 @@
 const P = 'lae.';
 const read = (k, d) => { try { const v = localStorage.getItem(P + k); return v == null ? d : JSON.parse(v); } catch { return d; } };
 const write = (k, v) => { try { localStorage.setItem(P + k, JSON.stringify(v)); } catch {} };
-const KEYS = ['progress', 'totals', 'words', 'leitner', 'settings', 'last', 'speed', 'drafts', 'dict'];
+const KEYS = ['progress', 'totals', 'words', 'leitner', 'settings', 'last', 'speed', 'drafts', 'dict', 'mistakes'];
 
 let progress = read('progress', {});
 let totals = read('totals', {});
@@ -23,9 +23,21 @@ export const store = {
     write('progress', progress); emit();
   },
   countDone(prefix){ let n = 0; for(const k in progress) if(k.startsWith(prefix) && progress[k].done) n++; return n; },
+  // Anteil erledigter Übungen über mehrere Einträge (0–1), Summen kommen aus dem Manifest
+  share(list){ let n = 0, d = 0; list.forEach(e => { if(!e.n) return; n += e.n; d += Math.min(e.n, this.countDone(e.key + '/')); }); return n ? d / n : 0; },
   setTotal(prefix, n){ if(totals[prefix] !== n){ totals[prefix] = n; write('totals', totals); } },
   total: prefix => totals[prefix] || 0,
   prefixDone(prefix){ const t = totals[prefix]; return t > 0 && this.countDone(prefix + '/') >= t; },
+
+  // ---------- Meine Fehler: falsch beantwortete Sätze und Fragen zum Wiederholen
+  mistakes: () => read('mistakes', []),
+  addMistake(m){
+    const list = read('mistakes', []).filter(x => x.k !== m.k);
+    list.unshift({ ...m, t: Date.now() });
+    write('mistakes', list.slice(0, 300));
+  },
+  removeMistake(k){ const list = read('mistakes', []); const n = list.filter(x => x.k !== k); if(n.length !== list.length) write('mistakes', n); },
+  clearMistakes(){ write('mistakes', []); },
 
   // ---------- Wortliste
   words: () => read('words', []),

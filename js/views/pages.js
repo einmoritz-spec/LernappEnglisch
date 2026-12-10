@@ -13,7 +13,7 @@ export async function exerciseView(entry, main){
   sidebarFor(entry, data.sets.length > 1 ? data.sets.map((s, i) => ({ title: s.title || `Teil ${i + 1}`, href: href(entry), anchor: `set-${i}`, done: store.isDone(ids[i]) })) : null);
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry) });
   if(data.instruction) main.append(el(`<p class="instruction">${esc(data.instruction)}</p>`));
-  data.sets.forEach((set, i) => main.append(renderSet(data.type, set, { id: ids[i], anchor: `set-${i}`, title: set.title || null })));
+  data.sets.forEach((set, i) => main.append(renderSet(data.type, set, { id: ids[i], anchor: `set-${i}`, title: set.title || null, src: entry.key })));
 }
 
 // ------------------------------------------------------------------ Themenwortschatz
@@ -60,7 +60,7 @@ export async function vocabView(entry, main){
       const m = w.example.match(/\[(.*?)\]/);
       return { sentence: w.example.replace(/\[.*?\]/, `___ (${w.de.split(/[,/]/)[0].trim()})`), answers: [m[1]] };
     });
-    main.append(renderSet('sentences', { items }, { id: idS, anchor: 'saetze', title: 'Lückensätze' }));
+    main.append(renderSet('sentences', { items }, { id: idS, anchor: 'saetze', title: 'Lückensätze', src: entry.key }));
   }
 }
 
@@ -93,7 +93,7 @@ export async function textView(entry, main){
       e.target.closest('button').innerHTML = `${icon('eye')} ${r.classList.contains('hidden-text') ? 'Text zeigen' : 'Text verbergen'}`;
     }
   });
-  right.append(renderSet('mc', { items: data.questions }, { id, anchor: 'fragen', title: 'Fragen zum Text', single: true }));
+  right.append(renderSet('mc', { items: data.questions }, { id, anchor: 'fragen', title: 'Fragen zum Text', single: true, noMistakes: true }));
   if(data.trueFalse) right.append(renderSet('mc', { items: data.trueFalse }, { id: idT, anchor: 'richtig-falsch', title: 'Richtig, falsch oder nicht im Text?', single: true, keepOrder: true }));
   if(data.openQuestions?.length){
     const oq = el(`<section class="card" id="vertiefung"><div class="ex-head"><h3>Eigene Meinung</h3></div>
