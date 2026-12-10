@@ -25,6 +25,52 @@
       "do"
      ]
     ]
+   },
+   {
+    "title": "My cat Lucky",
+    "text": "My cat Lucky ___ (sleep) a lot. In the morning she ___ (eat) her breakfast and then she ___ (go) into the garden. She ___ (not / like) the neighbour's dog. In the evening she ___ (sit) on my bed.",
+    "blanks": [
+     [
+      "sleeps"
+     ],
+     [
+      "eats"
+     ],
+     [
+      "goes"
+     ],
+     [
+      "doesn't like",
+      "does not like"
+     ],
+     [
+      "sits"
+     ]
+    ]
+   },
+   {
+    "title": "A school day",
+    "text": "I ___ (get) up at half past six. My brother ___ (get) up later. We ___ (have) breakfast together. Then I ___ (take) the bus, but my brother ___ (walk) to school. Lessons ___ (start) at eight.",
+    "blanks": [
+     [
+      "get"
+     ],
+     [
+      "gets"
+     ],
+     [
+      "have"
+     ],
+     [
+      "take"
+     ],
+     [
+      "walks"
+     ],
+     [
+      "start"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -43,6 +89,58 @@
      ],
      [
       "practises"
+     ]
+    ]
+   },
+   {
+    "title": "Hobbies",
+    "text": "My friend Mia ___ (play) handball twice a week. Her team ___ (train) on Tuesdays and Thursdays. ___ you ___ (play) a sport? I ___ (not) like team sports, so I ___ (go) swimming. My dad sometimes ___ (come) with me.",
+    "blanks": [
+     [
+      "plays"
+     ],
+     [
+      "trains"
+     ],
+     [
+      "Do"
+     ],
+     [
+      "play"
+     ],
+     [
+      "don't",
+      "do not"
+     ],
+     [
+      "go"
+     ],
+     [
+      "comes"
+     ]
+    ]
+   },
+   {
+    "title": "An email from Leeds",
+    "text": "Hi Paul, my host family is great! Mr Hill ___ (teach) at a primary school and Mrs Hill ___ (work) in a hospital. They ___ (have) two children. The little boy ___ (watch) cartoons all day. What ___ your family ___ (do) at weekends?",
+    "blanks": [
+     [
+      "teaches"
+     ],
+     [
+      "works"
+     ],
+     [
+      "have"
+     ],
+     [
+      "watches"
+     ],
+     [
+      "does"
+     ],
+     [
+      "do"
      ]
     ]
    }
@@ -69,6 +167,65 @@
      ],
      [
       "prefers"
+     ]
+    ]
+   },
+   {
+    "title": "Life on a farm",
+    "text": "Farmer Jones ___ (get) up before the sun ___ (rise). He ___ (feed) the cows and ___ (check) the fences. His wife ___ (not) work on the farm – she ___ (run) a small café in the village. The children ___ (help) at weekends, but they ___ (not) ___ (enjoy) it much.",
+    "blanks": [
+     [
+      "gets"
+     ],
+     [
+      "rises"
+     ],
+     [
+      "feeds"
+     ],
+     [
+      "checks"
+     ],
+     [
+      "doesn't",
+      "does not"
+     ],
+     [
+      "runs"
+     ],
+     [
+      "help"
+     ],
+     [
+      "don't",
+      "do not"
+     ],
+     [
+      "enjoy"
+     ]
+    ]
+   },
+   {
+    "title": "The school bus",
+    "text": "The school bus ___ (leave) the village at 7:10. It usually ___ (arrive) at school at 7:40, but when it ___ (snow), it often ___ (take) longer. Who ___ (drive) the bus? Mr Brown, who ___ (know) every child by name.",
+    "blanks": [
+     [
+      "leaves"
+     ],
+     [
+      "arrives"
+     ],
+     [
+      "snows"
+     ],
+     [
+      "takes"
+     ],
+     [
+      "drives"
+     ],
+     [
+      "knows"
      ]
     ]
    }
@@ -175,6 +332,126 @@
      "sentence": "He ___ (wash) his car every weekend.",
      "answers": [
       "washes"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My sister ___ (play) the piano.",
+     "answers": [
+      "plays"
+     ]
+    },
+    {
+     "sentence": "Tom ___ (like) pizza.",
+     "answers": [
+      "likes"
+     ]
+    },
+    {
+     "sentence": "The dog ___ (sleep) in the garden.",
+     "answers": [
+      "sleeps"
+     ]
+    },
+    {
+     "sentence": "Our teacher ___ (speak) three languages.",
+     "answers": [
+      "speaks"
+     ]
+    },
+    {
+     "sentence": "My dad ___ (drive) to work.",
+     "answers": [
+      "drives"
+     ]
+    },
+    {
+     "sentence": "The shop ___ (open) at nine o'clock.",
+     "answers": [
+      "opens"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She ___ (watch) TV every evening.",
+     "answers": [
+      "watches"
+     ]
+    },
+    {
+     "sentence": "He ___ (go) to bed at ten.",
+     "answers": [
+      "goes"
+     ]
+    },
+    {
+     "sentence": "My mum ___ (do) yoga on Mondays.",
+     "answers": [
+      "does"
+     ]
+    },
+    {
+     "sentence": "The baby ___ (cry) at night.",
+     "answers": [
+      "cries"
+     ]
+    },
+    {
+     "sentence": "Grandpa ___ (fix) old bikes.",
+     "answers": [
+      "fixes"
+     ]
+    },
+    {
+     "sentence": "Lisa ___ (study) every afternoon.",
+     "answers": [
+      "studies"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (not / like) tomatoes.",
+     "answers": [
+      "don't like",
+      "do not like"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / eat) meat.",
+     "answers": [
+      "doesn't eat",
+      "does not eat"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / have) a car.",
+     "answers": [
+      "don't have",
+      "do not have"
+     ]
+    },
+    {
+     "sentence": "My brother ___ (not / play) tennis.",
+     "answers": [
+      "doesn't play",
+      "does not play"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / live) in Berlin.",
+     "answers": [
+      "don't live",
+      "do not live"
+     ]
+    },
+    {
+     "sentence": "The bus ___ (not / stop) here.",
+     "answers": [
+      "doesn't stop",
+      "does not stop"
      ]
     }
    ]
@@ -294,6 +571,153 @@
       "worries"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ you ___ (like) football?",
+     "blanks": [
+      [
+       "Do"
+      ],
+      [
+       "like"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ she ___ (speak) English?",
+     "blanks": [
+      [
+       "Does"
+      ],
+      [
+       "speak"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ they ___ (go) to school by bus?",
+     "blanks": [
+      [
+       "Do"
+      ],
+      [
+       "go"
+      ]
+     ]
+    },
+    {
+     "sentence": "Where ___ your uncle ___ (work)?",
+     "blanks": [
+      [
+       "does"
+      ],
+      [
+       "work"
+      ]
+     ]
+    },
+    {
+     "sentence": "What time ___ you ___ (get) up?",
+     "blanks": [
+      [
+       "do"
+      ],
+      [
+       "get"
+      ]
+     ]
+    },
+    {
+     "sentence": "How often ___ Ben ___ (visit) his grandma?",
+     "blanks": [
+      [
+       "does"
+      ],
+      [
+       "visit"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Do you play an instrument? – Yes, I ___.",
+     "answers": [
+      "do"
+     ]
+    },
+    {
+     "sentence": "Does Anna like cats? – No, she ___.",
+     "answers": [
+      "doesn't",
+      "does not"
+     ]
+    },
+    {
+     "sentence": "Do your parents work? – Yes, they ___.",
+     "answers": [
+      "do"
+     ]
+    },
+    {
+     "sentence": "Does the film start at eight? – Yes, it ___.",
+     "answers": [
+      "does"
+     ]
+    },
+    {
+     "sentence": "Do we have homework? – No, we ___.",
+     "answers": [
+      "don't",
+      "do not"
+     ]
+    },
+    {
+     "sentence": "Does your brother cook? – No, he ___.",
+     "answers": [
+      "doesn't",
+      "does not"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She ___ (always / walk) to school.",
+     "answers": [
+      "always walks"
+     ]
+    },
+    {
+     "sentence": "We ___ (never / eat) fast food.",
+     "answers": [
+      "never eat"
+     ]
+    },
+    {
+     "sentence": "He ___ (often / forget) his keys.",
+     "answers": [
+      "often forgets"
+     ]
+    },
+    {
+     "sentence": "I ___ (usually / have) toast for breakfast.",
+     "answers": [
+      "usually have"
+     ]
+    },
+    {
+     "sentence": "They ___ (sometimes / play) cards.",
+     "answers": [
+      "sometimes play"
+     ]
+    },
+    {
+     "sentence": "My cat ___ (rarely / leave) the house.",
+     "answers": [
+      "rarely leaves"
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -395,6 +819,142 @@
       "takes"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "The train ___ (leave) at 7:45.",
+     "answers": [
+      "leaves"
+     ]
+    },
+    {
+     "sentence": "The film ___ (start) at eight tonight.",
+     "answers": [
+      "starts"
+     ]
+    },
+    {
+     "sentence": "School ___ (finish) at 1:30 on Fridays.",
+     "answers": [
+      "finishes"
+     ]
+    },
+    {
+     "sentence": "The museum ___ (not / open) on Mondays.",
+     "answers": [
+      "doesn't open",
+      "does not open"
+     ]
+    },
+    {
+     "sentence": "When ___ the plane ___ (land)?",
+     "blanks": [
+      [
+       "does"
+      ],
+      [
+       "land"
+      ]
+     ]
+    },
+    {
+     "sentence": "The bakery ___ (close) at six.",
+     "answers": [
+      "closes"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Water ___ (boil) at 100 degrees.",
+     "answers": [
+      "boils"
+     ]
+    },
+    {
+     "sentence": "The sun ___ (rise) in the east.",
+     "answers": [
+      "rises"
+     ]
+    },
+    {
+     "sentence": "Bees ___ (make) honey.",
+     "answers": [
+      "make"
+     ]
+    },
+    {
+     "sentence": "The moon ___ (go) round the earth.",
+     "answers": [
+      "goes"
+     ]
+    },
+    {
+     "sentence": "Penguins ___ (not / fly).",
+     "answers": [
+      "don't fly",
+      "do not fly"
+     ]
+    },
+    {
+     "sentence": "Light ___ (travel) faster than sound.",
+     "answers": [
+      "travels"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Who ___ (live) next door?",
+     "answers": [
+      "lives"
+     ]
+    },
+    {
+     "sentence": "What ___ this word ___ (mean)?",
+     "blanks": [
+      [
+       "does"
+      ],
+      [
+       "mean"
+      ]
+     ]
+    },
+    {
+     "sentence": "Who ___ (teach) you maths?",
+     "answers": [
+      "teaches"
+     ]
+    },
+    {
+     "sentence": "How much ___ a ticket ___ (cost)?",
+     "blanks": [
+      [
+       "does"
+      ],
+      [
+       "cost"
+      ]
+     ]
+    },
+    {
+     "sentence": "Which bus ___ (go) to the station?",
+     "answers": [
+      "goes"
+     ]
+    },
+    {
+     "sentence": "Why ___ your brother ___ (hate) Mondays?",
+     "blanks": [
+      [
+       "does"
+      ],
+      [
+       "hate"
+      ]
+     ]
+    }
    ]
   ],
   "profi": [
@@ -461,7 +1021,159 @@
       ]
      ]
     }
+   ],
+   [
+    {
+     "sentence": "My brother ___ (not / like) school, but he ___ (love) the breaks.",
+     "blanks": [
+      [
+       "doesn't like",
+       "does not like"
+      ],
+      [
+       "loves"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ your mum ___ (work) on Saturdays? – No, she ___.",
+     "blanks": [
+      [
+       "Does"
+      ],
+      [
+       "work"
+      ],
+      [
+       "doesn't",
+       "does not"
+      ]
+     ]
+    },
+    {
+     "sentence": "Everybody ___ (know) that Lisa ___ (have) two cats.",
+     "blanks": [
+      [
+       "knows"
+      ],
+      [
+       "has"
+      ]
+     ]
+    },
+    {
+     "sentence": "The news ___ (be) on at seven, and it ___ (last) half an hour.",
+     "blanks": [
+      [
+       "is"
+      ],
+      [
+       "lasts"
+      ]
+     ]
+    },
+    {
+     "sentence": "Physics ___ (seem) hard, but Tom ___ (enjoy) it.",
+     "blanks": [
+      [
+       "seems"
+      ],
+      [
+       "enjoys"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Who ___ (cook) in your family? – My dad ___.",
+     "blanks": [
+      [
+       "cooks"
+      ],
+      [
+       "does"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ she usually ___ (do) after school?",
+     "blanks": [
+      [
+       "does"
+      ],
+      [
+       "do"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (not / watch) TV because he ___ (prefer) books.",
+     "blanks": [
+      [
+       "doesn't watch",
+       "does not watch"
+      ],
+      [
+       "prefers"
+      ]
+     ]
+    },
+    {
+     "sentence": "How often ___ the bus ___ (come)? – Every ten minutes.",
+     "blanks": [
+      [
+       "does"
+      ],
+      [
+       "come"
+      ]
+     ]
+    },
+    {
+     "sentence": "My friends ___ (not / understand) why I ___ (get) up so early.",
+     "blanks": [
+      [
+       "don't understand",
+       "do not understand"
+      ],
+      [
+       "get"
+      ]
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "",
+   "he/she/it mit -s",
+   "-es und -ies",
+   "Verneinung mit don't/doesn't"
+  ],
+  "mittel": [
+   "",
+   "",
+   "",
+   "Fragen mit do/does",
+   "Kurzantworten",
+   "Häufigkeitsadverbien"
+  ],
+  "schwer": [
+   "",
+   "",
+   "",
+   "Fahrpläne und feste Zeiten",
+   "Fakten und Naturgesetze",
+   "Fragen mit Fragewort"
+  ],
+  "profi": [
+   "",
+   "Typische Fallen",
+   "Fragen und Verneinung gemischt"
   ]
  },
  "multipleChoice": [
@@ -600,6 +1312,183 @@
      "correctIndex": 0
     }
    ]
+  },
+  {
+   "title": "Signalwörter und -s",
+   "items": [
+    {
+     "question": "She ___ to the gym every Monday.",
+     "options": [
+      "go",
+      "goes",
+      "going"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My parents ___ coffee in the morning.",
+     "options": [
+      "drink",
+      "drinks",
+      "drinking"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "He ___ late for school.",
+     "options": [
+      "always is",
+      "is always",
+      "always be"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ your brother play the guitar?",
+     "options": [
+      "Do",
+      "Does",
+      "Is"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ go to the cinema on Sundays.",
+     "options": [
+      "often",
+      "oftens",
+      "are often"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The baby ___ a lot at night.",
+     "options": [
+      "crys",
+      "cries",
+      "cry"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Verneinung und Fragen",
+   "items": [
+    {
+     "question": "Tim ___ like spinach.",
+     "options": [
+      "don't",
+      "doesn't",
+      "isn't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ they live near the school?",
+     "options": [
+      "Do",
+      "Does",
+      "Are"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "What ___ you have for breakfast?",
+     "options": [
+      "do",
+      "does",
+      "are"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She doesn't ___ any pets.",
+     "options": [
+      "has",
+      "have",
+      "having"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Does he ___ to music in the car?",
+     "options": [
+      "listens",
+      "listen",
+      "listening"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Where ___ your dad work?",
+     "options": [
+      "do",
+      "does",
+      "is"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Fakten, Pläne, Fallen",
+   "items": [
+    {
+     "question": "Water ___ at 0 °C.",
+     "options": [
+      "freezes",
+      "is freezing",
+      "freeze"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The train ___ at 6:15 tomorrow morning.",
+     "options": [
+      "leaves",
+      "leave",
+      "leaving"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Who ___ the dishes in your family?",
+     "options": [
+      "do",
+      "does",
+      "doing"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My grandparents ___ in a small village.",
+     "options": [
+      "lives",
+      "live",
+      "living"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Anna and I ___ in the same class.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "How often ___ you clean your room?",
+     "options": [
+      "does",
+      "do",
+      "are"
+     ],
+     "correctIndex": 1
+    }
+   ]
   }
  ],
  "more": [
@@ -697,6 +1586,138 @@
      "task": "The film start at eight.",
      "answers": [
       "The film starts at eight."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Fragen und Verneinung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Does your sister like horror films?",
+    "We don't watch TV in the morning.",
+    "How often do you visit your grandparents?",
+    "My dad never drinks coffee.",
+    "Where does your best friend live?",
+    "The shop doesn't open on Sundays.",
+    "Do you usually walk to school?",
+    "She always does her homework after lunch."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Verneinen, fragen, Person wechseln",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Verneinung: He plays tennis.",
+     "answers": [
+      "He doesn't play tennis.",
+      "He does not play tennis."
+     ]
+    },
+    {
+     "task": "Frage: She lives in Hamburg.",
+     "answers": [
+      "Does she live in Hamburg?"
+     ]
+    },
+    {
+     "task": "he statt I: I watch films at the weekend.",
+     "answers": [
+      "He watches films at the weekend."
+     ]
+    },
+    {
+     "task": "Verneinung: They go to school by bike.",
+     "answers": [
+      "They don't go to school by bike.",
+      "They do not go to school by bike."
+     ]
+    },
+    {
+     "task": "Frage mit Where: Your aunt works in a bank.",
+     "answers": [
+      "Where does your aunt work?"
+     ]
+    },
+    {
+     "task": "Mit always: We have pizza on Fridays.",
+     "answers": [
+      "We always have pizza on Fridays."
+     ]
+    },
+    {
+     "task": "she statt we: We study in the library.",
+     "answers": [
+      "She studies in the library."
+     ]
+    },
+    {
+     "task": "Frage: The film starts at eight.",
+     "answers": [
+      "Does the film start at eight?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "She play football every day.",
+     "answers": [
+      "She plays football every day."
+     ]
+    },
+    {
+     "task": "He don't like milk.",
+     "answers": [
+      "He doesn't like milk.",
+      "He does not like milk."
+     ]
+    },
+    {
+     "task": "Does she speaks Spanish?",
+     "answers": [
+      "Does she speak Spanish?"
+     ]
+    },
+    {
+     "task": "My brother watchs TV a lot.",
+     "answers": [
+      "My brother watches TV a lot."
+     ]
+    },
+    {
+     "task": "We doesn't have time.",
+     "answers": [
+      "We don't have time.",
+      "We do not have time."
+     ]
+    },
+    {
+     "task": "Where do your father work?",
+     "answers": [
+      "Where does your father work?"
+     ]
+    },
+    {
+     "task": "I go always to bed at ten.",
+     "answers": [
+      "I always go to bed at ten."
+     ]
+    },
+    {
+     "task": "The baby crys every night.",
+     "answers": [
+      "The baby cries every night."
      ]
     }
    ]

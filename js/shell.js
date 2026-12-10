@@ -103,6 +103,7 @@ function onKey(e){
     return;
   }
   if(k === 'h' || k === 'H'){ document.body.classList.toggle('no-head'); return; }
+  if(k === '<' || k === '>'){ if(sideState){ store.set('sideCollapsed', !store.settings().sideCollapsed); applyCollapse(); } return; }
   if(k === 'f' || k === 'F'){ e.preventDefault(); openSearch(); return; }
 }
 
@@ -182,7 +183,7 @@ function openSettings(){
       <div class="setting"><label>Fortschritt zurücksetzen<small>Wortliste und Karteikarten bleiben erhalten</small></label>
         <button class="btn ghost small" data-reset>${icon('trash')} Zurücksetzen</button></div>
       <div class="setting"><label>Tastenkürzel</label>
-        <small style="text-align:right;color:var(--muted);line-height:1.7">←/→ Unterbereich · ↑/↓ Seitenleiste · Strg+←/→ Bereich<br>F Suche · H Kopfzeile aus/ein · Esc zurück · Rechtsklick oder langes Drücken auf ein Wort = Übersetzung + Wortliste</small></div>
+        <small style="text-align:right;color:var(--muted);line-height:1.7">←/→ Unterbereich · ↑/↓ Seitenleiste · Strg+←/→ Bereich<br>F Suche · H Kopfzeile aus/ein · &lt; Seitenleiste ein/aus · Esc zurück · Rechtsklick oder langes Drücken auf ein Wort = Übersetzung + Wortliste</small></div>
     </div></div>`);
   box.addEventListener('click', e => {
     if(e.target.closest('[data-close]')) closeOverlay();

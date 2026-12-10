@@ -25,6 +25,51 @@
       "was"
      ]
     ]
+   },
+   {
+    "title": "My birthday",
+    "text": "Last Saturday I ___ (have) my birthday party. Ten friends ___ (come). We ___ (play) games and ___ (dance) in the living room. My mum ___ (make) a huge chocolate cake. It ___ (be) the best day of the year!",
+    "blanks": [
+     [
+      "had"
+     ],
+     [
+      "came"
+     ],
+     [
+      "played"
+     ],
+     [
+      "danced"
+     ],
+     [
+      "made"
+     ],
+     [
+      "was"
+     ]
+    ]
+   },
+   {
+    "title": "A day in Berlin",
+    "text": "Yesterday we ___ (go) to Berlin by train. We ___ (see) the Brandenburg Gate and ___ (walk) along the river. At lunchtime we ___ (eat) currywurst. In the evening we ___ (be) very tired.",
+    "blanks": [
+     [
+      "went"
+     ],
+     [
+      "saw"
+     ],
+     [
+      "walked"
+     ],
+     [
+      "ate"
+     ],
+     [
+      "were"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -43,6 +88,57 @@
      ],
      [
       "was"
+     ]
+    ]
+   },
+   {
+    "title": "The lost dog",
+    "text": "Last week our dog Bello ___ (run) away. We ___ (look) for him everywhere, but we ___ (not / find) him. Two days later a neighbour ___ (call) us. Bello ___ (be) in her garden! ___ he ___ (miss) us? I think so.",
+    "blanks": [
+     [
+      "ran"
+     ],
+     [
+      "looked"
+     ],
+     [
+      "didn't find",
+      "did not find"
+     ],
+     [
+      "called"
+     ],
+     [
+      "was"
+     ],
+     [
+      "Did"
+     ],
+     [
+      "miss"
+     ]
+    ]
+   },
+   {
+    "title": "A school trip to York",
+    "text": "In May our class ___ (travel) to York. We ___ (stay) in a youth hostel. On the first day we ___ (visit) the cathedral. The guide ___ (tell) us scary ghost stories. I ___ (not / sleep) much that night!",
+    "blanks": [
+     [
+      "travelled",
+      "traveled"
+     ],
+     [
+      "stayed"
+     ],
+     [
+      "visited"
+     ],
+     [
+      "told"
+     ],
+     [
+      "didn't sleep",
+      "did not sleep"
      ]
     ]
    }
@@ -69,6 +165,58 @@
      ],
      [
       "pass"
+     ]
+    ]
+   },
+   {
+    "title": "The Titanic",
+    "text": "The Titanic ___ (leave) Southampton on 10 April 1912. Four days later it ___ (hit) an iceberg in the North Atlantic. The ship ___ (sink) in less than three hours. There ___ (not / be) enough lifeboats for everyone, and more than 1,500 people ___ (die).",
+    "blanks": [
+     [
+      "left"
+     ],
+     [
+      "hit"
+     ],
+     [
+      "sank"
+     ],
+     [
+      "weren't",
+      "were not"
+     ],
+     [
+      "died"
+     ]
+    ]
+   },
+   {
+    "title": "An embarrassing day",
+    "text": "Yesterday ___ (begin) badly. I ___ (wake) up late and ___ (forget) my lunch. Then I ___ (tear) my trousers on the bus. In maths the teacher ___ (catch) me sleeping. What ___ you ___ (do) yesterday? I hope your day ___ (go) better!",
+    "blanks": [
+     [
+      "began"
+     ],
+     [
+      "woke"
+     ],
+     [
+      "forgot"
+     ],
+     [
+      "tore"
+     ],
+     [
+      "caught"
+     ],
+     [
+      "did"
+     ],
+     [
+      "do"
+     ],
+     [
+      "went"
      ]
     ]
    }
@@ -183,6 +331,121 @@
       "played"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "We ___ (play) cards last night.",
+     "answers": [
+      "played"
+     ]
+    },
+    {
+     "sentence": "She ___ (open) the window.",
+     "answers": [
+      "opened"
+     ]
+    },
+    {
+     "sentence": "I ___ (stop) at the traffic lights.",
+     "answers": [
+      "stopped"
+     ]
+    },
+    {
+     "sentence": "He ___ (study) for the test.",
+     "answers": [
+      "studied"
+     ]
+    },
+    {
+     "sentence": "They ___ (move) to Leipzig in 2020.",
+     "answers": [
+      "moved"
+     ]
+    },
+    {
+     "sentence": "The film ___ (end) at ten.",
+     "answers": [
+      "ended"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (see) a fox in the garden.",
+     "answers": [
+      "saw"
+     ]
+    },
+    {
+     "sentence": "We ___ (have) fun at the party.",
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "She ___ (buy) a new jacket.",
+     "answers": [
+      "bought"
+     ]
+    },
+    {
+     "sentence": "He ___ (come) home late.",
+     "answers": [
+      "came"
+     ]
+    },
+    {
+     "sentence": "They ___ (eat) all the cake.",
+     "answers": [
+      "ate"
+     ]
+    },
+    {
+     "sentence": "Tom ___ (write) a long email.",
+     "answers": [
+      "wrote"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (be) tired yesterday.",
+     "answers": [
+      "was"
+     ]
+    },
+    {
+     "sentence": "We ___ (be) at the zoo on Sunday.",
+     "answers": [
+      "were"
+     ]
+    },
+    {
+     "sentence": "The weather ___ (be) awful.",
+     "answers": [
+      "was"
+     ]
+    },
+    {
+     "sentence": "My friends ___ (be) late.",
+     "answers": [
+      "were"
+     ]
+    },
+    {
+     "sentence": "___ (be) you at home last night?",
+     "answers": [
+      "Were"
+     ]
+    },
+    {
+     "sentence": "It ___ (not / be) my fault.",
+     "answers": [
+      "wasn't",
+      "was not"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -292,6 +555,156 @@
       "did they find"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I ___ (not / see) the match.",
+     "answers": [
+      "didn't see",
+      "did not see"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / call) me back.",
+     "answers": [
+      "didn't call",
+      "did not call"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / go) out last weekend.",
+     "answers": [
+      "didn't go",
+      "did not go"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / do) his homework.",
+     "answers": [
+      "didn't do",
+      "did not do"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / like) the food.",
+     "answers": [
+      "didn't like",
+      "did not like"
+     ]
+    },
+    {
+     "sentence": "My phone ___ (not / work) yesterday.",
+     "answers": [
+      "didn't work",
+      "did not work"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ you ___ (enjoy) the trip?",
+     "blanks": [
+      [
+       "Did"
+      ],
+      [
+       "enjoy"
+      ]
+     ]
+    },
+    {
+     "sentence": "Where ___ she ___ (go) on holiday?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "go"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ (have) for lunch?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "have"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ Tom ___ (win) the race?",
+     "blanks": [
+      [
+       "Did"
+      ],
+      [
+       "win"
+      ]
+     ]
+    },
+    {
+     "sentence": "When ___ they ___ (arrive)?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "arrive"
+      ]
+     ]
+    },
+    {
+     "sentence": "Why ___ you ___ (leave) so early?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "leave"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My dad ___ (drive) us to the station.",
+     "answers": [
+      "drove"
+     ]
+    },
+    {
+     "sentence": "The kids ___ (swim) in the lake.",
+     "answers": [
+      "swam"
+     ]
+    },
+    {
+     "sentence": "I ___ (forget) my umbrella.",
+     "answers": [
+      "forgot"
+     ]
+    },
+    {
+     "sentence": "She ___ (teach) us a new song.",
+     "answers": [
+      "taught"
+     ]
+    },
+    {
+     "sentence": "We ___ (catch) the last train.",
+     "answers": [
+      "caught"
+     ]
+    },
+    {
+     "sentence": "The glass ___ (fall) off the table.",
+     "answers": [
+      "fell"
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -399,6 +812,136 @@
       "did you leave"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Three years ago we ___ (live) in Munich.",
+     "answers": [
+      "lived"
+     ]
+    },
+    {
+     "sentence": "In 1969 the first man ___ (walk) on the moon.",
+     "answers": [
+      "walked"
+     ]
+    },
+    {
+     "sentence": "Last summer it ___ (rain) almost every day.",
+     "answers": [
+      "rained"
+     ]
+    },
+    {
+     "sentence": "The day before yesterday I ___ (meet) an old friend.",
+     "answers": [
+      "met"
+     ]
+    },
+    {
+     "sentence": "When I was little, I ___ (not / like) vegetables.",
+     "answers": [
+      "didn't like",
+      "did not like"
+     ]
+    },
+    {
+     "sentence": "Shakespeare ___ (write) Romeo and Juliet.",
+     "answers": [
+      "wrote"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Who ___ (break) the window?",
+     "answers": [
+      "broke"
+     ]
+    },
+    {
+     "sentence": "Who ___ you ___ (meet) at the party?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "meet"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ (happen) after the match?",
+     "answers": [
+      "happened"
+     ]
+    },
+    {
+     "sentence": "How much ___ your new phone ___ (cost)?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "cost"
+      ]
+     ]
+    },
+    {
+     "sentence": "Which team ___ (win) the cup?",
+     "answers": [
+      "won"
+     ]
+    },
+    {
+     "sentence": "How long ___ the journey ___ (take)?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "take"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (lie) down because I felt sick.",
+     "answers": [
+      "lay"
+     ]
+    },
+    {
+     "sentence": "He ___ (choose) the blue shirt.",
+     "answers": [
+      "chose"
+     ]
+    },
+    {
+     "sentence": "We ___ (feel) sorry for him.",
+     "answers": [
+      "felt"
+     ]
+    },
+    {
+     "sentence": "She ___ (hide) the present under her bed.",
+     "answers": [
+      "hid"
+     ]
+    },
+    {
+     "sentence": "They ___ (fight) about the remote control.",
+     "answers": [
+      "fought"
+     ]
+    },
+    {
+     "sentence": "The wind ___ (blow) all night.",
+     "answers": [
+      "blew"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -470,7 +1013,167 @@
       ]
      ]
     }
+   ],
+   [
+    {
+     "sentence": "When I ___ (get) home, I ___ (make) a sandwich and ___ (sit) down.",
+     "blanks": [
+      [
+       "got"
+      ],
+      [
+       "made"
+      ],
+      [
+       "sat"
+      ]
+     ]
+    },
+    {
+     "sentence": "We ___ (not / know) the way, so we ___ (ask) a police officer.",
+     "blanks": [
+      [
+       "didn't know",
+       "did not know"
+      ],
+      [
+       "asked"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ___ (hear) the news? Our team ___ (lose)!",
+     "blanks": [
+      [
+       "Did"
+      ],
+      [
+       "hear"
+      ],
+      [
+       "lost"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (run) to the station but the train ___ (already / leave).",
+     "blanks": [
+      [
+       "ran"
+      ],
+      [
+       "had already left"
+      ]
+     ]
+    },
+    {
+     "sentence": "Nobody ___ (tell) me that the lesson ___ (be) cancelled.",
+     "blanks": [
+      [
+       "told"
+      ],
+      [
+       "was"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "What ___ (happen)? – I ___ (fall) off my bike.",
+     "blanks": [
+      [
+       "happened"
+      ],
+      [
+       "fell"
+      ]
+     ]
+    },
+    {
+     "sentence": "Who ___ (eat) my chocolate? – I ___ (not / eat) it!",
+     "blanks": [
+      [
+       "ate"
+      ],
+      [
+       "didn't eat",
+       "did not eat"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ she ___ (say) anything? – No, she ___.",
+     "blanks": [
+      [
+       "Did"
+      ],
+      [
+       "say"
+      ],
+      [
+       "didn't",
+       "did not"
+      ]
+     ]
+    },
+    {
+     "sentence": "Where ___ you ___ (buy) that bag? – I ___ (find) it at a flea market.",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "buy"
+      ],
+      [
+       "found"
+      ]
+     ]
+    },
+    {
+     "sentence": "It ___ (be) so cold that the lake ___ (freeze).",
+     "blanks": [
+      [
+       "was"
+      ],
+      [
+       "froze"
+      ]
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "",
+   "Regelmäßige Verben -ed",
+   "Unregelmäßige Verben 1",
+   "was oder were?"
+  ],
+  "mittel": [
+   "",
+   "",
+   "",
+   "Verneinung mit didn't",
+   "Fragen mit did",
+   "Unregelmäßige Verben 2"
+  ],
+  "schwer": [
+   "",
+   "",
+   "",
+   "Signalwörter: ago, last, in, yesterday",
+   "Fragewörter und Subjektfragen",
+   "Schwierige unregelmäßige Verben"
+  ],
+  "profi": [
+   "",
+   "Geschichten erzählen",
+   "Fallen mit did"
   ]
  },
  "multipleChoice": [
@@ -623,6 +1326,183 @@
      "correctIndex": 1
     }
    ]
+  },
+  {
+   "title": "Unregelmäßige Verben",
+   "items": [
+    {
+     "question": "We ___ a great film last night.",
+     "options": [
+      "seed",
+      "saw",
+      "seen"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ her keys at school.",
+     "options": [
+      "leaved",
+      "left",
+      "leave"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He ___ a lot of money for the bike.",
+     "options": [
+      "payed",
+      "paid",
+      "pay"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ a strange noise.",
+     "options": [
+      "heared",
+      "heard",
+      "hear"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The children ___ a snowman.",
+     "options": [
+      "builded",
+      "built",
+      "build"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ to the concert by bus.",
+     "options": [
+      "goed",
+      "went",
+      "gone"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Fragen und Verneinung",
+   "items": [
+    {
+     "question": "Did you ___ the email?",
+     "options": [
+      "sent",
+      "send",
+      "sending"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ come to the party.",
+     "options": [
+      "doesn't",
+      "didn't",
+      "wasn't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Where ___ you go last summer?",
+     "options": [
+      "do",
+      "did",
+      "were"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We didn't ___ the answer.",
+     "options": [
+      "knew",
+      "know",
+      "known"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ you at school yesterday?",
+     "options": [
+      "Did",
+      "Were",
+      "Was"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Who ___ the last piece of pizza?",
+     "options": [
+      "did eat",
+      "ate",
+      "eaten"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Signalwörter",
+   "items": [
+    {
+     "question": "I ___ my grandma two days ago.",
+     "options": [
+      "visit",
+      "visited",
+      "have visited"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ in Paris in 2019.",
+     "options": [
+      "lives",
+      "lived",
+      "has lived"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Last night it ___ heavily.",
+     "options": [
+      "rains",
+      "rained",
+      "has rained"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "When ___ you start learning English?",
+     "options": [
+      "have",
+      "did",
+      "do"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Columbus ___ America in 1492.",
+     "options": [
+      "reaches",
+      "reached",
+      "has reached"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ tired after the long walk.",
+     "options": [
+      "are",
+      "were",
+      "was"
+     ],
+     "correctIndex": 1
+    }
+   ]
   }
  ],
  "more": [
@@ -722,6 +1602,138 @@
      "task": "They stoped at the corner.",
      "answers": [
       "They stopped at the corner."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Fragen und Verneinung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Did you see the fireworks last night?",
+    "We didn't go to school on Monday.",
+    "Where did you spend your summer holidays?",
+    "My grandparents met in London in 1975.",
+    "Why didn't you call me back?",
+    "The film was really boring.",
+    "Who told you about the party?",
+    "I lost my wallet two days ago."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Ins Simple Past setzen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Simple Past: I go to the cinema.",
+     "answers": [
+      "I went to the cinema."
+     ]
+    },
+    {
+     "task": "Verneinung: She bought a new phone.",
+     "answers": [
+      "She didn't buy a new phone.",
+      "She did not buy a new phone."
+     ]
+    },
+    {
+     "task": "Frage: They won the match.",
+     "answers": [
+      "Did they win the match?"
+     ]
+    },
+    {
+     "task": "Simple Past mit yesterday: We are at home.",
+     "answers": [
+      "We were at home yesterday.",
+      "Yesterday we were at home."
+     ]
+    },
+    {
+     "task": "Frage mit Where: He went somewhere.",
+     "answers": [
+      "Where did he go?"
+     ]
+    },
+    {
+     "task": "Verneinung: I was hungry.",
+     "answers": [
+      "I wasn't hungry.",
+      "I was not hungry."
+     ]
+    },
+    {
+     "task": "Simple Past: She writes a letter.",
+     "answers": [
+      "She wrote a letter."
+     ]
+    },
+    {
+     "task": "Frage mit What: You saw something.",
+     "answers": [
+      "What did you see?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I goed to the park.",
+     "answers": [
+      "I went to the park."
+     ]
+    },
+    {
+     "task": "She didn't came to school.",
+     "answers": [
+      "She didn't come to school.",
+      "She did not come to school."
+     ]
+    },
+    {
+     "task": "Did you saw the film?",
+     "answers": [
+      "Did you see the film?"
+     ]
+    },
+    {
+     "task": "We was very happy.",
+     "answers": [
+      "We were very happy."
+     ]
+    },
+    {
+     "task": "He buyed a new bike.",
+     "answers": [
+      "He bought a new bike."
+     ]
+    },
+    {
+     "task": "Where you went last weekend?",
+     "answers": [
+      "Where did you go last weekend?"
+     ]
+    },
+    {
+     "task": "They stoped at the corner.",
+     "answers": [
+      "They stopped at the corner."
+     ]
+    },
+    {
+     "task": "I have seen him yesterday.",
+     "answers": [
+      "I saw him yesterday."
      ]
     }
    ]

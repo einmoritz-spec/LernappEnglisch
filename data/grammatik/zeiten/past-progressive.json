@@ -22,6 +22,46 @@
       "weren't listening"
      ]
     ]
+   },
+   {
+    "title": "A snowy morning",
+    "text": "When I looked out of the window, it ___ (snow). My neighbours ___ (clear) the paths. Some children ___ (build) a snowman and a little dog ___ (run) around in the snow.",
+    "blanks": [
+     [
+      "was snowing"
+     ],
+     [
+      "were clearing"
+     ],
+     [
+      "were building"
+     ],
+     [
+      "was running"
+     ]
+    ]
+   },
+   {
+    "title": "In the classroom",
+    "text": "At 10 o'clock our class ___ (have) English. The teacher ___ (write) on the board. Some of us ___ (take) notes, but Max ___ (not / listen) – he ___ (draw) a dragon.",
+    "blanks": [
+     [
+      "was having"
+     ],
+     [
+      "was writing"
+     ],
+     [
+      "were taking"
+     ],
+     [
+      "wasn't listening",
+      "was not listening"
+     ],
+     [
+      "was drawing"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -37,6 +77,48 @@
      ],
      [
       "was watering"
+     ]
+    ]
+   },
+   {
+    "title": "The power cut",
+    "text": "Last night there was a power cut. My brother ___ (play) a video game, so he was very angry. Mum ___ (cook) dinner and I ___ (have) a shower. Suddenly everything went dark. What ___ you ___ (do) when it happened?",
+    "blanks": [
+     [
+      "was playing"
+     ],
+     [
+      "was cooking"
+     ],
+     [
+      "was having"
+     ],
+     [
+      "were"
+     ],
+     [
+      "doing"
+     ]
+    ]
+   },
+   {
+    "title": "At the station",
+    "text": "The station was busy. People ___ (run) to their trains and a man ___ (sell) newspapers. While I ___ (wait) for my train, I ___ (see) my old teacher. She ___ (carry) a huge suitcase.",
+    "blanks": [
+     [
+      "were running"
+     ],
+     [
+      "was selling"
+     ],
+     [
+      "was waiting"
+     ],
+     [
+      "saw"
+     ],
+     [
+      "was carrying"
      ]
     ]
    }
@@ -57,6 +139,57 @@
      ],
      [
       "didn't know"
+     ]
+    ]
+   },
+   {
+    "title": "A strange noise",
+    "text": "It was midnight. I ___ (lie) in bed and the rain ___ (beat) against the window. Suddenly I ___ (hear) a noise downstairs. Somebody ___ (move) around in the kitchen! I ___ (creep) down the stairs. It was my dad – he ___ (look) for a midnight snack.",
+    "blanks": [
+     [
+      "was lying"
+     ],
+     [
+      "was beating"
+     ],
+     [
+      "heard"
+     ],
+     [
+      "was moving"
+     ],
+     [
+      "crept"
+     ],
+     [
+      "was looking"
+     ]
+    ]
+   },
+   {
+    "title": "The accident",
+    "text": "I ___ (cycle) to school when I ___ (see) the accident. A car ___ (turn) left when a motorbike ___ (hit) it. Luckily, nobody ___ (go) very fast and nobody ___ (be) badly hurt. A police officer ___ (write) everything down when I left.",
+    "blanks": [
+     [
+      "was cycling"
+     ],
+     [
+      "saw"
+     ],
+     [
+      "was turning"
+     ],
+     [
+      "hit"
+     ],
+     [
+      "was going"
+     ],
+     [
+      "was"
+     ],
+     [
+      "was writing"
      ]
     ]
    }
@@ -159,6 +292,156 @@
       "was waiting"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "At 8 o'clock I ___ (have) breakfast.",
+     "answers": [
+      "was having"
+     ]
+    },
+    {
+     "sentence": "We ___ (watch) TV all evening.",
+     "answers": [
+      "were watching"
+     ]
+    },
+    {
+     "sentence": "She ___ (read) when I called.",
+     "answers": [
+      "was reading"
+     ]
+    },
+    {
+     "sentence": "The boys ___ (play) football in the rain.",
+     "answers": [
+      "were playing"
+     ]
+    },
+    {
+     "sentence": "It ___ (snow) all morning.",
+     "answers": [
+      "was snowing"
+     ]
+    },
+    {
+     "sentence": "You ___ (sleep) when the film ended.",
+     "answers": [
+      "were sleeping"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (not / listen).",
+     "answers": [
+      "wasn't listening",
+      "was not listening"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / wait) for us.",
+     "answers": [
+      "weren't waiting",
+      "were not waiting"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / wear) a helmet.",
+     "answers": [
+      "wasn't wearing",
+      "was not wearing"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / talk) about you.",
+     "answers": [
+      "weren't talking",
+      "were not talking"
+     ]
+    },
+    {
+     "sentence": "The sun ___ (not / shine).",
+     "answers": [
+      "wasn't shining",
+      "was not shining"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / feel) well.",
+     "answers": [
+      "wasn't feeling",
+      "was not feeling"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ you ___ (sleep)?",
+     "blanks": [
+      [
+       "Were"
+      ],
+      [
+       "sleeping"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ he ___ (do) at nine?",
+     "blanks": [
+      [
+       "was"
+      ],
+      [
+       "doing"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ it ___ (rain) when you left?",
+     "blanks": [
+      [
+       "Was"
+      ],
+      [
+       "raining"
+      ]
+     ]
+    },
+    {
+     "sentence": "Where ___ they ___ (go)?",
+     "blanks": [
+      [
+       "were"
+      ],
+      [
+       "going"
+      ]
+     ]
+    },
+    {
+     "sentence": "Who ___ you ___ (talk) to?",
+     "blanks": [
+      [
+       "were"
+      ],
+      [
+       "talking"
+      ]
+     ]
+    },
+    {
+     "sentence": "Why ___ she ___ (cry)?",
+     "blanks": [
+      [
+       "was"
+      ],
+      [
+       "crying"
+      ]
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -253,6 +536,155 @@
      "answers": [
       "weren't talking",
       "were not talking"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Yesterday at 6 p.m. my dad ___ (cook).",
+     "answers": [
+      "was cooking"
+     ]
+    },
+    {
+     "sentence": "At midnight we ___ (still / dance).",
+     "answers": [
+      "were still dancing"
+     ]
+    },
+    {
+     "sentence": "This time last week I ___ (lie) on a beach.",
+     "answers": [
+      "was lying"
+     ]
+    },
+    {
+     "sentence": "At ten o'clock the students ___ (write) a test.",
+     "answers": [
+      "were writing"
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ (do) at 7:30 this morning?",
+     "blanks": [
+      [
+       "were"
+      ],
+      [
+       "doing"
+      ]
+     ]
+    },
+    {
+     "sentence": "At that moment the phone ___ (ring).",
+     "answers": [
+      "was ringing"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "While I ___ (cook), my sister ___ (set) the table.",
+     "blanks": [
+      [
+       "was cooking"
+      ],
+      [
+       "was setting"
+      ]
+     ]
+    },
+    {
+     "sentence": "Mum ___ (read) while Dad ___ (wash) up.",
+     "blanks": [
+      [
+       "was reading"
+      ],
+      [
+       "was washing"
+      ]
+     ]
+    },
+    {
+     "sentence": "While we ___ (wait), it ___ (start) to rain.",
+     "blanks": [
+      [
+       "were waiting"
+      ],
+      [
+       "started"
+      ]
+     ]
+    },
+    {
+     "sentence": "The kids ___ (play) while their parents ___ (chat).",
+     "blanks": [
+      [
+       "were playing"
+      ],
+      [
+       "were chatting"
+      ]
+     ]
+    },
+    {
+     "sentence": "While she ___ (jog), she ___ (listen) to music.",
+     "blanks": [
+      [
+       "was jogging"
+      ],
+      [
+       "was listening"
+      ]
+     ]
+    },
+    {
+     "sentence": "While they ___ (sleep), somebody ___ (steal) the car.",
+     "blanks": [
+      [
+       "were sleeping"
+      ],
+      [
+       "stole"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It was a cold night. The wind ___ (blow).",
+     "answers": [
+      "was blowing"
+     ]
+    },
+    {
+     "sentence": "People ___ (hurry) home from work.",
+     "answers": [
+      "were hurrying"
+     ]
+    },
+    {
+     "sentence": "A dog ___ (bark) somewhere.",
+     "answers": [
+      "was barking"
+     ]
+    },
+    {
+     "sentence": "I ___ (walk) along the dark street.",
+     "answers": [
+      "was walking"
+     ]
+    },
+    {
+     "sentence": "Rain ___ (fall) on the roofs.",
+     "answers": [
+      "was falling"
+     ]
+    },
+    {
+     "sentence": "Nobody ___ (look) out of the windows.",
+     "answers": [
+      "was looking"
      ]
     }
    ]
@@ -357,6 +789,182 @@
       "were celebrating"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I ___ (have) a shower when the doorbell ___ (ring).",
+     "blanks": [
+      [
+       "was having"
+      ],
+      [
+       "rang"
+      ]
+     ]
+    },
+    {
+     "sentence": "When the teacher ___ (come) in, we ___ (talk).",
+     "blanks": [
+      [
+       "came"
+      ],
+      [
+       "were talking"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (cut) her finger while she ___ (chop) onions.",
+     "blanks": [
+      [
+       "cut"
+      ],
+      [
+       "was chopping"
+      ]
+     ]
+    },
+    {
+     "sentence": "We ___ (drive) home when we ___ (see) the accident.",
+     "blanks": [
+      [
+       "were driving"
+      ],
+      [
+       "saw"
+      ]
+     ]
+    },
+    {
+     "sentence": "When I ___ (wake) up, the sun ___ (shine).",
+     "blanks": [
+      [
+       "woke"
+      ],
+      [
+       "was shining"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (fall) asleep while he ___ (watch) the film.",
+     "blanks": [
+      [
+       "fell"
+      ],
+      [
+       "was watching"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "What ___ you ___ (do) when the lights went out?",
+     "blanks": [
+      [
+       "were"
+      ],
+      [
+       "doing"
+      ]
+     ]
+    },
+    {
+     "sentence": "Who ___ (sit) next to you on the bus?",
+     "answers": [
+      "was sitting"
+     ]
+    },
+    {
+     "sentence": "Why ___ everyone ___ (laugh) when I came in?",
+     "blanks": [
+      [
+       "was"
+      ],
+      [
+       "laughing"
+      ]
+     ]
+    },
+    {
+     "sentence": "Which song ___ the band ___ (play) when you arrived?",
+     "blanks": [
+      [
+       "was"
+      ],
+      [
+       "playing"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ your parents ___ (live) in Dresden when you were born?",
+     "blanks": [
+      [
+       "Were"
+      ],
+      [
+       "living"
+      ]
+     ]
+    },
+    {
+     "sentence": "How fast ___ the car ___ (go)?",
+     "blanks": [
+      [
+       "was"
+      ],
+      [
+       "going"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The police stopped him because he ___ (drive) too fast.",
+     "answers": [
+      "was driving"
+     ]
+    },
+    {
+     "sentence": "I didn't hear you because I ___ (wear) headphones.",
+     "answers": [
+      "was wearing"
+     ]
+    },
+    {
+     "sentence": "She ___ (smile) because she ___ (think) of the holidays.",
+     "blanks": [
+      [
+       "was smiling"
+      ],
+      [
+       "was thinking"
+      ]
+     ]
+    },
+    {
+     "sentence": "Sorry I didn't answer – I ___ (have) a bath.",
+     "answers": [
+      "was having"
+     ]
+    },
+    {
+     "sentence": "The floor was wet because it ___ (rain).",
+     "answers": [
+      "was raining",
+      "had been raining"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / pay) attention, so they missed their stop.",
+     "answers": [
+      "weren't paying",
+      "were not paying"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -413,7 +1021,139 @@
       "were sitting"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "The sun ___ (shine) and the birds ___ (sing) when we ___ (set) off.",
+     "blanks": [
+      [
+       "was shining"
+      ],
+      [
+       "were singing"
+      ],
+      [
+       "set"
+      ]
+     ]
+    },
+    {
+     "sentence": "While Anna ___ (look) for her ticket, the train ___ (leave).",
+     "blanks": [
+      [
+       "was looking"
+      ],
+      [
+       "left"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (not / notice) that I ___ (stand) on his foot.",
+     "blanks": [
+      [
+       "didn't notice",
+       "did not notice"
+      ],
+      [
+       "was standing"
+      ]
+     ]
+    },
+    {
+     "sentence": "When the alarm ___ (go) off, everybody ___ (sleep).",
+     "blanks": [
+      [
+       "went"
+      ],
+      [
+       "was sleeping"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ (think) about when you ___ (draw) that picture?",
+     "blanks": [
+      [
+       "were"
+      ],
+      [
+       "thinking"
+      ],
+      [
+       "drew",
+       "were drawing"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "When I arrived, they ___ (have) dinner – sie waren mittendrin.",
+     "answers": [
+      "were having"
+     ]
+    },
+    {
+     "sentence": "When I arrived, they ___ (have) dinner – sie fingen erst dann an.",
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "I ___ (read) a book yesterday – I finished it at midnight.",
+     "answers": [
+      "read"
+     ]
+    },
+    {
+     "sentence": "I ___ (read) a book when you called – I put it down.",
+     "answers": [
+      "was reading"
+     ]
+    },
+    {
+     "sentence": "He ___ always ___ (complain) about something at that time – das nervte!",
+     "blanks": [
+      [
+       "was"
+      ],
+      [
+       "complaining"
+      ]
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "",
+   "was / were + -ing",
+   "Verneinung",
+   "Fragen"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Gestern um diese Zeit",
+   "while – zwei Handlungen gleichzeitig",
+   "Hintergrund einer Geschichte"
+  ],
+  "schwer": [
+   "",
+   "",
+   "",
+   "Unterbrochene Handlung (when)",
+   "Gemischte Fragen",
+   "Was passierte gerade?"
+  ],
+  "profi": [
+   "",
+   "Geschichte mit Hintergrund und Handlung",
+   "Feine Unterschiede"
   ]
  },
  "multipleChoice": [
@@ -534,6 +1274,183 @@
      "correctIndex": 1
     }
    ]
+  },
+  {
+   "title": "Formen",
+   "items": [
+    {
+     "question": "At 9 p.m. we ___ TV.",
+     "options": [
+      "watched",
+      "were watching",
+      "was watching"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ when I came in.",
+     "options": [
+      "sleeps",
+      "was sleeping",
+      "were sleeping"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ listening to me.",
+     "options": [
+      "wasn't",
+      "weren't",
+      "didn't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "What ___ you doing at noon?",
+     "options": [
+      "was",
+      "were",
+      "did"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It ___ raining all day.",
+     "options": [
+      "were",
+      "was",
+      "is"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ waiting for you!",
+     "options": [
+      "were",
+      "was",
+      "am"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "when oder while?",
+   "items": [
+    {
+     "question": "___ I was walking home, I met Ben.",
+     "options": [
+      "When",
+      "While",
+      "During"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I was walking home ___ I met Ben.",
+     "options": [
+      "while",
+      "when",
+      "during"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The phone rang ___ I was having a bath.",
+     "options": [
+      "when",
+      "while",
+      "as soon"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ the bell rang, the students left.",
+     "options": [
+      "While",
+      "When",
+      "During"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My dad called ___ we were eating.",
+     "options": [
+      "when",
+      "while",
+      "during"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ she was reading, she fell asleep.",
+     "options": [
+      "When",
+      "While",
+      "During"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Past Progressive oder Simple Past?",
+   "items": [
+    {
+     "question": "I ___ my leg while I was skiing.",
+     "options": [
+      "was breaking",
+      "broke",
+      "break"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "While we ___, the teacher came in.",
+     "options": [
+      "talked",
+      "were talking",
+      "was talking"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He ___ off his bike when he hit a stone.",
+     "options": [
+      "was falling",
+      "fell",
+      "falls"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "When I got up, the sun ___.",
+     "options": [
+      "shined",
+      "was shining",
+      "shines"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Yesterday I ___ my room. (fertig)",
+     "options": [
+      "was cleaning",
+      "cleaned",
+      "clean"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "What were you doing when the fire ___?",
+     "options": [
+      "was starting",
+      "started",
+      "starts"
+     ],
+     "correctIndex": 1
+    }
+   ]
   }
  ],
  "more": [
@@ -634,6 +1551,140 @@
      "task": "We were siting in the garden.",
      "answers": [
       "We were sitting in the garden."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Gleichzeitig und unterbrochen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "What were you doing at eight o'clock?",
+    "It was raining when we left the house.",
+    "While I was cooking, the phone rang.",
+    "They weren't listening to the teacher.",
+    "We were sitting in the garden all afternoon.",
+    "She was reading while her brother was playing.",
+    "Was the baby sleeping when you came home?",
+    "I saw an accident while I was driving to work."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Ins Past Progressive setzen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Past Progressive: I read a book.",
+     "answers": [
+      "I was reading a book."
+     ]
+    },
+    {
+     "task": "Past Progressive: They play cards.",
+     "answers": [
+      "They were playing cards."
+     ]
+    },
+    {
+     "task": "Verneinung: She was smiling.",
+     "answers": [
+      "She wasn't smiling.",
+      "She was not smiling."
+     ]
+    },
+    {
+     "task": "Frage: You were sleeping.",
+     "answers": [
+      "Were you sleeping?"
+     ]
+    },
+    {
+     "task": "Frage mit What: He was doing something.",
+     "answers": [
+      "What was he doing?"
+     ]
+    },
+    {
+     "task": "Mit while verbinden: I was cooking. My sister was singing.",
+     "answers": [
+      "While I was cooking, my sister was singing.",
+      "I was cooking while my sister was singing."
+     ]
+    },
+    {
+     "task": "Mit when verbinden: We were playing. It started to rain.",
+     "answers": [
+      "We were playing when it started to rain.",
+      "When it started to rain, we were playing."
+     ]
+    },
+    {
+     "task": "Verneinung: The children were making noise.",
+     "answers": [
+      "The children weren't making noise.",
+      "The children were not making noise."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "We was playing football.",
+     "answers": [
+      "We were playing football."
+     ]
+    },
+    {
+     "task": "She were reading a book.",
+     "answers": [
+      "She was reading a book."
+     ]
+    },
+    {
+     "task": "I was sit on the sofa.",
+     "answers": [
+      "I was sitting on the sofa."
+     ]
+    },
+    {
+     "task": "While I watched TV, the phone was ringing.",
+     "answers": [
+      "While I was watching TV, the phone rang."
+     ]
+    },
+    {
+     "task": "Were you sleep when I called?",
+     "answers": [
+      "Were you sleeping when I called?"
+     ]
+    },
+    {
+     "task": "They didn't listening.",
+     "answers": [
+      "They weren't listening.",
+      "They were not listening."
+     ]
+    },
+    {
+     "task": "When I was arriving, he left.",
+     "answers": [
+      "When I arrived, he was leaving.",
+      "When I arrived, he left."
+     ]
+    },
+    {
+     "task": "What did you doing at nine?",
+     "answers": [
+      "What were you doing at nine?"
      ]
     }
    ]

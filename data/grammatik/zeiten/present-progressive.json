@@ -22,6 +22,54 @@
       "is sleeping"
      ]
     ]
+   },
+   {
+    "title": "At the park",
+    "text": "It's Sunday and we are at the park. My little brother ___ (play) on the swings. Mum ___ (read) a book. Two dogs ___ (run) after a ball. I ___ (eat) an ice cream. The sun ___ (shine).",
+    "blanks": [
+     [
+      "is playing"
+     ],
+     [
+      "is reading"
+     ],
+     [
+      "are running"
+     ],
+     [
+      "am eating",
+      "'m eating"
+     ],
+     [
+      "is shining"
+     ]
+    ]
+   },
+   {
+    "title": "A phone call",
+    "text": "Hi Grandma! No, I ___ (not / sleep). I ___ (sit) in the kitchen. Dad ___ (wash) the dishes and Lisa ___ (do) her homework. What ___ you ___ (do)?",
+    "blanks": [
+     [
+      "am not sleeping",
+      "'m not sleeping"
+     ],
+     [
+      "am sitting",
+      "'m sitting"
+     ],
+     [
+      "is washing"
+     ],
+     [
+      "is doing"
+     ],
+     [
+      "are"
+     ],
+     [
+      "doing"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -40,6 +88,57 @@
      ],
      [
       "am doing"
+     ]
+    ]
+   },
+   {
+    "title": "Busy morning",
+    "text": "It's 7:30 and everybody ___ (rush) around. Mum ___ (look) for her car keys. Tim and Sara ___ (argue) about the bathroom. The dog ___ (bark) at the postman. And Dad? He ___ still ___ (sleep)!",
+    "blanks": [
+     [
+      "is rushing"
+     ],
+     [
+      "is looking"
+     ],
+     [
+      "are arguing"
+     ],
+     [
+      "is barking"
+     ],
+     [
+      "is"
+     ],
+     [
+      "sleeping"
+     ]
+    ]
+   },
+   {
+    "title": "Holiday postcard",
+    "text": "Dear Ben, greetings from Cornwall! We ___ (stay) in a small cottage near the sea. The weather is great, so we ___ (spend) a lot of time on the beach. Right now I ___ (sit) in a café. My sister ___ (learn) to surf. ___ you ___ (have) a good time?",
+    "blanks": [
+     [
+      "are staying",
+      "'re staying"
+     ],
+     [
+      "are spending",
+      "'re spending"
+     ],
+     [
+      "am sitting",
+      "'m sitting"
+     ],
+     [
+      "is learning"
+     ],
+     [
+      "Are"
+     ],
+     [
+      "having"
      ]
     ]
    }
@@ -66,6 +165,51 @@
      ],
      [
       "watching"
+     ]
+    ]
+   },
+   {
+    "title": "Our town is changing",
+    "text": "Our town ___ (change) fast. They ___ (build) a new shopping centre next to the station, and the old cinema ___ (get) a new roof. More young families ___ (move) here, so the school ___ (grow) too. Unfortunately, the traffic ___ (get) worse.",
+    "blanks": [
+     [
+      "is changing"
+     ],
+     [
+      "are building"
+     ],
+     [
+      "is getting"
+     ],
+     [
+      "are moving"
+     ],
+     [
+      "is growing"
+     ],
+     [
+      "is getting"
+     ]
+    ]
+   },
+   {
+    "title": "Plans for the weekend",
+    "text": "This weekend is going to be busy. On Saturday I ___ (play) in a football tournament. In the evening my aunt and uncle ___ (come) for dinner. On Sunday we ___ (visit) Grandma. I ___ (not / do) any homework!",
+    "blanks": [
+     [
+      "am playing",
+      "'m playing"
+     ],
+     [
+      "are coming"
+     ],
+     [
+      "are visiting",
+      "'re visiting"
+     ],
+     [
+      "am not doing",
+      "'m not doing"
      ]
     ]
    }
@@ -166,6 +310,131 @@
      "sentence": "The children ___ (draw) pictures right now.",
      "answers": [
       "are drawing"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (read) a comic.",
+     "answers": [
+      "am reading",
+      "'m reading"
+     ]
+    },
+    {
+     "sentence": "She ___ (talk) on the phone.",
+     "answers": [
+      "is talking",
+      "'s talking"
+     ]
+    },
+    {
+     "sentence": "We ___ (wait) for the bus.",
+     "answers": [
+      "are waiting",
+      "'re waiting"
+     ]
+    },
+    {
+     "sentence": "The children ___ (play) outside.",
+     "answers": [
+      "are playing"
+     ]
+    },
+    {
+     "sentence": "My dad ___ (cook) dinner.",
+     "answers": [
+      "is cooking"
+     ]
+    },
+    {
+     "sentence": "Look! The cat ___ (climb) the tree.",
+     "answers": [
+      "is climbing"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He ___ (swim) in the lake.",
+     "answers": [
+      "is swimming"
+     ]
+    },
+    {
+     "sentence": "They ___ (run) to the station.",
+     "answers": [
+      "are running"
+     ]
+    },
+    {
+     "sentence": "She ___ (write) a postcard.",
+     "answers": [
+      "is writing"
+     ]
+    },
+    {
+     "sentence": "I ___ (sit) on the sofa.",
+     "answers": [
+      "am sitting",
+      "'m sitting"
+     ]
+    },
+    {
+     "sentence": "The baby ___ (lie) in bed.",
+     "answers": [
+      "is lying"
+     ]
+    },
+    {
+     "sentence": "We ___ (make) a cake.",
+     "answers": [
+      "are making",
+      "'re making"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (not / sleep).",
+     "answers": [
+      "am not sleeping",
+      "'m not sleeping"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / listen) to the teacher.",
+     "answers": [
+      "isn't listening",
+      "is not listening"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / watch) TV.",
+     "answers": [
+      "aren't watching",
+      "are not watching"
+     ]
+    },
+    {
+     "sentence": "It ___ (not / rain) now.",
+     "answers": [
+      "isn't raining",
+      "is not raining"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / play) football right now.",
+     "answers": [
+      "aren't playing",
+      "are not playing"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / wear) a jacket.",
+     "answers": [
+      "isn't wearing",
+      "is not wearing"
      ]
     }
    ]
@@ -284,6 +553,155 @@
       "are repairing"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ you ___ (listen) to me?",
+     "blanks": [
+      [
+       "Are"
+      ],
+      [
+       "listening"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ Tom ___ (do) his homework?",
+     "blanks": [
+      [
+       "Is"
+      ],
+      [
+       "doing"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ (eat)?",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "eating"
+      ]
+     ]
+    },
+    {
+     "sentence": "Where ___ they ___ (go)?",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "going"
+      ]
+     ]
+    },
+    {
+     "sentence": "Why ___ she ___ (cry)?",
+     "blanks": [
+      [
+       "is"
+      ],
+      [
+       "crying"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ it ___ (snow) outside?",
+     "blanks": [
+      [
+       "Is"
+      ],
+      [
+       "snowing"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Are you reading this book? – Yes, I ___.",
+     "answers": [
+      "am"
+     ]
+    },
+    {
+     "sentence": "Is your sister sleeping? – No, she ___.",
+     "answers": [
+      "isn't",
+      "is not"
+     ]
+    },
+    {
+     "sentence": "Are they playing outside? – Yes, they ___.",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "Is it raining? – No, it ___.",
+     "answers": [
+      "isn't",
+      "is not"
+     ]
+    },
+    {
+     "sentence": "Are we going the right way? – Yes, we ___.",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "Is Dad cooking? – No, he ___.",
+     "answers": [
+      "isn't",
+      "is not"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Listen! Somebody ___ (sing).",
+     "answers": [
+      "is singing"
+     ]
+    },
+    {
+     "sentence": "Be quiet! The baby ___ (sleep).",
+     "answers": [
+      "is sleeping"
+     ]
+    },
+    {
+     "sentence": "At the moment we ___ (learn) about Egypt.",
+     "answers": [
+      "are learning",
+      "'re learning"
+     ]
+    },
+    {
+     "sentence": "Look! Those boys ___ (climb) over the fence.",
+     "answers": [
+      "are climbing"
+     ]
+    },
+    {
+     "sentence": "Hurry up! Everybody ___ (wait) for you.",
+     "answers": [
+      "is waiting"
+     ]
+    },
+    {
+     "sentence": "Right now Lena ___ (practise) the piano.",
+     "answers": [
+      "is practising",
+      "is practicing"
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -370,6 +788,138 @@
       "is not failing"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "This week I ___ (stay) with my aunt.",
+     "answers": [
+      "am staying",
+      "'m staying"
+     ]
+    },
+    {
+     "sentence": "My dad ___ (work) from home these days.",
+     "answers": [
+      "is working"
+     ]
+    },
+    {
+     "sentence": "We ___ (use) the small classroom while they repair ours.",
+     "answers": [
+      "are using",
+      "'re using"
+     ]
+    },
+    {
+     "sentence": "She ___ (learn) to drive at the moment.",
+     "answers": [
+      "is learning"
+     ]
+    },
+    {
+     "sentence": "Prices ___ (go) up every month.",
+     "answers": [
+      "are going"
+     ]
+    },
+    {
+     "sentence": "More and more people ___ (buy) electric cars.",
+     "answers": [
+      "are buying"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "We ___ (fly) to Rome on Friday.",
+     "answers": [
+      "are flying",
+      "'re flying"
+     ]
+    },
+    {
+     "sentence": "I ___ (meet) Sarah after school.",
+     "answers": [
+      "am meeting",
+      "'m meeting"
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ (do) tonight?",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "doing"
+      ]
+     ]
+    },
+    {
+     "sentence": "My cousins ___ (come) to visit next weekend.",
+     "answers": [
+      "are coming"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / go) to the party tomorrow.",
+     "answers": [
+      "isn't going",
+      "is not going"
+     ]
+    },
+    {
+     "sentence": "___ you ___ (play) in the match on Saturday?",
+     "blanks": [
+      [
+       "Are"
+      ],
+      [
+       "playing"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My friends and I ___ (plan) a surprise party.",
+     "answers": [
+      "are planning",
+      "'re planning"
+     ]
+    },
+    {
+     "sentence": "Nobody ___ (listen) to the radio.",
+     "answers": [
+      "is listening"
+     ]
+    },
+    {
+     "sentence": "Everyone ___ (dance) now.",
+     "answers": [
+      "is dancing"
+     ]
+    },
+    {
+     "sentence": "You and your brother ___ (make) too much noise!",
+     "answers": [
+      "are making",
+      "'re making"
+     ]
+    },
+    {
+     "sentence": "The team ___ (train) in the gym today.",
+     "answers": [
+      "is training",
+      "are training"
+     ]
+    },
+    {
+     "sentence": "Who ___ (knock) at the door?",
+     "answers": [
+      "is knocking"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -428,7 +978,168 @@
       ]
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Why ___ you ___ (laugh)? ___ I ___ (do) something wrong?",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "laughing"
+      ],
+      [
+       "Am"
+      ],
+      [
+       "doing"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (not / study) – she ___ (chat) with her friends.",
+     "blanks": [
+      [
+       "isn't studying",
+       "is not studying"
+      ],
+      [
+       "is chatting",
+       "'s chatting"
+      ]
+     ]
+    },
+    {
+     "sentence": "Shh! The twins ___ (sleep) and Mum ___ (try) to read.",
+     "blanks": [
+      [
+       "are sleeping"
+      ],
+      [
+       "is trying"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (write) to you because we ___ (organise) a class trip.",
+     "blanks": [
+      [
+       "am writing",
+       "'m writing"
+      ],
+      [
+       "are organising",
+       "'re organising",
+       "are organizing",
+       "'re organizing"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ anybody ___ (use) this chair? – No, nobody ___.",
+     "blanks": [
+      [
+       "Is"
+      ],
+      [
+       "using"
+      ],
+      [
+       "is"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He ___ always ___ (lose) his keys! It's so annoying.",
+     "blanks": [
+      [
+       "is"
+      ],
+      [
+       "losing"
+      ]
+     ]
+    },
+    {
+     "sentence": "The climate ___ (change) and the summers ___ (get) hotter.",
+     "blanks": [
+      [
+       "is changing"
+      ],
+      [
+       "are getting"
+      ]
+     ]
+    },
+    {
+     "sentence": "We ___ (not / leave) until Sunday, so we ___ (stay) one more night.",
+     "blanks": [
+      [
+       "aren't leaving",
+       "are not leaving"
+      ],
+      [
+       "are staying",
+       "'re staying"
+      ]
+     ]
+    },
+    {
+     "sentence": "My parents ___ (think) about moving because Dad ___ (start) a new job soon.",
+     "blanks": [
+      [
+       "are thinking"
+      ],
+      [
+       "is starting"
+      ]
+     ]
+    },
+    {
+     "sentence": "You ___ constantly ___ (interrupt) me!",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "interrupting"
+      ]
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "",
+   "am / is / are + -ing",
+   "Schreibweise: -ing",
+   "Verneinung"
+  ],
+  "mittel": [
+   "",
+   "",
+   "",
+   "Fragen",
+   "Kurzantworten",
+   "Signalwörter: now, Look!, Listen!"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Vorübergehende Situationen",
+   "Feste Pläne für die Zukunft",
+   "Gemischte Personen"
+  ],
+  "profi": [
+   "",
+   "Mehrere Lücken",
+   "Pläne, Ärger, Veränderung"
   ]
  },
  "multipleChoice": [
@@ -549,6 +1260,183 @@
      "correctIndex": 2
     }
    ]
+  },
+  {
+   "title": "Formen und Schreibweise",
+   "items": [
+    {
+     "question": "Look! The dog ___ the cat.",
+     "options": [
+      "chases",
+      "is chasing",
+      "chasing"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ for the bus.",
+     "options": [
+      "is waiting",
+      "are waiting",
+      "waiting"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She is ___ a letter.",
+     "options": [
+      "writeing",
+      "writing",
+      "writting"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ my homework at the moment.",
+     "options": [
+      "doing",
+      "am doing",
+      "does"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The boys are ___ in the pool.",
+     "options": [
+      "swiming",
+      "swimming",
+      "swimm"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He is ___ on the floor.",
+     "options": [
+      "lieing",
+      "lying",
+      "lies"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Fragen und Verneinung",
+   "items": [
+    {
+     "question": "___ you listening?",
+     "options": [
+      "Do",
+      "Are",
+      "Is"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ wearing her glasses today.",
+     "options": [
+      "don't",
+      "isn't",
+      "aren't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "What ___ Tom doing?",
+     "options": [
+      "are",
+      "is",
+      "does"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ watching a film right now.",
+     "options": [
+      "isn't",
+      "aren't",
+      "don't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Is it raining? – No, it ___.",
+     "options": [
+      "doesn't",
+      "isn't",
+      "aren't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Why ___ you smiling?",
+     "options": [
+      "is",
+      "are",
+      "do"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Wann benutzt man es?",
+   "items": [
+    {
+     "question": "Which sentence describes something happening right now?",
+     "options": [
+      "I play tennis on Mondays.",
+      "I'm playing tennis.",
+      "I played tennis."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "This month my mum ___ in London.",
+     "options": [
+      "works",
+      "is working",
+      "work"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ to Spain next Saturday – the tickets are booked.",
+     "options": [
+      "fly",
+      "are flying",
+      "flies"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Hurry up! The bus ___.",
+     "options": [
+      "comes",
+      "is coming",
+      "come"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My brother ___ bigger every day.",
+     "options": [
+      "gets",
+      "is getting",
+      "get"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Shh! I ___ on the phone.",
+     "options": [
+      "talk",
+      "'m talking",
+      "talks"
+     ],
+     "correctIndex": 1
+    }
+   ]
   }
  ],
  "more": [
@@ -650,6 +1538,145 @@
      "task": "He is makeing a cake.",
      "answers": [
       "He is making a cake."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Fragen, Pläne, gerade jetzt",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "What are you doing right now?",
+    "The children are playing in the garden.",
+    "Is your brother watching the match?",
+    "We aren't going to school tomorrow.",
+    "Why is the baby crying again?",
+    "My parents are visiting friends this weekend.",
+    "Listen, somebody is knocking at the door.",
+    "I'm not wearing my new shoes today."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Verneinen und fragen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Verneinung: She is sleeping.",
+     "answers": [
+      "She isn't sleeping.",
+      "She is not sleeping.",
+      "She's not sleeping."
+     ]
+    },
+    {
+     "task": "Frage: They are playing chess.",
+     "answers": [
+      "Are they playing chess?"
+     ]
+    },
+    {
+     "task": "Present Progressive: I read a book.",
+     "answers": [
+      "I am reading a book.",
+      "I'm reading a book."
+     ]
+    },
+    {
+     "task": "Frage mit What: He is eating something.",
+     "answers": [
+      "What is he eating?"
+     ]
+    },
+    {
+     "task": "we statt I: I am waiting for the bus.",
+     "answers": [
+      "We are waiting for the bus.",
+      "We're waiting for the bus."
+     ]
+    },
+    {
+     "task": "Verneinung: The sun is shining.",
+     "answers": [
+      "The sun isn't shining.",
+      "The sun is not shining."
+     ]
+    },
+    {
+     "task": "Frage mit Where: You are going somewhere.",
+     "answers": [
+      "Where are you going?"
+     ]
+    },
+    {
+     "task": "Present Progressive: The kids swim in the lake.",
+     "answers": [
+      "The kids are swimming in the lake."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "She reading a book.",
+     "answers": [
+      "She is reading a book.",
+      "She's reading a book."
+     ]
+    },
+    {
+     "task": "They is playing football.",
+     "answers": [
+      "They are playing football.",
+      "They're playing football."
+     ]
+    },
+    {
+     "task": "I am writeing a letter.",
+     "answers": [
+      "I am writing a letter.",
+      "I'm writing a letter."
+     ]
+    },
+    {
+     "task": "Are you listen to me?",
+     "answers": [
+      "Are you listening to me?"
+     ]
+    },
+    {
+     "task": "He don't working today.",
+     "answers": [
+      "He isn't working today.",
+      "He is not working today.",
+      "He's not working today."
+     ]
+    },
+    {
+     "task": "We are swiming in the sea.",
+     "answers": [
+      "We are swimming in the sea.",
+      "We're swimming in the sea."
+     ]
+    },
+    {
+     "task": "Look! The baby is cry.",
+     "answers": [
+      "Look! The baby is crying."
+     ]
+    },
+    {
+     "task": "What you are doing?",
+     "answers": [
+      "What are you doing?"
      ]
     }
    ]

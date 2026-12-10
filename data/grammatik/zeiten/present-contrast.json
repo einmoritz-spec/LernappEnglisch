@@ -96,6 +96,133 @@
       "does not go"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I usually ___ (walk) to school, but today I ___ (take) the bus.",
+     "blanks": [
+      [
+       "walk"
+      ],
+      [
+       "am taking",
+       "'m taking"
+      ]
+     ]
+    },
+    {
+     "sentence": "Look! It ___ (snow).",
+     "answers": [
+      "is snowing"
+     ]
+    },
+    {
+     "sentence": "We ___ (have) maths every Monday.",
+     "answers": [
+      "have"
+     ]
+    },
+    {
+     "sentence": "Be quiet! Dad ___ (sleep).",
+     "answers": [
+      "is sleeping"
+     ]
+    },
+    {
+     "sentence": "She often ___ (read) in bed.",
+     "answers": [
+      "reads"
+     ]
+    },
+    {
+     "sentence": "Listen! The birds ___ (sing).",
+     "answers": [
+      "are singing"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My mum ___ (drink) tea every morning.",
+     "answers": [
+      "drinks"
+     ]
+    },
+    {
+     "sentence": "At the moment my mum ___ (drink) coffee.",
+     "answers": [
+      "is drinking"
+     ]
+    },
+    {
+     "sentence": "Tom ___ (play) the drums twice a week.",
+     "answers": [
+      "plays"
+     ]
+    },
+    {
+     "sentence": "Can you hear that? Tom ___ (play) the drums.",
+     "answers": [
+      "is playing"
+     ]
+    },
+    {
+     "sentence": "We never ___ (eat) meat.",
+     "answers": [
+      "eat"
+     ]
+    },
+    {
+     "sentence": "Right now we ___ (eat) pasta.",
+     "answers": [
+      "are eating",
+      "'re eating"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He ___ (not / like) cold weather.",
+     "answers": [
+      "doesn't like",
+      "does not like"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / wear) a coat today.",
+     "answers": [
+      "isn't wearing",
+      "is not wearing"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / understand) this word.",
+     "answers": [
+      "don't understand",
+      "do not understand"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / watch) TV now.",
+     "answers": [
+      "aren't watching",
+      "are not watching"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / go) swimming in winter.",
+     "answers": [
+      "don't go",
+      "do not go"
+     ]
+    },
+    {
+     "sentence": "It ___ (not / rain) at the moment.",
+     "answers": [
+      "isn't raining",
+      "is not raining"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -200,6 +327,151 @@
      "answers": [
       "don't remember",
       "do not remember"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ you usually ___ (get) up early?",
+     "blanks": [
+      [
+       "Do"
+      ],
+      [
+       "get"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ___ (listen) to me right now?",
+     "blanks": [
+      [
+       "Are"
+      ],
+      [
+       "listening"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ your dad ___ (do)? – He's a pilot.",
+     "blanks": [
+      [
+       "does"
+      ],
+      [
+       "do"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ your dad ___ (do)? – He's washing the car.",
+     "blanks": [
+      [
+       "is"
+      ],
+      [
+       "doing"
+      ]
+     ]
+    },
+    {
+     "sentence": "How often ___ she ___ (go) to the gym?",
+     "blanks": [
+      [
+       "does"
+      ],
+      [
+       "go"
+      ]
+     ]
+    },
+    {
+     "sentence": "Why ___ they ___ (run)?",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "running"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (know) the answer.",
+     "answers": [
+      "know"
+     ]
+    },
+    {
+     "sentence": "This soup ___ (taste) great.",
+     "answers": [
+      "tastes"
+     ]
+    },
+    {
+     "sentence": "She ___ (want) a new bike.",
+     "answers": [
+      "wants"
+     ]
+    },
+    {
+     "sentence": "Do you ___ (understand) me?",
+     "answers": [
+      "understand"
+     ]
+    },
+    {
+     "sentence": "We ___ (need) help now.",
+     "answers": [
+      "need"
+     ]
+    },
+    {
+     "sentence": "This bag ___ (belong) to Ella.",
+     "answers": [
+      "belongs"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Every summer we ___ (go) to the sea.",
+     "answers": [
+      "go"
+     ]
+    },
+    {
+     "sentence": "This summer we ___ (go) to the mountains.",
+     "answers": [
+      "are going",
+      "'re going"
+     ]
+    },
+    {
+     "sentence": "Hurry up! The film ___ (start).",
+     "answers": [
+      "is starting"
+     ]
+    },
+    {
+     "sentence": "The film always ___ (start) at eight.",
+     "answers": [
+      "starts"
+     ]
+    },
+    {
+     "sentence": "Nowadays more people ___ (work) from home.",
+     "answers": [
+      "are working"
+     ]
+    },
+    {
+     "sentence": "She hardly ever ___ (cry).",
+     "answers": [
+      "cries"
      ]
     }
    ]
@@ -318,6 +590,150 @@
       "tastes"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I ___ (think) your idea is great.",
+     "answers": [
+      "think"
+     ]
+    },
+    {
+     "sentence": "Be quiet, I ___ (think)!",
+     "answers": [
+      "am thinking",
+      "'m thinking"
+     ]
+    },
+    {
+     "sentence": "We ___ (have) two dogs.",
+     "answers": [
+      "have"
+     ]
+    },
+    {
+     "sentence": "We ___ (have) lunch at the moment.",
+     "answers": [
+      "are having",
+      "'re having"
+     ]
+    },
+    {
+     "sentence": "I ___ (see) what you mean.",
+     "answers": [
+      "see"
+     ]
+    },
+    {
+     "sentence": "She ___ (see) the dentist this afternoon.",
+     "answers": [
+      "is seeing",
+      "'s seeing"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The concert ___ (begin) at 7:30 – it says so on the ticket.",
+     "answers": [
+      "begins"
+     ]
+    },
+    {
+     "sentence": "I ___ (meet) Paul at the concert.",
+     "answers": [
+      "am meeting",
+      "'m meeting"
+     ]
+    },
+    {
+     "sentence": "Our plane ___ (leave) at 6 a.m.",
+     "answers": [
+      "leaves"
+     ]
+    },
+    {
+     "sentence": "What time ___ the shop ___ (close) today?",
+     "blanks": [
+      [
+       "does"
+      ],
+      [
+       "close"
+      ]
+     ]
+    },
+    {
+     "sentence": "We ___ (have) a party on Saturday – do you want to come?",
+     "answers": [
+      "are having",
+      "'re having"
+     ]
+    },
+    {
+     "sentence": "The holidays ___ (start) next Friday.",
+     "answers": [
+      "start"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He ___ always ___ (leave) his socks on the floor!",
+     "blanks": [
+      [
+       "is"
+      ],
+      [
+       "leaving"
+      ]
+     ]
+    },
+    {
+     "sentence": "You ___ constantly ___ (ask) me the same question!",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "asking"
+      ]
+     ]
+    },
+    {
+     "sentence": "My sister ___ forever ___ (borrow) my clothes.",
+     "blanks": [
+      [
+       "is"
+      ],
+      [
+       "borrowing"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (always / help) her neighbours – she's very kind.",
+     "answers": [
+      "always helps"
+     ]
+    },
+    {
+     "sentence": "Why ___ you always ___ (interrupt) me?",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "interrupting"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (usually / arrive) on time.",
+     "answers": [
+      "usually arrives"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -385,7 +801,166 @@
       "'re being"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Paul ___ (normally / sit) next to me, but today he ___ (sit) next to Sophie.",
+     "blanks": [
+      [
+       "normally sits"
+      ],
+      [
+       "is sitting",
+       "'s sitting"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (not / understand) why you ___ (shout).",
+     "blanks": [
+      [
+       "don't understand",
+       "do not understand"
+      ],
+      [
+       "are shouting",
+       "'re shouting"
+      ]
+     ]
+    },
+    {
+     "sentence": "My parents ___ (live) in Bonn, but this year they ___ (live) in Spain.",
+     "blanks": [
+      [
+       "live"
+      ],
+      [
+       "are living"
+      ]
+     ]
+    },
+    {
+     "sentence": "Why ___ you ___ (wear) a coat? It ___ (not / be) cold!",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "wearing"
+      ],
+      [
+       "isn't",
+       "is not"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (look) tired because she ___ (work) a lot these days.",
+     "blanks": [
+      [
+       "looks"
+      ],
+      [
+       "is working",
+       "'s working"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "This cake ___ (smell) delicious. – I know, I ___ (smell) it right now!",
+     "blanks": [
+      [
+       "smells"
+      ],
+      [
+       "am smelling",
+       "'m smelling"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (have) a cold, so I ___ (stay) at home today.",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "am staying",
+       "'m staying"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ___ (know) where Tim is? – He ___ (play) outside.",
+     "blanks": [
+      [
+       "Do"
+      ],
+      [
+       "know"
+      ],
+      [
+       "is playing",
+       "'s playing"
+      ]
+     ]
+    },
+    {
+     "sentence": "We ___ (think) about selling the car because we hardly ever ___ (use) it.",
+     "blanks": [
+      [
+       "are thinking",
+       "'re thinking"
+      ],
+      [
+       "use"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (weigh) the flour because the recipe ___ (need) exactly 200 grams.",
+     "blanks": [
+      [
+       "is weighing",
+       "'s weighing"
+      ],
+      [
+       "needs"
+      ]
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "every day oder now?",
+   "Gewohnheit oder gerade jetzt",
+   "Verneinung in beiden Zeiten"
+  ],
+  "mittel": [
+   "",
+   "",
+   "",
+   "Fragen in beiden Zeiten",
+   "Zustandsverben",
+   "Signalwörter"
+  ],
+  "schwer": [
+   "",
+   "",
+   "think, have, see: zwei Bedeutungen",
+   "Fahrplan oder Verabredung?",
+   "Ärger über Gewohnheiten"
+  ],
+  "profi": [
+   "",
+   "Beide Zeiten in einem Satz",
+   "Zustand oder Handlung?"
   ]
  },
  "multipleChoice": [
@@ -502,6 +1077,183 @@
      "correctIndex": 1
     }
    ]
+  },
+  {
+   "title": "Signalwörter",
+   "items": [
+    {
+     "question": "I ___ to music every evening.",
+     "options": [
+      "listen",
+      "am listening",
+      "listening"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Look! It ___.",
+     "options": [
+      "snows",
+      "is snowing",
+      "snow"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ her grandma every Sunday.",
+     "options": [
+      "is visiting",
+      "visits",
+      "visit"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Be quiet! I ___.",
+     "options": [
+      "work",
+      "'m working",
+      "works"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ to the cinema on Fridays.",
+     "options": [
+      "usually go",
+      "are usually going",
+      "go usually"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Listen! Someone ___ the piano.",
+     "options": [
+      "plays",
+      "is playing",
+      "play"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Zustandsverben",
+   "items": [
+    {
+     "question": "I ___ what you mean.",
+     "options": [
+      "am understanding",
+      "understand",
+      "understanding"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "This book ___ to me.",
+     "options": [
+      "is belonging",
+      "belongs",
+      "belong"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ chocolate.",
+     "options": [
+      "is loving",
+      "loves",
+      "love"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ a new car.",
+     "options": [
+      "are needing",
+      "need",
+      "needs"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He ___ the answer.",
+     "options": [
+      "is knowing",
+      "knows",
+      "know"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "This music ___ strange.",
+     "options": [
+      "is sounding",
+      "sounds",
+      "sound"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Bedeutung unterscheiden",
+   "items": [
+    {
+     "question": "We ___ dinner right now – can I call you back?",
+     "options": [
+      "have",
+      "are having",
+      "has"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ a big house.",
+     "options": [
+      "are having",
+      "have",
+      "having"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ you're right.",
+     "options": [
+      "am thinking",
+      "think",
+      "thinks"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "What ___ about? You look worried.",
+     "options": [
+      "do you think",
+      "are you thinking",
+      "you think"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The bus ___ at 8:05 every morning.",
+     "options": [
+      "is leaving",
+      "leaves",
+      "leave"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He ___ always ___ my pencils! (Ärger)",
+     "options": [
+      "does … take",
+      "is … taking",
+      "is … take"
+     ],
+     "correctIndex": 1
+    }
+   ]
   }
  ],
  "more": [
@@ -554,7 +1306,8 @@
      "text": "this week (vorübergehend)",
      "cat": 1
     }
-   ]
+   ],
+   "subtitle": "Signalwörter sortieren"
   },
   {
    "format": "free",
@@ -645,6 +1398,146 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Beide Zeiten",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "She usually walks but today she is cycling.",
+    "What does your mother do?",
+    "What is your mother doing right now?",
+    "I don't know the answer.",
+    "We are having dinner at the moment.",
+    "He never wears a tie at work.",
+    "Why are you wearing a tie today?",
+    "My uncle is always complaining about the weather."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Zeit wechseln",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Present Progressive mit now: I read comics.",
+     "answers": [
+      "I am reading comics now.",
+      "I'm reading comics now.",
+      "Now I am reading comics.",
+      "Now I'm reading comics."
+     ]
+    },
+    {
+     "task": "Simple Present mit every day: She is walking to school.",
+     "answers": [
+      "She walks to school every day.",
+      "Every day she walks to school."
+     ]
+    },
+    {
+     "task": "Frage: He is cooking.",
+     "answers": [
+      "Is he cooking?"
+     ]
+    },
+    {
+     "task": "Frage: He cooks every day.",
+     "answers": [
+      "Does he cook every day?"
+     ]
+    },
+    {
+     "task": "Verneinung: They play tennis.",
+     "answers": [
+      "They don't play tennis.",
+      "They do not play tennis."
+     ]
+    },
+    {
+     "task": "Verneinung: They are playing tennis.",
+     "answers": [
+      "They aren't playing tennis.",
+      "They are not playing tennis.",
+      "They're not playing tennis."
+     ]
+    },
+    {
+     "task": "Simple Present mit often: We are watching films.",
+     "answers": [
+      "We often watch films."
+     ]
+    },
+    {
+     "task": "Present Progressive mit at the moment: Dad works in the garden.",
+     "answers": [
+      "Dad is working in the garden at the moment.",
+      "At the moment Dad is working in the garden."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Falsche Zeit",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "Look! It rains.",
+     "answers": [
+      "Look! It is raining.",
+      "Look! It's raining."
+     ]
+    },
+    {
+     "task": "I am knowing the answer.",
+     "answers": [
+      "I know the answer."
+     ]
+    },
+    {
+     "task": "She is going to school every day.",
+     "answers": [
+      "She goes to school every day."
+     ]
+    },
+    {
+     "task": "Listen! The baby cries.",
+     "answers": [
+      "Listen! The baby is crying.",
+      "Listen! The baby's crying."
+     ]
+    },
+    {
+     "task": "We are having a dog.",
+     "answers": [
+      "We have a dog."
+     ]
+    },
+    {
+     "task": "Do you watching TV right now?",
+     "answers": [
+      "Are you watching TV right now?"
+     ]
+    },
+    {
+     "task": "He doesn't working today.",
+     "answers": [
+      "He isn't working today.",
+      "He is not working today.",
+      "He's not working today."
+     ]
+    },
+    {
+     "task": "I am liking this song.",
+     "answers": [
+      "I like this song."
+     ]
+    }
+   ]
   }
  ],
  "gapTexts": {
@@ -683,6 +1576,50 @@
      "is eating",
      "watches"
     ]
+   },
+   {
+    "title": "Saturday morning",
+    "text": "On Saturdays I usually ___ (sleep) late. But today I ___ (help) my dad in the garden. He always ___ (cut) the grass on Saturdays. Right now he ___ (cut) the hedge and I ___ (collect) the leaves.",
+    "blanks": [
+     [
+      "sleep"
+     ],
+     [
+      "am helping",
+      "'m helping"
+     ],
+     [
+      "cuts"
+     ],
+     [
+      "is cutting"
+     ],
+     [
+      "am collecting",
+      "'m collecting"
+     ]
+    ]
+   },
+   {
+    "title": "My brother Max",
+    "text": "My brother Max ___ (love) football. He ___ (play) for a club and he ___ (train) three times a week. At the moment he ___ (watch) a match on TV, and he ___ (shout) at the referee!",
+    "blanks": [
+     [
+      "loves"
+     ],
+     [
+      "plays"
+     ],
+     [
+      "trains"
+     ],
+     [
+      "is watching"
+     ],
+     [
+      "is shouting"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -715,6 +1652,63 @@
      ],
      [
       "is shining"
+     ]
+    ]
+   },
+   {
+    "title": "A new school",
+    "text": "Hi Anna! I ___ (write) to you from my new school. Lessons usually ___ (start) at eight, but today we ___ (have) a sports day. Right now my class ___ (run) a relay race. I ___ (not / run) very fast, so I ___ (watch).",
+    "blanks": [
+     [
+      "am writing",
+      "'m writing"
+     ],
+     [
+      "start"
+     ],
+     [
+      "are having",
+      "'re having"
+     ],
+     [
+      "is running"
+     ],
+     [
+      "don't run",
+      "do not run"
+     ],
+     [
+      "am watching",
+      "'m watching"
+     ]
+    ]
+   },
+   {
+    "title": "Rainy days",
+    "text": "When it ___ (rain), we normally ___ (play) board games. Today it ___ (rain) again, but we ___ (not / play) games. Mum ___ (bake) cookies and we ___ (help) her. It ___ (smell) wonderful!",
+    "blanks": [
+     [
+      "rains"
+     ],
+     [
+      "play"
+     ],
+     [
+      "is raining"
+     ],
+     [
+      "aren't playing",
+      "are not playing"
+     ],
+     [
+      "is baking"
+     ],
+     [
+      "are helping",
+      "'re helping"
+     ],
+     [
+      "smells"
      ]
     ]
    }
@@ -762,6 +1756,61 @@
      [
       "am beginning",
       "'m beginning"
+     ]
+    ]
+   },
+   {
+    "title": "Working abroad",
+    "text": "My aunt usually ___ (work) in an office in Frankfurt, but this year she ___ (work) in Canada. She ___ (love) it there. At the moment she ___ (learn) French because many people in her town ___ (speak) it. She ___ (not / know) yet when she ___ (come) back.",
+    "blanks": [
+     [
+      "works"
+     ],
+     [
+      "is working"
+     ],
+     [
+      "loves"
+     ],
+     [
+      "is learning"
+     ],
+     [
+      "speak"
+     ],
+     [
+      "doesn't know",
+      "does not know"
+     ],
+     [
+      "is coming"
+     ]
+    ]
+   },
+   {
+    "title": "Climate and weather",
+    "text": "In Germany it usually ___ (snow) in winter, but the climate ___ (change). Winters ___ (get) warmer, and many ski resorts ___ (struggle). Scientists ___ (believe) that this trend will continue. What ___ you ___ (think)?",
+    "blanks": [
+     [
+      "snows"
+     ],
+     [
+      "is changing"
+     ],
+     [
+      "are getting"
+     ],
+     [
+      "are struggling"
+     ],
+     [
+      "believe"
+     ],
+     [
+      "do"
+     ],
+     [
+      "think"
      ]
     ]
    }

@@ -80,6 +80,162 @@
       "was driving"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I ___ (walk) home when I ___ (find) a wallet.",
+     "blanks": [
+      [
+       "was walking"
+      ],
+      [
+       "found"
+      ]
+     ]
+    },
+    {
+     "sentence": "When Dad ___ (come) home, we ___ (watch) TV.",
+     "blanks": [
+      [
+       "came"
+      ],
+      [
+       "were watching"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (sleep) when the alarm ___ (ring).",
+     "blanks": [
+      [
+       "was sleeping"
+      ],
+      [
+       "rang"
+      ]
+     ]
+    },
+    {
+     "sentence": "We ___ (play) outside when it ___ (start) to rain.",
+     "blanks": [
+      [
+       "were playing"
+      ],
+      [
+       "started"
+      ]
+     ]
+    },
+    {
+     "sentence": "When I ___ (look) out of the window, it ___ (snow).",
+     "blanks": [
+      [
+       "looked"
+      ],
+      [
+       "was snowing"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (cook) when he ___ (burn) his hand.",
+     "blanks": [
+      [
+       "was cooking"
+      ],
+      [
+       "burnt",
+       "burned"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Yesterday I ___ (meet) Lisa in town.",
+     "answers": [
+      "met"
+     ]
+    },
+    {
+     "sentence": "At 5 p.m. yesterday I ___ (do) my homework.",
+     "answers": [
+      "was doing"
+     ]
+    },
+    {
+     "sentence": "Last year we ___ (go) to Italy.",
+     "answers": [
+      "went"
+     ]
+    },
+    {
+     "sentence": "At midnight the guests ___ (still / dance).",
+     "answers": [
+      "were still dancing"
+     ]
+    },
+    {
+     "sentence": "Who ___ (win) the match?",
+     "answers": [
+      "won"
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ (do) at 3 o'clock?",
+     "blanks": [
+      [
+       "were"
+      ],
+      [
+       "doing"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (not / see) the film.",
+     "answers": [
+      "didn't see",
+      "did not see"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / listen) when he explained it.",
+     "answers": [
+      "wasn't listening",
+      "was not listening"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / go) out last night.",
+     "answers": [
+      "didn't go",
+      "did not go"
+     ]
+    },
+    {
+     "sentence": "It ___ (not / rain) when we left.",
+     "answers": [
+      "wasn't raining",
+      "was not raining"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / hear) the bell.",
+     "answers": [
+      "didn't hear",
+      "did not hear"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / wear) a coat, so she got cold.",
+     "answers": [
+      "wasn't wearing",
+      "was not wearing"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -221,6 +377,203 @@
       ]
      ]
     }
+   ],
+   [
+    {
+     "sentence": "When the film ___ (end), we ___ (go) home.",
+     "blanks": [
+      [
+       "ended"
+      ],
+      [
+       "went"
+      ]
+     ]
+    },
+    {
+     "sentence": "When I ___ (open) the door, the cat ___ (run) out.",
+     "blanks": [
+      [
+       "opened"
+      ],
+      [
+       "ran"
+      ]
+     ]
+    },
+    {
+     "sentence": "The phone ___ (ring) while I ___ (have) lunch.",
+     "blanks": [
+      [
+       "rang"
+      ],
+      [
+       "was having"
+      ]
+     ]
+    },
+    {
+     "sentence": "When she ___ (hear) the news, she ___ (start) to cry.",
+     "blanks": [
+      [
+       "heard"
+      ],
+      [
+       "started"
+      ]
+     ]
+    },
+    {
+     "sentence": "While he ___ (shop), somebody ___ (steal) his bike.",
+     "blanks": [
+      [
+       "was shopping"
+      ],
+      [
+       "stole"
+      ]
+     ]
+    },
+    {
+     "sentence": "We ___ (sit) in the garden when a wasp ___ (fly) into my glass.",
+     "blanks": [
+      [
+       "were sitting"
+      ],
+      [
+       "flew"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He ___ (get) up, ___ (wash) and ___ (leave) the house.",
+     "blanks": [
+      [
+       "got"
+      ],
+      [
+       "washed"
+      ],
+      [
+       "left"
+      ]
+     ]
+    },
+    {
+     "sentence": "While Mum ___ (drive), the kids ___ (sing) songs.",
+     "blanks": [
+      [
+       "was driving"
+      ],
+      [
+       "were singing"
+      ]
+     ]
+    },
+    {
+     "sentence": "First we ___ (eat), then we ___ (play) cards.",
+     "blanks": [
+      [
+       "ate"
+      ],
+      [
+       "played"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (read) and my brother ___ (listen) to music. (gleichzeitig)",
+     "blanks": [
+      [
+       "was reading"
+      ],
+      [
+       "was listening"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (pay) and ___ (walk) out of the shop.",
+     "blanks": [
+      [
+       "paid"
+      ],
+      [
+       "walked"
+      ]
+     ]
+    },
+    {
+     "sentence": "The dog ___ (bark) and the baby ___ (cry) all night.",
+     "blanks": [
+      [
+       "was barking"
+      ],
+      [
+       "was crying"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Where ___ you ___ (go) when I saw you yesterday?",
+     "blanks": [
+      [
+       "were"
+      ],
+      [
+       "going"
+      ]
+     ]
+    },
+    {
+     "sentence": "Where ___ you ___ (go) on your last holiday?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "go"
+      ]
+     ]
+    },
+    {
+     "sentence": "Who ___ (call) you last night?",
+     "answers": [
+      "called"
+     ]
+    },
+    {
+     "sentence": "Who ___ you ___ (talk) to when I came in?",
+     "blanks": [
+      [
+       "were"
+      ],
+      [
+       "talking"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ (happen) while I was away?",
+     "answers": [
+      "happened"
+     ]
+    },
+    {
+     "sentence": "Why ___ you ___ (run) when I saw you?",
+     "blanks": [
+      [
+       "were"
+      ],
+      [
+       "running"
+      ]
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -342,6 +695,176 @@
       "closed"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "It ___ (be) a lovely morning. The birds ___ (sing).",
+     "blanks": [
+      [
+       "was"
+      ],
+      [
+       "were singing"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (decide) to go for a walk.",
+     "answers": [
+      "decided"
+     ]
+    },
+    {
+     "sentence": "While I ___ (cross) the park, I ___ (notice) a strange man.",
+     "blanks": [
+      [
+       "was crossing"
+      ],
+      [
+       "noticed"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (wear) a long black coat and he ___ (carry) a box.",
+     "blanks": [
+      [
+       "was wearing"
+      ],
+      [
+       "was carrying"
+      ]
+     ]
+    },
+    {
+     "sentence": "Suddenly he ___ (drop) the box and ___ (run) away.",
+     "blanks": [
+      [
+       "dropped"
+      ],
+      [
+       "ran"
+      ]
+     ]
+    },
+    {
+     "sentence": "When I ___ (open) it, I ___ (find) a little kitten inside.",
+     "blanks": [
+      [
+       "opened"
+      ],
+      [
+       "found"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Just as I ___ (leave), it ___ (start) to rain.",
+     "blanks": [
+      [
+       "was leaving"
+      ],
+      [
+       "started"
+      ]
+     ]
+    },
+    {
+     "sentence": "As we ___ (walk) past the bakery, we ___ (smell) fresh bread.",
+     "blanks": [
+      [
+       "were walking"
+      ],
+      [
+       "smelled",
+       "smelt"
+      ]
+     ]
+    },
+    {
+     "sentence": "When the teacher ___ (turn) round, Tom ___ (throw) a paper plane.",
+     "blanks": [
+      [
+       "turned"
+      ],
+      [
+       "threw"
+      ]
+     ]
+    },
+    {
+     "sentence": "Just as she ___ (get) on the bus, she ___ (remember) her keys.",
+     "blanks": [
+      [
+       "was getting"
+      ],
+      [
+       "remembered"
+      ]
+     ]
+    },
+    {
+     "sentence": "As they ___ (talk), the lights ___ (go) out.",
+     "blanks": [
+      [
+       "were talking"
+      ],
+      [
+       "went"
+      ]
+     ]
+    },
+    {
+     "sentence": "When I ___ (arrive), the party ___ (already / start).",
+     "blanks": [
+      [
+       "arrived"
+      ],
+      [
+       "had already started"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "When we arrived, she ___ (make) a cake. – sie war schon dabei.",
+     "answers": [
+      "was making"
+     ]
+    },
+    {
+     "sentence": "When we arrived, she ___ (make) a cake. – erst danach fing sie an.",
+     "answers": [
+      "made"
+     ]
+    },
+    {
+     "sentence": "When the boss came in, everybody ___ (work). – alle arbeiteten schon.",
+     "answers": [
+      "was working"
+     ]
+    },
+    {
+     "sentence": "When the boss came in, everybody ___ (start) working. – erst danach.",
+     "answers": [
+      "started"
+     ]
+    },
+    {
+     "sentence": "I ___ (watch) TV when you called. – lief gerade.",
+     "answers": [
+      "was watching"
+     ]
+    },
+    {
+     "sentence": "I ___ (watch) TV after you called. – erst danach.",
+     "answers": [
+      "watched"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -408,7 +931,153 @@
       ]
      ]
     }
+   ],
+   [
+    {
+     "sentence": "While I ___ (wait) for the bus, a car ___ (stop) and the driver ___ (ask) me the way.",
+     "blanks": [
+      [
+       "was waiting"
+      ],
+      [
+       "stopped"
+      ],
+      [
+       "asked"
+      ]
+     ]
+    },
+    {
+     "sentence": "The children ___ (build) a sandcastle when a big wave ___ (destroy) it.",
+     "blanks": [
+      [
+       "were building"
+      ],
+      [
+       "destroyed"
+      ]
+     ]
+    },
+    {
+     "sentence": "When I ___ (see) him, he ___ (stand) at the window and ___ (look) out.",
+     "blanks": [
+      [
+       "saw"
+      ],
+      [
+       "was standing"
+      ],
+      [
+       "was looking"
+      ]
+     ]
+    },
+    {
+     "sentence": "We ___ (not / notice) the time because we ___ (have) so much fun.",
+     "blanks": [
+      [
+       "didn't notice",
+       "did not notice"
+      ],
+      [
+       "were having"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ___ (sleep) when the storm ___ (begin)?",
+     "blanks": [
+      [
+       "Were"
+      ],
+      [
+       "sleeping"
+      ],
+      [
+       "began"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (know) the answer, but I ___ (not / want) to say it.",
+     "blanks": [
+      [
+       "knew"
+      ],
+      [
+       "didn't want",
+       "did not want"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (break) her arm while she ___ (ski).",
+     "blanks": [
+      [
+       "broke"
+      ],
+      [
+       "was skiing"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ (do) when you ___ (hear) the scream?",
+     "blanks": [
+      [
+       "were"
+      ],
+      [
+       "doing"
+      ],
+      [
+       "heard"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (own) a small shop at that time.",
+     "answers": [
+      "owned"
+     ]
+    },
+    {
+     "sentence": "Every summer we ___ (spend) two weeks at the sea.",
+     "answers": [
+      "spent"
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Handlung oder Hintergrund?",
+   "Was geschah? Was lief gerade?",
+   "Verneinung in beiden Zeiten"
+  ],
+  "mittel": [
+   "",
+   "",
+   "when + Simple Past",
+   "Abfolge oder gleichzeitig?",
+   "Fragen"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Die Geschichte geht weiter",
+   "as / just as / when",
+   "Bedeutungsunterschied"
+  ],
+  "profi": [
+   "",
+   "Mehrere Zeiten, eine Geschichte",
+   "Typische Fallen"
   ]
  },
  "multipleChoice": [
@@ -521,6 +1190,183 @@
      "correctIndex": 1
     }
    ]
+  },
+  {
+   "title": "Welche Form passt?",
+   "items": [
+    {
+     "question": "I ___ TV when the lights went out.",
+     "options": [
+      "watched",
+      "was watching",
+      "watch"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "When the alarm rang, I ___ up.",
+     "options": [
+      "was getting",
+      "got",
+      "get"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ her leg while she was playing hockey.",
+     "options": [
+      "was breaking",
+      "broke",
+      "breaks"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "While we ___ lunch, it started to snow.",
+     "options": [
+      "had",
+      "were having",
+      "have"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Last year we ___ to Canada.",
+     "options": [
+      "were flying",
+      "flew",
+      "fly"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "What ___ when I phoned you?",
+     "options": [
+      "did you do",
+      "were you doing",
+      "you did"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Signalwörter",
+   "items": [
+    {
+     "question": "___ I was talking, he interrupted me.",
+     "options": [
+      "When",
+      "While",
+      "Then"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The guests arrived ___ I was still cooking.",
+     "options": [
+      "then",
+      "while",
+      "after"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ she opened the box, she screamed.",
+     "options": [
+      "While",
+      "When",
+      "During"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I was reading ___ my sister was watching TV.",
+     "options": [
+      "when",
+      "while",
+      "then"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Just ___ I was leaving, the phone rang.",
+     "options": [
+      "while",
+      "as",
+      "when"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ate dinner and ___ we washed up.",
+     "options": [
+      "while",
+      "then",
+      "as"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Sinn erkennen",
+   "items": [
+    {
+     "question": "Which sentence means: The film was already running?",
+     "options": [
+      "When I came, the film started.",
+      "When I came, the film was running.",
+      "When I came, the film runs."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "While I walked home, I was meeting Tom.",
+      "While I was walking home, I met Tom.",
+      "While I was walking home, I was meet Tom."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence tells a series of actions?",
+     "options": [
+      "She got up, had a shower and left.",
+      "She was getting up and was having a shower.",
+      "She gets up, has a shower and left."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I was knowing the answer.",
+      "I knew the answer.",
+      "I was know the answer."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence means two actions at the same time?",
+     "options": [
+      "When Dad cooked, Mum came home.",
+      "While Dad was cooking, Mum was reading.",
+      "Dad cooked and then Mum read."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "When did you see him, he was running.",
+      "When I saw him, he was running.",
+      "When I was seeing him, he ran."
+     ],
+     "correctIndex": 1
+    }
+   ]
   }
  ],
  "more": [
@@ -565,7 +1411,8 @@
      "text": "he ___ (fall) off his bike",
      "cat": 1
     }
-   ]
+   ],
+   "subtitle": "Was passt?"
   },
   {
    "format": "free",
@@ -656,6 +1503,142 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "when und while",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I was having a shower when the phone rang.",
+    "While we were walking home, it started to rain.",
+    "What were you doing when the teacher came in?",
+    "She broke her arm while she was skiing.",
+    "When I arrived, everyone was dancing.",
+    "The kids were sleeping when their parents came home.",
+    "He didn't hear me because he was listening to music.",
+    "Where were you going when I saw you?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Sätze verbinden",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Mit when: I was reading. The light went out.",
+     "answers": [
+      "I was reading when the light went out.",
+      "When the light went out, I was reading."
+     ]
+    },
+    {
+     "task": "Mit while: She was cooking. She cut her finger.",
+     "answers": [
+      "She cut her finger while she was cooking.",
+      "While she was cooking, she cut her finger."
+     ]
+    },
+    {
+     "task": "Mit while: We were playing. It started to snow.",
+     "answers": [
+      "It started to snow while we were playing.",
+      "While we were playing, it started to snow."
+     ]
+    },
+    {
+     "task": "Mit when: I was walking home. I met Tom.",
+     "answers": [
+      "I was walking home when I met Tom.",
+      "When I met Tom, I was walking home."
+     ]
+    },
+    {
+     "task": "Mit while (gleichzeitig): Dad was washing up. Mum was reading.",
+     "answers": [
+      "Dad was washing up while Mum was reading.",
+      "While Dad was washing up, Mum was reading.",
+      "Mum was reading while Dad was washing up.",
+      "While Mum was reading, Dad was washing up."
+     ]
+    },
+    {
+     "task": "Frage mit What: You were doing something when I called.",
+     "answers": [
+      "What were you doing when I called?"
+     ]
+    },
+    {
+     "task": "Verneinung: He was paying attention when the teacher explained it.",
+     "answers": [
+      "He wasn't paying attention when the teacher explained it.",
+      "He was not paying attention when the teacher explained it."
+     ]
+    },
+    {
+     "task": "Frage: It was raining when you left.",
+     "answers": [
+      "Was it raining when you left?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Falsche Zeitform",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "While I watched TV, the phone was ringing.",
+     "answers": [
+      "While I was watching TV, the phone rang."
+     ]
+    },
+    {
+     "task": "When I was arriving at school, the bell rang.",
+     "answers": [
+      "When I arrived at school, the bell rang."
+     ]
+    },
+    {
+     "task": "She was breaking her leg while she skied.",
+     "answers": [
+      "She broke her leg while she was skiing."
+     ]
+    },
+    {
+     "task": "We were knowing the answer.",
+     "answers": [
+      "We knew the answer."
+     ]
+    },
+    {
+     "task": "What did you do when I called you? He was sleeping.",
+     "answers": [
+      "What were you doing when I called you? He was sleeping."
+     ]
+    },
+    {
+     "task": "I was see him when I was walking home.",
+     "answers": [
+      "I saw him when I was walking home."
+     ]
+    },
+    {
+     "task": "They was playing when it started to rain.",
+     "answers": [
+      "They were playing when it started to rain."
+     ]
+    },
+    {
+     "task": "When the film was ending, we went home.",
+     "answers": [
+      "When the film ended, we went home."
+     ]
+    }
+   ]
   }
  ],
  "gapTexts": {
@@ -690,6 +1673,52 @@
      "was going out",
      "played"
     ]
+   },
+   {
+    "title": "The surprise",
+    "text": "I ___ (do) my homework when the doorbell ___ (ring). I ___ (open) the door. My grandparents ___ (stand) outside! They ___ (hold) a big present for me.",
+    "blanks": [
+     [
+      "was doing"
+     ],
+     [
+      "rang"
+     ],
+     [
+      "opened"
+     ],
+     [
+      "were standing"
+     ],
+     [
+      "were holding"
+     ]
+    ]
+   },
+   {
+    "title": "Football in the rain",
+    "text": "We ___ (play) football in the park when it ___ (start) to rain. We ___ (not / stop). While we ___ (run) after the ball, Tim ___ (slip) and ___ (fall) into the mud.",
+    "blanks": [
+     [
+      "were playing"
+     ],
+     [
+      "started"
+     ],
+     [
+      "didn't stop",
+      "did not stop"
+     ],
+     [
+      "were running"
+     ],
+     [
+      "slipped"
+     ],
+     [
+      "fell"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -717,6 +1746,52 @@
      ],
      [
       "laughed"
+     ]
+    ]
+   },
+   {
+    "title": "A night in the tent",
+    "text": "Last summer we ___ (go) camping. On the first night we ___ (sit) round the fire when we ___ (hear) a noise. Something ___ (move) in the bushes. My dad ___ (take) his torch and ___ (look). It was a hedgehog!",
+    "blanks": [
+     [
+      "went"
+     ],
+     [
+      "were sitting"
+     ],
+     [
+      "heard"
+     ],
+     [
+      "was moving"
+     ],
+     [
+      "took"
+     ],
+     [
+      "looked"
+     ]
+    ]
+   },
+   {
+    "title": "The missing homework",
+    "text": "Yesterday I ___ (walk) to school when I ___ (realise) that my homework wasn't in my bag. I ___ (run) back home. My little brother ___ (sit) at the table and he ___ (draw) on my homework!",
+    "blanks": [
+     [
+      "was walking"
+     ],
+     [
+      "realised",
+      "realized"
+     ],
+     [
+      "ran"
+     ],
+     [
+      "was sitting"
+     ],
+     [
+      "was drawing"
      ]
     ]
    }
@@ -753,6 +1828,63 @@
      [
       "had fallen",
       "fell"
+     ]
+    ]
+   },
+   {
+    "title": "The famous goal",
+    "text": "The match ___ (be) almost over. The fans ___ (sing) and both teams ___ (get) tired. Just as the referee ___ (look) at his watch, our striker ___ (get) the ball. She ___ (run) past two defenders and ___ (score). The crowd ___ (go) wild.",
+    "blanks": [
+     [
+      "was"
+     ],
+     [
+      "were singing"
+     ],
+     [
+      "were getting"
+     ],
+     [
+      "was looking"
+     ],
+     [
+      "got"
+     ],
+     [
+      "ran"
+     ],
+     [
+      "scored"
+     ],
+     [
+      "went"
+     ]
+    ]
+   },
+   {
+    "title": "How my parents met",
+    "text": "My parents ___ (meet) in 2004. My mum ___ (work) in a café in Edinburgh at the time. One rainy afternoon my dad ___ (come) in. He ___ (look) for a place to dry off. While she ___ (make) his tea, they ___ (start) talking – and they never ___ (stop).",
+    "blanks": [
+     [
+      "met"
+     ],
+     [
+      "was working"
+     ],
+     [
+      "came"
+     ],
+     [
+      "was looking"
+     ],
+     [
+      "was making"
+     ],
+     [
+      "started"
+     ],
+     [
+      "stopped"
      ]
     ]
    }

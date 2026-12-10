@@ -23,12 +23,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/simple-present.json",
        "parts": {
-        "uebungen": 10,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 21,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 18
+       "n": 41
       },
       {
        "id": "present-progressive",
@@ -37,12 +37,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/present-progressive.json",
        "parts": {
-        "uebungen": 9,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 20,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 17
+       "n": 40
       },
       {
        "id": "present-contrast",
@@ -51,12 +51,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/present-contrast.json",
        "parts": {
-        "uebungen": 8,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 19,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 16
+       "n": 39
       },
       {
        "id": "simple-past",
@@ -65,12 +65,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/simple-past.json",
        "parts": {
-        "uebungen": 10,
-        "lueckentexte": 3,
-        "multiple-choice": 3,
-        "mehr": 3
+        "uebungen": 21,
+        "lueckentexte": 9,
+        "multiple-choice": 6,
+        "mehr": 6
        },
-       "n": 19
+       "n": 42
       },
       {
        "id": "past-progressive",
@@ -79,12 +79,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/past-progressive.json",
        "parts": {
-        "uebungen": 9,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 20,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 17
+       "n": 40
       },
       {
        "id": "past-contrast",
@@ -93,12 +93,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/past-contrast.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 15
+       "n": 38
       },
       {
        "id": "present-perfect",

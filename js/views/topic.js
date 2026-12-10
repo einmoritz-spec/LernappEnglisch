@@ -5,7 +5,33 @@ import { store } from '../store.js';
 import { renderSet } from '../ex/index.js';
 import { pageHead, levelSwitch, metaLine, sidebarFor, setTotals, LEVELS } from './common.js';
 
-const MODES = [['erklaerung', 'Erklärung'], ['lueckentexte', 'Lückentexte'], ['uebungen', 'Übungen'], ['multiple-choice', 'Multiple Choice'], ['mehr', 'Mehr Übungen']];
+const MODES = [['erklaerung', 'Erklärung'], ['uebungen', 'Sätze ergänzen'], ['lueckentexte', 'Lückentexte'], ['multiple-choice', 'Multiple Choice'], ['mehr', 'Mehr Übungen']];
+
+// „Mehr Übungen“ nach Art getrennt: Sätze bauen, Umformen, Fehler finden, Zuordnen
+const KINDS = [['saetze-bauen', 'Sätze bauen'], ['umformen', 'Umformen'], ['fehler', 'Fehler finden'], ['zuordnen', 'Zuordnen']];
+function kindOf(set){
+  if(set.format === 'order') return 'saetze-bauen';
+  if(set.format === 'sort') return 'zuordnen';
+  if(set.format === 'free') return /fehler/i.test(set.title || '') ? 'fehler' : 'umformen';
+  return 'umformen';
+}
+// Rundennamen: eigener Name oder „Gemischt“; doppelte Namen werden durchnummeriert
+function roundNames(names){
+  const all = names.map(n => n || 'Gemischt'), seen = {};
+  const count = all.reduce((o, n) => (o[n] = (o[n] || 0) + 1, o), {});
+  return all.map(n => count[n] > 1 ? `${n} ${seen[n] = (seen[n] || 0) + 1}` : n);
+}
+// Übersicht über alle Runden der Seite: anklickbar, erledigte grün
+function roundStrip(main, rounds){
+  if(rounds.length < 2) return;
+  const nav = el(`<nav class="rounds">${rounds.map((r, i) => `<a href="#" data-to="${r.anchor}" data-id="${esc(r.id)}"><b>${i + 1}</b>${esc(r.name)}</a>`).join('')}</nav>`);
+  nav.addEventListener('click', e => { const a = e.target.closest('[data-to]'); if(!a) return; e.preventDefault();
+    const t = document.getElementById(a.dataset.to); if(t) window.scrollTo({ top: t.getBoundingClientRect().top + scrollY - 120, behavior: 'smooth' }); });
+  const upd = () => { if(!nav.isConnected) return window.removeEventListener('progress', upd);
+    nav.querySelectorAll('[data-id]').forEach(a => a.classList.toggle('done', store.isDone(a.dataset.id))); };
+  window.addEventListener('progress', upd); upd();
+  main.append(nav);
+}
 
 export async function topicView(entry, mode, level, main){
   const data = await load(entry.file);
@@ -26,9 +52,15 @@ export async function topicView(entry, mode, level, main){
   (data.more || []).forEach((_, i) => ids.push(`${entry.key}/mehr/${i}`));
   setTotals(entry.key, ids);
 
-  const subs = MODES.filter(([m]) => has[m]).map(([m, t]) => ({
-    title: t, href: href(entry, m), active: m === mode, done: m !== 'erklaerung' && store.prefixDone(`${entry.key}/${m}`)
-  }));
+  const more = (data.more || []).map((set, i) => ({ set, i, kind: kindOf(set), id: `${entry.key}/mehr/${i}` }));
+  const kinds = KINDS.filter(([k]) => more.some(m => m.kind === k));
+  if(mode === 'mehr' && !kinds.some(([k]) => k === level)) level = kinds[0][0];
+  const subs = [];
+  MODES.filter(([m]) => has[m]).forEach(([m, t]) => {
+    if(m === 'mehr') kinds.forEach(([k, kt]) => subs.push({ title: kt, href: href(entry, m, k), active: mode === m && level === k,
+      done: more.filter(x => x.kind === k).every(x => store.isDone(x.id)) }));
+    else subs.push({ title: t, href: href(entry, m), active: m === mode, done: m !== 'erklaerung' && store.prefixDone(`${entry.key}/${m}`) });
+  });
   sidebarFor(entry, subs);
 
   const pool = mode === 'uebungen' ? data.exercises : mode === 'lueckentexte' ? data.gapTexts : null;
@@ -40,7 +72,7 @@ export async function topicView(entry, mode, level, main){
     const lv = store.settings().levels || {}; lv[entry.key] = level; store.set('levels', lv);
     levelsHtml = levelSwitch(avail, level, k => href(entry, mode, k));
   }
-  const modeTitle = MODES.find(([m]) => m === mode)[1];
+  const modeTitle = mode === 'mehr' ? kinds.find(([k]) => k === level)[1] : MODES.find(([m]) => m === mode)[1];
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry, mode === 'erklaerung' ? '' : modeTitle), levels: levelsHtml });
 
   if(mode === 'erklaerung'){
@@ -54,22 +86,33 @@ export async function topicView(entry, mode, level, main){
   }
   if(mode === 'uebungen'){
     const sets = data.exercises[level];
-    if(level === 'profi') main.append(el(`<p class="instruction">Profi: mehrere Lücken pro Satz, Signalwörter ohne Hilfe, typische Fallen.</p>`));
+    const names = roundNames(sets.map((_, i) => (data.exerciseTitles?.[level] || [])[i]));
+    const rounds = sets.map((_, i) => ({ id: `${entry.key}/uebungen/${level}/${i}`, anchor: `r${i + 1}`, name: names[i] }));
+    roundStrip(main, rounds);
     sets.forEach((items, i) => main.append(renderSet('sentences', { items }, {
-      id: `${entry.key}/uebungen/${level}/${i}`, rule: entry.key, src: entry.key, title: sets.length > 1 ? `Runde ${i + 1}` : (level === 'profi' ? 'Profi-Runde' : 'Übung')
+      id: rounds[i].id, anchor: rounds[i].anchor, rule: entry.key, src: entry.key, title: names[i]
     })));
   }
   if(mode === 'lueckentexte'){
-    data.gapTexts[level].forEach((gt, i) => main.append(renderSet('gaptext', gt, { id: `${entry.key}/lueckentexte/${level}/${i}`, rule: entry.key, src: entry.key })));
+    const list = data.gapTexts[level];
+    const rounds = list.map((gt, i) => ({ id: `${entry.key}/lueckentexte/${level}/${i}`, anchor: `r${i + 1}`, name: gt.title }));
+    roundStrip(main, rounds);
+    list.forEach((gt, i) => main.append(renderSet('gaptext', gt, { id: rounds[i].id, anchor: rounds[i].anchor, rule: entry.key, src: entry.key })));
   }
   if(mode === 'mehr'){
-    data.more.forEach((set, i) => {
-      const card = renderSet(set.format, set, { id: `${entry.key}/mehr/${i}`, anchor: `mehr-${i}`, title: set.title, rule: entry.key, src: entry.key });
-      if(set.instruction) card.querySelector('.ex-body').insertAdjacentHTML('beforebegin', `<p class="instruction" style="margin:-4px 0 12px">${esc(set.instruction)}</p>`);
-      main.append(card);
-    });
+    const list = more.filter(m => m.kind === level);
+    const names = roundNames(list.map(m => m.set.subtitle));
+    const rounds = list.map((m, j) => ({ id: m.id, anchor: `r${j + 1}`, name: names[j] }));
+    roundStrip(main, rounds);
+    const instr = list.find(m => m.set.instruction)?.set.instruction;
+    if(instr) main.append(el(`<p class="instruction">${esc(instr)}</p>`));
+    list.forEach((m, j) => main.append(renderSet(m.set.format, m.set, { id: m.id, anchor: rounds[j].anchor, title: names[j], rule: entry.key, src: entry.key })));
   }
   if(mode === 'multiple-choice'){
-    data.multipleChoice.forEach((set, i) => main.append(renderSet('mc', set, { id: `${entry.key}/multiple-choice/${i}`, rule: entry.key, src: entry.key, title: `Runde ${i + 1}` })));
+    const sets = data.multipleChoice;
+    const names = roundNames(sets.map(s => /^Runde \d+$/.test(s.title || '') ? '' : s.title));
+    const rounds = sets.map((_, i) => ({ id: `${entry.key}/multiple-choice/${i}`, anchor: `r${i + 1}`, name: names[i] }));
+    roundStrip(main, rounds);
+    sets.forEach((set, i) => main.append(renderSet('mc', set, { id: rounds[i].id, anchor: rounds[i].anchor, rule: entry.key, src: entry.key, title: names[i] })));
   }
 }
