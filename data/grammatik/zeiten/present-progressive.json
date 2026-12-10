@@ -439,7 +439,7 @@
      "question": "Look! She ___ a photo.",
      "options": [
       "takes",
-      "take",
+      "are taking",
       "is taking"
      ],
      "correctIndex": 2
@@ -456,7 +456,7 @@
     {
      "question": "We ___ dinner right now.",
      "options": [
-      "cook",
+      "is cooking",
       "cooks",
       "are cooking"
      ],
@@ -465,7 +465,7 @@
     {
      "question": "I ___ my homework at the moment.",
      "options": [
-      "do",
+      "is doing",
       "am doing",
       "does"
      ],
@@ -474,7 +474,7 @@
     {
      "question": "They ___ football at the moment.",
      "options": [
-      "play",
+      "is playing",
       "plays",
       "are playing"
      ],
@@ -483,7 +483,7 @@
     {
      "question": "Look! They ___ a snowman.",
      "options": [
-      "build",
+      "is building",
       "builds",
       "are building"
      ],
@@ -506,7 +506,7 @@
     {
      "question": "We ___ a film right now.",
      "options": [
-      "watch",
+      "is watching",
       "watches",
       "are watching"
      ],
@@ -517,7 +517,7 @@
      "options": [
       "plays",
       "is playing",
-      "play"
+      "are playing"
      ],
      "correctIndex": 1
     },
@@ -535,14 +535,14 @@
      "options": [
       "writes",
       "is writing",
-      "write"
+      "are writing"
      ],
      "correctIndex": 1
     },
     {
      "question": "We ___ for the bus right now.",
      "options": [
-      "wait",
+      "is waiting",
       "waits",
       "are waiting"
      ],

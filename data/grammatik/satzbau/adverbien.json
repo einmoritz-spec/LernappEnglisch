@@ -501,5 +501,87 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "She sings very good.",
+     "wrong": 3,
+     "answers": [
+      "well"
+     ]
+    },
+    {
+     "sentence": "He drives careful.",
+     "wrong": 2,
+     "answers": [
+      "carefully"
+     ]
+    },
+    {
+     "sentence": "This soup tastes badly.",
+     "wrong": 3,
+     "answers": [
+      "bad"
+     ]
+    },
+    {
+     "sentence": "I hard ever eat meat.",
+     "wrong": 1,
+     "answers": [
+      "hardly"
+     ]
+    },
+    {
+     "sentence": "She usual gets up at six.",
+     "wrong": 1,
+     "answers": [
+      "usually"
+     ]
+    },
+    {
+     "sentence": "They speak English perfect.",
+     "wrong": 3,
+     "answers": [
+      "perfectly"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "She speaks English",
+     "right": "fluently."
+    },
+    {
+     "left": "He works hard,",
+     "right": "so he is often tired."
+    },
+    {
+     "left": "I can hardly",
+     "right": "see anything – it's so dark."
+    },
+    {
+     "left": "The cake smells",
+     "right": "delicious."
+    },
+    {
+     "left": "They walked quietly",
+     "right": "so as not to wake the baby."
+    },
+    {
+     "left": "Have you heard from Tom",
+     "right": "lately?"
+    }
+   ]
+  }
  ]
 }

@@ -30,7 +30,10 @@
      "repaired",
      "cleaned",
      "delivered",
-     "checked"
+     "checked",
+     "cutting",
+     "repair",
+     "clean"
     ]
    }
   ],
@@ -537,6 +540,94 @@
       "let something do"
      ],
      "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I cut my hair at the hairdresser's yesterday.",
+     "wrong": [
+      1,
+      3
+     ],
+     "answers": [
+      "had my hair cut"
+     ]
+    },
+    {
+     "sentence": "We are having our house paint.",
+     "wrong": 5,
+     "answers": [
+      "painted"
+     ]
+    },
+    {
+     "sentence": "She had her bag steal on the bus.",
+     "wrong": 4,
+     "answers": [
+      "stolen"
+     ]
+    },
+    {
+     "sentence": "I let cut my hair.",
+     "wrong": [
+      2,
+      4
+     ],
+     "answers": [
+      "had my hair cut"
+     ]
+    },
+    {
+     "sentence": "You should get your eyes test.",
+     "wrong": 5,
+     "answers": [
+      "tested"
+     ]
+    },
+    {
+     "sentence": "Did you had your laptop repaired?",
+     "wrong": 2,
+     "answers": [
+      "have"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "I had my hair cut",
+     "right": "at the hairdresser's."
+    },
+    {
+     "left": "We are having our kitchen",
+     "right": "painted next week."
+    },
+    {
+     "left": "He had his wallet",
+     "right": "stolen on the train."
+    },
+    {
+     "left": "You should have that cough",
+     "right": "checked by a doctor."
+    },
+    {
+     "left": "She gets her nails",
+     "right": "done every month."
+    },
+    {
+     "left": "Where did you have",
+     "right": "your photo taken?"
     }
    ]
   }

@@ -1,17 +1,47 @@
 {
-  "title": "Modalverben",
-  "type": "free",
-  "instruction": "can = können, must/have to = müssen, should = sollten, mustn't = nicht dürfen.",
-  "grade": 7,
-  "sets": [
+ "title": "Modalverben",
+ "type": "free",
+ "instruction": "can = können, must/have to = müssen, should = sollten, mustn't = nicht dürfen.",
+ "grade": 7,
+ "sets": [
+  {
+   "title": "Modalverben",
+   "items": [
     {
-      "title": "Modalverben",
-      "items": [
-        {"task": "Ich kann sehr gut schwimmen.", "answers": ["i can swim very well", "i am very good at swimming", "i can swim really well"]},
-        {"task": "Du musst deine Hausaufgaben machen.", "answers": ["you must do your homework", "you have to do your homework"]},
-        {"task": "Wir sollten früher ins Bett gehen.", "answers": ["we should go to bed earlier", "we ought to go to bed earlier"]},
-        {"task": "Du darfst hier nicht rauchen.", "answers": ["you mustn't smoke here", "you must not smoke here", "you are not allowed to smoke here"]}
-      ]
+     "task": "Ich kann sehr gut schwimmen.",
+     "answers": [
+      "I can swim very well",
+      "i am very good at swimming",
+      "i can swim really well",
+      "i am a very good swimmer",
+      "i am really good at swimming"
+     ]
+    },
+    {
+     "task": "Du musst deine Hausaufgaben machen.",
+     "answers": [
+      "You must do your homework",
+      "you have to do your homework"
+     ]
+    },
+    {
+     "task": "Wir sollten früher ins Bett gehen.",
+     "answers": [
+      "We should go to bed earlier",
+      "we ought to go to bed earlier"
+     ]
+    },
+    {
+     "task": "Du darfst hier nicht rauchen.",
+     "answers": [
+      "You mustn't smoke here",
+      "you must not smoke here",
+      "you are not allowed to smoke here",
+      "you can not smoke here",
+      "smoking is not allowed here"
+     ]
     }
-  ]
+   ]
+  }
+ ]
 }

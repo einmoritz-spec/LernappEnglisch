@@ -1,32 +1,46 @@
 {
-  "title": "Zukunft (going to)",
-  "type": "free",
-  "instruction": "Nutze 'going to' für geplante Handlungen.",
-  "grade": 6,
-  "sets": [
+ "title": "Zukunft (going to)",
+ "type": "free",
+ "instruction": "Nutze 'going to' für geplante Handlungen.",
+ "grade": 6,
+ "sets": [
+  {
+   "title": "Zukunft (going to)",
+   "items": [
     {
-      "title": "Zukunft (going to)",
-      "items": [
-        {
-          "task": "Ich werde morgen meine Oma besuchen.",
-          "answers": [
-            "i am going to visit my grandma tomorrow",
-            "i'm going to visit my grandma tomorrow",
-            "i am going to visit my granny tomorrow",
-            "i am going to visit my grandmother tomorrow",
-            "i am going to see my grandma tomorrow"
-          ]
-        },
-        {
-          "task": "Sie wird ein neues Handy kaufen.",
-          "answers": ["she is going to buy a new phone", "she is going to buy a new mobile phone", "she is going to buy a new mobile"]
-        },
-        {
-          "task": "Wir werden nicht nach Italien reisen.",
-          "answers": ["we are not going to travel to italy", "we aren't going to travel to italy", "we are not going to go to italy"]
-        },
-        {"task": "Sie werden am Sonntag Fußball spielen.", "answers": ["they are going to play football on sunday"]}
-      ]
+     "task": "Ich werde morgen meine Oma besuchen.",
+     "answers": [
+      "I am going to visit my grandma tomorrow",
+      "i'm going to visit my grandma tomorrow",
+      "i am going to visit my granny tomorrow",
+      "i am going to visit my grandmother tomorrow",
+      "i am going to see my grandma tomorrow"
+     ]
+    },
+    {
+     "task": "Sie wird ein neues Handy kaufen.",
+     "answers": [
+      "She is going to buy a new phone",
+      "she is going to buy a new mobile phone",
+      "she is going to buy a new mobile"
+     ]
+    },
+    {
+     "task": "Wir werden nicht nach Italien reisen.",
+     "answers": [
+      "We are not going to travel to Italy",
+      "we aren't going to travel to italy",
+      "we are not going to go to italy"
+     ]
+    },
+    {
+     "task": "Sie werden am Sonntag Fußball spielen.",
+     "answers": [
+      "They are going to play football on Sunday",
+      "they are going to play football on sunday"
+     ]
     }
-  ]
+   ]
+  }
+ ]
 }

@@ -212,7 +212,8 @@
     {
      "sentence": "I'm sure he ___ (like) the present. (Vermutung)",
      "answers": [
-      "will like"
+      "will like",
+      "is going to like"
      ]
     }
    ],
@@ -250,7 +251,8 @@
     {
      "sentence": "I'm sure it ___ (get) better soon. (Vermutung)",
      "answers": [
-      "will get"
+      "will get",
+      "is going to get"
      ]
     }
    ],
@@ -282,7 +284,8 @@
     {
      "sentence": "I think she ___ (like) the gift. (Vermutung)",
      "answers": [
-      "will like"
+      "will like",
+      "is going to like"
      ]
     }
    ]
@@ -298,19 +301,23 @@
     {
      "sentence": "Next year, my sister ___ (study) French at university.",
      "answers": [
-      "is going to study"
+      "is going to study",
+      "will study",
+      "is studying"
      ]
     },
     {
      "sentence": "We ___ (live) in this house since 2015.",
      "answers": [
-      "have lived"
+      "have lived",
+      "have been living"
      ]
     },
     {
      "sentence": "I'm sure the weather ___ (get) better tomorrow.",
      "answers": [
-      "will get"
+      "will get",
+      "is going to get"
      ]
     },
     {
@@ -336,7 +343,9 @@
     {
      "sentence": "Next month, my brother ___ (start) a new job.",
      "answers": [
-      "is going to start"
+      "is going to start",
+      "will start",
+      "is starting"
      ]
     },
     {
@@ -362,13 +371,16 @@
     {
      "sentence": "Next year, she ___ (move) abroad.",
      "answers": [
-      "is going to move"
+      "is going to move",
+      "will move",
+      "is moving"
      ]
     },
     {
      "sentence": "I'm sure things ___ (change) for the better.",
      "answers": [
-      "will change"
+      "will change",
+      "are going to change"
      ]
     },
     {

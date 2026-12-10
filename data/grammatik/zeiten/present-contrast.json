@@ -349,7 +349,8 @@
        "'re having"
       ],
       [
-       "are you coming"
+       "are you coming",
+       "will you come"
       ]
      ]
     },
@@ -677,7 +678,10 @@
      "goes",
      "is staying",
      "eats",
-     "is watching"
+     "is watching",
+     "sleeps",
+     "is eating",
+     "watches"
     ]
    }
   ],

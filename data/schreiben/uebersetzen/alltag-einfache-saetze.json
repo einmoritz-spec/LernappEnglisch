@@ -1,20 +1,45 @@
 {
-  "title": "Alltag — einfache Sätze",
-  "type": "free",
-  "instruction": "Übersetze die Sätze ins Englische. Achte auf die richtige Zeitform.",
-  "grade": 5,
-  "sets": [
+ "title": "Alltag — einfache Sätze",
+ "type": "free",
+ "instruction": "Übersetze die Sätze ins Englische. Achte auf die richtige Zeitform.",
+ "grade": 5,
+ "sets": [
+  {
+   "title": "Alltag — einfache Sätze",
+   "items": [
     {
-      "title": "Alltag — einfache Sätze",
-      "items": [
-        {"task": "Ich gehe jeden Tag zur Schule.", "answers": ["i go to school every day"]},
-        {
-          "task": "Sie spielt gern Fußball.",
-          "answers": ["she likes playing football", "she likes to play football", "she enjoys playing football", "she loves playing football", "she loves to play football"]
-        },
-        {"task": "Wir machen unsere Hausaufgaben.", "answers": ["we do our homework", "we are doing our homework"]},
-        {"task": "Er hat einen Hund.", "answers": ["he has a dog", "he has got a dog", "he's got a dog"]}
-      ]
+     "task": "Ich gehe jeden Tag zur Schule.",
+     "answers": [
+      "I go to school every day",
+      "i walk to school every day"
+     ]
+    },
+    {
+     "task": "Sie spielt gern Fußball.",
+     "answers": [
+      "She likes playing football",
+      "she likes to play football",
+      "she enjoys playing football",
+      "she loves playing football",
+      "she loves to play football"
+     ]
+    },
+    {
+     "task": "Wir machen unsere Hausaufgaben.",
+     "answers": [
+      "We do our homework",
+      "we are doing our homework"
+     ]
+    },
+    {
+     "task": "Er hat einen Hund.",
+     "answers": [
+      "He has a dog",
+      "he has got a dog",
+      "he's got a dog"
+     ]
     }
-  ]
+   ]
+  }
+ ]
 }

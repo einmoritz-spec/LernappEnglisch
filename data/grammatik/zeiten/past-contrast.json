@@ -91,7 +91,8 @@
        "was doing"
       ],
       [
-       "was playing"
+       "was playing",
+       "played"
       ]
      ]
     },
@@ -139,7 +140,8 @@
        "was cooking"
       ],
       [
-       "was setting"
+       "was setting",
+       "set"
       ]
      ]
     },
@@ -183,7 +185,8 @@
        "was painting"
       ],
       [
-       "was watching"
+       "was watching",
+       "watched"
       ]
      ]
     },
@@ -226,7 +229,8 @@
      "sentence": "She ___ (just / leave) the room when the phone ___ (ring).",
      "blanks": [
       [
-       "was just leaving"
+       "was just leaving",
+       "had just left"
       ],
       [
        "rang"
@@ -241,7 +245,9 @@
       ],
       [
        "weren't listening",
-       "were not listening"
+       "were not listening",
+       "didn't listen",
+       "did not listen"
       ]
      ]
     },
@@ -265,7 +271,8 @@
     {
      "sentence": "She ___ (finish) her homework before she went to bed.",
      "answers": [
-      "finished"
+      "finished",
+      "had finished"
      ]
     },
     {
@@ -276,7 +283,9 @@
       ],
       [
        "weren't listening",
-       "were not listening"
+       "were not listening",
+       "didn't listen",
+       "did not listen"
       ]
      ]
     },
@@ -291,7 +300,8 @@
     {
      "sentence": "She ___ (leave) the building when the fire alarm rang.",
      "answers": [
-      "was leaving"
+      "was leaving",
+      "left"
      ]
     },
     {
@@ -308,7 +318,8 @@
     {
      "sentence": "He ___ (finish) his essay before the deadline.",
      "answers": [
-      "finished"
+      "finished",
+      "had finished"
      ]
     },
     {
@@ -320,13 +331,15 @@
     {
      "sentence": "She ___ (leave) the office when her boss called her back.",
      "answers": [
-      "was leaving"
+      "was leaving",
+      "left"
      ]
     },
     {
      "sentence": "I ___ (close) the window when the wind blew it open again.",
      "answers": [
-      "was closing"
+      "was closing",
+      "closed"
      ]
     }
    ]
@@ -387,7 +400,8 @@
      "sentence": "It ___ (get) dark, so we ___ (decide) to turn back.",
      "blanks": [
       [
-       "was getting"
+       "was getting",
+       "got"
       ],
       [
        "decided"
@@ -671,7 +685,10 @@
      "went out",
      "were playing",
      "shouted",
-     "was cooking"
+     "was cooking",
+     "cooked",
+     "was going out",
+     "played"
     ]
    }
   ],

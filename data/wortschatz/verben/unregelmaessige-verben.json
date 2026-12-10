@@ -1,122 +1,492 @@
 {
-  "id": "unregelmaessige-verben",
-  "title": "Unregelmäßige Verben",
-  "grade": 6,
-  "explanation": "unregelmaessige-verben.html",
-  "gapTexts": {
-    "leicht": [
-      {
-        "title": "A Busy Saturday",
-        "text": "On Saturday I ___ (get) up early. I ___ (eat) breakfast and ___ (go) to the market. There I ___ (buy) apples and ___ (see) my teacher.",
-        "blanks": [["got"], ["ate"], ["went"], ["bought"], ["saw"]]
-      }
-    ],
-    "mittel": [
-      {
-        "title": "The Letter",
-        "text": "I have ___ (write) a letter to my pen friend. I ___ (send) it yesterday. She has never ___ (be) to Germany, so I ___ (tell) her about our town. I have ___ (put) a photo in the envelope, too.",
-        "blanks": [["written"], ["sent"], ["been"], ["told"], ["put"]]
-      }
-    ],
-    "schwer": [
-      {
-        "title": "The Winter Holiday",
-        "text": "Last winter the lake ___ (freeze), and we ___ (go) ice skating. My brother ___ (fall) and ___ (tear) his trousers. By the end of the day, we had ___ (ride) our sledges for hours and had ___ (drink) lots of hot chocolate. I had never ___ (feel) so cold — or so happy!",
-        "blanks": [["froze"], ["went"], ["fell"], ["tore"], ["ridden"], ["drunk"], ["felt"]]
-      }
+ "id": "unregelmaessige-verben",
+ "title": "Unregelmäßige Verben",
+ "grade": 6,
+ "explanation": "unregelmaessige-verben.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "A Busy Saturday",
+    "text": "On Saturday I ___ (get) up early. I ___ (eat) breakfast and ___ (go) to the market. There I ___ (buy) apples and ___ (see) my teacher.",
+    "blanks": [
+     [
+      "got"
+     ],
+     [
+      "ate"
+     ],
+     [
+      "went"
+     ],
+     [
+      "bought"
+     ],
+     [
+      "saw"
+     ]
     ]
-  },
-  "exercises": {
-    "leicht": [
-      [
-        {"sentence": "Yesterday, I ___ (go) to the cinema.", "answers": ["went"]},
-        {"sentence": "She ___ (see) a great film last week.", "answers": ["saw"]},
-        {"sentence": "We ___ (eat) pizza for dinner.", "answers": ["ate"]},
-        {"sentence": "He ___ (give) me his phone number.", "answers": ["gave"]},
-        {"sentence": "He ___ (take) the bus to work.", "answers": ["took"]}
-      ],
-      [
-        {"sentence": "Yesterday, she ___ (see) a shooting star.", "answers": ["saw"]},
-        {"sentence": "We ___ (take) the early train.", "answers": ["took"]},
-        {"sentence": "He ___ (give) her a present.", "answers": ["gave"]},
-        {"sentence": "I ___ (write) a postcard to my friend.", "answers": ["wrote"]},
-        {"sentence": "They ___ (drink) all the juice.", "answers": ["drank"]}
-      ],
-      [
-        {"sentence": "Yesterday, he ___ (find) an old coin.", "answers": ["found"]},
-        {"sentence": "We ___ (make) a cake together.", "answers": ["made"]},
-        {"sentence": "She ___ (break) her phone.", "answers": ["broke"]},
-        {"sentence": "I ___ (speak) to my teacher today.", "answers": ["spoke"]},
-        {"sentence": "They ___ (run) a marathon last month.", "answers": ["ran"]}
-      ]
-    ],
-    "mittel": [
-      [
-        {"sentence": "I have never ___ (be) to New York.", "answers": ["been"]},
-        {"sentence": "She has already ___ (write) three letters today.", "answers": ["written"]},
-        {"sentence": "We ___ (know) the answer, but we didn't say anything.", "answers": ["knew"]},
-        {"sentence": "They ___ (not / know) about the change.", "answers": ["didn't know"]},
-        {"sentence": "I have never ___ (fly) in a helicopter.", "answers": ["flown"]},
-        {"sentence": "They ___ (choose) a new logo last week.", "answers": ["chose"]}
-      ],
-      [
-        {"sentence": "She has already ___ (read) that book.", "answers": ["read"]},
-        {"sentence": "We ___ (think) about it for a long time.", "answers": ["thought"]},
-        {"sentence": "They ___ (not / understand) the question.", "answers": ["didn't understand"]},
-        {"sentence": "They ___ (steal) nothing, it was a mistake.", "answers": ["stole"]},
-        {"sentence": "We ___ (forget) to lock the door.", "answers": ["forgot"]}
-      ]
-    ],
-    "schwer": [
-      [
-        {"sentence": "By the time we arrived, the film ___ (already / begin).", "answers": ["had already begun"]},
-        {"sentence": "The window ___ (break) during the storm. (Passiv)", "answers": ["was broken"]},
-        {"sentence": "I wish I ___ (know) the truth earlier.", "answers": ["had known"]},
-        {"sentence": "This bridge ___ (build) over a hundred years ago. (Passiv)", "answers": ["was built"]},
-        {"sentence": "By the time she arrived, we ___ (already / leave).", "answers": ["had already left"]}
-      ],
-      [
-        {"sentence": "The cake ___ (eat) before the party even started. (Passiv)", "answers": ["was eaten"]},
-        {"sentence": "This castle ___ (build) centuries ago. (Passiv)", "answers": ["was built"]},
-        {"sentence": "By the time I got there, the meeting ___ (already / begin).", "answers": ["had already begun"]},
-        {"sentence": "I wish I ___ (see) that film sooner.", "answers": ["had seen"]},
-        {"sentence": "This tower ___ (build) hundreds of years ago. (Passiv)", "answers": ["was built"]}
-      ]
-    ],
-    "profi": [
-      [
-        {"sentence": "The bell had already ___ (ring) when we arrived.", "answers": ["rung"]},
-        {"sentence": "He ___ (lie) in bed all morning yesterday.", "answers": ["lay"]},
-        {"sentence": "She ___ (lay) the table before the guests arrived.", "answers": ["laid"]},
-        {"sentence": "The prices have ___ (rise) again.", "answers": ["risen"]},
-        {"sentence": "I've ___ (forgive) him for what he did.", "answers": ["forgiven"]},
-        {"sentence": "The lake ___ (freeze) last winter.", "answers": ["froze"]}
-      ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "The Letter",
+    "text": "I have ___ (write) a letter to my pen friend. I ___ (send) it yesterday. She has never ___ (be) to Germany, so I ___ (tell) her about our town. I have ___ (put) a photo in the envelope, too.",
+    "blanks": [
+     [
+      "written"
+     ],
+     [
+      "sent"
+     ],
+     [
+      "been"
+     ],
+     [
+      "told"
+     ],
+     [
+      "put"
+     ]
     ]
-  },
-  "multipleChoice": [
+   }
+  ],
+  "schwer": [
+   {
+    "title": "The Winter Holiday",
+    "text": "Last winter the lake ___ (freeze), and we ___ (go) ice skating. My brother ___ (fall) and ___ (tear) his trousers. By the end of the day, we had ___ (ride) our sledges for hours and had ___ (drink) lots of hot chocolate. I had never ___ (feel) so cold — or so happy!",
+    "blanks": [
+     [
+      "froze"
+     ],
+     [
+      "went"
+     ],
+     [
+      "fell"
+     ],
+     [
+      "tore"
+     ],
+     [
+      "ridden"
+     ],
+     [
+      "drunk"
+     ],
+     [
+      "felt"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
     {
-      "title": "Runde 1",
-      "items": [
-        {"question": "Yesterday, I ___ to the cinema.", "options": ["go", "went", "gone"], "correctIndex": 1},
-        {"question": "She has ___ that film before.", "options": ["saw", "seen", "see"], "correctIndex": 1},
-        {"question": "We ___ pizza last night.", "options": ["eat", "ate", "eaten"], "correctIndex": 1},
-        {"question": "He has ___ his keys.", "options": ["lose", "lost", "losing"], "correctIndex": 1},
-        {"question": "They ___ a new car last month.", "options": ["buy", "bought", "boughten"], "correctIndex": 1},
-        {"question": "Yesterday, she ___ a letter.", "options": ["write", "wrote", "written"], "correctIndex": 1},
-        {"question": "We ___ a great time.", "options": ["have", "had", "has"], "correctIndex": 1}
-      ]
+     "sentence": "Yesterday, I ___ (go) to the cinema.",
+     "answers": [
+      "went"
+     ]
     },
     {
-      "title": "Runde 2",
-      "items": [
-        {"question": "They ___ the game last night.", "options": ["win", "won", "winning"], "correctIndex": 1},
-        {"question": "Yesterday, he ___ to school.", "options": ["run", "ran", "runned"], "correctIndex": 1},
-        {"question": "She has ___ her arm.", "options": ["break", "broke", "broken"], "correctIndex": 2},
-        {"question": "We ___ pasta for dinner.", "options": ["make", "made", "maked"], "correctIndex": 1},
-        {"question": "They ___ the truth eventually.", "options": ["find", "found", "finded"], "correctIndex": 1},
-        {"question": "He has ___ three languages.", "options": ["learn", "learns", "learnt"], "correctIndex": 2}
-      ]
+     "sentence": "She ___ (see) a great film last week.",
+     "answers": [
+      "saw"
+     ]
+    },
+    {
+     "sentence": "We ___ (eat) pizza for dinner last night.",
+     "answers": [
+      "ate"
+     ]
+    },
+    {
+     "sentence": "He ___ (give) me his phone number yesterday.",
+     "answers": [
+      "gave"
+     ]
+    },
+    {
+     "sentence": "He ___ (take) the bus to work this morning.",
+     "answers": [
+      "took"
+     ]
     }
+   ],
+   [
+    {
+     "sentence": "Yesterday, she ___ (see) a shooting star.",
+     "answers": [
+      "saw"
+     ]
+    },
+    {
+     "sentence": "We ___ (take) the early train yesterday.",
+     "answers": [
+      "took"
+     ]
+    },
+    {
+     "sentence": "He ___ (give) her a present last Christmas.",
+     "answers": [
+      "gave"
+     ]
+    },
+    {
+     "sentence": "I ___ (write) a postcard to my friend last week.",
+     "answers": [
+      "wrote"
+     ]
+    },
+    {
+     "sentence": "They ___ (drink) all the juice yesterday.",
+     "answers": [
+      "drank"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Yesterday, he ___ (find) an old coin.",
+     "answers": [
+      "found"
+     ]
+    },
+    {
+     "sentence": "We ___ (make) a cake together on Sunday.",
+     "answers": [
+      "made"
+     ]
+    },
+    {
+     "sentence": "She ___ (break) her phone last week.",
+     "answers": [
+      "broke"
+     ]
+    },
+    {
+     "sentence": "I ___ (speak) to my teacher after the lesson yesterday.",
+     "answers": [
+      "spoke"
+     ]
+    },
+    {
+     "sentence": "They ___ (run) a marathon last month.",
+     "answers": [
+      "ran"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "I have never ___ (be) to New York.",
+     "answers": [
+      "been"
+     ]
+    },
+    {
+     "sentence": "She has already ___ (write) three letters today.",
+     "answers": [
+      "written"
+     ]
+    },
+    {
+     "sentence": "We ___ (know) the answer, but we didn't say anything.",
+     "answers": [
+      "knew"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / know) about the change.",
+     "answers": [
+      "didn't know"
+     ]
+    },
+    {
+     "sentence": "I have never ___ (fly) in a helicopter.",
+     "answers": [
+      "flown"
+     ]
+    },
+    {
+     "sentence": "They ___ (choose) a new logo last week.",
+     "answers": [
+      "chose"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She has already ___ (read) that book.",
+     "answers": [
+      "read"
+     ]
+    },
+    {
+     "sentence": "We ___ (think) about it for a long time.",
+     "answers": [
+      "thought",
+      "have thought"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / understand) the question.",
+     "answers": [
+      "didn't understand"
+     ]
+    },
+    {
+     "sentence": "They ___ (steal) nothing, it was a mistake.",
+     "answers": [
+      "stole"
+     ]
+    },
+    {
+     "sentence": "We ___ (forget) to lock the door.",
+     "answers": [
+      "forgot"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "By the time we arrived, the film ___ (already / begin).",
+     "answers": [
+      "had already begun"
+     ]
+    },
+    {
+     "sentence": "The window ___ (break) during the storm. (Passiv)",
+     "answers": [
+      "was broken"
+     ]
+    },
+    {
+     "sentence": "I wish I ___ (know) the truth earlier.",
+     "answers": [
+      "had known"
+     ]
+    },
+    {
+     "sentence": "This bridge ___ (build) over a hundred years ago. (Passiv)",
+     "answers": [
+      "was built"
+     ]
+    },
+    {
+     "sentence": "By the time she arrived, we ___ (already / leave).",
+     "answers": [
+      "had already left"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The cake ___ (eat) before the party even started. (Passiv)",
+     "answers": [
+      "was eaten",
+      "had been eaten"
+     ]
+    },
+    {
+     "sentence": "This castle ___ (build) centuries ago. (Passiv)",
+     "answers": [
+      "was built"
+     ]
+    },
+    {
+     "sentence": "By the time I got there, the meeting ___ (already / begin).",
+     "answers": [
+      "had already begun"
+     ]
+    },
+    {
+     "sentence": "I wish I ___ (see) that film sooner.",
+     "answers": [
+      "had seen"
+     ]
+    },
+    {
+     "sentence": "This tower ___ (build) hundreds of years ago. (Passiv)",
+     "answers": [
+      "was built"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "The bell had already ___ (ring) when we arrived.",
+     "answers": [
+      "rung"
+     ]
+    },
+    {
+     "sentence": "He ___ (lie) in bed all morning yesterday.",
+     "answers": [
+      "lay"
+     ]
+    },
+    {
+     "sentence": "She ___ (lay) the table before the guests arrived.",
+     "answers": [
+      "laid"
+     ]
+    },
+    {
+     "sentence": "The prices have ___ (rise) again.",
+     "answers": [
+      "risen"
+     ]
+    },
+    {
+     "sentence": "I've ___ (forgive) him for what he did.",
+     "answers": [
+      "forgiven"
+     ]
+    },
+    {
+     "sentence": "The lake ___ (freeze) last winter.",
+     "answers": [
+      "froze"
+     ]
+    }
+   ]
   ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "Yesterday, I ___ to the cinema.",
+     "options": [
+      "go",
+      "went",
+      "gone"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She has ___ that film before.",
+     "options": [
+      "saw",
+      "seen",
+      "see"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ pizza last night.",
+     "options": [
+      "eat",
+      "ate",
+      "eaten"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He has ___ his keys.",
+     "options": [
+      "lose",
+      "lost",
+      "losing"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ a new car last month.",
+     "options": [
+      "buy",
+      "bought",
+      "boughten"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Yesterday, she ___ a letter.",
+     "options": [
+      "write",
+      "wrote",
+      "written"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ a great time.",
+     "options": [
+      "have",
+      "had",
+      "has"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "They ___ the game last night.",
+     "options": [
+      "win",
+      "won",
+      "winning"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Yesterday, he ___ to school.",
+     "options": [
+      "run",
+      "ran",
+      "runned"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She has ___ her arm.",
+     "options": [
+      "break",
+      "broke",
+      "broken"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "We ___ pasta for dinner.",
+     "options": [
+      "make",
+      "made",
+      "maked"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ the truth eventually.",
+     "options": [
+      "find",
+      "found",
+      "finded"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He has ___ three languages.",
+     "options": [
+      "learn",
+      "learns",
+      "learnt"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  }
+ ]
 }

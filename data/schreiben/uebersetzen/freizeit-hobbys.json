@@ -1,20 +1,47 @@
 {
-  "title": "Freizeit & Hobbys",
-  "type": "free",
-  "instruction": "Achte auf 'like + -ing' oder 'like to + Grundform'.",
-  "grade": 5,
-  "sets": [
+ "title": "Freizeit & Hobbys",
+ "type": "free",
+ "instruction": "Achte auf 'like + -ing' oder 'like to + Grundform'.",
+ "grade": 5,
+ "sets": [
+  {
+   "title": "Freizeit & Hobbys",
+   "items": [
     {
-      "title": "Freizeit & Hobbys",
-      "items": [
-        {"task": "Meine Schwester spielt gern Gitarre.", "answers": ["my sister likes playing the guitar", "my sister likes to play the guitar"]},
-        {"task": "Wir sammeln Briefmarken.", "answers": ["we collect stamps", "we are collecting stamps"]},
-        {"task": "Er geht jeden Sonntag angeln.", "answers": ["he goes fishing every sunday"]},
-        {
-          "task": "Sie entspannt sich gern im Garten.",
-          "answers": ["she likes relaxing in the garden", "she likes to relax in the garden", "she enjoys relaxing in the garden"]
-        }
-      ]
+     "task": "Meine Schwester spielt gern Gitarre.",
+     "answers": [
+      "My sister likes playing the guitar",
+      "my sister likes to play the guitar",
+      "my sister enjoys playing the guitar",
+      "my sister loves playing the guitar",
+      "my sister likes playing guitar",
+      "my sister loves to play the guitar"
+     ]
+    },
+    {
+     "task": "Wir sammeln Briefmarken.",
+     "answers": [
+      "We collect stamps",
+      "we are collecting stamps"
+     ]
+    },
+    {
+     "task": "Er geht jeden Sonntag angeln.",
+     "answers": [
+      "He goes fishing every Sunday"
+     ]
+    },
+    {
+     "task": "Sie entspannt sich gern im Garten.",
+     "answers": [
+      "She likes relaxing in the garden",
+      "she likes to relax in the garden",
+      "she enjoys relaxing in the garden",
+      "she loves relaxing in the garden",
+      "she loves to relax in the garden"
+     ]
     }
-  ]
+   ]
+  }
+ ]
 }

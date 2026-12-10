@@ -467,3 +467,18 @@ body.no-sub{--sub:0px}
 .popover .pop-note svg{width:14px;height:14px;color:var(--ok);stroke-width:2.6}
 .popover .row{align-items:center}
 #main{-webkit-touch-callout:none}
+
+/* Fehler finden */
+.spot-list{display:grid}
+.spot-row{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:14px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.spot-row:last-child{border-bottom:0}
+.spot-n{font-size:12px;color:var(--faint)}
+.spot-words{line-height:2;text-align:left}
+.sp{border:0;background:none;font:inherit;font-size:16.5px;padding:2px 3px;border-radius:5px;cursor:pointer;color:var(--ink)}
+.sp:hover{background:#eee8da}
+.sp.sel{background:var(--accent);color:var(--navy-900)}
+.sp.ok{background:#d9f1e1;color:#16683a;text-decoration:line-through}
+.sp.bad{background:#fbe0dc;color:#a8321f}
+.sp.sol{box-shadow:inset 0 -3px 0 var(--red)}
+.spot-fix{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.spot-fix .solution{font-size:15px}

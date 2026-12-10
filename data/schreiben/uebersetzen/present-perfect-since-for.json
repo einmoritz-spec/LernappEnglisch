@@ -10,7 +10,7 @@
     {
      "task": "Ich wohne seit 2015 in Leipzig.",
      "answers": [
-      "i have lived in leipzig since 2015",
+      "I have lived in Leipzig since 2015",
       "i have been living in leipzig since 2015",
       "i've lived in leipzig since 2015",
       "i've been living in leipzig since 2015"
@@ -19,14 +19,14 @@
     {
      "task": "Wir kennen uns seit fünf Jahren.",
      "answers": [
-      "we have known each other for five years",
+      "We have known each other for five years",
       "we've known each other for five years"
      ]
     },
     {
      "task": "Sie hat seit Montag nichts gegessen.",
      "answers": [
-      "she hasn't eaten anything since monday",
+      "She hasn't eaten anything since Monday",
       "she has not eaten anything since monday",
       "she has eaten nothing since monday"
      ]
@@ -34,7 +34,7 @@
     {
      "task": "Wie lange lernst du schon Englisch?",
      "answers": [
-      "how long have you been learning english",
+      "How long have you been learning English",
       "how long have you learned english",
       "how long have you studied english",
       "how long have you been studying english"
@@ -43,7 +43,7 @@
     {
      "task": "Ich habe ihn seit Jahren nicht gesehen.",
      "answers": [
-      "i haven't seen him for years",
+      "I haven't seen him for years",
       "i have not seen him for years",
       "i haven't seen him in years"
      ]
@@ -51,7 +51,7 @@
     {
      "task": "Er spielt seit einer Stunde Computer.",
      "answers": [
-      "he has been playing computer games for an hour",
+      "He has been playing computer games for an hour",
       "he's been playing computer games for an hour",
       "he has been playing on the computer for an hour",
       "he's been playing on the computer for an hour"
@@ -60,14 +60,14 @@
     {
      "task": "Es regnet seit heute Morgen.",
      "answers": [
-      "it has been raining since this morning",
+      "It has been raining since this morning",
       "it's been raining since this morning"
      ]
     },
     {
      "task": "Ich war noch nie in Amerika.",
      "answers": [
-      "i have never been to america",
+      "I have never been to America",
       "i've never been to america",
       "i have never been to the usa",
       "i've never been to the usa",

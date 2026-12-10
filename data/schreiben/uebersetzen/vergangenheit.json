@@ -1,33 +1,48 @@
 {
-  "title": "Vergangenheit",
-  "type": "free",
-  "instruction": "Nutze das Simple Past (denk an unregelmäßige Verben!).",
-  "grade": 6,
-  "sets": [
+ "title": "Vergangenheit",
+ "type": "free",
+ "instruction": "Nutze das Simple Past (denk an unregelmäßige Verben!).",
+ "grade": 6,
+ "sets": [
+  {
+   "title": "Vergangenheit",
+   "items": [
     {
-      "title": "Vergangenheit",
-      "items": [
-        {
-          "task": "Gestern habe ich einen Film gesehen.",
-          "answers": [
-            "yesterday i saw a film",
-            "i saw a film yesterday",
-            "yesterday i watched a film",
-            "i watched a film yesterday",
-            "i saw a movie yesterday",
-            "i watched a movie yesterday"
-          ]
-        },
-        {
-          "task": "Wir sind letztes Jahr nach Spanien gereist.",
-          "answers": ["we travelled to spain last year", "we traveled to spain last year", "we went to spain last year"]
-        },
-        {"task": "Sie kaufte eine neue Tasche.", "answers": ["she bought a new bag"]},
-        {
-          "task": "Er aß das ganze Frühstück.",
-          "answers": ["he ate the whole breakfast", "he ate all of his breakfast", "he ate all his breakfast", "he ate his whole breakfast"]
-        }
-      ]
+     "task": "Gestern habe ich einen Film gesehen.",
+     "answers": [
+      "Yesterday I saw a film",
+      "i saw a film yesterday",
+      "yesterday i watched a film",
+      "i watched a film yesterday",
+      "i saw a movie yesterday",
+      "i watched a movie yesterday"
+     ]
+    },
+    {
+     "task": "Wir sind letztes Jahr nach Spanien gereist.",
+     "answers": [
+      "We travelled to Spain last year",
+      "we traveled to spain last year",
+      "we went to spain last year"
+     ]
+    },
+    {
+     "task": "Sie kaufte eine neue Tasche.",
+     "answers": [
+      "She bought a new bag",
+      "she has bought a new bag"
+     ]
+    },
+    {
+     "task": "Er aß das ganze Frühstück.",
+     "answers": [
+      "He ate the whole breakfast",
+      "he ate all of his breakfast",
+      "he ate all his breakfast",
+      "he ate his whole breakfast"
+     ]
     }
-  ]
+   ]
+  }
+ ]
 }

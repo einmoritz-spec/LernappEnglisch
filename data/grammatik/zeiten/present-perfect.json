@@ -249,7 +249,8 @@
     {
      "sentence": "We ___ (live) here since 2018.",
      "answers": [
-      "have lived"
+      "have lived",
+      "have been living"
      ]
     },
     {
@@ -280,7 +281,8 @@
     {
      "sentence": "She ___ (work) at this company for five years.",
      "answers": [
-      "has worked"
+      "has worked",
+      "has been working"
      ]
     },
     {
@@ -313,7 +315,8 @@
     {
      "sentence": "He ___ (play) the piano for ten years.",
      "answers": [
-      "has played"
+      "has played",
+      "has been playing"
      ]
     },
     {
@@ -361,7 +364,7 @@
     {
      "sentence": "How long ___ (you and Ben / know) each other?",
      "answers": [
-      "have you and ben known"
+      "have you and Ben known"
      ]
     },
     {

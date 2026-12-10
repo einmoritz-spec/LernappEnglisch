@@ -37,7 +37,9 @@
      "any",
      "much",
      "many",
-     "a lot of"
+     "a lot of",
+     "few",
+     "a little"
     ]
    }
   ],
@@ -545,6 +547,89 @@
       "anything"
      ],
      "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I haven't got some money.",
+     "wrong": 3,
+     "answers": [
+      "any"
+     ]
+    },
+    {
+     "sentence": "How much friends have you got?",
+     "wrong": 1,
+     "answers": [
+      "many"
+     ]
+    },
+    {
+     "sentence": "There are much people here.",
+     "wrong": 2,
+     "answers": [
+      "many",
+      "a lot of"
+     ]
+    },
+    {
+     "sentence": "I need some informations.",
+     "wrong": 3,
+     "answers": [
+      "information"
+     ]
+    },
+    {
+     "sentence": "Have you got some questions?",
+     "wrong": 3,
+     "answers": [
+      "any"
+     ]
+    },
+    {
+     "sentence": "We have very few time.",
+     "wrong": 3,
+     "answers": [
+      "little"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "How many",
+     "right": "apples do we need?"
+    },
+    {
+     "left": "How much",
+     "right": "sugar is in this tea?"
+    },
+    {
+     "left": "I've got a few",
+     "right": "good friends."
+    },
+    {
+     "left": "There's a little",
+     "right": "milk left."
+    },
+    {
+     "left": "Would you like",
+     "right": "some tea?"
+    },
+    {
+     "left": "There isn't",
+     "right": "any bread left."
     }
    ]
   }

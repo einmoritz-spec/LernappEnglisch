@@ -1,128 +1,647 @@
 {
-  "id": "modal-ersatzformen",
-  "title": "Ersatzformen der Modalverben",
-  "grade": 7,
-  "explanation": "modal-ersatzformen.html",
-  "gapTexts": {
-    "leicht": [
-      {
-        "title": "When I Was Small",
-        "text": "When I was five, I ___ (can) ride a bike, but I ___ (can, verneint) swim. I ___ (must) go to bed at seven, and I ___ (nicht dürfen) watch TV in the evening.",
-        "blanks": [["could", "was able to"], ["couldn't", "wasn't able to"], ["had to"], ["wasn't allowed to"]]
-      }
-    ],
-    "mittel": [
-      {
-        "title": "A Trip Abroad",
-        "text": "Next summer I ___ (can, Zukunft) speak better English. Last year I ___ (must) use my hands to explain things. We ___ (nicht dürfen) take water through security at the airport. I haven't ___ (can) save much money yet, but I ___ (must, Zukunft) start soon.",
-        "blanks": [["will be able to"], ["had to"], ["weren't allowed to"], ["been able to"], ["will have to"]]
-      }
-    ],
-    "schwer": [
-      {
-        "title": "The Broken Lift",
-        "text": "Yesterday the lift broke down, so we ___ (must) climb ten floors. My grandma ___ (can, verneint) walk that far, so she ___ (must) wait downstairs. The repairman said we ___ (nicht dürfen, Zukunft) use it until Friday. Luckily, my neighbour has ___ (can) help us with the shopping.",
-        "blanks": [["had to"], ["wasn't able to", "couldn't"], ["had to"], ["won't be allowed to", "will not be allowed to"], ["been able to"]]
-      }
+ "id": "modal-ersatzformen",
+ "title": "Ersatzformen der Modalverben",
+ "grade": 7,
+ "explanation": "modal-ersatzformen.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "When I Was Small",
+    "text": "When I was five, I ___ (can) ride a bike, but I ___ (can, verneint) swim. I ___ (must) go to bed at seven, and I ___ (nicht dürfen) watch TV in the evening.",
+    "blanks": [
+     [
+      "could",
+      "was able to"
+     ],
+     [
+      "couldn't",
+      "wasn't able to"
+     ],
+     [
+      "had to"
+     ],
+     [
+      "wasn't allowed to",
+      "was not allowed to",
+      "couldn't",
+      "could not"
+     ]
     ]
-  },
-  "exercises": {
-    "leicht": [
-      [
-        {"sentence": "When I was six, I ___ (can) already read.", "answers": ["could", "was able to"]},
-        {"sentence": "She ___ (must) work late last night.", "answers": ["had to"]},
-        {"sentence": "In the future, computers ___ (can) translate perfectly.", "answers": ["will be able to"]},
-        {"sentence": "Last year, he ___ (can) run much faster.", "answers": ["could", "was able to"]},
-        {"sentence": "We ___ (must) wear uniforms at my old school.", "answers": ["had to"]}
-      ],
-      [
-        {"sentence": "Last year, I ___ (can) run five kilometres.", "answers": ["could"]},
-        {"sentence": "She ___ (must) study hard for the exam last week.", "answers": ["had to"]},
-        {"sentence": "In the future, cars ___ (can) drive themselves.", "answers": ["will be able to"]},
-        {"sentence": "When I was small, I ___ (can) climb trees easily.", "answers": ["could"]},
-        {"sentence": "We ___ (must) queue for an hour yesterday.", "answers": ["had to"]}
-      ],
-      [
-        {"sentence": "Last summer, I ___ (can) stay up late.", "answers": ["could"]},
-        {"sentence": "He ___ (must) work overtime last week.", "answers": ["had to"]},
-        {"sentence": "In the future, robots ___ (can) do our jobs.", "answers": ["will be able to"]},
-        {"sentence": "As a child, she ___ (can) sing beautifully.", "answers": ["could"]},
-        {"sentence": "We ___ (must) wait outside yesterday.", "answers": ["had to"]}
-      ]
-    ],
-    "mittel": [
-      [
-        {"sentence": "You ___ (nicht müssen) worry about the exam — it's easy.", "answers": ["needn't", "don't need to", "don't have to"]},
-        {"sentence": "We ___ (be allowed to) stay up late as children.", "answers": ["were allowed to"]},
-        {"sentence": "He hasn't ___ (be able to) finish the race yet.", "answers": ["been able to"]},
-        {"sentence": "She ___ (not / be able to) come to the party last week.", "answers": ["wasn't able to", "couldn't"]},
-        {"sentence": "In the future, we ___ (can) work from anywhere.", "answers": ["will be able to"]},
-        {"sentence": "You ___ (nicht müssen) bring anything, we have everything.", "answers": ["needn't", "don't need to", "don't have to"]},
-        {"sentence": "She hasn't ___ (be able to) contact him yet.", "answers": ["been able to"]}
-      ],
-      [
-        {"sentence": "He ___ (not / be able to) attend the meeting yesterday.", "answers": ["wasn't able to", "couldn't"]},
-        {"sentence": "In the future, we ___ (can) travel to Mars.", "answers": ["will be able to"]},
-        {"sentence": "You ___ (nicht müssen) apologise, it's fine.", "answers": ["needn't", "don't need to", "don't have to"]},
-        {"sentence": "We ___ (be allowed to) eat sweets as children.", "answers": ["were allowed to"]},
-        {"sentence": "She ___ (not / be able to) come yesterday.", "answers": ["wasn't able to", "couldn't"]},
-        {"sentence": "In the future, doctors ___ (can) cure more diseases.", "answers": ["will be able to"]}
-      ]
-    ],
-    "schwer": [
-      [
-        {"sentence": "By next year, she ___ (have to) make a decision.", "answers": ["will have to"]},
-        {"sentence": "When my parents were young, they ___ (not / be allowed to) use phones at school.", "answers": ["weren't allowed to", "were not allowed to"]},
-        {"sentence": "I'm sorry, you ___ (nicht dürfen) park here.", "answers": ["mustn't", "must not", "aren't allowed to"]},
-        {"sentence": "Last night, they ___ (not / be allowed to) enter without a ticket.", "answers": ["weren't allowed to", "were not allowed to"]},
-        {"sentence": "By next month, he ___ (have to) decide.", "answers": ["will have to"]},
-        {"sentence": "They ___ (not / be allowed to) leave early yesterday.", "answers": ["weren't allowed to"]},
-        {"sentence": "I'm afraid you ___ (nicht dürfen) enter this room.", "answers": ["mustn't", "must not", "aren't allowed to"]}
-      ],
-      [
-        {"sentence": "We ___ (not / be allowed to) bring our dog into the hotel last summer.", "answers": ["weren't allowed to", "were not allowed to"]},
-        {"sentence": "By tomorrow, she ___ (have to) submit her essay.", "answers": ["will have to"]},
-        {"sentence": "By next year, they ___ (have to) move.", "answers": ["will have to"]},
-        {"sentence": "We ___ (not / be allowed to) use the pool yesterday.", "answers": ["weren't allowed to"]},
-        {"sentence": "Last week, visitors ___ (not / be allowed to) park here.", "answers": ["weren't allowed to", "were not allowed to"]},
-        {"sentence": "By Friday, he ___ (have to) hand in his project.", "answers": ["will have to"]}
-      ]
-    ],
-    "profi": [
-      [
-        {"sentence": "When I was younger, I ___ (nicht dürfen) stay out after ten.", "answers": ["wasn't allowed to", "was not allowed to"]},
-        {"sentence": "I haven't ___ (können) sleep well lately.", "answers": ["been able to"]},
-        {"sentence": "We ___ (müssen) get up early tomorrow — the bus leaves at six.", "answers": ["will have to", "'ll have to", "have to"]},
-        {"sentence": "After hours of trying, he finally ___ (können, es schaffen) open the door.", "answers": ["was able to", "managed to"]},
-        {"sentence": "Students ___ (nicht dürfen) use dictionaries in next week's exam.", "answers": ["won't be allowed to", "will not be allowed to"]},
-        {"sentence": "Did you ___ (müssen) wait long?", "answers": ["have to"]}
-      ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "A Trip Abroad",
+    "text": "Next summer I ___ (can, Zukunft) speak better English. Last year I ___ (must) use my hands to explain things. We ___ (nicht dürfen) take water through security at the airport. I haven't ___ (can) save much money yet, but I ___ (must, Zukunft) start soon.",
+    "blanks": [
+     [
+      "will be able to"
+     ],
+     [
+      "had to"
+     ],
+     [
+      "weren't allowed to"
+     ],
+     [
+      "been able to"
+     ],
+     [
+      "will have to"
+     ]
     ]
-  },
-  "multipleChoice": [
+   }
+  ],
+  "schwer": [
+   {
+    "title": "The Broken Lift",
+    "text": "Yesterday the lift broke down, so we ___ (must) climb ten floors. My grandma ___ (can, verneint) walk that far, so she ___ (must) wait downstairs. The repairman said we ___ (nicht dürfen, Zukunft) use it until Friday. Luckily, my neighbour has ___ (can) help us with the shopping.",
+    "blanks": [
+     [
+      "had to"
+     ],
+     [
+      "wasn't able to",
+      "couldn't"
+     ],
+     [
+      "had to"
+     ],
+     [
+      "won't be allowed to",
+      "will not be allowed to"
+     ],
+     [
+      "been able to"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
     {
-      "title": "Runde 1",
-      "items": [
-        {"question": "When I was five, I ___ already swim.", "options": ["could", "can"], "correctIndex": 0},
-        {"question": "She ___ work late last night.", "options": ["must", "had to"], "correctIndex": 1},
-        {"question": "In the future, computers ___ translate perfectly.", "options": ["will can", "will be able to"], "correctIndex": 1},
-        {"question": "You ___ worry about the exam.", "options": ["needn't", "mustn't"], "correctIndex": 0},
-        {"question": "We ___ allowed to stay up late as children.", "options": ["was", "were"], "correctIndex": 1},
-        {"question": "Last year, I ___ speak Italian a bit.", "options": ["could", "can"], "correctIndex": 0},
-        {"question": "She ___ work late yesterday.", "options": ["must", "had to"], "correctIndex": 1}
-      ]
+     "sentence": "When I was six, I ___ (can) already read.",
+     "answers": [
+      "could",
+      "was able to"
+     ]
     },
     {
-      "title": "Runde 2",
-      "items": [
-        {"question": "In the future, we ___ work from home.", "options": ["will can", "will be able to"], "correctIndex": 1},
-        {"question": "You ___ worry, it's fine.", "options": ["needn't", "mustn't"], "correctIndex": 0},
-        {"question": "We ___ allowed to leave early.", "options": ["was", "were"], "correctIndex": 1},
-        {"question": "Last summer, he ___ swim really well.", "options": ["could", "can"], "correctIndex": 0},
-        {"question": "They ___ leave early yesterday.", "options": ["must", "had to"], "correctIndex": 1},
-        {"question": "In the future, cars ___ fly.", "options": ["will can", "will be able to"], "correctIndex": 1},
-        {"question": "You ___ come, it's optional.", "options": ["needn't", "mustn't"], "correctIndex": 0}
-      ]
+     "sentence": "She ___ (must) work late last night.",
+     "answers": [
+      "had to"
+     ]
+    },
+    {
+     "sentence": "In the future, computers ___ (can) translate perfectly.",
+     "answers": [
+      "will be able to"
+     ]
+    },
+    {
+     "sentence": "Last year, he ___ (can) run much faster.",
+     "answers": [
+      "could",
+      "was able to"
+     ]
+    },
+    {
+     "sentence": "We ___ (must) wear uniforms at my old school.",
+     "answers": [
+      "had to"
+     ]
     }
+   ],
+   [
+    {
+     "sentence": "Last year, I ___ (can) run five kilometres.",
+     "answers": [
+      "could",
+      "was able to"
+     ]
+    },
+    {
+     "sentence": "She ___ (must) study hard for the exam last week.",
+     "answers": [
+      "had to"
+     ]
+    },
+    {
+     "sentence": "In the future, cars ___ (can) drive themselves.",
+     "answers": [
+      "will be able to"
+     ]
+    },
+    {
+     "sentence": "When I was small, I ___ (can) climb trees easily.",
+     "answers": [
+      "could",
+      "was able to"
+     ]
+    },
+    {
+     "sentence": "We ___ (must) queue for an hour yesterday.",
+     "answers": [
+      "had to"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Last summer, I ___ (can) stay up late.",
+     "answers": [
+      "could",
+      "was able to",
+      "was allowed to"
+     ]
+    },
+    {
+     "sentence": "He ___ (must) work overtime last week.",
+     "answers": [
+      "had to"
+     ]
+    },
+    {
+     "sentence": "In the future, robots ___ (can) do our jobs.",
+     "answers": [
+      "will be able to"
+     ]
+    },
+    {
+     "sentence": "As a child, she ___ (can) sing beautifully.",
+     "answers": [
+      "could",
+      "was able to"
+     ]
+    },
+    {
+     "sentence": "We ___ (must) wait outside yesterday.",
+     "answers": [
+      "had to"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "You ___ (nicht müssen) worry about the exam — it's easy.",
+     "answers": [
+      "needn't",
+      "don't need to",
+      "don't have to",
+      "do not have to",
+      "do not need to",
+      "need not"
+     ]
+    },
+    {
+     "sentence": "We ___ (be allowed to) stay up late as children.",
+     "answers": [
+      "were allowed to"
+     ]
+    },
+    {
+     "sentence": "He hasn't ___ (be able to) finish the race yet.",
+     "answers": [
+      "been able to"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / be able to) come to the party last week.",
+     "answers": [
+      "wasn't able to",
+      "couldn't",
+      "was not able to",
+      "could not"
+     ]
+    },
+    {
+     "sentence": "In the future, we ___ (can) work from anywhere.",
+     "answers": [
+      "will be able to"
+     ]
+    },
+    {
+     "sentence": "You ___ (nicht müssen) bring anything, we have everything.",
+     "answers": [
+      "needn't",
+      "don't need to",
+      "don't have to",
+      "do not have to",
+      "do not need to",
+      "need not"
+     ]
+    },
+    {
+     "sentence": "She hasn't ___ (be able to) contact him yet.",
+     "answers": [
+      "been able to"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He ___ (not / be able to) attend the meeting yesterday.",
+     "answers": [
+      "wasn't able to",
+      "couldn't",
+      "was not able to",
+      "could not"
+     ]
+    },
+    {
+     "sentence": "In the future, we ___ (can) travel to Mars.",
+     "answers": [
+      "will be able to"
+     ]
+    },
+    {
+     "sentence": "You ___ (nicht müssen) apologise, it's fine.",
+     "answers": [
+      "needn't",
+      "don't need to",
+      "don't have to",
+      "do not have to",
+      "do not need to",
+      "need not"
+     ]
+    },
+    {
+     "sentence": "We ___ (be allowed to) eat sweets as children.",
+     "answers": [
+      "were allowed to"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / be able to) come yesterday.",
+     "answers": [
+      "wasn't able to",
+      "couldn't",
+      "was not able to",
+      "could not"
+     ]
+    },
+    {
+     "sentence": "In the future, doctors ___ (can) cure more diseases.",
+     "answers": [
+      "will be able to"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "By next year, she ___ (have to) make a decision.",
+     "answers": [
+      "will have to"
+     ]
+    },
+    {
+     "sentence": "When my parents were young, they ___ (not / be allowed to) use phones at school.",
+     "answers": [
+      "weren't allowed to",
+      "were not allowed to"
+     ]
+    },
+    {
+     "sentence": "I'm sorry, you ___ (nicht dürfen) park here.",
+     "answers": [
+      "mustn't",
+      "must not",
+      "aren't allowed to"
+     ]
+    },
+    {
+     "sentence": "Last night, they ___ (not / be allowed to) enter without a ticket.",
+     "answers": [
+      "weren't allowed to",
+      "were not allowed to"
+     ]
+    },
+    {
+     "sentence": "By next month, he ___ (have to) decide.",
+     "answers": [
+      "will have to"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / be allowed to) leave early yesterday.",
+     "answers": [
+      "weren't allowed to",
+      "were not allowed to"
+     ]
+    },
+    {
+     "sentence": "I'm afraid you ___ (nicht dürfen) enter this room.",
+     "answers": [
+      "mustn't",
+      "must not",
+      "aren't allowed to"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "We ___ (not / be allowed to) bring our dog into the hotel last summer.",
+     "answers": [
+      "weren't allowed to",
+      "were not allowed to"
+     ]
+    },
+    {
+     "sentence": "By tomorrow, she ___ (have to) submit her essay.",
+     "answers": [
+      "will have to"
+     ]
+    },
+    {
+     "sentence": "By next year, they ___ (have to) move.",
+     "answers": [
+      "will have to"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / be allowed to) use the pool yesterday.",
+     "answers": [
+      "weren't allowed to",
+      "were not allowed to"
+     ]
+    },
+    {
+     "sentence": "Last week, visitors ___ (not / be allowed to) park here.",
+     "answers": [
+      "weren't allowed to",
+      "were not allowed to"
+     ]
+    },
+    {
+     "sentence": "By Friday, he ___ (have to) hand in his project.",
+     "answers": [
+      "will have to"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "When I was younger, I ___ (nicht dürfen) stay out after ten.",
+     "answers": [
+      "wasn't allowed to",
+      "was not allowed to"
+     ]
+    },
+    {
+     "sentence": "I haven't ___ (können) sleep well lately.",
+     "answers": [
+      "been able to"
+     ]
+    },
+    {
+     "sentence": "We ___ (müssen) get up early tomorrow — the bus leaves at six.",
+     "answers": [
+      "will have to",
+      "'ll have to",
+      "have to"
+     ]
+    },
+    {
+     "sentence": "After hours of trying, he finally ___ (können, es schaffen) open the door.",
+     "answers": [
+      "was able to",
+      "managed to"
+     ]
+    },
+    {
+     "sentence": "Students ___ (nicht dürfen) use dictionaries in next week's exam.",
+     "answers": [
+      "won't be allowed to",
+      "will not be allowed to"
+     ]
+    },
+    {
+     "sentence": "Did you ___ (müssen) wait long?",
+     "answers": [
+      "have to"
+     ]
+    }
+   ]
   ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "When I was five, I ___ already swim.",
+     "options": [
+      "could",
+      "can"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She ___ work late last night.",
+     "options": [
+      "must",
+      "had to"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "In the future, computers ___ translate perfectly.",
+     "options": [
+      "will can",
+      "will be able to"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You ___ worry about the exam.",
+     "options": [
+      "needn't",
+      "mustn't"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "We ___ allowed to stay up late as children.",
+     "options": [
+      "was",
+      "were"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Last year, I ___ speak Italian a bit.",
+     "options": [
+      "could",
+      "can"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She ___ work late yesterday.",
+     "options": [
+      "must",
+      "had to"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "In the future, we ___ work from home.",
+     "options": [
+      "will can",
+      "will be able to"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You ___ worry, it's fine.",
+     "options": [
+      "needn't",
+      "mustn't"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "We ___ allowed to leave early.",
+     "options": [
+      "was",
+      "were"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Last summer, he ___ swim really well.",
+     "options": [
+      "could",
+      "can"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "They ___ leave early yesterday.",
+     "options": [
+      "must",
+      "had to"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "In the future, cars ___ fly.",
+     "options": [
+      "will can",
+      "will be able to"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You ___ come, it's optional.",
+     "options": [
+      "needn't",
+      "mustn't"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Yesterday I must work late.",
+     "wrong": 2,
+     "answers": [
+      "had to"
+     ]
+    },
+    {
+     "sentence": "In the future we can live on Mars.",
+     "wrong": 4,
+     "answers": [
+      "will be able to"
+     ]
+    },
+    {
+     "sentence": "I haven't could sleep well lately.",
+     "wrong": 2,
+     "answers": [
+      "been able to"
+     ]
+    },
+    {
+     "sentence": "As a child, I mustn't stay out late.",
+     "wrong": 4,
+     "answers": [
+      "wasn't allowed to"
+     ]
+    },
+    {
+     "sentence": "We will must get up early tomorrow.",
+     "wrong": [
+      1,
+      2
+     ],
+     "answers": [
+      "will have to"
+     ]
+    },
+    {
+     "sentence": "Did you had to wait long?",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "have to"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "When I was five,",
+     "right": "I could already swim."
+    },
+    {
+     "left": "Last week we had to",
+     "right": "stay at school until five."
+    },
+    {
+     "left": "In 2050 people will be able to",
+     "right": "travel to Mars."
+    },
+    {
+     "left": "I haven't been able to",
+     "right": "reach him all day."
+    },
+    {
+     "left": "As children, we weren't allowed to",
+     "right": "watch TV after eight."
+    },
+    {
+     "left": "Tomorrow we'll have to",
+     "right": "get up at six."
+    }
+   ]
+  }
+ ]
 }

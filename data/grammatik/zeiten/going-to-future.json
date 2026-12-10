@@ -68,31 +68,36 @@
     {
      "sentence": "I ___ (visit) my grandma tomorrow.",
      "answers": [
-      "am going to visit"
+      "am going to visit",
+      "am visiting"
      ]
     },
     {
      "sentence": "She ___ (buy) a new phone next week.",
      "answers": [
-      "is going to buy"
+      "is going to buy",
+      "is buying"
      ]
     },
     {
      "sentence": "We ___ (watch) a film tonight.",
      "answers": [
-      "are going to watch"
+      "are going to watch",
+      "are watching"
      ]
     },
     {
      "sentence": "They ___ (move) to a new flat in June.",
      "answers": [
-      "are going to move"
+      "are going to move",
+      "are moving"
      ]
     },
     {
      "sentence": "He ___ (cook) dinner for us tonight.",
      "answers": [
-      "is going to cook"
+      "is going to cook",
+      "is cooking"
      ]
     }
    ],
@@ -100,7 +105,8 @@
     {
      "sentence": "I ___ (paint) my room next weekend.",
      "answers": [
-      "am going to paint"
+      "am going to paint",
+      "am painting"
      ]
     },
     {
@@ -112,7 +118,8 @@
     {
      "sentence": "We ___ (have) a picnic on Saturday.",
      "answers": [
-      "are going to have"
+      "are going to have",
+      "are having"
      ]
     },
     {
@@ -124,7 +131,8 @@
     {
      "sentence": "He ___ (repair) his bike tomorrow.",
      "answers": [
-      "is going to repair"
+      "is going to repair",
+      "is repairing"
      ]
     }
    ],
@@ -132,31 +140,36 @@
     {
      "sentence": "I ___ (call) my grandparents tonight.",
      "answers": [
-      "am going to call"
+      "am going to call",
+      "am calling"
      ]
     },
     {
      "sentence": "She ___ (bake) cookies this afternoon.",
      "answers": [
-      "is going to bake"
+      "is going to bake",
+      "is baking"
      ]
     },
     {
      "sentence": "We ___ (clean) the garage this weekend.",
      "answers": [
-      "are going to clean"
+      "are going to clean",
+      "are cleaning"
      ]
     },
     {
      "sentence": "They ___ (open) a new shop next month.",
      "answers": [
-      "are going to open"
+      "are going to open",
+      "are opening"
      ]
     },
     {
      "sentence": "He ___ (learn) to swim this summer.",
      "answers": [
-      "is going to learn"
+      "is going to learn",
+      "is learning"
      ]
     }
    ]
@@ -166,13 +179,15 @@
     {
      "sentence": "They ___ (play) football on Sunday.",
      "answers": [
-      "are going to play"
+      "are going to play",
+      "are playing"
      ]
     },
     {
      "sentence": "He ___ (start) a new school in September.",
      "answers": [
-      "is going to start"
+      "is going to start",
+      "is starting"
      ]
     },
     {
@@ -184,7 +199,8 @@
     {
      "sentence": "My parents ___ (sell) our old car soon.",
      "answers": [
-      "are going to sell"
+      "are going to sell",
+      "are selling"
      ]
     },
     {
@@ -202,7 +218,8 @@
     {
      "sentence": "My cousin ___ (start) university in autumn.",
      "answers": [
-      "is going to start"
+      "is going to start",
+      "is starting"
      ]
     }
    ],
@@ -217,7 +234,8 @@
      "sentence": "We ___ (not / travel) abroad this year.",
      "answers": [
       "aren't going to travel",
-      "are not going to travel"
+      "are not going to travel",
+      "are not travelling"
      ]
     },
     {
@@ -277,7 +295,8 @@
     {
      "sentence": "She ___ (meet) her friends after school today.",
      "answers": [
-      "is going to meet"
+      "is going to meet",
+      "is meeting"
      ]
     },
     {
@@ -295,7 +314,8 @@
     {
      "sentence": "She ___ (meet) her old friends after work.",
      "answers": [
-      "is going to meet"
+      "is going to meet",
+      "is meeting"
      ]
     }
    ],
@@ -329,7 +349,8 @@
     {
      "sentence": "He ___ (present) his project tomorrow morning.",
      "answers": [
-      "is going to present"
+      "is going to present",
+      "is presenting"
      ]
     },
     {
@@ -407,8 +428,8 @@
      "question": "I ___ visit my grandma tomorrow.",
      "options": [
       "am going to",
-      "will",
-      "go to"
+      "am go to",
+      "going to"
      ],
      "correctIndex": 0
     },
@@ -416,7 +437,7 @@
      "question": "Look at those clouds — it ___ rain.",
      "options": [
       "is going to",
-      "will",
+      "are going to",
       "go to"
      ],
      "correctIndex": 0
@@ -461,7 +482,7 @@
      "question": "Watch out, that glass ___ fall!",
      "options": [
       "is going to",
-      "will",
+      "are going to",
       "go to"
      ],
      "correctIndex": 0
@@ -502,7 +523,7 @@
      "question": "Look, that shelf ___ break!",
      "options": [
       "is going to",
-      "will",
+      "am going to",
       "go to"
      ],
      "correctIndex": 0

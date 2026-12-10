@@ -80,6 +80,8 @@ Mögliche Werte für `type`:
 | `free` | `items: [{task, sentence?, answers}]` – Übersetzen, Korrigieren, Umformen |
 | `sort` | `categories: […], items: [{text, cat}]`, optional `reflection: {prompt, sample}` |
 | `gaptext` | `text` mit `___`, `blanks`, optional `words` (Wortkasten) |
+| `spot` | Fehler finden: `items: [{sentence, wrong, answers}]` – `wrong` ist die Nummer des falschen Worts (ab 0) oder `[von, bis]` |
+| `match` | Zuordnen / Satzhälften: `pairs: [{left, right}]` |
 | `speed` | `mode: "type"` mit `items: [{prompt, answer}]` oder `mode: "choice"` mit MC-Items |
 | `anagram` | `items: [{context, answer}]` |
 | `dictation` | `items: [{text}]` |
@@ -109,6 +111,12 @@ python3 -m http.server 8000
 ```
 
 Dann im Browser `http://localhost:8000` öffnen.
+
+### Worauf beim Schreiben von Aufgaben achten
+
+- Jede Lücke braucht einen Hinweis oder einen Zusammenhang, der genau eine Lösung zulässt – sonst alle richtigen Varianten in `answers` eintragen.
+- Wortkästen (`words`) immer mit ein paar falschen Ablenkern, sonst ergibt sich die letzte Lösung von selbst. `tools/pruefen.mjs` meldet das.
+- Multiple Choice: Ablenker ähnlich lang und ähnlich gebaut wie die Lösung; keine zweite Option, die ebenfalls richtig ist.
 
 ### Weitere Felder
 

@@ -28,6 +28,16 @@ for(const tab of manifest.tabs) for(const area of tab.areas) for(const e of area
     try { readFileSync(new URL(e.file.replace(/[^/]+$/, d.explanation), root)); } catch { melde(e.file, 'Erklärung (HTML) fehlt'); }
     Object.entries(d.exercises || {}).forEach(([lv, sets]) => sets.forEach((set, i) => set.forEach((it, k) => pruefeSatz(e.file, it, `${lv} Runde ${i + 1} Nr. ${k + 1}`))));
     Object.entries(d.gapTexts || {}).forEach(([lv, list]) => list.forEach(g => { if(lueckenZahl(g.text) !== g.blanks.length) melde(e.file, `Lückentext „${g.title}“: Zahl der Lücken passt nicht`); }));
+    // Wortkasten mit genau so vielen Wörtern wie Lücken verrät die letzten Lösungen (Ausschlussprinzip)
+    Object.entries(d.gapTexts || {}).forEach(([lv, list]) => list.forEach(g => { if(g.words && g.words.length <= new Set(g.blanks.map(b => b[0])).size) melde(e.file, `Lückentext „${g.title}“: Wortkasten ohne zusätzliche Ablenker`); }));
+    // Mehr Übungen
+    (d.more || []).forEach((m, k) => {
+      const wo = `Mehr Übungen ${k + 1} (${m.format})`;
+      if(!['order', 'free', 'sort', 'spot', 'match', 'mc', 'sentences'].includes(m.format)) melde(e.file, `${wo}: unbekanntes Format`);
+      if(m.format === 'spot') m.items.forEach(it => { const n = it.sentence.split(' ').length, w = [].concat(it.wrong); if(w.some(x => x < 0 || x >= n) || !it.answers?.length) melde(e.file, `${wo}: „${it.sentence}“ – falsches Wort außerhalb des Satzes`); });
+      if(m.format === 'match' && new Set(m.pairs.map(p => p.right)).size !== m.pairs.length) melde(e.file, `${wo}: doppelte rechte Seite`);
+      if(m.format === 'free') m.items.forEach(it => { if(!it.answers?.length) melde(e.file, `${wo}: Lösung fehlt bei „${it.task}“`); });
+    });
     (d.multipleChoice || []).forEach((s, i) => s.items.forEach((it, k) => pruefeMC(e.file, it, `MC ${i + 1}.${k + 1}`)));
   }
   if(e.type === 'exercise'){

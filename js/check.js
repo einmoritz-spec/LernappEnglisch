@@ -9,6 +9,12 @@ const SPELLING = {
   dreamed:'dreamt', spelled:'spelt', smelled:'smelt', spilled:'spilt', leaned:'leant', leaped:'leapt', gotten:'got'
 };
 
+// Gleichwertige Wörter (britisch/amerikanisch, umgangssprachlich) zählen als gleich
+const SYNONYM = {
+  movie:'film', movies:'films', grandma:'grandmother', granny:'grandmother', grandpa:'grandfather', grandad:'grandfather', granddad:'grandfather',
+  mom:'mum', bicycle:'bike', bicycles:'bikes', mobile:'phone', cellphone:'phone', apartment:'flat', apartments:'flats', soccer:'football',
+  vacation:'holiday', vacations:'holidays', candy:'sweets', elevator:'lift', trash:'rubbish', garbage:'rubbish', kids:'children', kid:'child'
+};
 export function norm(s){
   let t = String(s ?? '').toLowerCase()
     .replace(/[’‘`´]/g, "'").replace(/[“”„"]/g, '')
@@ -16,7 +22,8 @@ export function norm(s){
     .replace(/\bshan't\b/g, 'shall not').replace(/n't\b/g, ' not')
     .replace(/'m\b/g, ' am').replace(/'re\b/g, ' are').replace(/'ve\b/g, ' have').replace(/'ll\b/g, ' will')
     .replace(/[.,!?;:()…–—]/g, ' ').replace(/\s+/g, ' ').trim();
-  return t.split(' ').map(w => SPELLING[w] || w).join(' ');
+  t = t.replace(/\b(mobile|cell) phone\b/g, 'phone');
+  return t.split(' ').map(w => SYNONYM[w] || SPELLING[w] || w).join(' ');
 }
 
 // Zeitangaben dürfen am Satzanfang oder -ende stehen („Yesterday I …“ = „I … yesterday“),

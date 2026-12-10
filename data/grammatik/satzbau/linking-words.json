@@ -30,7 +30,10 @@
      "but",
      "so",
      "when",
-     "and"
+     "and",
+     "although",
+     "because of",
+     "unless"
     ]
    }
   ],
@@ -576,6 +579,88 @@
       "On the other hand,"
      ],
      "correctIndex": 2
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Despite it was raining, we went out.",
+     "wrong": 0,
+     "answers": [
+      "Although"
+     ]
+    },
+    {
+     "sentence": "He was tired. But, he finished his work.",
+     "wrong": 3,
+     "answers": [
+      "However"
+     ]
+    },
+    {
+     "sentence": "We stayed at home because the rain.",
+     "wrong": 4,
+     "answers": [
+      "because of"
+     ]
+    },
+    {
+     "sentence": "You won't pass if you study.",
+     "wrong": 3,
+     "answers": [
+      "unless"
+     ]
+    },
+    {
+     "sentence": "Although the bad weather, we had fun.",
+     "wrong": 0,
+     "answers": [
+      "Despite"
+     ]
+    },
+    {
+     "sentence": "She was ill, because she stayed in bed.",
+     "wrong": 3,
+     "answers": [
+      "so"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "Although it was cold,",
+     "right": "we went swimming."
+    },
+    {
+     "left": "The match was cancelled",
+     "right": "because of the storm."
+    },
+    {
+     "left": "You won't get in",
+     "right": "unless you have a ticket."
+    },
+    {
+     "left": "The bus was late.",
+     "right": "As a result, we missed the film."
+    },
+    {
+     "left": "I love cats,",
+     "right": "whereas my sister prefers dogs."
+    },
+    {
+     "left": "Speak louder",
+     "right": "so that everyone can hear you."
     }
    ]
   }

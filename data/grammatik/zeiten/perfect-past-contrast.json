@@ -181,7 +181,8 @@
     {
      "sentence": "We ___ (live) in this town for ten years now.",
      "answers": [
-      "have lived"
+      "have lived",
+      "have been living"
      ]
     },
     {
@@ -210,7 +211,8 @@
     {
      "sentence": "He ___ (work) here since January.",
      "answers": [
-      "has worked"
+      "has worked",
+      "has been working"
      ]
     },
     {
@@ -248,7 +250,8 @@
     {
      "sentence": "She ___ (teach) here since 2016.",
      "answers": [
-      "has taught"
+      "has taught",
+      "has been teaching"
      ]
     },
     {
@@ -615,7 +618,10 @@
      "went",
      "have never seen",
      "saw",
-     "visited"
+     "visited",
+     "have gone",
+     "never saw",
+     "have visited"
     ]
    }
   ],

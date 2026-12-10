@@ -30,7 +30,10 @@
      "standing",
      "made",
      "called",
-     "playing"
+     "playing",
+     "wore",
+     "stood",
+     "making"
     ]
    }
   ],
@@ -515,6 +518,94 @@
       "in Fragen"
      ],
      "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "The man sat next to me was friendly.",
+     "wrong": 2,
+     "answers": [
+      "sitting"
+     ]
+    },
+    {
+     "sentence": "The cars making in this factory are exported.",
+     "wrong": 2,
+     "answers": [
+      "made"
+     ]
+    },
+    {
+     "sentence": "Having finish my homework, I went out.",
+     "wrong": [
+      0,
+      1
+     ],
+     "answers": [
+      "Having finished"
+     ]
+    },
+    {
+     "sentence": "Knowing not the way, we asked a woman.",
+     "wrong": [
+      0,
+      1
+     ],
+     "answers": [
+      "Not knowing"
+     ]
+    },
+    {
+     "sentence": "The language speaking in Brazil is Portuguese.",
+     "wrong": 2,
+     "answers": [
+      "spoken"
+     ]
+    },
+    {
+     "sentence": "Building in 1890, the house is very old.",
+     "wrong": 0,
+     "answers": [
+      "Built"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "The girl sitting next to me",
+     "right": "is my cousin."
+    },
+    {
+     "left": "Built in 1890,",
+     "right": "the bridge is still in use."
+    },
+    {
+     "left": "Having finished his work,",
+     "right": "he went home."
+    },
+    {
+     "left": "Not knowing what to do,",
+     "right": "she called her mum."
+    },
+    {
+     "left": "The cars made in this factory",
+     "right": "are sold worldwide."
+    },
+    {
+     "left": "Walking through the park,",
+     "right": "I saw a fox."
     }
    ]
   }

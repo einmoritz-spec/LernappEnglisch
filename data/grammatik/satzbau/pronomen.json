@@ -1,117 +1,540 @@
 {
-  "id": "pronomen",
-  "title": "Pronomen",
-  "grade": 5,
-  "explanation": "pronomen.html",
-  "gapTexts": {
-    "leicht": [
-      {
-        "title": "My Best Friend",
-        "text": "My best friend is called Leo. I see ___ (he) every day. ___ (he) sister is in my class. ___ is very funny. Sometimes Leo and I visit ___ (she) at the riding school. We love ___ there!",
-        "blanks": [["him"], ["His"], ["She"], ["her"], ["it"]]
-      }
-    ],
-    "mittel": [
-      {
-        "title": "Whose Things Are These?",
-        "text": "After the party, there were lots of things on the floor. \"Is this jacket ___ (you)?\" I asked Tom. \"No, it isn't ___ (I). It's Sarah's.\" So the jacket was ___ (she). The two umbrellas belonged to the twins — they were ___ (they). Only the old blue scarf was ___ (we).",
-        "blanks": [["yours"], ["mine"], ["hers"], ["theirs"], ["ours"]]
-      }
-    ],
-    "schwer": [
-      {
-        "title": "Doing It Ourselves",
-        "text": "Our parents were away, so my sister and I cooked dinner ___. Unfortunately, she cut ___ with a knife, and I burnt ___ on the oven. When our parents came home, they couldn't stop laughing. \"Did you really do all this by ___?\" they asked. We just looked at ___ and smiled.",
-        "blanks": [["ourselves"], ["herself"], ["myself"], ["yourselves"], ["each other", "one another"]]
-      }
+ "id": "pronomen",
+ "title": "Pronomen",
+ "grade": 5,
+ "explanation": "pronomen.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "My Best Friend",
+    "text": "My best friend is called Leo. I see ___ (he) every day. ___ (he) sister is in my class. ___ is very funny. Sometimes Leo and I visit ___ (she) at the riding school. We love ___ there!",
+    "blanks": [
+     [
+      "him"
+     ],
+     [
+      "His"
+     ],
+     [
+      "She"
+     ],
+     [
+      "her"
+     ],
+     [
+      "it"
+     ]
     ]
-  },
-  "exercises": {
-    "leicht": [
-      [
-        {"sentence": "I like ___ (her/she) very much.", "answers": ["her"]},
-        {"sentence": "Is this ___ (you/your) bag?", "answers": ["your"]},
-        {"sentence": "They visited ___ (we/us) last week.", "answers": ["us"]},
-        {"sentence": "This is ___ (my/mine) pencil case.", "answers": ["my"]},
-        {"sentence": "They gave the prize to ___ (she/her).", "answers": ["her"]},
-        {"sentence": "I saw ___ (they/them) at the mall.", "answers": ["them"]}
-      ],
-      [
-        {"sentence": "This is ___ (I/my) new bike.", "answers": ["my"]},
-        {"sentence": "Is this bag ___ (you/yours)?", "answers": ["yours"]},
-        {"sentence": "We like ___ (they/them) a lot.", "answers": ["them"]},
-        {"sentence": "I called ___ (she/her) yesterday.", "answers": ["her"]},
-        {"sentence": "This is ___ (we/our) classroom.", "answers": ["our"]},
-        {"sentence": "We invited ___ (they/them) to the party.", "answers": ["them"]}
-      ]
-    ],
-    "mittel": [
-      [
-        {"sentence": "That house is ___ (they/theirs).", "answers": ["theirs"]},
-        {"sentence": "She hurt ___ (her/herself) while cooking.", "answers": ["herself"]},
-        {"sentence": "Can you help ___ (I/me) with this exercise?", "answers": ["me"]},
-        {"sentence": "Is this pencil ___ (your/yours) or mine?", "answers": ["yours"]},
-        {"sentence": "This umbrella isn't ___ (my/mine) — it's Tom's.", "answers": ["mine"]},
-        {"sentence": "This car is ___ (they/theirs), not ours.", "answers": ["theirs"]}
-      ],
-      [
-        {"sentence": "He cut ___ (him/himself) while cooking.", "answers": ["himself"]},
-        {"sentence": "Can you pass ___ (I/me) the salt?", "answers": ["me"]},
-        {"sentence": "This isn't ___ (I/mine) — it's Jack's.", "answers": ["mine"]},
-        {"sentence": "My parents bought ___ (I) a new bike.", "answers": ["me"]},
-        {"sentence": "The cat is licking ___ (it) paws.", "answers": ["its"]},
-        {"sentence": "We invited the new neighbours, and they invited ___ (we) back.", "answers": ["us"]}
-      ]
-    ],
-    "schwer": [
-      [
-        {"sentence": "The children made the cake ___ (them/themselves).", "answers": ["themselves"]},
-        {"sentence": "These books are ___ (our/ours), not yours.", "answers": ["ours"]},
-        {"sentence": "I gave the present to ___ (he/him) yesterday.", "answers": ["him"]},
-        {"sentence": "We should be proud of ___ (we/ourselves).", "answers": ["ourselves"]},
-        {"sentence": "They organised the party ___ (them/themselves).", "answers": ["themselves"]},
-        {"sentence": "We should trust ___ (we/ourselves) more.", "answers": ["ourselves"]}
-      ],
-      [
-        {"sentence": "He fixed the bike ___ (him/himself).", "answers": ["himself"]},
-        {"sentence": "I sent the email to ___ (he/him) this morning.", "answers": ["him"]},
-        {"sentence": "We must believe in ___ (we/ourselves).", "answers": ["ourselves"]},
-        {"sentence": "Help ___ (du selbst) to some cake!", "answers": ["yourself"]},
-        {"sentence": "The two friends hadn't seen ___ (sich gegenseitig) for years.", "answers": ["each other", "one another"]},
-        {"sentence": "I made this dress ___ (ich selbst).", "answers": ["myself"]}
-      ]
-    ],
-    "profi": [
-      [
-        {"sentence": "My sister and ___ (I/me) went to the cinema.", "answers": ["i"]},
-        {"sentence": "The teacher gave the books to Tom and ___ (I/me).", "answers": ["me"]},
-        {"sentence": "They looked at ___ in the mirror. (jeder sich selbst)", "answers": ["themselves"]},
-        {"sentence": "They looked at ___ and smiled. (sich gegenseitig)", "answers": ["each other", "one another"]},
-        {"sentence": "Is this umbrella yours or ___? (ihrer, Plural)", "answers": ["theirs"]},
-        {"sentence": "A friend of ___ (we) is coming to stay with us.", "answers": ["ours"]}
-      ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Whose Things Are These?",
+    "text": "After the party, there were lots of things on the floor. \"Is this jacket ___ (you)?\" I asked Tom. \"No, it isn't ___ (I). It's Sarah's.\" So the jacket was ___ (she). The two umbrellas belonged to the twins — they were ___ (they). Only the old blue scarf was ___ (we).",
+    "blanks": [
+     [
+      "yours"
+     ],
+     [
+      "mine"
+     ],
+     [
+      "hers"
+     ],
+     [
+      "theirs"
+     ],
+     [
+      "ours"
+     ]
     ]
-  },
-  "multipleChoice": [
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Doing It Ourselves",
+    "text": "Our parents were away, so my sister and I cooked dinner ___. Unfortunately, she cut ___ with a knife, and I burnt ___ on the oven. When our parents came home, they couldn't stop laughing. \"Did you really do all this by ___?\" they asked. We just looked at ___ and smiled.",
+    "blanks": [
+     [
+      "ourselves"
+     ],
+     [
+      "herself"
+     ],
+     [
+      "myself"
+     ],
+     [
+      "yourselves"
+     ],
+     [
+      "each other",
+      "one another"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
     {
-      "title": "Runde 1",
-      "items": [
-        {"question": "I like ___ very much.", "options": ["she", "her", "hers"], "correctIndex": 1},
-        {"question": "Is this ___ bag?", "options": ["you", "your", "yours"], "correctIndex": 1},
-        {"question": "This book is ___.", "options": ["my", "mine", "me"], "correctIndex": 1},
-        {"question": "They hurt ___ while playing.", "options": ["them", "themselves", "their"], "correctIndex": 1},
-        {"question": "Can you help ___?", "options": ["I", "me", "my"], "correctIndex": 1}
-      ]
+     "sentence": "I like ___ (her/she) very much.",
+     "answers": [
+      "her"
+     ]
     },
     {
-      "title": "Runde 2",
-      "items": [
-        {"question": "I saw ___ at the shop.", "options": ["they", "them", "their"], "correctIndex": 1},
-        {"question": "Is this bag ___?", "options": ["you", "your", "yours"], "correctIndex": 2},
-        {"question": "This is ___ book.", "options": ["I", "my", "mine"], "correctIndex": 1},
-        {"question": "She hurt ___ while cooking.", "options": ["her", "herself", "hers"], "correctIndex": 1},
-        {"question": "I called ___ yesterday.", "options": ["she", "her", "hers"], "correctIndex": 1}
-      ]
+     "sentence": "Is this ___ (you/your) bag?",
+     "answers": [
+      "your"
+     ]
+    },
+    {
+     "sentence": "They visited ___ (we/us) last week.",
+     "answers": [
+      "us"
+     ]
+    },
+    {
+     "sentence": "This is ___ (my/mine) pencil case.",
+     "answers": [
+      "my"
+     ]
+    },
+    {
+     "sentence": "They gave the prize to ___ (she/her).",
+     "answers": [
+      "her"
+     ]
+    },
+    {
+     "sentence": "I saw ___ (they/them) at the mall.",
+     "answers": [
+      "them"
+     ]
     }
+   ],
+   [
+    {
+     "sentence": "This is ___ (I/my) new bike.",
+     "answers": [
+      "my"
+     ]
+    },
+    {
+     "sentence": "Is this bag ___ (you/yours)?",
+     "answers": [
+      "yours"
+     ]
+    },
+    {
+     "sentence": "We like ___ (they/them) a lot.",
+     "answers": [
+      "them"
+     ]
+    },
+    {
+     "sentence": "I called ___ (she/her) yesterday.",
+     "answers": [
+      "her"
+     ]
+    },
+    {
+     "sentence": "This is ___ (we/our) classroom.",
+     "answers": [
+      "our"
+     ]
+    },
+    {
+     "sentence": "We invited ___ (they/them) to the party.",
+     "answers": [
+      "them"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "That house is ___ (they/theirs).",
+     "answers": [
+      "theirs"
+     ]
+    },
+    {
+     "sentence": "She hurt ___ (her/herself) while cooking.",
+     "answers": [
+      "herself"
+     ]
+    },
+    {
+     "sentence": "Can you help ___ (I/me) with this exercise?",
+     "answers": [
+      "me"
+     ]
+    },
+    {
+     "sentence": "Is this pencil ___ (your/yours) or mine?",
+     "answers": [
+      "yours"
+     ]
+    },
+    {
+     "sentence": "This umbrella isn't ___ (my/mine) — it's Tom's.",
+     "answers": [
+      "mine"
+     ]
+    },
+    {
+     "sentence": "This car is ___ (they/theirs), not ours.",
+     "answers": [
+      "theirs"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He cut ___ (him/himself) while cooking.",
+     "answers": [
+      "himself"
+     ]
+    },
+    {
+     "sentence": "Can you pass ___ (I/me) the salt?",
+     "answers": [
+      "me"
+     ]
+    },
+    {
+     "sentence": "This isn't ___ (I/mine) — it's Jack's.",
+     "answers": [
+      "mine"
+     ]
+    },
+    {
+     "sentence": "My parents bought ___ (I) a new bike.",
+     "answers": [
+      "me"
+     ]
+    },
+    {
+     "sentence": "The cat is licking ___ (it) paws.",
+     "answers": [
+      "its"
+     ]
+    },
+    {
+     "sentence": "We invited the new neighbours, and they invited ___ (we) back.",
+     "answers": [
+      "us"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "The children made the cake ___ (them/themselves).",
+     "answers": [
+      "themselves"
+     ]
+    },
+    {
+     "sentence": "These books are ___ (our/ours), not yours.",
+     "answers": [
+      "ours"
+     ]
+    },
+    {
+     "sentence": "I gave the present to ___ (he/him) yesterday.",
+     "answers": [
+      "him"
+     ]
+    },
+    {
+     "sentence": "We should be proud of ___ (we/ourselves).",
+     "answers": [
+      "ourselves"
+     ]
+    },
+    {
+     "sentence": "They organised the party ___ (them/themselves).",
+     "answers": [
+      "themselves"
+     ]
+    },
+    {
+     "sentence": "We should trust ___ (we/ourselves) more.",
+     "answers": [
+      "ourselves"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He fixed the bike ___ (him/himself).",
+     "answers": [
+      "himself"
+     ]
+    },
+    {
+     "sentence": "I sent the email to ___ (he/him) this morning.",
+     "answers": [
+      "him"
+     ]
+    },
+    {
+     "sentence": "We must believe in ___ (we/ourselves).",
+     "answers": [
+      "ourselves"
+     ]
+    },
+    {
+     "sentence": "Help ___ (du selbst) to some cake!",
+     "answers": [
+      "yourself"
+     ]
+    },
+    {
+     "sentence": "The two friends hadn't seen ___ (sich gegenseitig) for years.",
+     "answers": [
+      "each other",
+      "one another"
+     ]
+    },
+    {
+     "sentence": "I made this dress ___ (ich selbst).",
+     "answers": [
+      "myself"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "My sister and ___ (I/me) went to the cinema.",
+     "answers": [
+      "I"
+     ]
+    },
+    {
+     "sentence": "The teacher gave the books to Tom and ___ (I/me).",
+     "answers": [
+      "me"
+     ]
+    },
+    {
+     "sentence": "They looked at ___ in the mirror. (jeder sich selbst)",
+     "answers": [
+      "themselves"
+     ]
+    },
+    {
+     "sentence": "They looked at ___ and smiled. (sich gegenseitig)",
+     "answers": [
+      "each other",
+      "one another"
+     ]
+    },
+    {
+     "sentence": "Is this umbrella yours or ___? (ihrer, Plural)",
+     "answers": [
+      "theirs"
+     ]
+    },
+    {
+     "sentence": "A friend of ___ (we) is coming to stay with us.",
+     "answers": [
+      "ours"
+     ]
+    }
+   ]
   ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "I like ___ very much.",
+     "options": [
+      "she",
+      "her",
+      "hers"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Is this ___ bag?",
+     "options": [
+      "you",
+      "your",
+      "yours"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "This book is ___.",
+     "options": [
+      "my",
+      "mine",
+      "me"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They hurt ___ while playing.",
+     "options": [
+      "them",
+      "themselves",
+      "their"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Can you help ___?",
+     "options": [
+      "I",
+      "me",
+      "my"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "I saw ___ at the shop.",
+     "options": [
+      "they",
+      "them",
+      "their"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Is this bag ___?",
+     "options": [
+      "you",
+      "your",
+      "yours"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "This is ___ book.",
+     "options": [
+      "I",
+      "my",
+      "mine"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She hurt ___ while cooking.",
+     "options": [
+      "her",
+      "herself",
+      "hers"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I called ___ yesterday.",
+     "options": [
+      "she",
+      "her",
+      "hers"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Can you help I?",
+     "wrong": 3,
+     "answers": [
+      "me"
+     ]
+    },
+    {
+     "sentence": "This book is my.",
+     "wrong": 3,
+     "answers": [
+      "mine"
+     ]
+    },
+    {
+     "sentence": "Me and my sister love pizza.",
+     "wrong": 0,
+     "answers": [
+      "My sister and I"
+     ]
+    },
+    {
+     "sentence": "The dog is wagging it's tail.",
+     "wrong": 4,
+     "answers": [
+      "its"
+     ]
+    },
+    {
+     "sentence": "They enjoyed themself at the party.",
+     "wrong": 2,
+     "answers": [
+      "themselves"
+     ]
+    },
+    {
+     "sentence": "Is this pen your?",
+     "wrong": 3,
+     "answers": [
+      "yours"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "She hurt herself",
+     "right": "while she was cooking."
+    },
+    {
+     "left": "This isn't my jacket –",
+     "right": "mine is blue."
+    },
+    {
+     "left": "They looked at each other",
+     "right": "and smiled."
+    },
+    {
+     "left": "Help yourself",
+     "right": "to some cake!"
+    },
+    {
+     "left": "A friend of ours",
+     "right": "is staying with us."
+    },
+    {
+     "left": "We did it ourselves",
+     "right": "– nobody helped us."
+    }
+   ]
+  }
+ ]
 }

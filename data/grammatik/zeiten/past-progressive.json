@@ -423,7 +423,7 @@
     {
      "question": "I ___ TV when the phone rang.",
      "options": [
-      "watch",
+      "were watching",
       "was watching",
       "watched"
      ],
@@ -441,7 +441,7 @@
     {
      "question": "They ___ football at 5 pm yesterday.",
      "options": [
-      "play",
+      "was playing",
       "were playing",
       "played"
      ],
@@ -452,14 +452,14 @@
      "options": [
       "cooked",
       "was cooking",
-      "cooks"
+      "were cooking"
      ],
      "correctIndex": 1
     },
     {
      "question": "We ___ when the accident happened.",
      "options": [
-      "drive",
+      "was driving",
       "were driving",
       "drove"
      ],
@@ -468,7 +468,7 @@
     {
      "question": "She ___ dinner when I called.",
      "options": [
-      "cooks",
+      "were cooking",
       "was cooking",
       "cooked"
      ],
@@ -491,7 +491,7 @@
     {
      "question": "While we ___, the phone rang.",
      "options": [
-      "ate",
+      "was eating",
       "were eating",
       "eat"
      ],
@@ -500,7 +500,7 @@
     {
      "question": "They ___ when the lights went out.",
      "options": [
-      "study",
+      "was studying",
       "were studying",
       "studied"
      ],
@@ -518,7 +518,7 @@
     {
      "question": "I ___ a book at 9 pm last night.",
      "options": [
-      "read",
+      "were reading",
       "was reading",
       "reads"
      ],
@@ -527,7 +527,7 @@
     {
      "question": "We ___ when the fire alarm rang.",
      "options": [
-      "sleep",
+      "was sleeping",
       "were sleeping",
       "slept"
      ],

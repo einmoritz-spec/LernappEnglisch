@@ -19,7 +19,8 @@
       "to join"
      ],
      [
-      "getting"
+      "getting",
+      "to get"
      ]
     ]
    }
@@ -36,7 +37,8 @@
       "eating"
      ],
      [
-      "going"
+      "going",
+      "to go"
      ],
      [
       "to run"
@@ -62,7 +64,8 @@
       "to take"
      ],
      [
-      "calling"
+      "calling",
+      "to call"
      ],
      [
       "go"
@@ -104,7 +107,8 @@
     {
      "sentence": "She loves ___ (dance).",
      "answers": [
-      "dancing"
+      "dancing",
+      "to dance"
      ]
     },
     {
@@ -130,7 +134,8 @@
     {
      "sentence": "She loves ___ (paint).",
      "answers": [
-      "painting"
+      "painting",
+      "to paint"
      ]
     },
     {
@@ -160,7 +165,8 @@
     {
      "sentence": "She loves ___ (sing).",
      "answers": [
-      "singing"
+      "singing",
+      "to sing"
      ]
     }
    ]
@@ -475,6 +481,100 @@
       "talk"
      ],
      "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I enjoy to read comics.",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "reading"
+     ]
+    },
+    {
+     "sentence": "She decided going to Spain.",
+     "wrong": 2,
+     "answers": [
+      "to go"
+     ]
+    },
+    {
+     "sentence": "He avoids to eat sweets.",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "eating"
+     ]
+    },
+    {
+     "sentence": "I'm looking forward to see you.",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "to seeing"
+     ]
+    },
+    {
+     "sentence": "They suggested to take the bus.",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "taking"
+     ]
+    },
+    {
+     "sentence": "She promised helping me.",
+     "wrong": 2,
+     "answers": [
+      "to help"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "I stopped smoking",
+     "right": "two years ago. (aufgehört)"
+    },
+    {
+     "left": "I stopped to buy",
+     "right": "some bread on the way. (um zu)"
+    },
+    {
+     "left": "Remember to lock",
+     "right": "the door when you leave!"
+    },
+    {
+     "left": "I remember meeting",
+     "right": "her at the party last year."
+    },
+    {
+     "left": "He can't afford",
+     "right": "to buy a new car."
+    },
+    {
+     "left": "Would you mind",
+     "right": "opening the window?"
     }
    ]
   }

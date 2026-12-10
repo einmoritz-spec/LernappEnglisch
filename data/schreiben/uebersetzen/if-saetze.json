@@ -10,7 +10,7 @@
     {
      "task": "Wenn es morgen regnet, bleiben wir zu Hause.",
      "answers": [
-      "if it rains tomorrow, we will stay at home",
+      "If it rains tomorrow, we will stay at home",
       "if it rains tomorrow, we'll stay at home",
       "if it rains tomorrow, we will stay home",
       "if it rains tomorrow, we'll stay home",
@@ -21,7 +21,7 @@
     {
      "task": "Wenn ich reich wäre, würde ich um die Welt reisen.",
      "answers": [
-      "if i were rich, i would travel around the world",
+      "If I were rich, I would travel around the world",
       "if i was rich, i would travel around the world",
       "if i were rich, i'd travel around the world",
       "if i was rich, i'd travel around the world",
@@ -32,7 +32,7 @@
     {
      "task": "Wenn du gelernt hättest, hättest du bestanden.",
      "answers": [
-      "if you had studied, you would have passed",
+      "If you had studied, you would have passed",
       "if you'd studied, you would have passed",
       "if you had studied, you'd have passed",
       "if you'd studied, you'd have passed",
@@ -43,14 +43,14 @@
     {
      "task": "Was würdest du tun, wenn du einen Löwen sehen würdest?",
      "answers": [
-      "what would you do if you saw a lion",
+      "What would you do if you saw a lion",
       "what would you do if you saw a lion"
      ]
     },
     {
      "task": "Wenn ich du wäre, würde ich ihn anrufen.",
      "answers": [
-      "if i were you, i would call him",
+      "If I were you, I would call him",
       "if i were you, i'd call him",
       "if i were you, i would phone him",
       "if i were you, i'd phone him",
@@ -60,7 +60,7 @@
     {
      "task": "Wenn du nicht bald gehst, verpasst du den Bus.",
      "answers": [
-      "if you don't go soon, you will miss the bus",
+      "If you don't go soon, you will miss the bus",
       "if you don't leave soon, you will miss the bus",
       "if you don't leave soon, you'll miss the bus",
       "if you don't go soon, you'll miss the bus",
@@ -71,7 +71,7 @@
     {
      "task": "Wenn wir den Zug genommen hätten, wären wir pünktlich gewesen.",
      "answers": [
-      "if we had taken the train, we would have been on time",
+      "If we had taken the train, we would have been on time",
       "if we'd taken the train, we would have been on time",
       "if we had taken the train, we'd have been on time",
       "if we'd taken the train, we'd have been on time"
@@ -80,7 +80,7 @@
     {
      "task": "Ich würde mitkommen, wenn ich Zeit hätte.",
      "answers": [
-      "i would come along if i had time",
+      "I would come along if I had time",
       "i'd come along if i had time",
       "i would come with you if i had time",
       "i'd come with you if i had time",

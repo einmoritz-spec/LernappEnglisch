@@ -1,20 +1,41 @@
 {
-  "title": "Fragen stellen",
-  "type": "free",
-  "instruction": "Achte auf die richtige Wortstellung bei Fragen im Englischen.",
-  "grade": 5,
-  "sets": [
+ "title": "Fragen stellen",
+ "type": "free",
+ "instruction": "Achte auf die richtige Wortstellung bei Fragen im Englischen.",
+ "grade": 5,
+ "sets": [
+  {
+   "title": "Fragen stellen",
+   "items": [
     {
-      "title": "Fragen stellen",
-      "items": [
-        {"task": "Wo wohnst du?", "answers": ["where do you live"]},
-        {"task": "Wie alt bist du?", "answers": ["how old are you"]},
-        {
-          "task": "Was ist dein Lieblingsfach?",
-          "answers": ["what is your favourite subject", "what's your favourite subject", "what is your favorite subject", "what's your favorite subject"]
-        },
-        {"task": "Wann beginnt der Film?", "answers": ["when does the film start"]}
-      ]
+     "task": "Wo wohnst du?",
+     "answers": [
+      "Where do you live"
+     ]
+    },
+    {
+     "task": "Wie alt bist du?",
+     "answers": [
+      "How old are you"
+     ]
+    },
+    {
+     "task": "Was ist dein Lieblingsfach?",
+     "answers": [
+      "What is your favourite subject",
+      "what's your favourite subject",
+      "what is your favorite subject",
+      "what's your favorite subject"
+     ]
+    },
+    {
+     "task": "Wann beginnt der Film?",
+     "answers": [
+      "When does the film start",
+      "when does the film begin"
+     ]
     }
-  ]
+   ]
+  }
+ ]
 }

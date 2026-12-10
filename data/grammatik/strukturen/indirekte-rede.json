@@ -1,119 +1,525 @@
 {
-  "id": "indirekte-rede",
-  "title": "Indirekte Rede",
-  "grade": 9,
-  "explanation": "indirekte-rede.html",
-  "gapTexts": {
-    "leicht": [
-      {
-        "title": "What Did She Say?",
-        "text": "Anna said: \"I am hungry.\" → Anna said that she ___ hungry. She said: \"I like pasta.\" → She said she ___ pasta. She said: \"I can cook.\" → She said she ___ cook.",
-        "blanks": [["was"], ["liked"], ["could"]]
-      }
-    ],
-    "mittel": [
-      {
-        "title": "The Interview",
-        "text": "The journalist asked me where I ___. She wanted to know if I ___ any brothers or sisters. Then she asked what my favourite subject ___. Finally, she told me ___ for the photo and ___ at the camera.",
-        "blanks": [["lived"], ["had"], ["was"], ["to smile"], ["not to look"]]
-      }
-    ],
-    "schwer": [
-      {
-        "title": "A Message from Dad",
-        "text": "Dad: \"I'm working late today. I will be home at nine. I've already bought the food. Don't wait for me.\" → Dad said he ___ late ___. He said he ___ home at nine and that he ___ the food. He told us ___ for him.",
-        "blanks": [["was working"], ["that day"], ["would be"], ["had already bought"], ["not to wait"]]
-      }
+ "id": "indirekte-rede",
+ "title": "Indirekte Rede",
+ "grade": 9,
+ "explanation": "indirekte-rede.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "What Did She Say?",
+    "text": "Anna said: \"I am hungry.\" → Anna said that she ___ hungry. She said: \"I like pasta.\" → She said she ___ pasta. She said: \"I can cook.\" → She said she ___ cook.",
+    "blanks": [
+     [
+      "was"
+     ],
+     [
+      "liked"
+     ],
+     [
+      "could"
+     ]
     ]
-  },
-  "exercises": {
-    "leicht": [
-      [
-        {"sentence": "Tom said: \"I am tired.\" → He said (that) he ___ tired.", "answers": ["was"]},
-        {"sentence": "She said: \"I like pizza.\" → She said (that) she ___ pizza.", "answers": ["liked"]},
-        {"sentence": "He said: \"I will help you.\" → He said (that) he ___ help me.", "answers": ["would"]},
-        {"sentence": "He said: \"I will come.\" → He said (that) he ___ come.", "answers": ["would"]},
-        {"sentence": "Mia said: \"I have a cat.\" → Mia said (that) she ___ a cat.", "answers": ["had"]}
-      ],
-      [
-        {"sentence": "Ben said: \"I live in Bonn.\" → Ben said (that) he ___ in Bonn.", "answers": ["lived"]},
-        {"sentence": "Lisa said: \"My brother is ill.\" → Lisa said (that) her brother ___ ill.", "answers": ["was"]},
-        {"sentence": "Tom said: \"We play football every day.\" → Tom said (that) they ___ football every day.", "answers": ["played"]},
-        {"sentence": "Sara said: \"I can't swim.\" → Sara said (that) she ___ swim.", "answers": ["couldn't", "could not"]},
-        {"sentence": "The boys said: \"We are bored.\" → The boys said (that) they ___ bored.", "answers": ["were"]}
-      ]
-    ],
-    "mittel": [
-      [
-        {"sentence": "\"Where do you live?\" → He asked where I ___.", "answers": ["lived"]},
-        {"sentence": "\"Are you coming?\" → She asked if I ___ coming.", "answers": ["was"]},
-        {"sentence": "\"Close the door!\" → She told him ___ the door.", "answers": ["to close"]},
-        {"sentence": "\"What is your name?\" → He asked what my name ___.", "answers": ["was"]},
-        {"sentence": "\"I can swim.\" → She said (that) she ___ swim.", "answers": ["could"]},
-        {"sentence": "\"Sit down!\" → She told him ___ down.", "answers": ["to sit"]}
-      ],
-      [
-        {"sentence": "\"Wait here!\" → She told him ___ there.", "answers": ["to wait"]},
-        {"sentence": "\"Do you like pizza?\" → She asked me ___ I liked pizza.", "answers": ["if", "whether"]},
-        {"sentence": "\"When does the film start?\" → He asked when the film ___.", "answers": ["started"]},
-        {"sentence": "\"Please help me!\" → She asked me ___ her.", "answers": ["to help"]},
-        {"sentence": "\"Is it raining?\" → Dad asked if it ___.", "answers": ["was raining"]}
-      ]
-    ],
-    "schwer": [
-      [
-        {"sentence": "\"I have finished my homework.\" → She said (that) she ___ her homework.", "answers": ["had finished"]},
-        {"sentence": "\"Don't be late!\" → He told us ___ late.", "answers": ["not to be"]},
-        {"sentence": "\"I saw him yesterday.\" → She said (that) she ___ him the day before.", "answers": ["had seen"]},
-        {"sentence": "\"I will call you tomorrow.\" → He said (that) he ___ call me the next day.", "answers": ["would"]},
-        {"sentence": "\"Open your books!\" → The teacher told us ___ our books.", "answers": ["to open"]},
-        {"sentence": "\"Don't shout!\" → He told us ___ shout.", "answers": ["not to"]}
-      ],
-      [
-        {"sentence": "\"Open the windows!\" → The teacher told us ___ the windows.", "answers": ["to open"]},
-        {"sentence": "\"We went to Rome last year.\" → They said they ___ to Rome the year before.", "answers": ["had gone", "had been"]},
-        {"sentence": "\"I'm meeting Tom tomorrow.\" → She said she ___ Tom the next day.", "answers": ["was meeting"]},
-        {"sentence": "\"Why haven't you called?\" → My mum asked me why I ___.", "answers": ["hadn't called", "had not called"]},
-        {"sentence": "\"You must be quiet here.\" → The librarian told us we ___ be quiet there.", "answers": ["had to"]}
-      ]
-    ],
-    "profi": [
-      [
-        {"sentence": "\"I'm leaving tomorrow,\" she said. → She said she ___ the next day.", "answers": ["was leaving"]},
-        {"sentence": "\"Have you ever been to Rome?\" he asked me. → He asked me if I ___ to Rome.", "answers": ["had ever been"]},
-        {"sentence": "\"Don't touch anything!\" the guide told us. → The guide told us ___ anything.", "answers": ["not to touch"]},
-        {"sentence": "\"Where did you buy that jacket?\" → She asked me where I ___ that jacket.", "answers": ["had bought"]},
-        {
-          "sentence": "\"We can meet here,\" he said. → He said we ___ meet ___.",
-          "blanks": [["could"], ["there"]]
-        },
-        {
-          "sentence": "\"I will finish it today,\" Tom promised. → Tom promised he ___ it ___.",
-          "blanks": [["would finish"], ["that day"]]
-        }
-      ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "The Interview",
+    "text": "The journalist asked me, \"Where do you live?\" → She asked me where I ___. \"Have you got any brothers or sisters?\" → She wanted to know if I ___ any brothers or sisters. \"What is your favourite subject?\" → She asked what my favourite subject ___. \"Smile, please – but don't look at the camera!\" → She told me ___ but ___ at the camera.",
+    "blanks": [
+     [
+      "lived"
+     ],
+     [
+      "had",
+      "had got"
+     ],
+     [
+      "was"
+     ],
+     [
+      "to smile"
+     ],
+     [
+      "not to look"
+     ]
     ]
-  },
-  "multipleChoice": [
+   }
+  ],
+  "schwer": [
+   {
+    "title": "A Message from Dad",
+    "text": "Dad: \"I'm working late today. I will be home at nine. I've already bought the food. Don't wait for me.\" → Dad said he ___ late ___. He said he ___ home at nine and that he ___ the food. He told us ___ for him.",
+    "blanks": [
+     [
+      "was working"
+     ],
+     [
+      "that day"
+     ],
+     [
+      "would be"
+     ],
+     [
+      "had already bought"
+     ],
+     [
+      "not to wait"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
     {
-      "title": "Runde 1",
-      "items": [
-        {"question": "'I am tired,' she said. → She said she ___ tired.", "options": ["is", "was"], "correctIndex": 1},
-        {"question": "'I like pizza,' he said. → He said he ___ pizza.", "options": ["likes", "liked"], "correctIndex": 1},
-        {"question": "'Where do you live?' → He asked where I ___.", "options": ["live", "lived"], "correctIndex": 1},
-        {"question": "'Close the door!' → She told him ___ the door.", "options": ["close", "to close"], "correctIndex": 1},
-        {"question": "'Sit down!' → She told him ___ down.", "options": ["sit", "to sit"], "correctIndex": 1}
-      ]
+     "sentence": "Tom said: \"I am tired.\" → He said (that) he ___ tired.",
+     "answers": [
+      "was"
+     ]
     },
     {
-      "title": "Runde 2",
-      "items": [
-        {"question": "\"Where is the station?\" → She asked where the station ___.", "options": ["is", "was", "were"], "correctIndex": 1},
-        {"question": "\"Don't open the door!\" → He told me ___ the door.", "options": ["don't open", "not to open", "to not opening"], "correctIndex": 1},
-        {"question": "\"I have finished.\" → She said she ___.", "options": ["has finished", "had finished", "finished have"], "correctIndex": 1},
-        {"question": "\"Are you hungry?\" → Mum asked ___ I was hungry.", "options": ["that", "if", "what"], "correctIndex": 1},
-        {"question": "\"I saw him yesterday.\" → She said she had seen him ___.", "options": ["yesterday", "the day before", "tomorrow"], "correctIndex": 1}
-      ]
+     "sentence": "She said: \"I like pizza.\" → She said (that) she ___ pizza.",
+     "answers": [
+      "liked"
+     ]
+    },
+    {
+     "sentence": "He said: \"I will help you.\" → He said (that) he ___ help me.",
+     "answers": [
+      "would"
+     ]
+    },
+    {
+     "sentence": "He said: \"I will come.\" → He said (that) he ___ come.",
+     "answers": [
+      "would"
+     ]
+    },
+    {
+     "sentence": "Mia said: \"I have a cat.\" → Mia said (that) she ___ a cat.",
+     "answers": [
+      "had"
+     ]
     }
+   ],
+   [
+    {
+     "sentence": "Ben said: \"I live in Bonn.\" → Ben said (that) he ___ in Bonn.",
+     "answers": [
+      "lived"
+     ]
+    },
+    {
+     "sentence": "Lisa said: \"My brother is ill.\" → Lisa said (that) her brother ___ ill.",
+     "answers": [
+      "was"
+     ]
+    },
+    {
+     "sentence": "Tom said: \"We play football every day.\" → Tom said (that) they ___ football every day.",
+     "answers": [
+      "played"
+     ]
+    },
+    {
+     "sentence": "Sara said: \"I can't swim.\" → Sara said (that) she ___ swim.",
+     "answers": [
+      "couldn't",
+      "could not"
+     ]
+    },
+    {
+     "sentence": "The boys said: \"We are bored.\" → The boys said (that) they ___ bored.",
+     "answers": [
+      "were"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "\"Where do you live?\" → He asked where I ___.",
+     "answers": [
+      "lived"
+     ]
+    },
+    {
+     "sentence": "\"Are you coming?\" → She asked if I ___ coming.",
+     "answers": [
+      "was"
+     ]
+    },
+    {
+     "sentence": "\"Close the door!\" → She told him ___ the door.",
+     "answers": [
+      "to close"
+     ]
+    },
+    {
+     "sentence": "\"What is your name?\" → He asked what my name ___.",
+     "answers": [
+      "was"
+     ]
+    },
+    {
+     "sentence": "\"I can swim.\" → She said (that) she ___ swim.",
+     "answers": [
+      "could"
+     ]
+    },
+    {
+     "sentence": "\"Sit down!\" → She told him ___ down.",
+     "answers": [
+      "to sit"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "\"Wait here!\" → She told him ___ there.",
+     "answers": [
+      "to wait"
+     ]
+    },
+    {
+     "sentence": "\"Do you like pizza?\" → She asked me ___ I liked pizza.",
+     "answers": [
+      "if",
+      "whether"
+     ]
+    },
+    {
+     "sentence": "\"When does the film start?\" → He asked when the film ___.",
+     "answers": [
+      "started"
+     ]
+    },
+    {
+     "sentence": "\"Please help me!\" → She asked me ___ her.",
+     "answers": [
+      "to help"
+     ]
+    },
+    {
+     "sentence": "\"Is it raining?\" → Dad asked if it ___.",
+     "answers": [
+      "was raining"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "\"I have finished my homework.\" → She said (that) she ___ her homework.",
+     "answers": [
+      "had finished"
+     ]
+    },
+    {
+     "sentence": "\"Don't be late!\" → He told us ___ late.",
+     "answers": [
+      "not to be"
+     ]
+    },
+    {
+     "sentence": "\"I saw him yesterday.\" → She said (that) she ___ him the day before.",
+     "answers": [
+      "had seen"
+     ]
+    },
+    {
+     "sentence": "\"I will call you tomorrow.\" → He said (that) he ___ call me the next day.",
+     "answers": [
+      "would"
+     ]
+    },
+    {
+     "sentence": "\"Open your books!\" → The teacher told us ___ our books.",
+     "answers": [
+      "to open"
+     ]
+    },
+    {
+     "sentence": "\"Don't shout!\" → He told us ___ shout.",
+     "answers": [
+      "not to"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "\"Open the windows!\" → The teacher told us ___ the windows.",
+     "answers": [
+      "to open"
+     ]
+    },
+    {
+     "sentence": "\"We went to Rome last year.\" → They said they ___ to Rome the year before.",
+     "answers": [
+      "had gone",
+      "had been"
+     ]
+    },
+    {
+     "sentence": "\"I'm meeting Tom tomorrow.\" → She said she ___ Tom the next day.",
+     "answers": [
+      "was meeting"
+     ]
+    },
+    {
+     "sentence": "\"Why haven't you called?\" → My mum asked me why I ___.",
+     "answers": [
+      "hadn't called",
+      "had not called"
+     ]
+    },
+    {
+     "sentence": "\"You must be quiet here.\" → The librarian told us we ___ be quiet there.",
+     "answers": [
+      "had to",
+      "must"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "\"I'm leaving tomorrow,\" she said. → She said she ___ the next day.",
+     "answers": [
+      "was leaving"
+     ]
+    },
+    {
+     "sentence": "\"Have you ever been to Rome?\" he asked me. → He asked me if I ___ to Rome.",
+     "answers": [
+      "had ever been"
+     ]
+    },
+    {
+     "sentence": "\"Don't touch anything!\" the guide told us. → The guide told us ___ anything.",
+     "answers": [
+      "not to touch"
+     ]
+    },
+    {
+     "sentence": "\"Where did you buy that jacket?\" → She asked me where I ___ that jacket.",
+     "answers": [
+      "had bought"
+     ]
+    },
+    {
+     "sentence": "\"We can meet here,\" he said. → He said we ___ meet ___.",
+     "blanks": [
+      [
+       "could"
+      ],
+      [
+       "there"
+      ]
+     ]
+    },
+    {
+     "sentence": "\"I will finish it today,\" Tom promised. → Tom promised he ___ it ___.",
+     "blanks": [
+      [
+       "would finish"
+      ],
+      [
+       "that day"
+      ]
+     ]
+    }
+   ]
   ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "'I am tired,' she said. → She said she ___ tired.",
+     "options": [
+      "is",
+      "was"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'I like pizza,' he said. → He said he ___ pizza.",
+     "options": [
+      "likes",
+      "liked"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Where do you live?' → He asked where I ___.",
+     "options": [
+      "live",
+      "lived"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Close the door!' → She told him ___ the door.",
+     "options": [
+      "close",
+      "to close"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Sit down!' → She told him ___ down.",
+     "options": [
+      "sit",
+      "to sit"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "\"Where is the station?\" → She asked where the station ___.",
+     "options": [
+      "is",
+      "was",
+      "were"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"Don't open the door!\" → He told me ___ the door.",
+     "options": [
+      "don't open",
+      "not to open",
+      "to not opening"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"I have finished.\" → She said she ___.",
+     "options": [
+      "has finished",
+      "had finished",
+      "finished have"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"Are you hungry?\" → Mum asked ___ I was hungry.",
+     "options": [
+      "that",
+      "if",
+      "what"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"I saw him yesterday.\" → She said she had seen him ___.",
+     "options": [
+      "yesterday",
+      "the day before",
+      "tomorrow"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "She said she is tired.",
+     "wrong": 3,
+     "answers": [
+      "was"
+     ]
+    },
+    {
+     "sentence": "He asked me where do I live.",
+     "wrong": [
+      4,
+      6
+     ],
+     "answers": [
+      "I lived"
+     ]
+    },
+    {
+     "sentence": "The teacher told us to not talk.",
+     "wrong": [
+      4,
+      5
+     ],
+     "answers": [
+      "not to"
+     ]
+    },
+    {
+     "sentence": "Tom said me he was hungry.",
+     "wrong": 1,
+     "answers": [
+      "told"
+     ]
+    },
+    {
+     "sentence": "She asked that I was coming.",
+     "wrong": 2,
+     "answers": [
+      "if",
+      "whether"
+     ]
+    },
+    {
+     "sentence": "He said he will call tomorrow.",
+     "wrong": 3,
+     "answers": [
+      "would"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "\"I'm hungry,\" she said. →",
+     "right": "She said she was hungry."
+    },
+    {
+     "left": "\"Where do you live?\" he asked. →",
+     "right": "He asked where I lived."
+    },
+    {
+     "left": "\"Don't be late!\" Mum said. →",
+     "right": "Mum told me not to be late."
+    },
+    {
+     "left": "\"Are you coming?\" she asked. →",
+     "right": "She asked if I was coming."
+    },
+    {
+     "left": "\"I have finished,\" he said. →",
+     "right": "He said he had finished."
+    },
+    {
+     "left": "\"I will help you,\" she said. →",
+     "right": "She said she would help me."
+    }
+   ]
+  }
+ ]
 }

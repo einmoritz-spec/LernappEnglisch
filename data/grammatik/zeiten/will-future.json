@@ -50,10 +50,11 @@
       "will get"
      ],
      [
-      "won't be"
+      "won't be",
+      "will not be"
      ],
      [
-      "will improve"
+      "improve"
      ],
      [
       "Will"
@@ -385,8 +386,8 @@
      "question": "I think it ___ rain later.",
      "options": [
       "will",
-      "is going to",
-      "going"
+      "is",
+      "does"
      ],
      "correctIndex": 0
     },
@@ -412,8 +413,8 @@
      "question": "I'm sure she ___ pass the exam.",
      "options": [
       "will",
-      "is going to",
-      "going"
+      "is",
+      "does"
      ],
      "correctIndex": 0
     },
@@ -430,8 +431,8 @@
      "question": "I'm sure it ___ get better soon.",
      "options": [
       "will",
-      "is going to",
-      "going"
+      "is",
+      "does"
      ],
      "correctIndex": 0
     },
@@ -462,8 +463,8 @@
      "question": "I think they ___ enjoy the film.",
      "options": [
       "will",
-      "is going to",
-      "going"
+      "is",
+      "does"
      ],
      "correctIndex": 0
     },
@@ -471,8 +472,8 @@
      "question": "I'm sure he ___ arrive on time.",
      "options": [
       "will",
-      "is going to",
-      "going"
+      "is",
+      "does"
      ],
      "correctIndex": 0
     },
@@ -498,8 +499,8 @@
      "question": "I think she ___ like the gift.",
      "options": [
       "will",
-      "is going to",
-      "going"
+      "is",
+      "does"
      ],
      "correctIndex": 0
     },

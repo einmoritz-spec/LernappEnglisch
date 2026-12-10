@@ -233,9 +233,10 @@
        "parts": {
         "uebungen": 10,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 15
+       "n": 17
       },
       {
        "id": "there-is-are",
@@ -246,9 +247,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "pronomen",
@@ -259,9 +261,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "praepositionen",
@@ -272,9 +275,10 @@
        "parts": {
         "uebungen": 9,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 14
+       "n": 16
       },
       {
        "id": "mengenwoerter",
@@ -285,9 +289,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "s-genitiv",
@@ -298,9 +303,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "adjektive",
@@ -311,9 +317,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "adverbien",
@@ -324,9 +331,10 @@
        "parts": {
         "uebungen": 8,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 13
+       "n": 15
       },
       {
        "id": "question-tags",
@@ -337,9 +345,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "linking-words",
@@ -350,9 +359,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "relativsaetze",
@@ -363,9 +373,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "praepositionalverben",
@@ -376,9 +387,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       }
      ]
     },
@@ -395,9 +407,10 @@
        "parts": {
         "uebungen": 9,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 14
+       "n": 16
       },
       {
        "id": "modal-ersatzformen",
@@ -408,9 +421,10 @@
        "parts": {
         "uebungen": 8,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 13
+       "n": 15
       },
       {
        "id": "conditional-1",
@@ -421,9 +435,10 @@
        "parts": {
         "uebungen": 8,
         "lueckentexte": 3,
-        "multiple-choice": 3
+        "multiple-choice": 3,
+        "mehr": 2
        },
-       "n": 14
+       "n": 16
       },
       {
        "id": "conditional-2",
@@ -434,9 +449,10 @@
        "parts": {
         "uebungen": 8,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 13
+       "n": 15
       },
       {
        "id": "passiv",
@@ -447,9 +463,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "conditional-3",
@@ -460,9 +477,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "conditional-mix",
@@ -473,9 +491,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "gerund-infinitiv",
@@ -486,9 +505,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "indirekte-rede",
@@ -499,9 +519,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "partizipien",
@@ -512,9 +533,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       },
       {
        "id": "have-something-done",
@@ -525,9 +547,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 2
        },
-       "n": 12
+       "n": 14
       }
      ]
     }

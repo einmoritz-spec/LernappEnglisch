@@ -30,7 +30,10 @@
      "Ben's",
      "parents'",
      "dog's",
-     "grandma's"
+     "grandma's",
+     "Annas",
+     "parent's",
+     "dogs'"
     ]
    }
   ],
@@ -516,6 +519,91 @@
       "my parents's"
      ],
      "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "This is the bike of Tom.",
+     "wrong": [
+      3,
+      5
+     ],
+     "answers": [
+      "Tom's bike"
+     ]
+    },
+    {
+     "sentence": "The girl's bags are red. (mehrere Mädchen)",
+     "wrong": 1,
+     "answers": [
+      "girls'"
+     ]
+    },
+    {
+     "sentence": "The childrens' toys are new.",
+     "wrong": 1,
+     "answers": [
+      "children's"
+     ]
+    },
+    {
+     "sentence": "The dog wagged it's tail.",
+     "wrong": 3,
+     "answers": [
+      "its"
+     ]
+    },
+    {
+     "sentence": "I bought bread at the bakers.",
+     "wrong": 5,
+     "answers": [
+      "baker's"
+     ]
+    },
+    {
+     "sentence": "My parent's car is old. (beide Eltern)",
+     "wrong": 1,
+     "answers": [
+      "parents'"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "My sister's room",
+     "right": "is next to mine."
+    },
+    {
+     "left": "The end of",
+     "right": "the film was sad."
+    },
+    {
+     "left": "The children's toys",
+     "right": "were all over the floor."
+    },
+    {
+     "left": "Today's newspaper",
+     "right": "is on the table."
+    },
+    {
+     "left": "Tom and Anna's mum",
+     "right": "is a doctor."
+    },
+    {
+     "left": "We're having dinner",
+     "right": "at my grandma's."
     }
    ]
   }
