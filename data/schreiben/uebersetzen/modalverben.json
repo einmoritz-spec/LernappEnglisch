@@ -1,0 +1,17 @@
+{
+  "title": "Modalverben",
+  "type": "free",
+  "instruction": "can = können, must/have to = müssen, should = sollten, mustn't = nicht dürfen.",
+  "grade": 7,
+  "sets": [
+    {
+      "title": "Modalverben",
+      "items": [
+        {"task": "Ich kann sehr gut schwimmen.", "answers": ["i can swim very well"]},
+        {"task": "Du musst deine Hausaufgaben machen.", "answers": ["you must do your homework", "you have to do your homework"]},
+        {"task": "Wir sollten früher ins Bett gehen.", "answers": ["we should go to bed earlier"]},
+        {"task": "Du darfst hier nicht rauchen.", "answers": ["you mustn't smoke here", "you must not smoke here"]}
+      ]
+    }
+  ]
+}

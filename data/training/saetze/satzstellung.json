@@ -1,0 +1,41 @@
+{
+  "title": "Satzstellung",
+  "type": "order",
+  "sets": [
+    {
+      "title": "Aussagesätze",
+      "items": [
+        "She always eats breakfast at seven.",
+        "My brother plays football every weekend.",
+        "We are going to visit London next year.",
+        "The children were playing in the garden."
+      ]
+    },
+    {
+      "title": "Fragesätze",
+      "items": [
+        "Do you like chocolate ice cream?",
+        "Does she play the guitar every day?",
+        "Did they visit their grandparents last week?",
+        "Are you going to the party tonight?"
+      ]
+    },
+    {
+      "title": "Verneinung",
+      "items": ["I don't like spinach.", "He doesn't watch TV in the morning.", "We didn't go to school yesterday.", "They aren't playing football today."]
+    },
+    {"title": "W-Fragen", "items": ["What is your favourite subject?", "Where do you live?", "When does the film start?", "Why are you so happy today?"]},
+    {
+      "title": "Häufigkeitsadverbien",
+      "items": ["I usually go to bed at ten.", "She never eats meat.", "We sometimes play video games together.", "He is always late for school."]
+    },
+    {
+      "title": "Vergleiche",
+      "items": ["This exercise is easier than the last one.", "My sister is taller than me.", "Berlin is bigger than Munich.", "Today is colder than yesterday."]
+    },
+    {
+      "title": "Höfliche Bitten",
+      "items": ["Could you help me with my homework, please?", "Can I open the window, please?", "Would you like some tea?", "May I ask you a question?"]
+    }
+  ]
+}

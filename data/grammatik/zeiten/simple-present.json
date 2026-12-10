@@ -1,0 +1,162 @@
+{
+  "id": "simple-present",
+  "title": "Simple Present",
+  "grade": 5,
+  "explanation": "simple-present.html",
+  "gapTexts": {
+    "leicht": [
+      {
+        "title": "A normal school day",
+        "text": "Every morning, I ___ (get up) at seven o'clock. Then I ___ (have) breakfast with my family. After that, I ___ (walk) to school. School ___ (start) at eight o'clock. In the afternoon, I ___ (do) my homework.",
+        "blanks": [["get up"], ["have"], ["walk"], ["starts"], ["do"]]
+      }
+    ],
+    "mittel": [
+      {
+        "title": "At the Weekend",
+        "text": "On Saturdays, my brother ___ (ride) his bike in the park. He ___ (not / like) football, but he loves cycling. My mum usually ___ (go) jogging in the morning. Every week, my sister ___ (practise) the piano for an hour.",
+        "blanks": [["rides"], ["doesn't like"], ["goes"], ["practises"]]
+      }
+    ],
+    "schwer": [
+      {
+        "title": "A Typical School Week",
+        "text": "My daily routine ___ (not / change) much during the week. I usually ___ (get) up at half past six, but on Wednesdays school ___ (start) an hour later. ___ my sister ever ___ (help) me with my homework? Not really — she ___ (prefer) doing her own things.",
+        "blanks": [["doesn't change"], ["get"], ["starts"], ["Does"], ["help"], ["prefers"]]
+      }
+    ]
+  },
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "He ___ (play) football every day.", "answers": ["plays"]},
+        {"sentence": "We ___ (live) in Berlin.", "answers": ["live"]},
+        {"sentence": "My mum ___ (work) in a hospital.", "answers": ["works"]},
+        {"sentence": "I ___ (like) chocolate ice cream.", "answers": ["like"]},
+        {"sentence": "The shop ___ (open) at nine o'clock.", "answers": ["opens"]},
+        {"sentence": "They ___ (live) next door to us.", "answers": ["live"]},
+        {"sentence": "She ___ (speak) three languages.", "answers": ["speaks"]}
+      ],
+      [
+        {"sentence": "The train ___ (leave) at eight o'clock.", "answers": ["leaves"]},
+        {"sentence": "My dog ___ (like) long walks.", "answers": ["likes"]},
+        {"sentence": "She ___ (teach) English at our school.", "answers": ["teaches"]},
+        {"sentence": "We ___ (start) school at half past eight.", "answers": ["start"]},
+        {"sentence": "He ___ (drink) coffee every morning.", "answers": ["drinks"]}
+      ],
+      [
+        {"sentence": "The sun ___ (rise) in the east.", "answers": ["rises"]},
+        {"sentence": "I ___ (brush) my teeth twice a day.", "answers": ["brush"]},
+        {"sentence": "My parents ___ (cook) dinner every evening.", "answers": ["cook"]},
+        {"sentence": "She ___ (catch) the bus at seven.", "answers": ["catches"]},
+        {"sentence": "He ___ (wash) his car every weekend.", "answers": ["washes"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "My brother usually ___ (not / like) spinach.", "answers": ["doesn't like", "does not like"]},
+        {"sentence": "___ she play the piano every day?", "answers": ["does"]},
+        {"sentence": "We ___ (not / have) school on Saturdays.", "answers": ["don't have", "do not have"]},
+        {"sentence": "___ your parents work at the weekend?", "answers": ["do"]},
+        {"sentence": "He ___ (study) three languages at school.", "answers": ["studies"]},
+        {"sentence": "The museum ___ (not / open) on Mondays.", "answers": ["doesn't open", "does not open"]},
+        {"sentence": "___ your sister go to this school?", "answers": ["does"]}
+      ],
+      [
+        {"sentence": "My sister ___ (not / eat) meat.", "answers": ["doesn't eat", "does not eat"]},
+        {"sentence": "___ your brother play tennis?", "answers": ["does"]},
+        {"sentence": "We ___ (not / go) to school by bus.", "answers": ["don't go", "do not go"]},
+        {"sentence": "___ it often snow here in winter?", "answers": ["does"]},
+        {"sentence": "He ___ (fix) computers for a living.", "answers": ["fixes"]}
+      ],
+      [
+        {"sentence": "The library ___ (not / open) before nine.", "answers": ["doesn't open", "does not open"]},
+        {"sentence": "___ your parents speak French?", "answers": ["do"]},
+        {"sentence": "She ___ (not / drink) coffee in the evening.", "answers": ["doesn't drink", "does not drink"]},
+        {"sentence": "___ he usually walk to work?", "answers": ["does"]},
+        {"sentence": "My grandma ___ (worry) about everything.", "answers": ["worries"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "Water ___ (boil) at 100 degrees Celsius.", "answers": ["boils"]},
+        {"sentence": "The Earth ___ (go) around the sun.", "answers": ["goes"]},
+        {"sentence": "My grandpa ___ (not / drive) a car anymore.", "answers": ["doesn't drive", "does not drive"]},
+        {"sentence": "How often ___ (you / brush) your teeth?", "answers": ["do you brush"]},
+        {"sentence": "Plants ___ (need) light and water to grow.", "answers": ["need"]},
+        {"sentence": "My father never ___ (complain) about his job.", "answers": ["complains"]}
+      ],
+      [
+        {"sentence": "Ice ___ (melt) when it gets warm.", "answers": ["melts"]},
+        {"sentence": "The Earth ___ (not / stand) still.", "answers": ["doesn't stand", "does not stand"]},
+        {"sentence": "How often ___ (you / clean) your room?", "answers": ["do you clean"]},
+        {"sentence": "Most birds ___ (fly) south in winter.", "answers": ["fly"]},
+        {"sentence": "My uncle rarely ___ (complain) about anything.", "answers": ["complains"]}
+      ],
+      [
+        {"sentence": "Metal ___ (expand) when it is heated.", "answers": ["expands"]},
+        {"sentence": "Why ___ (she / always / arrive) late?", "answers": ["does she always arrive"]},
+        {"sentence": "Plants ___ (not / grow) without sunlight.", "answers": ["don't grow", "do not grow"]},
+        {"sentence": "He hardly ever ___ (miss) a deadline.", "answers": ["misses"]},
+        {"sentence": "The Earth ___ (take) 365 days to go around the sun.", "answers": ["takes"]}
+      ]
+    ],
+    "profi": [
+      [
+        {
+          "sentence": "Neither of my parents ___ (speak) Spanish, but my brother ___ (want) to learn it.",
+          "blanks": [["speaks"], ["wants"]]
+        },
+        {"sentence": "What time ___ (the last bus / leave) on Sundays?", "answers": ["does the last bus leave"]},
+        {
+          "sentence": "Everybody in my class ___ (have) a phone, but nobody ___ (use) it during lessons.",
+          "blanks": [["has"], ["uses"]]
+        },
+        {
+          "sentence": "My uncle ___ (not / earn) much money, but he ___ (enjoy) his job.",
+          "blanks": [["doesn't earn", "does not earn"], ["enjoys"]]
+        },
+        {
+          "sentence": "Physics ___ (be) my favourite subject because it ___ (explain) how the world works.",
+          "blanks": [["is"], ["explains"]]
+        },
+        {
+          "sentence": "Who ___ (live) in that old house? — Nobody ___ (know).",
+          "blanks": [["lives"], ["knows"]]
+        }
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "Simple Present",
+      "items": [
+        {"question": "She ___ to school every day.", "options": ["walk", "walks", "walking"], "correctIndex": 1},
+        {"question": "___ you like tea?", "options": ["Do", "Does", "Are"], "correctIndex": 0},
+        {"question": "He ___ football on Sundays.", "options": ["play", "plays", "playing"], "correctIndex": 1},
+        {"question": "My parents ___ in London.", "options": ["live", "lives", "living"], "correctIndex": 0},
+        {"question": "It ___ a lot in April.", "options": ["rain", "rains", "raining"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Simple Present Runde 2",
+      "items": [
+        {"question": "My brother ___ football every weekend.", "options": ["play", "plays", "playing"], "correctIndex": 1},
+        {"question": "___ she speak German?", "options": ["Do", "Does", "Is"], "correctIndex": 1},
+        {"question": "We ___ in a small flat.", "options": ["live", "lives", "living"], "correctIndex": 0},
+        {"question": "The shop ___ at six.", "options": ["close", "closes", "closing"], "correctIndex": 1},
+        {"question": "I ___ tea every morning.", "options": ["drink", "drinks", "drinking"], "correctIndex": 0}
+      ]
+    },
+    {
+      "title": "Simple Present Runde 3",
+      "items": [
+        {"question": "He ___ to the gym twice a week.", "options": ["go", "goes", "going"], "correctIndex": 1},
+        {"question": "___ they like pizza?", "options": ["Do", "Does", "Are"], "correctIndex": 0},
+        {"question": "She ___ three languages.", "options": ["speak", "speaks", "speaking"], "correctIndex": 1},
+        {"question": "It ___ a lot in this country.", "options": ["rain", "rains", "raining"], "correctIndex": 1},
+        {"question": "We ___ our homework every day.", "options": ["do", "does", "doing"], "correctIndex": 0}
+      ]
+    }
+  ]
+}

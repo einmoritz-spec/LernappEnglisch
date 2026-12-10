@@ -1,0 +1,26 @@
+{
+  "title": "Gesundheit & Ernährung",
+  "grade": 8,
+  "words": [
+    {"en": "health", "de": "Gesundheit"},
+    {"en": "healthy", "de": "gesund"},
+    {"en": "illness", "de": "Krankheit"},
+    {"en": "to feel sick", "de": "sich krank fühlen"},
+    {"en": "symptom", "de": "Symptom"},
+    {"en": "to recover", "de": "sich erholen"},
+    {"en": "diet", "de": "Ernährung"},
+    {"en": "balanced", "de": "ausgewogen"},
+    {"en": "vitamin", "de": "Vitamin"},
+    {"en": "to exercise", "de": "sich sportlich betätigen"},
+    {"en": "stress", "de": "Stress"},
+    {"en": "to relax", "de": "sich entspannen"},
+    {"en": "habit", "de": "Gewohnheit"},
+    {"en": "to avoid", "de": "vermeiden"},
+    {"en": "junk food", "de": "ungesundes Essen"},
+    {"en": "appointment (with a doctor)", "de": "Termin (beim Arzt)"},
+    {"en": "to prevent", "de": "vorbeugen, verhindern"},
+    {"en": "mental health", "de": "psychische Gesundheit"},
+    {"en": "sleep", "de": "Schlaf"},
+    {"en": "treatment", "de": "Behandlung"}
+  ]
+}

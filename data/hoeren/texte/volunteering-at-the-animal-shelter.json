@@ -1,0 +1,40 @@
+{
+  "title": "Volunteering at the Animal Shelter",
+  "grade": 7,
+  "listening": true,
+  "text": "Every Saturday morning, I volunteer at the local animal shelter with my older sister. We usually arrive at nine o'clock and start by cleaning the dogs' cages and giving them fresh water.\n\nAfter that, our favourite job is walking the dogs in the small park behind the shelter. Some of the dogs have been there for months because nobody has adopted them yet, so we try to give them extra attention and love.\n\nLast Saturday, a young couple came to the shelter and finally adopted an old dog called Rusty, who had been waiting the longest. Everyone at the shelter was so happy for him. My sister and I both cried a little bit, but this time because we were so happy, not sad.",
+  "questions": [
+    {"question": "What time do they usually arrive at the shelter?", "options": ["Eight o'clock", "Nine o'clock", "Ten o'clock", "Noon"], "correctIndex": 1},
+    {
+      "question": "What is their favourite job at the shelter?",
+      "options": ["Cleaning cages", "Walking the dogs", "Feeding cats", "Answering phones"],
+      "correctIndex": 1
+    },
+    {"question": "What happened to Rusty last Saturday?", "options": ["He ran away", "He got sick", "He was finally adopted", "He had puppies"], "correctIndex": 2},
+    {
+      "question": "Why did the sisters cry at the end?",
+      "options": ["Because they were sad", "Because they were happy", "Because Rusty was sick", "Because they had to leave"],
+      "correctIndex": 1
+    },
+    {
+      "question": "Why does the text specifically mention that the sisters cried 'because they were happy, not sad'?",
+      "options": [
+        "To show that Rusty's adoption was an emotional, joyful moment",
+        "To show that they actually disliked Rusty",
+        "To show that volunteering usually makes them upset",
+        "To show that the shelter was closing down"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "Why do you think volunteering, like the sisters do, can be a rewarding experience?",
+      "sample": "Volunteering can be rewarding because you see the direct results of your effort, like Rusty finally being adopted, which must feel very satisfying after weeks of caring for the dogs."
+    },
+    {
+      "question": "Would you like to volunteer at an animal shelter? Why or why not?",
+      "sample": "Yes, I think I would enjoy it because I like animals and it sounds meaningful to help dogs that don't have a home yet, even though tasks like cleaning cages might not always be fun."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Doppelbedeutungen",
+  "type": "mc",
+  "sets": [
+    {
+      "title": "bekannte False Friends im Satz",
+      "items": [
+        {"question": "'He became a doctor.' — Was bedeutet 'became'?", "options": ["bekam", "wurde"], "correctIndex": 1},
+        {
+          "question": "'He is a very sympathetic listener.' — Was bedeutet 'sympathetic' hier?",
+          "options": ["sympathisch (nett)", "mitfühlend / verständnisvoll"],
+          "correctIndex": 1
+        },
+        {"question": "'This mushroom contains a dangerous poison.' — Was bedeutet 'poison'?", "options": ["Gift", "Geschenk"], "correctIndex": 0},
+        {"question": "'She is very sensitive.' — Was bedeutet 'sensitive'?", "options": ["vernünftig", "empfindlich / feinfühlig"], "correctIndex": 1},
+        {
+          "question": "'I eventually finished the project.' — Was bedeutet 'eventually'?",
+          "options": ["eventuell / vielleicht", "schließlich / letztendlich"],
+          "correctIndex": 1
+        },
+        {"question": "'He is a very sensible person.' — Was bedeutet 'sensible' hier?", "options": ["vernünftig", "sensibel / empfindsam"], "correctIndex": 0}
+      ]
+    },
+    {
+      "title": "weitere Fallen",
+      "items": [
+        {"question": "'The chef cooked a fantastic meal.' — Was bedeutet 'chef'?", "options": ["Chef / Vorgesetzter", "Koch / Köchin"], "correctIndex": 1},
+        {"question": "'The actual price was much higher.' — Was bedeutet 'actual'?", "options": ["aktuell", "tatsächlich"], "correctIndex": 1},
+        {"question": "'We sat on a huge rock by the sea.' — Was bedeutet 'rock'?", "options": ["Rock (Kleidungsstück)", "Fels"], "correctIndex": 1},
+        {"question": "'I got a gift for my birthday.' — Was bedeutet 'gift' hier?", "options": ["Gift", "Geschenk"], "correctIndex": 1},
+        {"question": "'Do you like modern art?' — Was bedeutet 'art'?", "options": ["Art / Sorte", "Kunst"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

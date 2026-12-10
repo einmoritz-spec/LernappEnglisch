@@ -1,0 +1,32 @@
+{
+  "title": "A Day at the Zoo",
+  "grade": 5,
+  "listening": true,
+  "text": "Last weekend, my family and I went to the zoo. It was a sunny day, so a lot of people were there. First, we visited the elephants, which were having a bath in a big pool of water.\n\nAfter that, we walked to the monkey area. The monkeys were very funny — one of them tried to steal a banana from a visitor's bag! My little sister loved the penguins the most because they were swimming so fast.\n\nAt midday, we had lunch at a small café inside the zoo. In the afternoon, we watched a show with parrots that could say a few words. Before we went home, we bought some postcards from the gift shop. It was a wonderful day for the whole family.",
+  "questions": [
+    {"question": "What were the elephants doing?", "options": ["Sleeping", "Eating leaves", "Having a bath", "Walking around"], "correctIndex": 2},
+    {"question": "What did one monkey try to do?", "options": ["Climb a tree", "Steal a banana", "Run away", "Sleep"], "correctIndex": 1},
+    {"question": "Which animal did the little sister love most?", "options": ["The elephants", "The monkeys", "The penguins", "The parrots"], "correctIndex": 2},
+    {"question": "Where did they buy postcards?", "options": ["At the café", "At the entrance", "At the gift shop", "They didn't buy any"], "correctIndex": 2},
+    {
+      "question": "What does the monkey trying to steal a banana suggest about monkeys at the zoo?",
+      "options": [
+        "They are usually dangerous towards visitors",
+        "They can be mischievous and curious around people",
+        "They are typically asleep during the day",
+        "They generally avoid contact with visitors"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "Which zoo animal would you most like to see, and why?",
+      "sample": "I would like to see the penguins, like the little sister in the text, because I find it fascinating how fast and graceful they are in water, even though they look a bit clumsy on land."
+    },
+    {
+      "question": "Do you think keeping animals in zoos is a good idea? Why or why not?",
+      "sample": "I think it depends on the zoo. Good zoos can help protect endangered animals and teach visitors about nature, but animals also need enough space to feel comfortable, which isn't always the case."
+    }
+  ]
+}

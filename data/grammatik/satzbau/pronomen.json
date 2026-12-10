@@ -1,0 +1,119 @@
+{
+  "id": "pronomen",
+  "title": "Pronomen",
+  "grade": 5,
+  "explanation": "pronomen.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "I like ___ (her/she) very much.", "answers": ["her"]},
+        {"sentence": "Is this ___ (you/your) bag?", "answers": ["your"]},
+        {"sentence": "They visited ___ (we/us) last week.", "answers": ["us"]},
+        {"sentence": "This is ___ (my/mine) pencil case.", "answers": ["my"]},
+        {"sentence": "They gave the prize to ___ (she/her).", "answers": ["her"]}
+      ],
+      [
+        {"sentence": "I saw ___ (they/them) at the mall.", "answers": ["them"]},
+        {"sentence": "This is ___ (I/my) new bike.", "answers": ["my"]},
+        {"sentence": "She gave the book to ___ (he/him).", "answers": ["him"]},
+        {"sentence": "Is this bag ___ (you/yours)?", "answers": ["yours"]},
+        {"sentence": "We like ___ (they/them) a lot.", "answers": ["them"]}
+      ],
+      [
+        {"sentence": "I called ___ (she/her) yesterday.", "answers": ["her"]},
+        {"sentence": "This is ___ (we/our) classroom.", "answers": ["our"]},
+        {"sentence": "He gave the ball to ___ (I/me).", "answers": ["me"]},
+        {"sentence": "Is this pen ___ (he/his)?", "answers": ["his"]},
+        {"sentence": "We invited ___ (they/them) to the party.", "answers": ["them"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "That house is ___ (they/theirs).", "answers": ["theirs"]},
+        {"sentence": "She hurt ___ (her/herself) while cooking.", "answers": ["herself"]},
+        {"sentence": "Can you help ___ (I/me) with this exercise?", "answers": ["me"]},
+        {"sentence": "Is this pencil ___ (your/yours) or mine?", "answers": ["yours"]},
+        {"sentence": "This umbrella isn't ___ (my/mine) — it's Tom's.", "answers": ["mine"]}
+      ],
+      [
+        {"sentence": "This car is ___ (they/theirs), not ours.", "answers": ["theirs"]},
+        {"sentence": "He cut ___ (him/himself) while cooking.", "answers": ["himself"]},
+        {"sentence": "Can you pass ___ (I/me) the salt?", "answers": ["me"]},
+        {"sentence": "Is this jacket ___ (you/yours) or hers?", "answers": ["yours"]},
+        {"sentence": "This isn't ___ (I/mine) — it's Jack's.", "answers": ["mine"]}
+      ],
+      [
+        {"sentence": "This flat is ___ (we/ours), not theirs.", "answers": ["ours"]},
+        {"sentence": "She hurt ___ (she/herself) while running.", "answers": ["herself"]},
+        {"sentence": "Can you help ___ (they/them) with the bags?", "answers": ["them"]},
+        {"sentence": "Is this coat ___ (I/mine) or yours?", "answers": ["mine"]},
+        {"sentence": "This isn't ___ (he/his) — it's mine.", "answers": ["his"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "The children made the cake ___ (them/themselves).", "answers": ["themselves"]},
+        {"sentence": "These books are ___ (our/ours), not yours.", "answers": ["ours"]},
+        {"sentence": "I gave the present to ___ (he/him) yesterday.", "answers": ["him"]},
+        {"sentence": "We should be proud of ___ (we/ourselves).", "answers": ["ourselves"]},
+        {"sentence": "Is this bag ___ (you/yours) or mine?", "answers": ["yours"]}
+      ],
+      [
+        {"sentence": "They organised the party ___ (them/themselves).", "answers": ["themselves"]},
+        {"sentence": "These seats are ___ (we/ours), not yours.", "answers": ["ours"]},
+        {"sentence": "I gave the letter to ___ (she/her) yesterday.", "answers": ["her"]},
+        {"sentence": "We should trust ___ (we/ourselves) more.", "answers": ["ourselves"]},
+        {"sentence": "Is this laptop ___ (you/yours) or his?", "answers": ["yours"]}
+      ],
+      [
+        {"sentence": "He fixed the bike ___ (him/himself).", "answers": ["himself"]},
+        {"sentence": "These tickets are ___ (they/theirs), not ours.", "answers": ["theirs"]},
+        {"sentence": "I sent the email to ___ (he/him) this morning.", "answers": ["him"]},
+        {"sentence": "We must believe in ___ (we/ourselves).", "answers": ["ourselves"]},
+        {"sentence": "Is this umbrella ___ (I/mine) or yours?", "answers": ["mine"]}
+      ]
+    ],
+    "profi": [
+      [
+        {"sentence": "My sister and ___ (I/me) went to the cinema.", "answers": ["i"]},
+        {"sentence": "The teacher gave the books to Tom and ___ (I/me).", "answers": ["me"]},
+        {"sentence": "They looked at ___ in the mirror. (jeder sich selbst)", "answers": ["themselves"]},
+        {"sentence": "They looked at ___ and smiled. (sich gegenseitig)", "answers": ["each other", "one another"]},
+        {"sentence": "Is this umbrella yours or ___? (ihrer, Plural)", "answers": ["theirs"]},
+        {"sentence": "A friend of ___ (we) is coming to stay with us.", "answers": ["ours"]}
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "Pronomen",
+      "items": [
+        {"question": "I like ___ very much.", "options": ["she", "her", "hers"], "correctIndex": 1},
+        {"question": "Is this ___ bag?", "options": ["you", "your", "yours"], "correctIndex": 1},
+        {"question": "This book is ___.", "options": ["my", "mine", "me"], "correctIndex": 1},
+        {"question": "They hurt ___ while playing.", "options": ["them", "themselves", "their"], "correctIndex": 1},
+        {"question": "Can you help ___?", "options": ["I", "me", "my"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Pronomen Runde 2",
+      "items": [
+        {"question": "I saw ___ at the shop.", "options": ["they", "them", "their"], "correctIndex": 1},
+        {"question": "Is this bag ___?", "options": ["you", "your", "yours"], "correctIndex": 2},
+        {"question": "This is ___ book.", "options": ["I", "my", "mine"], "correctIndex": 1},
+        {"question": "She hurt ___ while cooking.", "options": ["her", "herself", "hers"], "correctIndex": 1},
+        {"question": "Can you help ___?", "options": ["we", "us", "our"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Pronomen Runde 3",
+      "items": [
+        {"question": "I called ___ yesterday.", "options": ["she", "her", "hers"], "correctIndex": 1},
+        {"question": "Is this pen ___?", "options": ["he", "his", "him"], "correctIndex": 1},
+        {"question": "This is ___ classroom.", "options": ["we", "our", "ours"], "correctIndex": 1},
+        {"question": "He hurt ___ while playing.", "options": ["him", "himself", "his"], "correctIndex": 1},
+        {"question": "Can you help ___?", "options": ["they", "them", "their"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

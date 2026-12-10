@@ -1,0 +1,19 @@
+{
+  "title": "Typische deutsche Aussprachefallen",
+  "type": "minpairs",
+  "instruction": "Diese Laute (th, v/w, s/th) bereiten deutschen Lernenden besonders oft Schwierigkeiten.",
+  "sets": [
+    {
+      "title": "Typische deutsche Aussprachefallen",
+      "pairs": [
+        {"a": "think", "ade": "denken", "b": "sink", "bde": "sinken/Spüle"},
+        {"a": "three", "ade": "drei", "b": "tree", "bde": "Baum"},
+        {"a": "wet", "ade": "nass", "b": "vet", "bde": "Tierarzt"},
+        {"a": "west", "ade": "Westen", "b": "vest", "bde": "Weste"},
+        {"a": "berry", "ade": "Beere", "b": "very", "bde": "sehr"},
+        {"a": "worse", "ade": "schlimmer", "b": "verse", "bde": "Vers"},
+        {"a": "bath", "ade": "Bad", "b": "bass", "bde": "Bass"}
+      ]
+    }
+  ]
+}

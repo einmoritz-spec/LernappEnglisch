@@ -1,0 +1,119 @@
+{
+  "id": "modal-ersatzformen",
+  "title": "Ersatzformen der Modalverben",
+  "grade": 7,
+  "explanation": "modal-ersatzformen.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "When I was six, I ___ (can) already read.", "answers": ["could", "was able to"]},
+        {"sentence": "She ___ (must) work late last night.", "answers": ["had to"]},
+        {"sentence": "In the future, computers ___ (can) translate perfectly.", "answers": ["will be able to"]},
+        {"sentence": "Last year, he ___ (can) run much faster.", "answers": ["could", "was able to"]},
+        {"sentence": "We ___ (must) wear uniforms at my old school.", "answers": ["had to"]}
+      ],
+      [
+        {"sentence": "Last year, I ___ (can) run five kilometres.", "answers": ["could"]},
+        {"sentence": "She ___ (must) study hard for the exam last week.", "answers": ["had to"]},
+        {"sentence": "In the future, cars ___ (can) drive themselves.", "answers": ["will be able to"]},
+        {"sentence": "When I was small, I ___ (can) climb trees easily.", "answers": ["could"]},
+        {"sentence": "We ___ (must) queue for an hour yesterday.", "answers": ["had to"]}
+      ],
+      [
+        {"sentence": "Last summer, I ___ (can) stay up late.", "answers": ["could"]},
+        {"sentence": "He ___ (must) work overtime last week.", "answers": ["had to"]},
+        {"sentence": "In the future, robots ___ (can) do our jobs.", "answers": ["will be able to"]},
+        {"sentence": "As a child, she ___ (can) sing beautifully.", "answers": ["could"]},
+        {"sentence": "We ___ (must) wait outside yesterday.", "answers": ["had to"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "You ___ (nicht müssen) worry about the exam — it's easy.", "answers": ["needn't", "don't need to", "don't have to"]},
+        {"sentence": "We ___ (be allowed to) stay up late as children.", "answers": ["were allowed to"]},
+        {"sentence": "He hasn't ___ (be able to) finish the race yet.", "answers": ["been able to"]},
+        {"sentence": "She ___ (not / be able to) come to the party last week.", "answers": ["wasn't able to", "couldn't"]},
+        {"sentence": "In the future, we ___ (can) work from anywhere.", "answers": ["will be able to"]}
+      ],
+      [
+        {"sentence": "You ___ (nicht müssen) bring anything, we have everything.", "answers": ["needn't", "don't need to", "don't have to"]},
+        {"sentence": "We ___ (be allowed to) use phones at my old school.", "answers": ["were allowed to"]},
+        {"sentence": "She hasn't ___ (be able to) contact him yet.", "answers": ["been able to"]},
+        {"sentence": "He ___ (not / be able to) attend the meeting yesterday.", "answers": ["wasn't able to", "couldn't"]},
+        {"sentence": "In the future, we ___ (can) travel to Mars.", "answers": ["will be able to"]}
+      ],
+      [
+        {"sentence": "You ___ (nicht müssen) apologise, it's fine.", "answers": ["needn't", "don't need to", "don't have to"]},
+        {"sentence": "We ___ (be allowed to) eat sweets as children.", "answers": ["were allowed to"]},
+        {"sentence": "He hasn't ___ (be able to) finish the report yet.", "answers": ["been able to"]},
+        {"sentence": "She ___ (not / be able to) come yesterday.", "answers": ["wasn't able to", "couldn't"]},
+        {"sentence": "In the future, doctors ___ (can) cure more diseases.", "answers": ["will be able to"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "By next year, she ___ (have to) make a decision.", "answers": ["will have to"]},
+        {"sentence": "When my parents were young, they ___ (not / be allowed to) use phones at school.", "answers": ["weren't allowed to", "were not allowed to"]},
+        {"sentence": "I'm sorry, you ___ (nicht dürfen) park here.", "answers": ["mustn't", "must not", "aren't allowed to"]},
+        {"sentence": "Last night, they ___ (not / be allowed to) enter without a ticket.", "answers": ["weren't allowed to", "were not allowed to"]},
+        {"sentence": "By next year, she ___ (have to) choose a university.", "answers": ["will have to"]}
+      ],
+      [
+        {"sentence": "By next month, he ___ (have to) decide.", "answers": ["will have to"]},
+        {"sentence": "They ___ (not / be allowed to) leave early yesterday.", "answers": ["weren't allowed to"]},
+        {"sentence": "I'm afraid you ___ (nicht dürfen) enter this room.", "answers": ["mustn't", "must not", "aren't allowed to"]},
+        {"sentence": "We ___ (not / be allowed to) bring our dog into the hotel last summer.", "answers": ["weren't allowed to", "were not allowed to"]},
+        {"sentence": "By tomorrow, she ___ (have to) submit her essay.", "answers": ["will have to"]}
+      ],
+      [
+        {"sentence": "By next year, they ___ (have to) move.", "answers": ["will have to"]},
+        {"sentence": "We ___ (not / be allowed to) use the pool yesterday.", "answers": ["weren't allowed to"]},
+        {"sentence": "I'm sorry, you ___ (nicht dürfen) take photos here.", "answers": ["mustn't", "must not", "aren't allowed to"]},
+        {"sentence": "Last week, visitors ___ (not / be allowed to) park here.", "answers": ["weren't allowed to", "were not allowed to"]},
+        {"sentence": "By Friday, he ___ (have to) hand in his project.", "answers": ["will have to"]}
+      ]
+    ],
+    "profi": [
+      [
+        {"sentence": "When I was younger, I ___ (nicht dürfen) stay out after ten.", "answers": ["wasn't allowed to", "was not allowed to"]},
+        {"sentence": "I haven't ___ (können) sleep well lately.", "answers": ["been able to"]},
+        {"sentence": "We ___ (müssen) get up early tomorrow — the bus leaves at six.", "answers": ["will have to", "'ll have to", "have to"]},
+        {"sentence": "After hours of trying, he finally ___ (können, es schaffen) open the door.", "answers": ["was able to", "managed to"]},
+        {"sentence": "Students ___ (nicht dürfen) use dictionaries in next week's exam. (Zukunft)", "answers": ["won't be allowed to", "will not be allowed to"]},
+        {"sentence": "Did you ___ (müssen) wait long?", "answers": ["have to"]}
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "Ersatzformen der Modalverben",
+      "items": [
+        {"question": "When I was five, I ___ already swim.", "options": ["could", "can"], "correctIndex": 0},
+        {"question": "She ___ work late last night.", "options": ["must", "had to"], "correctIndex": 1},
+        {"question": "In the future, computers ___ translate perfectly.", "options": ["will can", "will be able to"], "correctIndex": 1},
+        {"question": "You ___ worry about the exam.", "options": ["needn't", "mustn't"], "correctIndex": 0},
+        {"question": "We ___ allowed to stay up late as children.", "options": ["was", "were"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Ersatzformen der Modalverben Runde 2",
+      "items": [
+        {"question": "Last year, I ___ speak Italian a bit.", "options": ["could", "can"], "correctIndex": 0},
+        {"question": "She ___ work late yesterday.", "options": ["must", "had to"], "correctIndex": 1},
+        {"question": "In the future, we ___ work from home.", "options": ["will can", "will be able to"], "correctIndex": 1},
+        {"question": "You ___ worry, it's fine.", "options": ["needn't", "mustn't"], "correctIndex": 0},
+        {"question": "We ___ allowed to leave early.", "options": ["was", "were"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Ersatzformen der Modalverben Runde 3",
+      "items": [
+        {"question": "Last summer, he ___ swim really well.", "options": ["could", "can"], "correctIndex": 0},
+        {"question": "They ___ leave early yesterday.", "options": ["must", "had to"], "correctIndex": 1},
+        {"question": "In the future, cars ___ fly.", "options": ["will can", "will be able to"], "correctIndex": 1},
+        {"question": "You ___ come, it's optional.", "options": ["needn't", "mustn't"], "correctIndex": 0},
+        {"question": "We ___ allowed to use phones.", "options": ["was", "were"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Grammatik-Test",
+  "type": "mc",
+  "sets": [
+    {
+      "title": "Zeiten im Test",
+      "items": [
+        {"question": "By the time we arrived, the film ___.", "options": ["had already started", "has already started", "already started"], "correctIndex": 0},
+        {"question": "Listen! Somebody ___ at the door.", "options": ["knocks", "is knocking", "knocked"], "correctIndex": 1},
+        {"question": "She ___ to Paris three times.", "options": ["went", "has gone", "has been"], "correctIndex": 2},
+        {"question": "I ___ my homework yet.", "options": ["didn't finish", "haven't finished", "don't finish"], "correctIndex": 1},
+        {"question": "This time tomorrow, we ___ on the beach.", "options": ["will lie", "will be lying", "lie"], "correctIndex": 1},
+        {"question": "He ___ football since he was seven.", "options": ["plays", "has been playing", "played"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Grammatik-Mix",
+      "items": [
+        {"question": "You ___ finish your homework before you can go out.", "options": ["must", "can", "might"], "correctIndex": 0},
+        {"question": "This is the ___ film I have ever seen.", "options": ["more good", "best", "goodest"], "correctIndex": 1},
+        {"question": "She is interested ___ art.", "options": ["on", "in", "at"], "correctIndex": 1},
+        {"question": "He drives very ___.", "options": ["careful", "carefully", "care"], "correctIndex": 1},
+        {"question": "You ___ smoke here — it's forbidden.", "options": ["don't have to", "mustn't", "shouldn't"], "correctIndex": 1},
+        {"question": "___ many people at the party.", "options": ["There was", "There were", "There is"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Present Perfect oder Simple Past?",
+      "items": [
+        {"question": "I ___ him yesterday.", "options": ["have seen", "saw", "had seen"], "correctIndex": 1},
+        {"question": "Have you ever ___ to Australia?", "options": ["went", "been", "go"], "correctIndex": 1},
+        {"question": "She ___ here since 2015.", "options": ["lived", "has lived", "lives"], "correctIndex": 1},
+        {"question": "They ___ the museum last week.", "options": ["visited", "have visited", "visit"], "correctIndex": 0},
+        {"question": "I ___ my homework already.", "options": ["did", "have done", "do"], "correctIndex": 1},
+        {"question": "Shakespeare ___ many plays.", "options": ["wrote", "has written", "writes"], "correctIndex": 0}
+      ]
+    },
+    {
+      "title": "Passiv erkennen",
+      "items": [
+        {"question": "The letter ___ by Tom.", "options": ["writes", "was written", "wrote"], "correctIndex": 1},
+        {"question": "English ___ in many countries.", "options": ["speaks", "is spoken", "spoke"], "correctIndex": 1},
+        {"question": "The Eiffel Tower ___ in 1889.", "options": ["built", "was built", "builds"], "correctIndex": 1},
+        {"question": "This song ___ on the radio every day.", "options": ["plays", "is played", "played"], "correctIndex": 1},
+        {"question": "The homework must ___ by Friday.", "options": ["finish", "be finished", "finished"], "correctIndex": 1},
+        {"question": "The window ___ during the storm last night.", "options": ["broke", "was broken", "breaks"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

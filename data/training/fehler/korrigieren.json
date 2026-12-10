@@ -1,0 +1,34 @@
+{
+  "title": "Sätze korrigieren",
+  "type": "free",
+  "instruction": "Schreibe den Satz fehlerfrei auf.",
+  "sets": [
+    {
+      "title": "Zeitfehler finden",
+      "items": [
+        {"task": "She go to school every day.", "answers": ["she goes to school every day"]},
+        {"task": "Yesterday, we goes to the cinema.", "answers": ["yesterday, we went to the cinema", "yesterday we went to the cinema"]},
+        {"task": "He are playing football now.", "answers": ["he is playing football now"]},
+        {"task": "They was happy about the news.", "answers": ["they were happy about the news"]}
+      ]
+    },
+    {
+      "title": "Wortstellung-Fehler",
+      "items": [
+        {"task": "Like I very much chocolate.", "answers": ["i like chocolate very much"]},
+        {"task": "Every day breakfast I eat.", "answers": ["i eat breakfast every day"]},
+        {"task": "Football plays she every weekend.", "answers": ["she plays football every weekend"]},
+        {"task": "Not do you like spinach.", "answers": ["you don't like spinach", "you do not like spinach"]}
+      ]
+    },
+    {
+      "title": "Artikel- und Pluralfehler",
+      "items": [
+        {"task": "I have a apple and two apple.", "answers": ["i have an apple and two apples"]},
+        {"task": "There is many book on the table.", "answers": ["there are many books on the table"]},
+        {"task": "She have three childs.", "answers": ["she has three children"]},
+        {"task": "My sister has two mouse as pets.", "answers": ["my sister has two mice as pets"]}
+      ]
+    }
+  ]
+}

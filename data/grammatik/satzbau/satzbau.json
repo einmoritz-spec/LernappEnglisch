@@ -1,0 +1,121 @@
+{
+  "id": "satzbau",
+  "title": "Satzbau & Fragen",
+  "grade": 5,
+  "explanation": "satzbau.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "___ you like tea?", "answers": ["do"]},
+        {"sentence": "___ she like tea?", "answers": ["does"]},
+        {"sentence": "___ they live in London?", "answers": ["do"]},
+        {"sentence": "___ he play the guitar?", "answers": ["does"]},
+        {"sentence": "___ your parents work in the city?", "answers": ["do"]},
+        {"sentence": "___ it rain a lot here?", "answers": ["does"]}
+      ],
+      [
+        {"sentence": "___ you speak English?", "answers": ["do"]},
+        {"sentence": "___ she speak Spanish?", "answers": ["does"]},
+        {"sentence": "___ we need our books today?", "answers": ["do"]},
+        {"sentence": "___ he like football?", "answers": ["does"]},
+        {"sentence": "___ your friends live nearby?", "answers": ["do"]}
+      ],
+      [
+        {"sentence": "___ you have a pet?", "answers": ["do"]},
+        {"sentence": "___ it usually rain here?", "answers": ["does"]},
+        {"sentence": "___ they go to this school?", "answers": ["do"]},
+        {"sentence": "___ she work on Saturdays?", "answers": ["does"]},
+        {"sentence": "___ we start at nine?", "answers": ["do"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "___ did you go yesterday? (Ort erfragen)", "answers": ["where"]},
+        {"sentence": "___ is your birthday? (Zeitpunkt erfragen)", "answers": ["when"]},
+        {"sentence": "___ is that girl over there? (Person erfragen)", "answers": ["who"]},
+        {"sentence": "___ do you want for lunch? (Sache erfragen)", "answers": ["what"]},
+        {"sentence": "___ old are you? (Alter erfragen)", "answers": ["how"]},
+        {"sentence": "___ is your best friend? (Person erfragen)", "answers": ["who"]}
+      ],
+      [
+        {"sentence": "___ did you buy that dress? (Ort)", "answers": ["where"]},
+        {"sentence": "___ does the film start? (Zeit)", "answers": ["when"]},
+        {"sentence": "___ is that boy? (Person)", "answers": ["who"]},
+        {"sentence": "___ do you need for the trip? (Sache)", "answers": ["what"]},
+        {"sentence": "___ far is the station? (Entfernung)", "answers": ["how"]}
+      ],
+      [
+        {"sentence": "___ did you meet him? (Ort)", "answers": ["where"]},
+        {"sentence": "___ is the meeting? (Zeit)", "answers": ["when"]},
+        {"sentence": "___ is your favourite teacher? (Person)", "answers": ["who"]},
+        {"sentence": "___ do you want for your birthday? (Sache)", "answers": ["what"]},
+        {"sentence": "___ much does it cost? (Preis)", "answers": ["how"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "___ have you been learning English?", "answers": ["how long"]},
+        {"sentence": "___ didn't you call me back?", "answers": ["why"]},
+        {"sentence": "___ do you get to school every day? (Art und Weise)", "answers": ["how"]},
+        {"sentence": "___ books do you have in your bag? (Menge, zählbar)", "answers": ["how many"]},
+        {"sentence": "___ broke the window? (Subjektfrage, kein Hilfsverb!)", "answers": ["who"]}
+      ],
+      [
+        {"sentence": "___ have you lived here?", "answers": ["how long"]},
+        {"sentence": "___ didn't you come to the party?", "answers": ["why"]},
+        {"sentence": "___ do you usually travel to school?", "answers": ["how"]},
+        {"sentence": "___ students are in your class?", "answers": ["how many"]},
+        {"sentence": "___ called you this morning? (Subjektfrage)", "answers": ["who"]}
+      ],
+      [
+        {"sentence": "___ have you known each other?", "answers": ["how long"]},
+        {"sentence": "___ didn't she answer your message?", "answers": ["why"]},
+        {"sentence": "___ do you get to work?", "answers": ["how"]},
+        {"sentence": "___ money do you have with you?", "answers": ["how much"]},
+        {"sentence": "___ told you that? (Subjektfrage)", "answers": ["who"]}
+      ]
+    ],
+    "profi": [
+      [
+        {"sentence": "___ written this text? (Subjektfrage, Present Perfect)", "answers": ["who has", "who's"]},
+        {"sentence": "___ do you go to the cinema? — About once a month.", "answers": ["how often"]},
+        {"sentence": "___ is your new teacher like? — She's very friendly.", "answers": ["what"]},
+        {"sentence": "___ did you go with? — With my cousin.", "answers": ["who"]},
+        {"sentence": "___ book is this? — It's mine.", "answers": ["whose"]},
+        {"sentence": "___ happened at school today? (Subjektfrage)", "answers": ["what"]}
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "Satzbau & Fragen",
+      "items": [
+        {"question": "___ you like tea?", "options": ["Do", "Does", "Are"], "correctIndex": 0},
+        {"question": "___ did you go yesterday?", "options": ["What", "Where", "Who"], "correctIndex": 1},
+        {"question": "___ is your birthday?", "options": ["When", "Where", "Who"], "correctIndex": 0},
+        {"question": "___ broke the window? (Subjektfrage)", "options": ["Who", "Whom", "What did"], "correctIndex": 0},
+        {"question": "___ long have you lived here?", "options": ["How", "What", "When"], "correctIndex": 0}
+      ]
+    },
+    {
+      "title": "Satzbau & Fragen Runde 2",
+      "items": [
+        {"question": "___ you like coffee?", "options": ["Do", "Does", "Are"], "correctIndex": 0},
+        {"question": "___ did you go? (Ort)", "options": ["What", "Where", "Who"], "correctIndex": 1},
+        {"question": "___ is your birthday? — On 3 May.", "options": ["When", "Where", "Who"], "correctIndex": 0},
+        {"question": "___ ate the last cookie? (Subjektfrage)", "options": ["Who", "Whom", "What did"], "correctIndex": 0},
+        {"question": "___ often do you exercise?", "options": ["How", "What", "When"], "correctIndex": 0}
+      ]
+    },
+    {
+      "title": "Satzbau & Fragen Runde 3",
+      "items": [
+        {"question": "___ she like tea?", "options": ["Do", "Does", "Are"], "correctIndex": 1},
+        {"question": "___ did you buy that? (Ort)", "options": ["What", "Where", "Who"], "correctIndex": 1},
+        {"question": "___ is the meeting?", "options": ["When", "Where", "Who"], "correctIndex": 0},
+        {"question": "___ broke the vase? (Subjektfrage)", "options": ["Who", "Whom", "What did"], "correctIndex": 0},
+        {"question": "___ much is this shirt?", "options": ["How", "What", "When"], "correctIndex": 0}
+      ]
+    }
+  ]
+}

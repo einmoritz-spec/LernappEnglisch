@@ -1,0 +1,19 @@
+{
+  "title": "Kurzer vs. langer Vokal",
+  "type": "minpairs",
+  "instruction": "Höre dir beide Wörter an — der Unterschied liegt oft nur in der Vokallänge. Klicke danach auf 'Testen' und rate, welches Wort abgespielt wurde.",
+  "sets": [
+    {
+      "title": "Kurzer vs. langer Vokal",
+      "pairs": [
+        {"a": "ship", "ade": "Schiff", "b": "sheep", "bde": "Schaf"},
+        {"a": "live", "ade": "leben", "b": "leave", "bde": "verlassen"},
+        {"a": "bit", "ade": "bisschen", "b": "beat", "bde": "schlagen/Takt"},
+        {"a": "sit", "ade": "sitzen", "b": "seat", "bde": "Sitzplatz"},
+        {"a": "full", "ade": "voll", "b": "fool", "bde": "Narr"},
+        {"a": "pull", "ade": "ziehen", "b": "pool", "bde": "Schwimmbecken"},
+        {"a": "hit", "ade": "treffen", "b": "heat", "bde": "Hitze"}
+      ]
+    }
+  ]
+}

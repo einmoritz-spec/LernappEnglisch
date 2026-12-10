@@ -1,0 +1,39 @@
+{
+  "title": "The Big Football Match",
+  "grade": 5,
+  "text": "Every Saturday, Leon plays football for his school team. Last week, they had a very important match against their biggest rivals. Leon was nervous before the game because a lot of people came to watch.\n\nIn the first half, the other team scored a goal, and Leon's team felt worried. But during the break, their coach gave them a great speech about teamwork. In the second half, Leon's best friend Max scored two goals, and the whole team cheered loudly.\n\nAt the end, Leon's team won three to one. Everyone was really proud, and they celebrated together with pizza after the match. Leon said it was the best day of the whole season.",
+  "questions": [
+    {"question": "Who does Leon play football with?", "options": ["His family", "His school team", "A local club", "His neighbours"], "correctIndex": 1},
+    {
+      "question": "What happened in the first half?",
+      "options": ["Leon scored a goal", "Nobody scored", "The other team scored a goal", "The game was cancelled"],
+      "correctIndex": 2
+    },
+    {"question": "Who scored two goals in the second half?", "options": ["Leon", "Max", "The coach", "A player from the other team"], "correctIndex": 1},
+    {
+      "question": "How did the team celebrate?",
+      "options": ["With a party at school", "With pizza", "By going to the cinema", "They didn't celebrate"],
+      "correctIndex": 1
+    },
+    {
+      "question": "Why was the coach's speech during the break probably important for the team?",
+      "options": [
+        "It made the players focus on teamwork after falling behind",
+        "It told them to give up before the second half",
+        "It only explained the rules of football",
+        "It criticised individual players in front of everyone"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "Do you think teamwork was more important than individual skill in this match? Explain your answer.",
+      "sample": "I think teamwork was very important, because the coach's speech about working together seemed to change the team's mood, and then two goals were scored in the second half. Individual skill from Max also mattered, but the team spirit made the comeback possible."
+    },
+    {
+      "question": "Describe a time when you or a team you were part of overcame a difficult situation.",
+      "sample": "Once my class was losing a quiz competition, but our teacher encouraged us to stay calm and focus. We answered the last few questions correctly and almost caught up with the other team."
+    }
+  ]
+}

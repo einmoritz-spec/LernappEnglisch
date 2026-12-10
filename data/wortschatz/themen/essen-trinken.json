@@ -1,0 +1,16 @@
+{
+  "title": "Essen & Trinken",
+  "grade": 5,
+  "words": [
+    {"en": "meal", "de": "Mahlzeit"},
+    {"en": "snack", "de": "Snack / Imbiss"},
+    {"en": "vegetable", "de": "Gemüse"},
+    {"en": "meat", "de": "Fleisch"},
+    {"en": "juice", "de": "Saft"},
+    {"en": "recipe", "de": "Rezept"},
+    {"en": "to taste", "de": "schmecken"},
+    {"en": "hungry", "de": "hungrig"},
+    {"en": "thirsty", "de": "durstig"},
+    {"en": "restaurant", "de": "Restaurant"}
+  ]
+}

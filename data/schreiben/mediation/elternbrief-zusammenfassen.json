@@ -1,0 +1,15 @@
+{
+  "title": "Elternbrief zusammenfassen",
+  "grade": 7,
+  "germanText": "Liebe Eltern, am 14. Juni findet unser diesjähriger Wandertag statt. Wir treffen uns um 8 Uhr auf dem Schulhof und fahren gemeinsam mit dem Bus zum Waldsee. Dort erwarten die Klasse ein Picknick, verschiedene Spiele und eine kleine Wanderung um den See. Bitte geben Sie Ihrem Kind wetterfeste Kleidung, feste Schuhe und ausreichend Verpflegung mit. Die Kosten für den Bustransport betragen 6 Euro pro Kind und werden bis zum 5. Juni eingesammelt. Bei schlechtem Wetter verschiebt sich der Ausflug auf den 21. Juni.",
+  "prompt": "Fasse den Brief auf Englisch für deinen amerikanischen Austauschpartner zusammen, der wissen möchte, was an diesem Tag passiert.",
+  "sampleSolution": "On June 14th, our class is going on a school trip. We're meeting at school at 8 am and taking the bus to a lake in the forest. We'll have a picnic, play games and go for a short walk around the lake. Everyone needs to bring weatherproof clothes, sturdy shoes and enough food and drink. The bus costs 6 euros per student, and we have to pay by June 5th. If the weather is bad, the trip will be moved to June 21st.",
+  "checklist": [
+    "Datum und Uhrzeit genannt?",
+    "Treffpunkt und Transportmittel genannt?",
+    "Was an diesem Tag passiert (Aktivitäten) erwähnt?",
+    "Mitzubringende Dinge genannt?",
+    "Kosten und Zahlungsfrist genannt?",
+    "Alternative bei schlechtem Wetter erwähnt?"
+  ]
+}

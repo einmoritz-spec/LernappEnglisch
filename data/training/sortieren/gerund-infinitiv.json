@@ -1,0 +1,42 @@
+{
+  "title": "Gerund oder Infinitiv?",
+  "type": "sort",
+  "sets": [
+    {
+      "title": "Gerund oder Infinitiv? — Grundverben",
+      "categories": ["+ -ing (Gerund)", "+ to (Infinitiv)"],
+      "items": [
+        {"text": "enjoy", "cat": 0},
+        {"text": "avoid", "cat": 0},
+        {"text": "finish", "cat": 0},
+        {"text": "suggest", "cat": 0},
+        {"text": "decide", "cat": 1},
+        {"text": "want", "cat": 1},
+        {"text": "hope", "cat": 1},
+        {"text": "plan", "cat": 1},
+        {"text": "practise", "cat": 0},
+        {"text": "mind", "cat": 0},
+        {"text": "promise", "cat": 1},
+        {"text": "offer", "cat": 1}
+      ]
+    },
+    {
+      "title": "Gerund, Infinitiv oder beides?",
+      "categories": ["+ -ing", "+ to", "beides — mit anderer Bedeutung"],
+      "items": [
+        {"text": "admit", "cat": 0},
+        {"text": "consider", "cat": 0},
+        {"text": "risk", "cat": 0},
+        {"text": "can't help", "cat": 0},
+        {"text": "afford", "cat": 1},
+        {"text": "refuse", "cat": 1},
+        {"text": "manage", "cat": 1},
+        {"text": "seem", "cat": 1},
+        {"text": "stop", "cat": 2},
+        {"text": "remember", "cat": 2},
+        {"text": "try", "cat": 2},
+        {"text": "forget", "cat": 2}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Stimmt das?",
+  "type": "truefalse",
+  "sets": [
+    {
+      "title": "False Friends",
+      "items": [
+        {"statement": "'become' means 'bekommen'.", "true": false},
+        {"statement": "'gift' means 'Geschenk'.", "true": true},
+        {"statement": "'chef' means 'Chef' (boss).", "true": false},
+        {"statement": "'actual' means 'tatsächlich'.", "true": true},
+        {"statement": "'sensible' means 'sensibel'.", "true": false},
+        {"statement": "'kind' means 'nett'.", "true": true},
+        {"statement": "'hell' means 'hell' (bright).", "true": false},
+        {"statement": "'bad' means 'Bad' (bathroom).", "true": false}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "ff-fortgeschritten",
+  "title": "False Friends für Fortgeschrittene",
+  "grade": 9,
+  "explanation": "ff-fortgeschritten.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "The team gave a ___ (erbärmlich) performance and lost 0:6.", "answers": ["pathetic"]},
+        {"sentence": "My sister goes to the ___ (Fitnessstudio) three times a week.", "answers": ["gym"]},
+        {"sentence": "We met by ___ (Zufall) at the station.", "answers": ["chance"]},
+        {"sentence": "It was just an ___ (gewöhnlich) day — nothing special happened.", "answers": ["ordinary"]},
+        {"sentence": "Her father works as a ___ (Physiker) at a research lab.", "answers": ["physicist"]}
+      ],
+      [
+        {"sentence": "Stop crying over a broken pencil — you're being ___ (erbärmlich)!", "answers": ["pathetic"]},
+        {"sentence": "She goes to the ___ (Fitnessstudio) every morning.", "answers": ["gym"]},
+        {"sentence": "This job is a great ___ (Chance, Gelegenheit) for you.", "answers": ["opportunity", "chance"]},
+        {"sentence": "This is a very ___ (gewöhnlich) kind of job.", "answers": ["ordinary"]},
+        {"sentence": "The ___ (Arzt) examined the patient carefully.", "answers": ["physician"]}
+      ],
+      [
+        {"sentence": "He looked ___ (bemitleidenswert) standing there alone.", "answers": ["pathetic"]},
+        {"sentence": "She trains at the ___ (Fitnessstudio) twice a week.", "answers": ["gym"]},
+        {"sentence": "I found the old photo purely by ___ (Zufall).", "answers": ["chance", "accident"]},
+        {"sentence": "This is quite an ___ (gewöhnlich) day for me.", "answers": ["ordinary"]},
+        {"sentence": "The ___ (Arzt) recommended some rest.", "answers": ["physician"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "They got ___ (verlobt) last summer and will marry next year.", "answers": ["engaged"]},
+        {"sentence": "Can you give me the exact ___ (Zahl) for last month's sales?", "answers": ["figure", "figures"]},
+        {"sentence": "Please keep the ___ (Kassenbon, Quittung) in case you need to return the item.", "answers": ["receipt"]},
+        {"sentence": "She felt a lot of ___ (Mitgefühl) for the victims.", "answers": ["sympathy"]},
+        {"sentence": "He did an ___ (Praktikum) at a law firm.", "answers": ["internship"]}
+      ],
+      [
+        {"sentence": "They got ___ (verlobt) on holiday.", "answers": ["engaged"]},
+        {"sentence": "Can you check the exact ___ (Zahl) again?", "answers": ["figure"]},
+        {"sentence": "Keep your ___ (Kassenbon) for the warranty.", "answers": ["receipt"]},
+        {"sentence": "She showed great ___ (Mitgefühl) towards the patients.", "answers": ["sympathy"]},
+        {"sentence": "He completed an ___ (Praktikum) last summer.", "answers": ["internship"]}
+      ],
+      [
+        {"sentence": "They got ___ (verlobt) last spring.", "answers": ["engaged"]},
+        {"sentence": "Please confirm the ___ (Zahl) before we submit it.", "answers": ["figure"]},
+        {"sentence": "Don't forget to keep the ___ (Kassenbon).", "answers": ["receipt"]},
+        {"sentence": "He felt deep ___ (Mitgefühl) for the survivors.", "answers": ["sympathy"]},
+        {"sentence": "She did an ___ (Praktikum) at a hospital.", "answers": ["internship"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "The results were published in a well-known scientific ___ (Fachzeitschrift).", "answers": ["journal"]},
+        {"sentence": "It was a very ___ (ernst) discussion about the future of the company.", "answers": ["serious"]},
+        {"sentence": "He works as a ___ (Arzt) at the local hospital.", "answers": ["physician", "doctor"]},
+        {"sentence": "A ___ (Bestatter) organises funerals.", "answers": ["undertaker"]},
+        {"sentence": "Her uncle is a successful ___ (Unternehmer) who started three companies.", "answers": ["entrepreneur", "businessman"]}
+      ],
+      [
+        {"sentence": "The findings appeared in a respected ___ (Fachzeitschrift).", "answers": ["journal"]},
+        {"sentence": "It was a ___ (ernst) conversation about the future.", "answers": ["serious"]},
+        {"sentence": "The ___ (Arzt) prescribed some medicine.", "answers": ["physician"]},
+        {"sentence": "A ___ (Bestatter) arranges funeral services.", "answers": ["undertaker"]},
+        {"sentence": "There is no ___ (Konkurrenz) for the only shop in our village.", "answers": ["competition"]}
+      ],
+      [
+        {"sentence": "The study was published in a top scientific ___ (Fachzeitschrift).", "answers": ["journal"]},
+        {"sentence": "It was a very ___ (ernst) matter for the board.", "answers": ["serious"]},
+        {"sentence": "The ___ (Arzt) referred her to a specialist.", "answers": ["physician"]},
+        {"sentence": "A ___ (Bestatter) helped the family plan the funeral.", "answers": ["undertaker"]},
+        {"sentence": "We bought our new sofa at the ___ (Warenhaus) in town.", "answers": ["department store"]}
+      ]
+    ],
+    "profi": [
+      [
+        {"sentence": "Please keep the ___ (Kassenbon) in case you want to return the shoes.", "answers": ["receipt"]},
+        {"sentence": "Can you give me the ___ (Rezept) for this cake?", "answers": ["recipe"]},
+        {"sentence": "My brother goes to a ___ (Gymnasium) in Leipzig.", "answers": ["grammar school", "secondary school"]},
+        {"sentence": "Ten ___ (Milliarden) people may live on Earth by 2060.", "answers": ["billion"]},
+        {"sentence": "She's very ___ (engagiert) — she works even at weekends.", "answers": ["committed", "dedicated"]},
+        {"sentence": "He's an ___ (gewöhnlich) guy — nothing special.", "answers": ["ordinary"]}
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "False Friends für Fortgeschrittene",
+      "items": [
+        {"question": "'gymnasium' bedeutet wirklich:", "options": ["Gymnasium (Schule)", "Turnhalle"], "correctIndex": 1},
+        {"question": "Das englische 'billion' entspricht der deutschen:", "options": ["Billion", "Milliarde"], "correctIndex": 1},
+        {"question": "'receipt' bedeutet wirklich:", "options": ["Rezept", "Kassenbon"], "correctIndex": 1},
+        {"question": "'physician' bedeutet wirklich:", "options": ["Physiker", "Arzt"], "correctIndex": 1},
+        {"question": "'undertaker' bedeutet wirklich:", "options": ["Unternehmer", "Bestatter"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "False Friends für Fortgeschrittene Runde 2",
+      "items": [
+        {"question": "'gymnasium' bedeutet wirklich:", "options": ["Gymnasium", "Turnhalle"], "correctIndex": 1},
+        {"question": "'receipt' bedeutet wirklich:", "options": ["Rezept", "Kassenbon"], "correctIndex": 1},
+        {"question": "'physician' bedeutet wirklich:", "options": ["Physiker", "Arzt"], "correctIndex": 1},
+        {"question": "'by chance' bedeutet:", "options": ["mit guten Chancen", "zufällig"], "correctIndex": 1},
+        {"question": "'ordinary' bedeutet wirklich:", "options": ["ordentlich", "gewöhnlich"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "False Friends für Fortgeschrittene Runde 3",
+      "items": [
+        {"question": "'billion' entspricht der deutschen:", "options": ["Billion", "Milliarde"], "correctIndex": 1},
+        {"question": "'undertaker' bedeutet wirklich:", "options": ["Unternehmer", "Bestatter"], "correctIndex": 1},
+        {"question": "'journal' bedeutet meistens:", "options": ["Tageszeitung", "Fachzeitschrift"], "correctIndex": 1},
+        {"question": "'engaged' bedeutet wirklich:", "options": ["engagiert", "verlobt"], "correctIndex": 1},
+        {"question": "'sympathy' bedeutet wirklich:", "options": ["Sympathie", "Mitgefühl"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

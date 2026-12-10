@@ -1,0 +1,127 @@
+# Englisch – Lernapp für Klasse 5 bis 10
+
+Eine Web-App zum Englischüben: Grammatik mit Erklärungen und Übungen in vier Stufen (Einfach, Mittel, Schwer, Profi), Themenwortschatz, False Friends, unregelmäßige Verben, Lese- und Hörtexte, Schreibaufgaben, Mediation, Übersetzen, Blitzrunden und Prüfungen.
+
+Die App ist eine statische Seite ohne Build-Schritt und ohne Server-Logik. Sie läuft direkt auf **GitHub Pages**. Fortschritt, Wortliste und Karteikarten werden nur im Browser gespeichert (localStorage) und lassen sich über die Einstellungen als Datei sichern und wieder laden.
+
+## Ordnerstruktur
+
+```
+index.html              Grundgerüst der Seite
+css/app.css             gesamtes Design (Farben & Schriften ganz oben als Variablen)
+js/
+  main.js               Start und Navigation (#/bereich/unterbereich/eintrag/…)
+  shell.js              Kopfzeile, Unterleiste, Seitenleiste, Tastenkürzel, Suche, Einstellungen
+  data.js               lädt die Inhalte aus data/
+  store.js              Speichern im Browser (Fortschritt, Wortliste, Karteikarten …)
+  check.js              Antworten vergleichen (Kurzformen, BE/AE-Schreibweise …)
+  dictionary.js         Rechtsklick-Übersetzung
+  ex/                   ein Modul pro Übungsformat
+  views/                Seiten (Startseite, Grammatikthema, Texte, Werkzeuge, Prüfung)
+data/
+  manifest.json         Inhaltsverzeichnis: Reiter → Unterbereiche → Einträge
+  grammatik/<bereich>/<thema>.json + .html   Übungen + Erklärung je Thema
+  wortschatz/ lesen/ hoeren/ schreiben/ training/
+  woerterbuch.json      Wörter für die Rechtsklick-Übersetzung
+assets/                 Icon und Schriften (selbst gehostet)
+tools/pruefen.mjs       prüft alle Inhaltsdateien auf typische Fehler
+```
+
+## Inhalte bearbeiten
+
+Alle Inhalte liegen als JSON- bzw. HTML-Dateien in `data/`. Nach dem Bearbeiten am besten einmal prüfen:
+
+```
+node tools/pruefen.mjs
+```
+
+### Grammatikthema (`data/grammatik/…/<thema>.json`)
+
+```json
+{
+  "id": "simple-present",
+  "title": "Simple Present",
+  "grade": 5,
+  "explanation": "simple-present.html",
+  "gapTexts": { "leicht": [ { "title": "…", "text": "I ___ (get up) at seven.", "blanks": [["get up"]] } ] },
+  "exercises": {
+    "leicht": [ [ { "sentence": "He ___ (play) football.", "answers": ["plays"] } ] ],
+    "profi":  [ [ { "sentence": "Who ___ (live) there? — Nobody ___ (know).", "blanks": [["lives"], ["knows"]] } ] ]
+  },
+  "multipleChoice": [ { "title": "Runde 1", "items": [ { "question": "She ___ tea.", "options": ["like", "likes"], "correctIndex": 1 } ] } ]
+}
+```
+
+- `___` markiert eine Lücke. Bei **einer** Lücke steht die Lösung in `answers` (Liste erlaubter Antworten), bei **mehreren** Lücken in `blanks` (eine Liste pro Lücke).
+- Im Hinweis in Klammern steht immer die **Grundform**: `(not / play)`, bei Fragen mit Subjekt: `(you / ever / see)`.
+- Kurzformen müssen nicht doppelt eingetragen werden: `doesn't` und `does not`, `I'll` und `I will` gelten automatisch als gleich, ebenso britische und amerikanische Schreibweise (`favourite`/`favorite`). Groß-/Kleinschreibung und Satzzeichen spielen keine Rolle.
+- Die Stufen heißen `leicht`, `mittel`, `schwer`, `profi`. Jede Stufe enthält eine Liste von Runden.
+- Die Erklärung (`.html`) ist normales HTML. Nützliche Bausteine: `<mark>` für Beispiele, `<div class="mistake-box">` für typische Fehler, `<div class="compare-box">` für Vergleiche.
+
+### Übungssammlung (z. B. `data/training/…/*.json`)
+
+```json
+{ "title": "Satzstellung", "type": "order", "instruction": "optional", "sets": [ { "title": "Fragesätze", "items": ["Do you like tea?"] } ] }
+```
+
+Mögliche Werte für `type`:
+
+| type | Aufbau eines Sets |
+|---|---|
+| `mc` | `items: [{question, options, correctIndex}]` |
+| `truefalse` | `items: [{statement, true}]` |
+| `match` | `pairs: [{left, right}]` |
+| `order` | `items: ["Ganzer Satz."]` |
+| `free` | `items: [{task, sentence?, answers}]` – Übersetzen, Korrigieren, Umformen |
+| `sort` | `categories: […], items: [{text, cat}]`, optional `reflection: {prompt, sample}` |
+| `gaptext` | `text` mit `___`, `blanks`, optional `words` (Wortkasten) |
+| `speed` | `mode: "type"` mit `items: [{prompt, answer}]` oder `mode: "choice"` mit MC-Items |
+| `anagram` | `items: [{context, answer}]` |
+| `dictation` | `items: [{text}]` |
+| `minpairs` | `pairs: [{a, ade, b, bde}]` |
+| `mcreason` | MC-Items plus `reasons` und `correctReasonIndex` |
+| `deen` | `items: [{german, wrong, correctAnswers, explanation}]` |
+| `verbtable` | `verbs: [{base, past, pp, de}]` |
+
+### Neuen Eintrag anlegen
+
+1. Datei in `data/…` anlegen (am einfachsten eine vorhandene kopieren).
+2. In `data/manifest.json` beim passenden Unterbereich unter `entries` eintragen:
+   ```json
+   { "id": "mein-thema", "title": "Mein Thema", "grade": 7, "type": "topic", "file": "grammatik/zeiten/mein-thema.json" }
+   ```
+   `type` ist `topic` (Grammatikthema), `exercise` (Übungssammlung), `vocab` (Vokabeln), `text` (Lese-/Hörtext), `open` (Schreibaufgabe), `verblist` oder `exam`.
+3. `node tools/pruefen.mjs` ausführen.
+
+Neue Reiter oder Unterbereiche entstehen ebenfalls nur über `manifest.json`.
+
+## Lokal ausprobieren
+
+Die Seite lädt ihre Inhalte per `fetch` und muss deshalb über einen kleinen Webserver geöffnet werden (nicht per Doppelklick auf `index.html`):
+
+```
+python3 -m http.server 8000
+```
+
+Dann im Browser `http://localhost:8000` öffnen.
+
+## Veröffentlichen mit GitHub Pages
+
+Im Repository unter **Settings → Pages** bei „Source“ *Deploy from a branch* wählen, Branch `main` und Ordner `/ (root)`. Nach etwa einer Minute ist die App unter `https://<benutzername>.github.io/LernappEnglisch/` erreichbar. Jeder Push auf `main` aktualisiert die Seite automatisch.
+
+## Bedienung
+
+| Taste | Wirkung |
+|---|---|
+| ← / → | vorheriger / nächster Unterbereich |
+| ↑ / ↓ | vorheriger / nächster Eintrag in der Seitenleiste |
+| Strg + ← / → | vorheriger / nächster Reiter |
+| F | Suche über alle Inhalte |
+| H | Kopfzeile aus- und einblenden |
+| Esc | zurück |
+| Rechtsklick auf ein englisches Wort | Übersetzung anzeigen, in die Wortliste übernehmen |
+| Enter in einer Lücke | zur nächsten Lücke, in der letzten: prüfen |
+
+## Lizenzen
+
+Die Schriften liegen in `assets/fonts` und stehen unter der SIL Open Font License 1.1 (Bricolage Grotesque, Lexend) – siehe die beiliegenden Lizenzdateien. Es werden keine externen Dienste geladen.

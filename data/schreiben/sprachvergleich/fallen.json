@@ -1,0 +1,41 @@
+{
+  "title": "Typische Übersetzungsfallen",
+  "type": "deen",
+  "instruction": "Korrigiere die wörtliche Übersetzung und erkläre, warum sie nicht funktioniert.",
+  "sets": [
+    {
+      "title": "Present Perfect mit Zeitangabe",
+      "items": [
+        {
+          "german": "Ich wohne seit drei Jahren hier.",
+          "wrong": "I live since three years here.",
+          "correctAnswers": ["I have lived here for three years.", "I've lived here for three years."],
+          "explanation": "'seit' + Zeitdauer wird mit 'for' übersetzt, 'seit' + Zeitpunkt mit 'since'. Außerdem braucht ein bis heute andauernder Zustand das Present Perfect statt des Simple Present."
+        },
+        {
+          "german": "Ich kenne ihn seit 2018.",
+          "wrong": "I know him since 2018.",
+          "correctAnswers": ["I have known him since 2018.", "I've known him since 2018."],
+          "explanation": "Ein Zustand, der in der Vergangenheit begann und bis heute andauert, steht im Present Perfect — nicht im Simple Present wie im deutschen Satzbau."
+        }
+      ]
+    },
+    {
+      "title": "Wortstellung & Präpositionen",
+      "items": [
+        {
+          "german": "Ich interessiere mich für Musik.",
+          "wrong": "I interest me for music.",
+          "correctAnswers": ["I am interested in music.", "I'm interested in music."],
+          "explanation": "Im Englischen gibt es kein reflexives 'sich interessieren' — man ist 'interested IN' etwas (Passiv-Konstruktion mit 'in', nicht 'for')."
+        },
+        {
+          "german": "Gestern bin ich ins Kino gegangen und habe einen tollen Film gesehen.",
+          "wrong": "Yesterday, I go to the cinema and I have seen a great film.",
+          "correctAnswers": ["Yesterday, I went to the cinema and I saw a great film.", "Yesterday I went to the cinema and saw a great film."],
+          "explanation": "'yesterday' ist ein klares Simple-Past-Signalwort — beide Handlungen liegen abgeschlossen in der Vergangenheit, daher 'went' und 'saw', nicht Present-Perfect oder Simple Present."
+        }
+      ]
+    }
+  ]
+}

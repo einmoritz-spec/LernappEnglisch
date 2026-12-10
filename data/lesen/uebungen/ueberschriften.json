@@ -1,0 +1,30 @@
+{
+  "title": "Überschriften zuordnen",
+  "type": "match",
+  "sets": [
+    {
+      "title": "Landeskunde Großbritannien",
+      "pairs": [
+        {
+          "left": "The British are famous all over the world for drinking tea — often several cups a day, at very particular times.",
+          "right": "A Nation of Tea Drinkers"
+        },
+        {
+          "left": "Football was invented in England, and today the Premier League is watched by millions of fans around the globe.",
+          "right": "The Home of Football"
+        },
+        {"left": "Queueing is almost a national sport in Britain — jumping the queue is considered extremely rude.", "right": "The Art of Queueing"},
+        {"left": "The London Underground, known as 'the Tube', is the oldest underground railway network in the world.", "right": "Travelling Underground"}
+      ]
+    },
+    {
+      "title": "Schule & Alltag",
+      "pairs": [
+        {"left": "Most British secondary schools require pupils to wear a uniform, usually a blazer with the school's badge.", "right": "School Uniforms"},
+        {"left": "The school day in Britain typically starts at around nine and finishes at half past three.", "right": "A Typical School Day"},
+        {"left": "Break time, or 'break', gives pupils a chance to eat a snack and play outside for a while.", "right": "Break Time"},
+        {"left": "Homework, called 'prep' at some schools, is usually set every day and checked the next morning.", "right": "Homework and Prep"}
+      ]
+    }
+  ]
+}

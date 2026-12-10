@@ -1,0 +1,31 @@
+{
+  "title": "A Letter From London",
+  "grade": 5,
+  "listening": true,
+  "text": "Hi! I'm writing to you from London. My family and I arrived here two days ago, and the city is amazing. Yesterday we visited the London Eye, which is a huge wheel with small glass cabins. From the top, you can see the whole city!\n\nToday the weather was cloudy, so we decided to visit a museum instead. In the afternoon, we walked along the river and bought some souvenirs for our friends. Tomorrow we are going to visit the Tower of London. I can't wait to see the old castle and learn about its history. I will write again soon!",
+  "questions": [
+    {"question": "When did the family arrive in London?", "options": ["Today", "Yesterday", "Two days ago", "Last month"], "correctIndex": 2},
+    {"question": "What is the London Eye?", "options": ["A castle", "A big wheel with cabins", "A museum", "A bridge"], "correctIndex": 1},
+    {
+      "question": "Why did they visit a museum today?",
+      "options": ["Because it was cloudy", "Because the museum was free", "Because they were tired", "Because it was too hot outside"],
+      "correctIndex": 0
+    },
+    {"question": "What are they going to do tomorrow?", "options": ["Fly home", "Visit the Tower of London", "Go shopping", "Go to school"], "correctIndex": 1},
+    {
+      "question": "What can you infer about the writer's overall feelings about the trip so far?",
+      "options": ["They are having a great time and are excited", "They are disappointed with London", "They want to go home early", "They find the city boring"],
+      "correctIndex": 0
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "If you visited London, which place would you most like to see, and why?",
+      "sample": "I would like to see the London Eye because you can see the whole city from the top, and it sounds like an exciting way to get an overview of London on your first day."
+    },
+    {
+      "question": "Why do you think the writer says 'I can't wait' about visiting the Tower of London?",
+      "sample": "The writer seems very interested in history, and the Tower of London is a very old, famous castle, so the writer is probably excited to learn about its long history."
+    }
+  ]
+}

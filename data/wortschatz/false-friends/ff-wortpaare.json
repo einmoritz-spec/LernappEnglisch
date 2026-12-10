@@ -1,0 +1,119 @@
+{
+  "id": "ff-wortpaare",
+  "title": "Tückische Wortpaare",
+  "grade": 9,
+  "explanation": "ff-wortpaare.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "___ (endlich), the bus arrived after twenty minutes.", "answers": ["finally"]},
+        {"sentence": "She is ___ (zurzeit) working on a new project.", "answers": ["currently"]},
+        {"sentence": "Be ___ (vernünftig) and don't spend all your money at once.", "answers": ["sensible"]},
+        {"sentence": "___ (endlich), we found a parking space.", "answers": ["finally"]},
+        {"sentence": "She works ___ (zurzeit) as a nurse.", "answers": ["currently"]}
+      ],
+      [
+        {"sentence": "___ (schließlich/nach langer Zeit), she got the job.", "answers": ["eventually"]},
+        {"sentence": "He is working ___ (zurzeit) on a new book.", "answers": ["currently"]},
+        {"sentence": "Try to be more ___ (vernünftig) about money.", "answers": ["sensible"]},
+        {"sentence": "___ (endlich), the rain stopped.", "answers": ["finally"]},
+        {"sentence": "He is ___ (zurzeit) travelling abroad.", "answers": ["currently"]}
+      ],
+      [
+        {"sentence": "___ (schließlich), they reached an agreement.", "answers": ["eventually"]},
+        {"sentence": "She is ___ (zurzeit) studying in France.", "answers": ["currently"]},
+        {"sentence": "Be ___ (vernünftig) and think before you act.", "answers": ["sensible"]},
+        {"sentence": "___ (endlich), we arrived home.", "answers": ["finally"]},
+        {"sentence": "He is ___ (zurzeit) unemployed.", "answers": ["currently"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "After many years of hard work, he ___ (schließlich) became a famous writer.", "answers": ["eventually"]},
+        {"sentence": "He is very ___ (empfindsam) about comments on his artwork.", "answers": ["sensitive"]},
+        {"sentence": "This new car is much more ___ (sparsam im Verbrauch) than my old one.", "answers": ["economical"]},
+        {"sentence": "That was a very ___ (vernünftig) decision.", "answers": ["sensible"]},
+        {"sentence": "He is quite ___ (empfindlich) about his height.", "answers": ["sensitive"]}
+      ],
+      [
+        {"sentence": "___ (eigentlich), I don't agree with you.", "answers": ["actually"]},
+        {"sentence": "He is very ___ (empfindlich) to criticism.", "answers": ["sensitive"]},
+        {"sentence": "This washing machine is very ___ (sparsam).", "answers": ["economical"]},
+        {"sentence": "That was a ___ (vernünftig) choice.", "answers": ["sensible"]},
+        {"sentence": "She felt ___ (empfindsam) about the topic.", "answers": ["sensitive"]}
+      ],
+      [
+        {"sentence": "___ (eigentlich), the plan changed.", "answers": ["actually"]},
+        {"sentence": "He is quite ___ (empfindlich) about his weight.", "answers": ["sensitive"]},
+        {"sentence": "This fridge is very ___ (sparsam).", "answers": ["economical"]},
+        {"sentence": "That was a very ___ (vernünftig) decision.", "answers": ["sensible"]},
+        {"sentence": "She is ___ (empfindsam) about noise.", "answers": ["sensitive"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "The signing of the peace treaty was a truly ___ (geschichtsträchtig) moment.", "answers": ["historic"]},
+        {"sentence": "We are studying the ___ (historisch, die Geschichte betreffend) background of the war.", "answers": ["historical"]},
+        {"sentence": "___ (eigentlich/tatsächlich), I think you're right about this.", "answers": ["actually"]},
+        {"sentence": "The country's ___ (wirtschaftlich) growth slowed down.", "answers": ["economic"]},
+        {"sentence": "Using public transport is more ___ (sparsam) than driving.", "answers": ["economical"]}
+      ],
+      [
+        {"sentence": "The election was a ___ (geschichtsträchtig) event.", "answers": ["historic"]},
+        {"sentence": "We studied the ___ (historisch) causes of the war.", "answers": ["historical"]},
+        {"sentence": "___ (tatsächlich), the results were surprising.", "answers": ["actually"]},
+        {"sentence": "The nation's ___ (wirtschaftlich) situation improved.", "answers": ["economic"]},
+        {"sentence": "Cycling is more ___ (sparsam) than driving.", "answers": ["economical"]}
+      ],
+      [
+        {"sentence": "The signing was a ___ (geschichtsträchtig) moment.", "answers": ["historic"]},
+        {"sentence": "This is a ___ (historisch) building from the 1800s.", "answers": ["historical"]},
+        {"sentence": "___ (tatsächlich), I disagree.", "answers": ["actually"]},
+        {"sentence": "The country faced a difficult ___ (wirtschaftlich) period.", "answers": ["economic"]},
+        {"sentence": "Walking is more ___ (sparsam) than driving.", "answers": ["economical"]}
+      ]
+    ],
+    "profi": [
+      [
+        {"sentence": "___ (schließlich), after three years of hard work, she became a doctor.", "answers": ["eventually"]},
+        {"sentence": "The government announced new ___ (wirtschaftlich) measures.", "answers": ["economic"]},
+        {"sentence": "He's very ___ (empfindlich) — don't criticise him in front of others.", "answers": ["sensitive"]},
+        {"sentence": "___ (eigentlich), I don't like coffee very much.", "answers": ["actually"]},
+        {"sentence": "This ___ (historisch, neutral) novel is set in the 18th century.", "answers": ["historical"]},
+        {"sentence": "We are ___ (zurzeit) looking for a new flat.", "answers": ["currently"]}
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "Tückische Wortpaare",
+      "items": [
+        {"question": "___ (endlich), the bus arrived.", "options": ["Finally", "Eventually"], "correctIndex": 0},
+        {"question": "He is very ___ (empfindsam) about criticism.", "options": ["sensible", "sensitive"], "correctIndex": 1},
+        {"question": "This car is very ___ (sparsam im Verbrauch).", "options": ["economic", "economical"], "correctIndex": 1},
+        {"question": "The signing of the treaty was a truly ___ (geschichtsträchtig) moment.", "options": ["historic", "historical"], "correctIndex": 0},
+        {"question": "She is ___ (zurzeit) living in Berlin.", "options": ["actually", "currently"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Tückische Wortpaare Runde 2",
+      "items": [
+        {"question": "___ (endlich), we finished!", "options": ["Finally", "Eventually"], "correctIndex": 0},
+        {"question": "She is ___ (empfindlich) about criticism.", "options": ["sensible", "sensitive"], "correctIndex": 1},
+        {"question": "This car is very ___ (sparsam).", "options": ["economic", "economical"], "correctIndex": 1},
+        {"question": "That was a truly ___ (geschichtsträchtig) day.", "options": ["historic", "historical"], "correctIndex": 0},
+        {"question": "He is ___ (zurzeit) abroad.", "options": ["actually", "currently"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Tückische Wortpaare Runde 3",
+      "items": [
+        {"question": "___ (schließlich), she agreed.", "options": ["Finally", "Eventually"], "correctIndex": 1},
+        {"question": "He is very ___ (vernünftig).", "options": ["sensible", "sensitive"], "correctIndex": 0},
+        {"question": "This bulb is more ___ (sparsam).", "options": ["economic", "economical"], "correctIndex": 1},
+        {"question": "This is a ___ (historisch) site.", "options": ["historic", "historical"], "correctIndex": 1},
+        {"question": "___ (tatsächlich), I agree.", "options": ["Actually", "Currently"], "correctIndex": 0}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Odd One Out",
+  "type": "mc",
+  "sets": [
+    {
+      "title": "Present-Perfect-Signalwörter",
+      "items": [
+        {"question": "Welches Wort gehört NICHT zu 'already · yet · since · yesterday'?", "options": ["already", "yet", "since", "yesterday"], "correctIndex": 3},
+        {"question": "Welches Wort gehört NICHT zu 'ever · never · just · ago'?", "options": ["ever", "never", "just", "ago"], "correctIndex": 3},
+        {"question": "Welches Wort gehört NICHT zu 'for · since · last week · already'?", "options": ["for", "since", "last week", "already"], "correctIndex": 2},
+        {
+          "question": "Welches Wort gehört NICHT zu 'now · at the moment · right now · every day'?",
+          "options": ["now", "at the moment", "right now", "every day"],
+          "correctIndex": 3
+        },
+        {"question": "Welches Wort gehört NICHT zu 'usually · often · yesterday · never'?", "options": ["usually", "often", "yesterday", "never"], "correctIndex": 2},
+        {
+          "question": "Welches Wort gehört NICHT zu 'tomorrow · next week · in 2030 · last year'?",
+          "options": ["tomorrow", "next week", "in 2030", "last year"],
+          "correctIndex": 3
+        }
+      ]
+    },
+    {
+      "title": "Wortfamilien & Themenfelder",
+      "items": [
+        {"question": "Welches Wort passt NICHT dazu?", "options": ["classroom", "homework", "exam", "suitcase"], "correctIndex": 3},
+        {"question": "Welches Wort passt NICHT dazu?", "options": ["airport", "journey", "souvenir", "recipe"], "correctIndex": 3},
+        {"question": "Welches Wort passt NICHT dazu?", "options": ["hungry", "thirsty", "meal", "neighbour"], "correctIndex": 3},
+        {"question": "Welches Wort passt NICHT dazu?", "options": ["happy", "happiness", "happily", "hungry"], "correctIndex": 3},
+        {"question": "Welches Wort passt NICHT dazu?", "options": ["decide", "decision", "decisive", "distance"], "correctIndex": 3},
+        {"question": "Welches Wort passt NICHT dazu?", "options": ["actor", "actress", "action", "apple"], "correctIndex": 3}
+      ]
+    },
+    {
+      "title": "unregelmäßige Verben nach Muster",
+      "items": [
+        {"question": "Bei welchem Verb sind Simple Past und Past Participle NICHT gleich?", "options": ["buy", "think", "catch", "speak"], "correctIndex": 3},
+        {"question": "Bei welchem Verb sind Simple Past und Past Participle NICHT gleich?", "options": ["find", "have", "break", "make"], "correctIndex": 2},
+        {"question": "Welches Verb ist NICHT unregelmäßig?", "options": ["go", "see", "play", "take"], "correctIndex": 2},
+        {"question": "Welches Verb ist NICHT unregelmäßig?", "options": ["watch", "eat", "write", "speak"], "correctIndex": 0},
+        {"question": "Bei welchem Verb ändert sich der Vokal NICHT von i zu a zu u?", "options": ["sing", "begin", "swim", "walk"], "correctIndex": 3}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Regel oder Ausnahme?",
+  "type": "sort",
+  "sets": [
+    {
+      "title": "Steigerung von Adjektiven",
+      "categories": ["folgt der Regel", "ist eine Ausnahme"],
+      "items": [
+        {"text": "small – smaller – smallest", "cat": 0},
+        {"text": "good – better – best", "cat": 1},
+        {"text": "tall – taller – tallest", "cat": 0},
+        {"text": "bad – worse – worst", "cat": 1},
+        {"text": "happy – happier – happiest", "cat": 0},
+        {"text": "far – further – furthest", "cat": 1},
+        {"text": "beautiful – more beautiful – most beautiful", "cat": 0},
+        {"text": "little – less – least", "cat": 1}
+      ],
+      "reflection": {
+        "prompt": "Warum, glaubst du, gibt es überhaupt Ausnahmen wie 'good – better – best'? Schreibe 1–2 Sätze.",
+        "sample": "Diese Wörter gehören zu den ältesten und am häufigsten benutzten Adjektiven der englischen Sprache. Weil sie so oft verwendet wurden, haben sich über Jahrhunderte eigene, unregelmäßige Formen erhalten, statt dass sie der allgemeinen Regel angepasst wurden — ähnlich wie im Deutschen 'gut – besser – am besten' auch keiner festen Regel folgt."
+      }
+    },
+    {
+      "title": "Regelmäßig oder unregelmäßig?",
+      "categories": ["folgt der Regel (+ -ed)", "ist eine Ausnahme (unregelmäßig)"],
+      "items": [
+        {"text": "walk – walked", "cat": 0},
+        {"text": "go – went", "cat": 1},
+        {"text": "play – played", "cat": 0},
+        {"text": "see – saw", "cat": 1},
+        {"text": "clean – cleaned", "cat": 0},
+        {"text": "buy – bought", "cat": 1},
+        {"text": "watch – watched", "cat": 0},
+        {"text": "think – thought", "cat": 1},
+        {"text": "visit – visited", "cat": 0},
+        {"text": "take – took", "cat": 1}
+      ],
+      "reflection": {
+        "prompt": "Welche Strategie hilft dir am besten, dir unregelmäßige Verben zu merken? Notiere kurz deine eigene Idee.",
+        "sample": "Viele Lernende gruppieren unregelmäßige Verben nach Muster (z. B. Verben, bei denen Simple Past und Past Participle gleich sind: buy–bought–bought) statt sie alle einzeln auswendig zu lernen — das reduziert die Menge an 'echten' Einzelfällen erheblich."
+      }
+    }
+  ]
+}

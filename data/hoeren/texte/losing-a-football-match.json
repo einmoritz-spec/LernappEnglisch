@@ -1,0 +1,40 @@
+{
+  "title": "Losing a Football Match",
+  "grade": 7,
+  "listening": true,
+  "text": "Hey! I have to tell you about our football match yesterday. We played against the strongest team in the league, and honestly, we lost quite badly — the final score was four to one.\n\nAt first, everyone on the team felt really disappointed, especially because we had trained so hard all month. Our coach called us together after the match and said that losing is also part of learning to play better.\n\nInstead of feeling sad for too long, we decided to watch a video of the match together today to see our mistakes. My coach says that the best players are the ones who learn from their losses instead of giving up. Next week we have another match, and I'm already looking forward to it.",
+  "questions": [
+    {"question": "What was the final score?", "options": ["One to one", "Four to one", "Two to zero", "Three to three"], "correctIndex": 1},
+    {"question": "How did the team feel after losing?", "options": ["Happy", "Disappointed", "They didn't care", "Proud"], "correctIndex": 1},
+    {
+      "question": "What did the coach say about losing?",
+      "options": ["It means you should quit", "It's part of learning to play better", "It's always the referee's fault", "It doesn't matter at all"],
+      "correctIndex": 1
+    },
+    {
+      "question": "What did the team do the next day?",
+      "options": ["Stopped playing football", "Watched a video of the match together", "Changed coach", "Played another match immediately"],
+      "correctIndex": 1
+    },
+    {
+      "question": "What attitude towards failure does the coach encourage in this story?",
+      "options": [
+        "Give up as soon as you lose a match",
+        "Blame others rather than reflecting on mistakes",
+        "Learn from mistakes instead of giving up",
+        "Losing never matters at all"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "Do you agree that losing can help you improve? Why or why not?",
+      "sample": "Yes, I agree, because losing can show you exactly what went wrong, like watching the video of the match did for the team. Without that kind of honest feedback, it's harder to know what to practise."
+    },
+    {
+      "question": "Describe a time when you learned something from a failure or mistake.",
+      "sample": "Once I failed a maths test because I didn't study enough. Afterwards, I changed how I prepared for tests, and my grades improved, similar to how the football team changed their approach after losing."
+    }
+  ]
+}

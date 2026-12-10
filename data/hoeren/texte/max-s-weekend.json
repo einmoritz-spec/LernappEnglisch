@@ -1,0 +1,40 @@
+{
+  "title": "Max's Weekend",
+  "grade": 5,
+  "listening": true,
+  "text": "On Saturday morning, Max got up early and went jogging with his dad. After breakfast, he cleaned his room because his mum asked him to help at home. In the afternoon, he met his friends at the park, and they played football for almost two hours.\n\nIn the evening, Max was very tired, so the family watched a movie together and ate popcorn. On Sunday, they visited Max's grandparents in the countryside. His grandma cooked a delicious lunch, and Max helped his grandpa in the garden. It was a busy but wonderful weekend.",
+  "questions": [
+    {
+      "question": "What did Max do before breakfast?",
+      "options": ["He cleaned his room", "He went jogging", "He played football", "He watched a movie"],
+      "correctIndex": 1
+    },
+    {
+      "question": "Why did Max clean his room?",
+      "options": ["He wanted to", "His mum asked him", "His teacher asked him", "It was messy from a party"],
+      "correctIndex": 1
+    },
+    {"question": "How long did Max play football?", "options": ["One hour", "Almost two hours", "All day", "Thirty minutes"], "correctIndex": 1},
+    {"question": "Where did the family go on Sunday?", "options": ["To the cinema", "To Max's grandparents", "To London", "To school"], "correctIndex": 1},
+    {
+      "question": "What does the text suggest about Max's relationship with his family?",
+      "options": [
+        "He spends very little time with them",
+        "He has a close, active relationship with his family",
+        "He prefers being completely alone",
+        "He often argues with his parents"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "Describe your own ideal weekend. What would you do?",
+      "sample": "My ideal weekend would include sleeping in a little, then meeting friends to do something active like playing sports, and finishing the weekend with a relaxed family dinner."
+    },
+    {
+      "question": "Why do you think spending time with grandparents, as Max did, is often described as special?",
+      "sample": "Grandparents often have more time and patience, and they can share stories and skills, like gardening, that create a different kind of connection than with parents."
+    }
+  ]
+}

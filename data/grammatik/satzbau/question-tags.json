@@ -1,0 +1,119 @@
+{
+  "id": "question-tags",
+  "title": "Question Tags",
+  "grade": 7,
+  "explanation": "question-tags.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "You like pizza, ___?", "answers": ["don't you"]},
+        {"sentence": "She isn't coming, ___?", "answers": ["is she"]},
+        {"sentence": "They can swim, ___?", "answers": ["can't they"]},
+        {"sentence": "He doesn't like coffee, ___?", "answers": ["does he"]},
+        {"sentence": "She lives here, ___?", "answers": ["doesn't she"]}
+      ],
+      [
+        {"sentence": "You play football, ___?", "answers": ["don't you"]},
+        {"sentence": "He isn't home, ___?", "answers": ["is he"]},
+        {"sentence": "They can dance, ___?", "answers": ["can't they"]},
+        {"sentence": "She doesn't like fish, ___?", "answers": ["does she"]},
+        {"sentence": "He plays tennis, ___?", "answers": ["doesn't he"]}
+      ],
+      [
+        {"sentence": "You like music, ___?", "answers": ["don't you"]},
+        {"sentence": "She isn't ready, ___?", "answers": ["is she"]},
+        {"sentence": "We can swim, ___?", "answers": ["can't we"]},
+        {"sentence": "He doesn't eat meat, ___?", "answers": ["does he"]},
+        {"sentence": "They play chess, ___?", "answers": ["don't they"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "You've finished your homework, ___?", "answers": ["haven't you"]},
+        {"sentence": "Let's go to the cinema, ___?", "answers": ["shall we"]},
+        {"sentence": "I'm right, ___? (Sonderfall)", "answers": ["aren't i"]},
+        {"sentence": "Close the door, ___? (Imperativ)", "answers": ["will you"]},
+        {"sentence": "We haven't met before, ___?", "answers": ["have we"]}
+      ],
+      [
+        {"sentence": "You've seen this film, ___?", "answers": ["haven't you"]},
+        {"sentence": "Let's have a break, ___?", "answers": ["shall we"]},
+        {"sentence": "I'm late, ___? (Sonderfall)", "answers": ["aren't i"]},
+        {"sentence": "Sit down, ___? (Imperativ)", "answers": ["will you"]},
+        {"sentence": "We haven't met, ___?", "answers": ["have we"]}
+      ],
+      [
+        {"sentence": "You've done your homework, ___?", "answers": ["haven't you"]},
+        {"sentence": "Let's try again, ___?", "answers": ["shall we"]},
+        {"sentence": "I'm correct, ___? (Sonderfall)", "answers": ["aren't i"]},
+        {"sentence": "Open the window, ___? (Imperativ)", "answers": ["will you"]},
+        {"sentence": "We haven't spoken before, ___?", "answers": ["have we"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "She had never been there before, ___?", "answers": ["had she"]},
+        {"sentence": "Nobody called, ___? (Nobody = negativ!)", "answers": ["did they"]},
+        {"sentence": "You'd better leave now, ___?", "answers": ["hadn't you"]},
+        {"sentence": "There isn't any milk left, ___?", "answers": ["is there"]},
+        {"sentence": "Nothing happened, ___?", "answers": ["did it"]}
+      ],
+      [
+        {"sentence": "She had already left, ___?", "answers": ["hadn't she"]},
+        {"sentence": "Nobody answered, ___? (Nobody = negativ)", "answers": ["did they"]},
+        {"sentence": "You'd rather stay, ___?", "answers": ["wouldn't you"]},
+        {"sentence": "There isn't any tea left, ___?", "answers": ["is there"]},
+        {"sentence": "Nothing changed, ___?", "answers": ["did it"]}
+      ],
+      [
+        {"sentence": "He had never seen it before, ___?", "answers": ["had he"]},
+        {"sentence": "Nobody complained, ___? (Nobody = negativ)", "answers": ["did they"]},
+        {"sentence": "You'd better hurry, ___?", "answers": ["hadn't you"]},
+        {"sentence": "There aren't any seats left, ___?", "answers": ["are there"]},
+        {"sentence": "Nothing happened last night, ___?", "answers": ["did it"]}
+      ]
+    ],
+    "profi": [
+      [
+        {"sentence": "Nobody has seen my keys, ___?", "answers": ["have they"]},
+        {"sentence": "Don't forget to call me, ___?", "answers": ["will you"]},
+        {"sentence": "You'd never seen that before, ___?", "answers": ["had you"]},
+        {"sentence": "Everyone enjoyed the party, ___?", "answers": ["didn't they"]},
+        {"sentence": "There's nothing left, ___?", "answers": ["is there"]},
+        {"sentence": "She used to live in Spain, ___?", "answers": ["didn't she"]}
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "Question Tags",
+      "items": [
+        {"question": "You like pizza, ___?", "options": ["don't you", "do you"], "correctIndex": 0},
+        {"question": "She isn't coming, ___?", "options": ["is she", "isn't she"], "correctIndex": 0},
+        {"question": "Let's go, ___?", "options": ["shall we", "will we"], "correctIndex": 0},
+        {"question": "I'm right, ___?", "options": ["amn't I", "aren't I"], "correctIndex": 1},
+        {"question": "Nobody called, ___?", "options": ["did they", "didn't they"], "correctIndex": 0}
+      ]
+    },
+    {
+      "title": "Question Tags Runde 2",
+      "items": [
+        {"question": "You like tea, ___?", "options": ["don't you", "do you"], "correctIndex": 0},
+        {"question": "He isn't here, ___?", "options": ["is he", "isn't he"], "correctIndex": 0},
+        {"question": "Let's go now, ___?", "options": ["shall we", "will we"], "correctIndex": 0},
+        {"question": "I'm late, ___?", "options": ["amn't I", "aren't I"], "correctIndex": 1},
+        {"question": "Nobody left, ___?", "options": ["did they", "didn't they"], "correctIndex": 0}
+      ]
+    },
+    {
+      "title": "Question Tags Runde 3",
+      "items": [
+        {"question": "You know him, ___?", "options": ["don't you", "do you"], "correctIndex": 0},
+        {"question": "She wasn't there, ___?", "options": ["was she", "wasn't she"], "correctIndex": 0},
+        {"question": "Let's start, ___?", "options": ["shall we", "will we"], "correctIndex": 0},
+        {"question": "I'm right, ___?", "options": ["amn't I", "aren't I"], "correctIndex": 1},
+        {"question": "Nobody called, ___?", "options": ["did they", "didn't they"], "correctIndex": 0}
+      ]
+    }
+  ]
+}

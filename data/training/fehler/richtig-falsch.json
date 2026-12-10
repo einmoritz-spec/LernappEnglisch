@@ -1,0 +1,36 @@
+{
+  "title": "Richtig oder falsch?",
+  "type": "truefalse",
+  "sets": [
+    {
+      "title": "Landeskunde UK & Co.",
+      "items": [
+        {"statement": "Canberra is the capital of Australia.", "true": true},
+        {"statement": "London is the capital of Scotland.", "true": false},
+        {"statement": "The London Underground is the oldest metro system in the world.", "true": true},
+        {"statement": "People in the UK drive on the right side of the road.", "true": false},
+        {"statement": "Big Ben is the name of a famous bridge in London.", "true": false}
+      ]
+    },
+    {
+      "title": "Grammatik-Fakten",
+      "items": [
+        {"statement": "'She go to school' is a correct sentence.", "true": false},
+        {"statement": "The past tense of 'go' is 'went'.", "true": true},
+        {"statement": "'Much' can make a comparative stronger, as in 'much bigger'.", "true": true},
+        {"statement": "We say 'an hour' because 'hour' starts with a vowel sound.", "true": true},
+        {"statement": "'Don't' is the short form of 'do not'.", "true": true}
+      ]
+    },
+    {
+      "title": "Alltagswissen auf Englisch",
+      "items": [
+        {"statement": "A 'weekend' consists of Saturday and Sunday.", "true": true},
+        {"statement": "'Breakfast' is a meal you eat in the evening.", "true": false},
+        {"statement": "A 'hamster' is a type of bird.", "true": false},
+        {"statement": "If it is 'cloudy', the sky is full of clouds.", "true": true},
+        {"statement": "'Homework' is work that you do at school during a lesson.", "true": false}
+      ]
+    }
+  ]
+}

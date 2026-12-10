@@ -1,0 +1,128 @@
+{
+  "id": "past-perfect",
+  "title": "Past Perfect",
+  "grade": 8,
+  "explanation": "past-perfect.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "When I arrived, the film ___ (already / start).", "answers": ["had already started"]},
+        {"sentence": "She ___ (never / see) snow before she moved to Canada.", "answers": ["had never seen"]},
+        {"sentence": "By 8 pm, we ___ (finish) dinner.", "answers": ["had finished"]},
+        {"sentence": "She ___ (finish) dinner before we arrived.", "answers": ["had finished"]},
+        {"sentence": "They ___ (leave) before the rain started.", "answers": ["had left"]}
+      ],
+      [
+        {"sentence": "By the time I called, she ___ (already / leave).", "answers": ["had already left"]},
+        {"sentence": "He ___ (never / try) sushi before that trip.", "answers": ["had never tried"]},
+        {"sentence": "By nine, they ___ (finish) the game.", "answers": ["had finished"]},
+        {"sentence": "She ___ (finish) her homework before dinner.", "answers": ["had finished"]},
+        {"sentence": "We ___ (leave) before the storm started.", "answers": ["had left"]}
+      ],
+      [
+        {"sentence": "By the time we called, he ___ (already / go).", "answers": ["had already gone"]},
+        {"sentence": "She ___ (never / see) the ocean before that summer.", "answers": ["had never seen"]},
+        {"sentence": "By ten, we ___ (pack) our bags.", "answers": ["had packed"]},
+        {"sentence": "He ___ (clean) the flat before the guests arrived.", "answers": ["had cleaned"]},
+        {"sentence": "They ___ (go) before the rain started.", "answers": ["had gone"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "I couldn't call you because I ___ (forget) my phone at home.", "answers": ["had forgotten"]},
+        {"sentence": "After she ___ (do) her homework, she watched TV. (erst Past Perfect, dann Simple Past)", "answers": ["had done"]},
+        {"sentence": "They ___ (already / leave) by the time we got there.", "answers": ["had already left"]},
+        {"sentence": "I ___ (not / see) that film before last night.", "answers": ["hadn't seen"]},
+        {"sentence": "By the time I woke up, everyone ___ (already / leave).", "answers": ["had already left"]}
+      ],
+      [
+        {"sentence": "I was upset because I ___ (forget) my ticket.", "answers": ["had forgotten"]},
+        {"sentence": "After he ___ (finish) his coffee, he left for work.", "answers": ["had finished"]},
+        {"sentence": "They ___ (already / go) by the time we called.", "answers": ["had already gone"]},
+        {"sentence": "I ___ (not / see) that film before that evening.", "answers": ["hadn't seen", "had not seen"]},
+        {"sentence": "By the time I got up, my parents ___ (already / leave).", "answers": ["had already left"]}
+      ],
+      [
+        {"sentence": "I was annoyed because I ___ (lose) my ticket.", "answers": ["had lost"]},
+        {"sentence": "After she ___ (finish) her essay, she went for a walk.", "answers": ["had finished"]},
+        {"sentence": "We ___ (already / eat) by the time they arrived.", "answers": ["had already eaten"]},
+        {"sentence": "I ___ (not / try) that restaurant before last night.", "answers": ["hadn't tried", "had not tried"]},
+        {"sentence": "By the time I woke up, my sister ___ (already / leave).", "answers": ["had already left"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "He was tired because he ___ (not / sleep) well the night before.", "answers": ["hadn't slept"]},
+        {"sentence": "By the time the ambulance arrived, the situation ___ (get) worse.", "answers": ["had gotten", "had got"]},
+        {"sentence": "___ (you / ever / be) abroad before your trip to Spain last year?", "answers": ["had you ever been"]},
+        {"sentence": "She was upset because she ___ (lose) her favourite necklace.", "answers": ["had lost"]},
+        {"sentence": "___ (you / finish) your homework before dinner?", "answers": ["had you finished"]}
+      ],
+      [
+        {"sentence": "He was upset because he ___ (not / pass) the test.", "answers": ["hadn't passed", "had not passed"]},
+        {"sentence": "By the time help arrived, the situation ___ (worsen).", "answers": ["had worsened"]},
+        {"sentence": "___ (you / ever / see) snow before you moved north?", "answers": ["had you ever seen"]},
+        {"sentence": "She was relieved because she ___ (find) her passport.", "answers": ["had found"]},
+        {"sentence": "___ (you / pack) everything before the taxi arrived?", "answers": ["had you packed"]}
+      ],
+      [
+        {"sentence": "He was upset because he ___ (not / receive) an answer.", "answers": ["hadn't received", "had not received"]},
+        {"sentence": "By the time the doctor came, the patient ___ (recover) a little.", "answers": ["had recovered"]},
+        {"sentence": "___ (you / ever / travel) alone before that journey?", "answers": ["had you ever travelled"]},
+        {"sentence": "She was thrilled because she ___ (win) the competition.", "answers": ["had won"]},
+        {"sentence": "___ (you / finish) the report before the meeting started?", "answers": ["had you finished"]}
+      ]
+    ],
+    "profi": [
+      [
+        {
+          "sentence": "She ___ (never / fly) before, so she ___ (be) nervous on the plane.",
+          "blanks": [["had never flown"], ["was"]]
+        },
+        {
+          "sentence": "By the time the firefighters ___ (arrive), the house ___ (burn) down.",
+          "blanks": [["arrived"], ["had burnt", "had burned"]]
+        },
+        {
+          "sentence": "After they ___ (eat), they ___ (go) for a walk.",
+          "blanks": [["had eaten"], ["went"]]
+        },
+        {"sentence": "I didn't recognise him because he ___ (grow) a beard.", "answers": ["had grown"]},
+        {"sentence": "When you watched it last night, ___ (you / see) the film before?", "answers": ["had you seen"]},
+        {"sentence": "The streets were wet because it ___ (rain) all night.", "answers": ["had rained", "had been raining"]}
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "Past Perfect",
+      "items": [
+        {"question": "When I arrived, they ___ already left.", "options": ["have", "had"], "correctIndex": 1},
+        {"question": "She ___ never seen snow before.", "options": ["had", "has"], "correctIndex": 0},
+        {"question": "By 8 pm, we ___ finished dinner.", "options": ["have", "had"], "correctIndex": 1},
+        {"question": "___ you ever been abroad before that trip?", "options": ["Did", "Had"], "correctIndex": 1},
+        {"question": "He was tired because he ___ not slept well.", "options": ["has", "had"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Past Perfect Runde 2",
+      "items": [
+        {"question": "When we arrived, the train ___ already left.", "options": ["have", "had"], "correctIndex": 1},
+        {"question": "She ___ never seen the sea before.", "options": ["had", "has"], "correctIndex": 0},
+        {"question": "By six, we ___ finished cooking.", "options": ["have", "had"], "correctIndex": 1},
+        {"question": "___ you ever travelled alone before that trip?", "options": ["Did", "Had"], "correctIndex": 1},
+        {"question": "He was upset because he ___ not passed the test.", "options": ["has", "had"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Past Perfect Runde 3",
+      "items": [
+        {"question": "When she called, he ___ already gone.", "options": ["have", "had"], "correctIndex": 1},
+        {"question": "They ___ never visited that city before.", "options": ["had", "has"], "correctIndex": 0},
+        {"question": "By seven, we ___ packed everything.", "options": ["have", "had"], "correctIndex": 1},
+        {"question": "___ you ever seen snow before that winter?", "options": ["Did", "Had"], "correctIndex": 1},
+        {"question": "She was relieved because she ___ found her keys.", "options": ["has", "had"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

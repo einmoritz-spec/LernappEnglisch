@@ -1,0 +1,35 @@
+{
+  "title": "My New Pet",
+  "grade": 5,
+  "text": "Last weekend, my parents gave me a wonderful surprise. When I came home from school, there was a small cage in my room. Inside the cage was a little brown hamster with soft fur and tiny black eyes. I was so happy that I could not stop smiling.\n\nI decided to call him Biscuit because his fur looks like a cookie. Every afternoon, I clean his cage and give him fresh water and food. He loves carrots and small pieces of apple. At night, Biscuit runs on his wheel for hours. My little sister thinks it is very funny to watch him.\n\nNow Biscuit is my best friend at home. I talk to him when I do my homework, and he always listens quietly. My parents say that a pet also teaches responsibility, so I try to take good care of him every single day.",
+  "questions": [
+    {"question": "Where did the narrator find the hamster?", "options": ["In the garden", "In her room", "At school", "At the pet shop"], "correctIndex": 1},
+    {
+      "question": "Why did she call him Biscuit?",
+      "options": ["Because he is small", "Because his fur looks like a cookie", "Because he likes biscuits", "Because her sister chose the name"],
+      "correctIndex": 1
+    },
+    {"question": "What does Biscuit like to eat?", "options": ["Bread and cheese", "Carrots and apple", "Chocolate", "Only water"], "correctIndex": 1},
+    {"question": "What do her parents say a pet teaches?", "options": ["Patience", "Cooking", "Responsibility", "Reading"], "correctIndex": 2},
+    {
+      "question": "What does the last paragraph suggest about the family's views on pets?",
+      "options": [
+        "They think pets are too much work",
+        "They believe pets can teach children important life skills",
+        "They regret buying the hamster",
+        "They think hamsters are boring"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "Do you think hamsters make good pets for children? Why or why not?",
+      "sample": "I think hamsters can be good pets for children because they are small, quiet and don't need to go outside. However, they are very delicate, so children need to learn to handle them gently."
+    },
+    {
+      "question": "Describe a pet you have or would like to have, and explain why.",
+      "sample": "I would like to have a dog because dogs are loyal and love to play outside. I could take it for walks every day, and it would probably keep me more active."
+    }
+  ]
+}

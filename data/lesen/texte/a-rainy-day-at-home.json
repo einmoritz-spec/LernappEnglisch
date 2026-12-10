@@ -1,0 +1,34 @@
+{
+  "title": "A Rainy Day at Home",
+  "grade": 5,
+  "text": "Last Sunday, it rained all day, so Mia and her little brother Noah could not play outside. At first, they felt a little bored, but then their mother had a great idea.\n\nThey decided to bake a chocolate cake together in the kitchen. Noah mixed the flour and sugar, while Mia cracked the eggs. After the cake was in the oven, they played a board game and listened to music.\n\nIn the afternoon, they built a cosy blanket fort in the living room and watched a film inside it. When the cake was ready, the whole family ate a piece together. Mia said that rainy days can actually be a lot of fun.",
+  "questions": [
+    {"question": "Why couldn't Mia and Noah play outside?", "options": ["They were ill", "It was raining", "It was too dark", "They had homework"], "correctIndex": 1},
+    {"question": "What did the children bake?", "options": ["Cookies", "Bread", "A chocolate cake", "Pizza"], "correctIndex": 2},
+    {
+      "question": "What did they build in the living room?",
+      "options": ["A tower of blocks", "A blanket fort", "A puppet theatre", "A tent in the garden"],
+      "correctIndex": 1
+    },
+    {
+      "question": "What does Mia think about rainy days at the end?",
+      "options": ["They are boring", "They can be fun", "They make her tired", "She doesn't like them"],
+      "correctIndex": 1
+    },
+    {
+      "question": "What does the phrase 'cosy blanket fort' suggest about the mood the children created?",
+      "options": ["It was cold and unpleasant", "It felt warm, comfortable and fun", "It was meant to scare Noah", "It made the living room messy and unusable"],
+      "correctIndex": 1
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "What would you do on a rainy day if you couldn't go outside?",
+      "sample": "I would probably read a book or play board games with my family, similar to what Mia and Noah did. I might also try baking something, since it sounds like a fun activity for a rainy afternoon."
+    },
+    {
+      "question": "Why do you think spending time with family can make a 'boring' day better?",
+      "sample": "Spending time with family can turn a boring day into a fun one because you can share activities together, talk, and laugh, which makes even simple things like baking a cake feel special."
+    }
+  ]
+}

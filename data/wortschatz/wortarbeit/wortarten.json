@@ -1,0 +1,50 @@
+{
+  "title": "Wortarten sortieren",
+  "type": "sort",
+  "sets": [
+    {
+      "title": "Nomen, Verb, Adjektiv, Adverb — Grundwortschatz",
+      "categories": ["Nomen", "Verb", "Adjektiv", "Adverb"],
+      "items": [
+        {"text": "quickly", "cat": 3},
+        {"text": "quick", "cat": 2},
+        {"text": "run", "cat": 1},
+        {"text": "runner", "cat": 0},
+        {"text": "happiness", "cat": 0},
+        {"text": "happy", "cat": 2},
+        {"text": "happily", "cat": 3},
+        {"text": "to decide", "cat": 1},
+        {"text": "decision", "cat": 0},
+        {"text": "careful", "cat": 2},
+        {"text": "carefully", "cat": 3},
+        {"text": "care", "cat": 0},
+        {"text": "to explain", "cat": 1},
+        {"text": "explanation", "cat": 0},
+        {"text": "dangerous", "cat": 2},
+        {"text": "dangerously", "cat": 3}
+      ]
+    },
+    {
+      "title": "Wortarten bei Vergleichen & Gefühlen",
+      "categories": ["Nomen", "Verb", "Adjektiv", "Adverb"],
+      "items": [
+        {"text": "nervous", "cat": 2},
+        {"text": "nervously", "cat": 3},
+        {"text": "nervousness", "cat": 0},
+        {"text": "to worry", "cat": 1},
+        {"text": "worry", "cat": 0},
+        {"text": "worried", "cat": 2},
+        {"text": "beautiful", "cat": 2},
+        {"text": "beautifully", "cat": 3},
+        {"text": "beauty", "cat": 0},
+        {"text": "to compare", "cat": 1},
+        {"text": "comparison", "cat": 0},
+        {"text": "comfortable", "cat": 2},
+        {"text": "comfortably", "cat": 3},
+        {"text": "comfort", "cat": 0},
+        {"text": "to improve", "cat": 1},
+        {"text": "improvement", "cat": 0}
+      ]
+    }
+  ]
+}

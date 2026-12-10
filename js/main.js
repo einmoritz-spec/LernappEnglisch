@@ -1,0 +1,84 @@
+// Start der App und Navigation über die Adresse (#/bereich/unterbereich/eintrag/…)
+import { $ } from './util.js';
+import { init, manifest, entries, tabById, areaById, href } from './data.js';
+import { store } from './store.js';
+import { initShell, setNav, renderSidebar, closeOverlay } from './shell.js';
+import { initDictionary } from './dictionary.js';
+import { homeView } from './views/home.js';
+import { topicView } from './views/topic.js';
+import { exerciseView, vocabView, textView, openView, verbListView } from './views/pages.js';
+import { examView } from './views/exam.js';
+import { wordListView, flashcardsView, statsView } from './views/tools.js';
+import { errorBox } from './views/common.js';
+
+const main = $('#main');
+let navIdx = -1;   // Position im Verlauf der App (für Esc = zurück)
+
+async function route(){
+  closeOverlay();
+  $('#popover').hidden = true;
+  if(history.state && typeof history.state.idx === 'number') navIdx = history.state.idx;
+  else { navIdx++; history.replaceState({ idx: navIdx }, ''); }
+  const parts = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/').filter(Boolean);
+  const [a, b, c, d, e] = parts;
+  window.scrollTo(0, 0);
+  try {
+    if(!a){ setNav({}); return homeView(main); }
+    if(a === 'wortliste'){ setNav({ page: a }); return wordListView(main); }
+    if(a === 'karteikarten'){ setNav({ page: a }); return flashcardsView(main, b && c ? `${b}/${c}` : null); }
+    if(a === 'statistik'){ setNav({ page: a }); return statsView(main); }
+
+    const tab = tabById(a);
+    if(!tab){ location.replace('#/'); return; }
+    const area = areaById(a, b);
+    if(!area){ location.replace(`#/${a}/${tab.areas[0].id}`); return; }
+    const entry = entries.find(x => x.tab === a && x.area === b && x.id === c);
+    if(!entry){ location.replace(href(entries.find(x => x.tab === a && x.area === b))); return; }
+
+    setNav({ tab: a, area: b, entry: c });
+    document.title = `${entry.title} · Englisch`;
+    store.setLast({ href: location.hash, title: entry.title });
+    main.innerHTML = '';
+    if(entry.type === 'topic') await topicView(entry, d, e, main);
+    else if(entry.type === 'exercise') await exerciseView(entry, main);
+    else if(entry.type === 'vocab') await vocabView(entry, main);
+    else if(entry.type === 'text') await textView(entry, main);
+    else if(entry.type === 'open') await openView(entry, main);
+    else if(entry.type === 'verblist') await verbListView(entry, main);
+    else if(entry.type === 'exam') await examView(entry, main);
+  } catch(err){
+    console.error(err);
+    main.innerHTML = errorBox(err.message);
+  } finally {
+    if(!a) document.title = 'Englisch';
+  }
+}
+
+// Häkchen in der Seitenleiste aktuell halten
+window.addEventListener('progress', () => {
+  document.querySelectorAll('.side-item').forEach(a => {
+    const key = a.getAttribute('href').replace(/^#\//, '');
+    if(store.prefixDone(key) && !a.querySelector('.done')){
+      a.querySelector('.grade')?.remove();
+      a.insertAdjacentHTML('beforeend', '<svg class="done"><use href="#i-check"/></svg>');
+    }
+  });
+  document.querySelectorAll('.side-sub').forEach(s => {
+    const anchor = s.dataset.anchor, h = s.getAttribute('href').replace(/^#\//, '');
+    const key = anchor && anchor.startsWith('set-') ? `${h}/${anchor.slice(4)}` : (anchor ? `${h}/${anchor === 'zuordnen' ? 'zuordnen' : anchor}` : h);
+    const done = anchor ? store.isDone(key) : store.prefixDone(h);
+    if(done && !s.querySelector('.done')) s.insertAdjacentHTML('beforeend', '<svg class="done"><use href="#i-check"/></svg>');
+  });
+});
+
+(async function start(){
+  try {
+    await init();
+    initShell();
+    await initDictionary().catch(() => {});
+    window.addEventListener('hashchange', route);
+    route();
+  } catch(err){
+    main.innerHTML = errorBox('Die Inhalte konnten nicht geladen werden. Die App muss über einen Webserver geöffnet werden (z. B. GitHub Pages), nicht direkt als Datei. ' + err.message);
+  }
+})();

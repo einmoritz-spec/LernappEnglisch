@@ -1,0 +1,41 @@
+{
+  "title": "Anagramme",
+  "type": "anagram",
+  "sets": [
+    {
+      "title": "Themenwortschatz",
+      "items": [
+        {"context": "The opposite of 'boring' is ___.", "answer": "exciting"},
+        {"context": "A place where you catch a plane is an ___.", "answer": "airport"},
+        {"context": "If you don't remember something, you ___ it.", "answer": "forget"},
+        {"context": "A person who teaches you at school is a ___.", "answer": "teacher"},
+        {"context": "The meal you eat in the evening is called ___.", "answer": "dinner"},
+        {"context": "If something is not expensive, it is ___.", "answer": "cheap"},
+        {"context": "A long trip from one place to another is a ___.", "answer": "journey"},
+        {"context": "The place where you live with your family is your ___.", "answer": "home"}
+      ]
+    },
+    {
+      "title": "unregelmäßige Verben (Past Participle)",
+      "items": [
+        {"context": "'to write' in the Past Participle is ___.", "answer": "written"},
+        {"context": "'to speak' in the Past Participle is ___.", "answer": "spoken"},
+        {"context": "'to break' in the Past Participle is ___.", "answer": "broken"},
+        {"context": "'to choose' in the Past Participle is ___.", "answer": "chosen"},
+        {"context": "'to forget' in the Past Participle is ___.", "answer": "forgotten"},
+        {"context": "'to steal' in the Past Participle is ___.", "answer": "stolen"},
+        {"context": "'to drive' in the Past Participle is ___.", "answer": "driven"}
+      ]
+    },
+    {
+      "title": "False Friends",
+      "items": [
+        {"context": "'to become' really means 'werden', NOT 'bekommen'. The word for 'bekommen' is ___.", "answer": "get"},
+        {"context": "A poison is called 'poison', NOT 'gift'. In English, ___ means 'Geschenk'.", "answer": "gift"},
+        {"context": "The boss at work is called your ___, not 'chef' (that's a cook!).", "answer": "boss"},
+        {"context": "The German word 'sensibel' is ___ in English.", "answer": "sensitive"},
+        {"context": "A 'Handy' does not exist in English — it's called a mobile ___.", "answer": "phone"}
+      ]
+    }
+  ]
+}

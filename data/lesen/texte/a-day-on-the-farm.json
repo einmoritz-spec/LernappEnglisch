@@ -1,0 +1,35 @@
+{
+  "title": "A Day on the Farm",
+  "grade": 5,
+  "text": "Last Friday, our class visited a farm outside the city. As soon as we arrived, the farmer showed us around and introduced us to the animals. There were cows, sheep, chickens, and even two friendly goats.\n\nWe helped feed the chickens and collected fresh eggs from the henhouse. Some students were a little afraid of the big cows at first, but soon everyone wanted to pet them. In the afternoon, we learned how the farmer makes cheese and butter from milk.\n\nBefore we left, the farmer gave each of us a small bag of vegetables from the garden. Everyone agreed that seeing where our food comes from was really interesting, and some students even said they want to become farmers one day.",
+  "questions": [
+    {"question": "When did the class visit the farm?", "options": ["Last Monday", "Last Friday", "This morning", "Yesterday"], "correctIndex": 1},
+    {
+      "question": "What did the students help with?",
+      "options": ["Milking cows", "Feeding chickens and collecting eggs", "Planting vegetables", "Cleaning the barn"],
+      "correctIndex": 1
+    },
+    {"question": "What did they learn to make in the afternoon?", "options": ["Bread", "Cheese and butter", "Jam", "Ice cream"], "correctIndex": 1},
+    {"question": "What did the farmer give them before they left?", "options": ["Eggs", "Milk", "A bag of vegetables", "Nothing"], "correctIndex": 2},
+    {
+      "question": "Why did some students change their minds about the cows during the visit?",
+      "options": [
+        "The farmer forced them to touch the cows",
+        "Getting closer to the animals made them seem less scary",
+        "The cows were moved to a different field",
+        "They had read about cows before the trip"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "Do you think it's important for children to visit farms and learn where food comes from? Why?",
+      "sample": "Yes, I think it's important because many children today don't know how food is produced. Seeing it directly, like collecting eggs or learning how cheese is made, helps them understand and appreciate food more."
+    },
+    {
+      "question": "Would you like to be a farmer one day? Why or why not?",
+      "sample": "I'm not sure I would like to be a farmer, because it seems like very hard physical work every day. But I do think it would be interesting to work closely with animals and nature."
+    }
+  ]
+}

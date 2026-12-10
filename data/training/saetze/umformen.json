@@ -1,0 +1,54 @@
+{
+  "title": "Sätze umformen",
+  "type": "free",
+  "sets": [
+    {
+      "title": "Aktiv → Passiv",
+      "items": [
+        {"task": "Aktiv → Passiv:", "answers": ["the letter is written by tom", "the letter is written"], "sentence": "Tom writes the letter."},
+        {"task": "Aktiv → Passiv:", "answers": ["this house was built in 1990"], "sentence": "They built this house in 1990."},
+        {"task": "Aktiv → Passiv:", "answers": ["english is spoken all over the world"], "sentence": "People speak English all over the world."},
+        {"task": "Aktiv → Passiv:", "answers": ["the project has been finished", "the project has been finished by her"], "sentence": "She has finished the project."},
+        {"task": "Aktiv → Passiv:", "answers": ["your room must be cleaned"], "sentence": "You must clean your room."}
+      ]
+    },
+    {
+      "title": "Direkte → Indirekte Rede (einfach)",
+      "items": [
+        {"task": "Tom said: \"I am tired.\" → He said", "answers": ["he was tired", "he said he was tired"]},
+        {"task": "She said: \"I like pizza.\" → She said", "answers": ["she liked pizza", "she said she liked pizza"]},
+        {"task": "They said: \"We are watching a film.\" → They said", "answers": ["they were watching a film", "they said they were watching a film"]},
+        {
+          "task": "He said: \"I will help you.\" → He said",
+          "answers": ["he would help me", "he said he would help me", "he would help you", "he said he would help you"]
+        },
+        {"task": "She said: \"I have finished my homework.\" → She said", "answers": ["she had finished her homework", "she said she had finished her homework"]}
+      ]
+    },
+    {
+      "title": "Sätze mit vorgegebenem Wort umformen",
+      "items": [
+        {
+          "task": "Umformen mit 'since': He moved here in 2019 and still lives here.",
+          "answers": ["he has lived here since 2019", "he's lived here since 2019", "he has been living here since 2019"]
+        },
+        {"task": "Umformen mit 'better': I like tea more than coffee.", "answers": ["i like tea better than coffee"]},
+        {"task": "Umformen mit 'must': It is necessary to wear a helmet.", "answers": ["you must wear a helmet"]},
+        {
+          "task": "Umformen mit 'as … as': My brother and I are the same height.",
+          "answers": [
+            "my brother is as tall as me",
+            "my brother is as tall as i am",
+            "i am as tall as my brother",
+            "i'm as tall as my brother",
+            "i am as tall as my brother is"
+          ]
+        },
+        {
+          "task": "Umformen mit 'too': The coffee was so hot that I couldn't drink it.",
+          "answers": ["the coffee was too hot to drink", "the coffee was too hot for me to drink"]
+        }
+      ]
+    }
+  ]
+}

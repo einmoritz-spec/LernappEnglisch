@@ -1,0 +1,16 @@
+{
+  "title": "Tiere & Natur",
+  "grade": 6,
+  "words": [
+    {"en": "lion", "de": "Löwe"},
+    {"en": "elephant", "de": "Elefant"},
+    {"en": "bird", "de": "Vogel"},
+    {"en": "insect", "de": "Insekt"},
+    {"en": "nature", "de": "Natur"},
+    {"en": "river", "de": "Fluss"},
+    {"en": "mountain", "de": "Berg"},
+    {"en": "lake", "de": "See"},
+    {"en": "wild", "de": "wild"},
+    {"en": "to protect", "de": "schützen"}
+  ]
+}

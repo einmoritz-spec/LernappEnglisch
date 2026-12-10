@@ -1,0 +1,124 @@
+{
+  "id": "modalverben",
+  "title": "Modalverben",
+  "grade": 6,
+  "explanation": "modalverben.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "I ___ swim very well.", "answers": ["can"]},
+        {"sentence": "You ___ do your homework before dinner.", "answers": ["must"]},
+        {"sentence": "She ___ speak French and German.", "answers": ["can"]},
+        {"sentence": "We ___ wear a seatbelt in the car.", "answers": ["must"]},
+        {"sentence": "He ___ ride a bike when he was five.", "answers": ["could"]},
+        {"sentence": "You ___ be quiet in the library.", "answers": ["must"]}
+      ],
+      [
+        {"sentence": "I ___ ride a bike very well.", "answers": ["can"]},
+        {"sentence": "You ___ finish your homework before dinner.", "answers": ["must"]},
+        {"sentence": "She ___ play the violin beautifully.", "answers": ["can"]},
+        {"sentence": "We ___ wear helmets when cycling.", "answers": ["must"]},
+        {"sentence": "He ___ swim when he was six.", "answers": ["could"]}
+      ],
+      [
+        {"sentence": "I ___ speak a little Spanish.", "answers": ["can"]},
+        {"sentence": "You ___ brush your teeth every day.", "answers": ["must"]},
+        {"sentence": "She ___ sing very well.", "answers": ["can"]},
+        {"sentence": "We ___ listen to the teacher.", "answers": ["must"]},
+        {"sentence": "He ___ read when he was four.", "answers": ["could"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "You ___ smoke in this building.", "answers": ["mustn't", "must not"]},
+        {"sentence": "You look tired. You ___ rest a bit.", "answers": ["should"]},
+        {"sentence": "When I was little, I ___ climb trees very fast.", "answers": ["could"]},
+        {"sentence": "You ___ eat more vegetables — it's healthier.", "answers": ["should"]},
+        {"sentence": "___ you help me carry these bags, please?", "answers": ["could", "can"]},
+        {"sentence": "Students ___ not use their phones during the exam.", "answers": ["must"]}
+      ],
+      [
+        {"sentence": "You ___ shout in the library.", "answers": ["mustn't", "must not"]},
+        {"sentence": "You look ill. You ___ see a doctor.", "answers": ["should"]},
+        {"sentence": "When I was young, I ___ climb any tree.", "answers": ["could"]},
+        {"sentence": "You ___ drink more water — it's good for you.", "answers": ["should"]},
+        {"sentence": "___ you pass me the salt, please?", "answers": ["could", "can"]}
+      ],
+      [
+        {"sentence": "You ___ run near the pool.", "answers": ["mustn't", "must not"]},
+        {"sentence": "You look upset. You ___ talk to someone.", "answers": ["should"]},
+        {"sentence": "As a child, I ___ stay up late on weekends.", "answers": ["could"]},
+        {"sentence": "You ___ apologise — it would help.", "answers": ["should"]},
+        {"sentence": "___ you lend me a pen, please?", "answers": ["could", "can"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "It ___ rain later, the sky looks dark.", "answers": ["might", "may"]},
+        {"sentence": "___ I open the window, please?", "answers": ["may", "could", "can"]},
+        {"sentence": "He ___ be at home — his car isn't there. (Vermutung)", "answers": ["might not", "may not"]},
+        {"sentence": "You ___ run in the corridor, it's dangerous.", "answers": ["mustn't", "must not"]},
+        {"sentence": "You ___ come to the party — it's totally up to you.", "answers": ["don't have to", "needn't"]}
+      ],
+      [
+        {"sentence": "It ___ snow tonight, look at the sky.", "answers": ["might", "may"]},
+        {"sentence": "___ I ask you something?", "answers": ["may", "could", "can"]},
+        {"sentence": "She ___ be busy — she's not answering.", "answers": ["might", "may"]},
+        {"sentence": "You ___ park here, it's not allowed.", "answers": ["mustn't", "must not"]},
+        {"sentence": "You ___ stay if you don't want to.", "answers": ["don't have to", "needn't"]}
+      ],
+      [
+        {"sentence": "It ___ rain tomorrow, the forecast isn't sure.", "answers": ["might", "may"]},
+        {"sentence": "___ I use your phone for a moment?", "answers": ["may", "could", "can"]},
+        {"sentence": "He ___ still be at work — I'm not sure.", "answers": ["might", "may"]},
+        {"sentence": "You ___ touch that, it's very hot.", "answers": ["mustn't", "must not"]},
+        {"sentence": "You ___ bring a gift, it's optional.", "answers": ["don't have to", "needn't"]}
+      ]
+    ],
+    "profi": [
+      [
+        {
+          "sentence": "You ___ (nicht müssen) wear a uniform at our school — it's optional.",
+          "answers": ["don't have to", "do not have to", "needn't", "don't need to"]
+        },
+        {"sentence": "You ___ (nicht dürfen) use your phone during the test.", "answers": ["mustn't", "must not"]},
+        {"sentence": "He ___ (Vermutung: muss) be at home — his car is outside.", "answers": ["must"]},
+        {"sentence": "She ___ (Vermutung: kann nicht) be at school — she's ill in bed.", "answers": ["can't", "cannot"]},
+        {"sentence": "___ (höflich: dürfen) I borrow your pen, please?", "answers": ["may", "could"]},
+        {"sentence": "You ___ (sollte) apologise to her — she's really upset.", "answers": ["should", "ought to"]}
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "Modalverben",
+      "items": [
+        {"question": "You ___ wear a helmet.", "options": ["must", "can", "might"], "correctIndex": 0},
+        {"question": "She ___ speak three languages.", "options": ["must", "can", "should"], "correctIndex": 1},
+        {"question": "You ___ smoke here.", "options": ["mustn't", "don't have to", "should"], "correctIndex": 0},
+        {"question": "You look tired, you ___ rest.", "options": ["must", "should", "can"], "correctIndex": 1},
+        {"question": "It ___ rain later.", "options": ["must", "might", "should"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Modalverben Runde 2",
+      "items": [
+        {"question": "You ___ wear a seatbelt.", "options": ["must", "might", "would"], "correctIndex": 0},
+        {"question": "She ___ play chess very well.", "options": ["must", "can", "should"], "correctIndex": 1},
+        {"question": "You ___ shout here.", "options": ["mustn't", "don't have to", "should"], "correctIndex": 0},
+        {"question": "You look pale, you ___ sit down.", "options": ["must", "should", "can"], "correctIndex": 1},
+        {"question": "It ___ rain later.", "options": ["must", "might", "can"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Modalverben Runde 3",
+      "items": [
+        {"question": "You ___ lock the door at night.", "options": ["must", "can", "might"], "correctIndex": 0},
+        {"question": "He ___ speak three languages.", "options": ["must", "can", "should"], "correctIndex": 1},
+        {"question": "You ___ touch that wire.", "options": ["mustn't", "don't have to", "should"], "correctIndex": 0},
+        {"question": "You seem tired, you ___ rest.", "options": ["must", "should", "can"], "correctIndex": 1},
+        {"question": "It ___ snow tomorrow.", "options": ["must", "might", "can"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

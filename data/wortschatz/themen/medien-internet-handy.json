@@ -1,0 +1,26 @@
+{
+  "title": "Medien, Internet & Handy",
+  "grade": 8,
+  "words": [
+    {"en": "screen", "de": "Bildschirm"},
+    {"en": "to download", "de": "herunterladen"},
+    {"en": "to upload", "de": "hochladen"},
+    {"en": "password", "de": "Passwort"},
+    {"en": "device", "de": "Gerät"},
+    {"en": "social media", "de": "soziale Medien"},
+    {"en": "to post", "de": "posten/veröffentlichen"},
+    {"en": "comment", "de": "Kommentar"},
+    {"en": "advertisement", "de": "Werbung"},
+    {"en": "to search for", "de": "suchen nach"},
+    {"en": "app", "de": "App/Anwendung"},
+    {"en": "to charge (a phone)", "de": "aufladen (Handy)"},
+    {"en": "battery", "de": "Akku"},
+    {"en": "to text (someone)", "de": "eine SMS/Nachricht schicken"},
+    {"en": "to go viral", "de": "sich rasant verbreiten"},
+    {"en": "screen time", "de": "Bildschirmzeit"},
+    {"en": "influencer", "de": "Influencer(in)"},
+    {"en": "to scroll", "de": "scrollen/wischen"},
+    {"en": "privacy", "de": "Privatsphäre"},
+    {"en": "fake news", "de": "Falschmeldungen"}
+  ]
+}

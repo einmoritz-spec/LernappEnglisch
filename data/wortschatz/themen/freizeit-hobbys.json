@@ -1,0 +1,16 @@
+{
+  "title": "Freizeit & Hobbys",
+  "grade": 5,
+  "words": [
+    {"en": "hobby", "de": "Hobby"},
+    {"en": "to swim", "de": "schwimmen"},
+    {"en": "to paint", "de": "malen"},
+    {"en": "team", "de": "Mannschaft"},
+    {"en": "weekend", "de": "Wochenende"},
+    {"en": "to relax", "de": "sich entspannen"},
+    {"en": "board game", "de": "Brettspiel"},
+    {"en": "to collect", "de": "sammeln"},
+    {"en": "member", "de": "Mitglied"},
+    {"en": "free time", "de": "Freizeit"}
+  ]
+}

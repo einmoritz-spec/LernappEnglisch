@@ -1,0 +1,35 @@
+{
+  "title": "My Favourite Book",
+  "grade": 7,
+  "text": "My favourite book is called \"The Secret Island,\" and I have read it three times already. It tells the story of four children who find a hidden island while sailing on a lake near their home.\n\nOn the island, the children build a small house, catch fish, and grow their own vegetables because nobody knows they are there. At first, I thought the story would be boring, but it quickly became really exciting, especially when a storm almost destroys their little house.\n\nWhat I love most about the book is that the children have to solve problems by themselves, without any help from adults. It makes me think about what I would do in the same situation. I have already recommended the book to two of my friends, and both of them loved it too.",
+  "questions": [
+    {"question": "How many times has the narrator read the book?", "options": ["Once", "Twice", "Three times", "Four times"], "correctIndex": 2},
+    {"question": "Where do the children find the island?", "options": ["In the sea", "On a lake", "In the mountains", "In a forest"], "correctIndex": 1},
+    {"question": "What almost destroys their house?", "options": ["A fire", "A storm", "An animal", "Another group of children"], "correctIndex": 1},
+    {
+      "question": "What does the narrator like most about the book?",
+      "options": ["The pictures", "The children solving problems alone", "The length of the book", "The ending"],
+      "correctIndex": 1
+    },
+    {
+      "question": "Why does the narrator most likely enjoy that the children solve problems without adult help?",
+      "options": [
+        "It makes the story less realistic",
+        "It lets her imagine what she would do in the same situation",
+        "It means there is no real conflict in the story",
+        "It makes the book shorter and easier to read"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "What is your favourite book, and why do you like it?",
+      "sample": "My favourite book is a fantasy story about a group of friends going on an adventure. I like it because the characters feel real and the story keeps surprising me right until the end."
+    },
+    {
+      "question": "Why do you think stories about children solving problems alone, without adults, are popular?",
+      "sample": "I think readers enjoy imagining themselves in that situation and wondering what they would do. It also makes the characters seem braver and more independent, which can be exciting to read about."
+    }
+  ]
+}

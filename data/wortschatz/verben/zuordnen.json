@@ -1,0 +1,51 @@
+{
+  "title": "Formen zuordnen",
+  "type": "match",
+  "sets": [
+    {
+      "title": "Grundform → Simple Past (1)",
+      "pairs": [
+        {"left": "go", "right": "went"},
+        {"left": "see", "right": "saw"},
+        {"left": "eat", "right": "ate"},
+        {"left": "drink", "right": "drank"},
+        {"left": "give", "right": "gave"},
+        {"left": "take", "right": "took"},
+        {"left": "write", "right": "wrote"},
+        {"left": "speak", "right": "spoke"},
+        {"left": "break", "right": "broke"},
+        {"left": "drive", "right": "drove"}
+      ]
+    },
+    {
+      "title": "Grundform → Simple Past (2)",
+      "pairs": [
+        {"left": "buy", "right": "bought"},
+        {"left": "catch", "right": "caught"},
+        {"left": "think", "right": "thought"},
+        {"left": "teach", "right": "taught"},
+        {"left": "bring", "right": "brought"},
+        {"left": "find", "right": "found"},
+        {"left": "sell", "right": "sold"},
+        {"left": "tell", "right": "told"},
+        {"left": "leave", "right": "left"},
+        {"left": "lose", "right": "lost"}
+      ]
+    },
+    {
+      "title": "Grundform → Past Participle",
+      "pairs": [
+        {"left": "go", "right": "gone"},
+        {"left": "see", "right": "seen"},
+        {"left": "eat", "right": "eaten"},
+        {"left": "drink", "right": "drunk"},
+        {"left": "give", "right": "given"},
+        {"left": "take", "right": "taken"},
+        {"left": "write", "right": "written"},
+        {"left": "speak", "right": "spoken"},
+        {"left": "break", "right": "broken"},
+        {"left": "know", "right": "known"}
+      ]
+    }
+  ]
+}

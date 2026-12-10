@@ -1,0 +1,29 @@
+{
+  "title": "Wortfamilien bauen",
+  "type": "free",
+  "instruction": "Bilde aus dem Wort in Großbuchstaben die passende Form.",
+  "sets": [
+    {
+      "title": "Berufe & Arbeitswelt",
+      "items": [
+        {"task": "ECONOMY", "sentence": "The country is in a difficult ___ situation.", "answers": ["economic"]},
+        {"task": "EMPLOY", "sentence": "After the factory closed, ___ rates in the town rose sharply.", "answers": ["unemployment"]},
+        {"task": "SUCCEED", "sentence": "She became a very ___ businesswoman.", "answers": ["successful"]},
+        {"task": "DECIDE", "sentence": "He made a very quick ___ about the job offer.", "answers": ["decision"]},
+        {"task": "CARE", "sentence": "You must fill in this form ___ .", "answers": ["carefully"]},
+        {"task": "HAPPY", "sentence": "The staff seemed rather ___ with their new manager.", "answers": ["unhappy"]}
+      ]
+    },
+    {
+      "title": "Umwelt & Klimawandel",
+      "items": [
+        {"task": "POLLUTE", "sentence": "Air ___ is a serious problem in big cities.", "answers": ["pollution"]},
+        {"task": "DANGER", "sentence": "Climate change is becoming increasingly ___ .", "answers": ["dangerous"]},
+        {"task": "PROTECT", "sentence": "We need better ___ for endangered animals.", "answers": ["protection"]},
+        {"task": "POSSIBLE", "sentence": "It is ___ to stop climate change without global cooperation.", "answers": ["impossible"]},
+        {"task": "WASTE", "sentence": "Plastic bags are extremely ___ , because they take decades to decompose.", "answers": ["wasteful"]},
+        {"task": "AWARE", "sentence": "There is a growing ___ of environmental problems.", "answers": ["awareness"]}
+      ]
+    }
+  ]
+}

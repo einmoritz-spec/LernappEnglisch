@@ -1,0 +1,125 @@
+{
+  "id": "indirekte-rede",
+  "title": "Indirekte Rede",
+  "grade": 9,
+  "explanation": "indirekte-rede.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "Tom said: \"I am tired.\" → He said (that) he ___ tired.", "answers": ["was"]},
+        {"sentence": "She said: \"I like pizza.\" → She said (that) she ___ pizza.", "answers": ["liked"]},
+        {"sentence": "He said: \"I will help you.\" → He said (that) he ___ help me.", "answers": ["would"]},
+        {"sentence": "He said: \"I am hungry.\" → He said (that) he ___ hungry.", "answers": ["was"]},
+        {"sentence": "She said: \"I don't like coffee.\" → She said (that) she ___ coffee.", "answers": ["didn't like"]}
+      ],
+      [
+        {"sentence": "Tom said: \"I am happy.\" → He said (that) he ___ happy.", "answers": ["was"]},
+        {"sentence": "She said: \"I love music.\" → She said (that) she ___ music.", "answers": ["loved"]},
+        {"sentence": "He said: \"I will come.\" → He said (that) he ___ come.", "answers": ["would"]},
+        {"sentence": "She said: \"I am busy.\" → She said (that) she ___ busy.", "answers": ["was"]},
+        {"sentence": "He said: \"I don't know.\" → He said (that) he ___ know.", "answers": ["didn't know"]}
+      ],
+      [
+        {"sentence": "Tom said: \"I am bored.\" → He said (that) he ___ bored.", "answers": ["was"]},
+        {"sentence": "She said: \"I like art.\" → She said (that) she ___ art.", "answers": ["liked"]},
+        {"sentence": "He said: \"I will try.\" → He said (that) he ___ try.", "answers": ["would"]},
+        {"sentence": "She said: \"I am ready.\" → She said (that) she ___ ready.", "answers": ["was"]},
+        {"sentence": "He said: \"I don't understand.\" → He said (that) he ___ understand.", "answers": ["didn't understand"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "\"Where do you live?\" → He asked where I ___.", "answers": ["lived"]},
+        {"sentence": "\"Are you coming?\" → She asked if I ___ coming.", "answers": ["was"]},
+        {"sentence": "\"Close the door!\" → She told him ___ the door.", "answers": ["to close"]},
+        {"sentence": "\"What is your name?\" → He asked what my name ___.", "answers": ["was"]},
+        {"sentence": "\"I can swim.\" → She said (that) she ___ swim.", "answers": ["could"]}
+      ],
+      [
+        {"sentence": "\"Where do you work?\" → He asked where I ___.", "answers": ["worked"]},
+        {"sentence": "\"Are you ready?\" → She asked if I ___ ready.", "answers": ["was"]},
+        {"sentence": "\"Sit down!\" → She told him ___ down.", "answers": ["to sit"]},
+        {"sentence": "\"What is your job?\" → He asked what my job ___.", "answers": ["was"]},
+        {"sentence": "\"I can drive.\" → She said (that) she ___ drive.", "answers": ["could"]}
+      ],
+      [
+        {"sentence": "\"Where do you study?\" → He asked where I ___.", "answers": ["studied"]},
+        {"sentence": "\"Are you hungry?\" → She asked if I ___ hungry.", "answers": ["was"]},
+        {"sentence": "\"Wait here!\" → She told him ___ there.", "answers": ["to wait"]},
+        {"sentence": "\"What is your name?\" → He asked what my name ___.", "answers": ["was"]},
+        {"sentence": "\"I can cook.\" → She said (that) she ___ cook.", "answers": ["could"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "\"I have finished my homework.\" → She said (that) she ___ her homework.", "answers": ["had finished"]},
+        {"sentence": "\"Don't be late!\" → He told us ___ late.", "answers": ["not to be"]},
+        {"sentence": "\"I saw him yesterday.\" → She said (that) she ___ him the day before.", "answers": ["had seen"]},
+        {"sentence": "\"I will call you tomorrow.\" → He said (that) he ___ call me the next day.", "answers": ["would"]},
+        {"sentence": "\"Open your books!\" → The teacher told us ___ our books.", "answers": ["to open"]}
+      ],
+      [
+        {"sentence": "\"I have lost my keys.\" → She said (that) she ___ her keys.", "answers": ["had lost"]},
+        {"sentence": "\"Don't shout!\" → He told us ___ shout.", "answers": ["not to"]},
+        {"sentence": "\"I saw him last week.\" → She said (that) she ___ him the week before.", "answers": ["had seen"]},
+        {"sentence": "\"I will call tomorrow.\" → He said (that) he ___ call the next day.", "answers": ["would"]},
+        {"sentence": "\"Close your books!\" → The teacher told us ___ our books.", "answers": ["to close"]}
+      ],
+      [
+        {"sentence": "\"I have finished my project.\" → She said (that) she ___ her project.", "answers": ["had finished"]},
+        {"sentence": "\"Don't run!\" → He told us ___ run.", "answers": ["not to"]},
+        {"sentence": "\"I met him last month.\" → She said (that) she ___ him the month before.", "answers": ["had met"]},
+        {"sentence": "\"I will help tomorrow.\" → He said (that) he ___ help the next day.", "answers": ["would"]},
+        {"sentence": "\"Open the windows!\" → The teacher told us ___ the windows.", "answers": ["to open"]}
+      ]
+    ],
+    "profi": [
+      [
+        {"sentence": "\"I'm leaving tomorrow,\" she said. → She said she ___ the next day.", "answers": ["was leaving"]},
+        {"sentence": "\"Have you ever been to Rome?\" he asked me. → He asked me if I ___ to Rome.", "answers": ["had ever been"]},
+        {"sentence": "\"Don't touch anything!\" the guide told us. → The guide told us ___ anything.", "answers": ["not to touch"]},
+        {"sentence": "\"Where did you buy that jacket?\" → She asked me where I ___ that jacket.", "answers": ["had bought"]},
+        {
+          "sentence": "\"We can meet here,\" he said. → He said we ___ meet ___.",
+          "blanks": [["could"], ["there"]]
+        },
+        {
+          "sentence": "\"I will finish it today,\" Tom promised. → Tom promised he ___ it ___.",
+          "blanks": [["would finish"], ["that day"]]
+        }
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "Indirekte Rede",
+      "items": [
+        {"question": "'I am tired,' she said. → She said she ___ tired.", "options": ["is", "was"], "correctIndex": 1},
+        {"question": "'I like pizza,' he said. → He said he ___ pizza.", "options": ["likes", "liked"], "correctIndex": 1},
+        {"question": "'I will help,' she said. → She said she ___ help.", "options": ["will", "would"], "correctIndex": 1},
+        {"question": "'Where do you live?' → He asked where I ___.", "options": ["live", "lived"], "correctIndex": 1},
+        {"question": "'Close the door!' → She told him ___ the door.", "options": ["close", "to close"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Indirekte Rede Runde 2",
+      "items": [
+        {"question": "'I am happy,' she said. → She said she ___ happy.", "options": ["is", "was"], "correctIndex": 1},
+        {"question": "'I like tea,' he said. → He said he ___ tea.", "options": ["likes", "liked"], "correctIndex": 1},
+        {"question": "'I will come,' she said. → She said she ___ come.", "options": ["will", "would"], "correctIndex": 1},
+        {"question": "'Where do you live?' → He asked where I ___.", "options": ["live", "lived"], "correctIndex": 1},
+        {"question": "'Sit down!' → She told him ___ down.", "options": ["sit", "to sit"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Indirekte Rede Runde 3",
+      "items": [
+        {"question": "'I am tired,' he said. → He said he ___ tired.", "options": ["is", "was"], "correctIndex": 1},
+        {"question": "'I love music,' she said. → She said she ___ music.", "options": ["loves", "loved"], "correctIndex": 1},
+        {"question": "'I will help,' he said. → He said he ___ help.", "options": ["will", "would"], "correctIndex": 1},
+        {"question": "'What do you want?' → He asked what I ___.", "options": ["want", "wanted"], "correctIndex": 1},
+        {"question": "'Close the door!' → She told him ___ the door.", "options": ["close", "to close"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

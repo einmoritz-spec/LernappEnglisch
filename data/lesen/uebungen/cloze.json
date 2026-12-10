@@ -1,0 +1,17 @@
+{
+  "title": "Cloze-Tests",
+  "type": "gaptext",
+  "instruction": "Setze in jede Lücke genau ein passendes Wort ein.",
+  "sets": [
+    {
+      "title": "A Trip to London",
+      "text": "Last summer, my family and I ___ on a trip to London. We stayed ___ a small hotel near the river Thames. Every morning, we ___ around the city and visited famous places like Big Ben ___ the London Eye. On the third day, it started ___ rain, so we decided to visit a museum instead. ___ museum was free, which surprised us a lot. In ___ evening, we ate fish and chips in a traditional pub. ___ was one of the best holidays we have ever had. ___ year, we are planning to go to Paris instead, ___ my sister wants to see the Eiffel Tower.",
+      "blanks": [["went"], ["in"], ["walked"], ["and"], ["to"], ["The"], ["the"], ["It"], ["Next"], ["because"]]
+    },
+    {
+      "title": "The History of Chocolate",
+      "text": "Chocolate comes from the cacao bean, which grows ___ trees in hot, tropical countries. The ancient Maya ___ among the first to make a drink from cacao beans, ___ than two thousand years ago. They believed chocolate was a ___ from the gods and often used it in religious ___. When Europeans discovered chocolate in the 16th century, ___ became very popular, especially among rich people. At ___, it was mostly drunk as a bitter liquid, not ___ as a sweet solid bar. Sugar was later added to ___ it taste better. Today, chocolate is enjoyed by millions ___ people all over the world.",
+      "blanks": [["on"], ["were"], ["more"], ["gift"], ["ceremonies"], ["it"], ["first"], ["eaten"], ["make"], ["of"]]
+    }
+  ]
+}

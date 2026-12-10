@@ -1,0 +1,39 @@
+{
+  "title": "Formen wählen",
+  "type": "mc",
+  "sets": [
+    {
+      "title": "Simple Past (1)",
+      "items": [
+        {"question": "go — Simple Past?", "options": ["goed", "went", "gone"], "correctIndex": 1},
+        {"question": "see — Simple Past?", "options": ["seed", "saw", "seen"], "correctIndex": 1},
+        {"question": "buy — Simple Past?", "options": ["buyed", "bought", "boughted"], "correctIndex": 1},
+        {"question": "think — Simple Past?", "options": ["thinked", "thought", "thoughted"], "correctIndex": 1},
+        {"question": "break — Simple Past?", "options": ["breaked", "broke", "broken"], "correctIndex": 1},
+        {"question": "begin — Simple Past?", "options": ["begun", "began", "beginned"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Simple Past (2)",
+      "items": [
+        {"question": "catch — Simple Past?", "options": ["catched", "caught", "caughted"], "correctIndex": 1},
+        {"question": "fly — Simple Past?", "options": ["flied", "flew", "flown"], "correctIndex": 1},
+        {"question": "swim — Simple Past?", "options": ["swimmed", "swam", "swum"], "correctIndex": 1},
+        {"question": "write — Simple Past?", "options": ["writed", "wrote", "written"], "correctIndex": 1},
+        {"question": "steal — Simple Past?", "options": ["stealed", "stole", "stolen"], "correctIndex": 1},
+        {"question": "drive — Simple Past?", "options": ["drived", "drove", "driven"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Past Participle",
+      "items": [
+        {"question": "I have ___ (go) there before.", "options": ["went", "gone", "goed"], "correctIndex": 1},
+        {"question": "She has ___ (see) that film.", "options": ["saw", "seen", "seed"], "correctIndex": 1},
+        {"question": "They have ___ (eat) already.", "options": ["ate", "eaten", "eat"], "correctIndex": 1},
+        {"question": "He has ___ (break) his arm.", "options": ["broke", "broken", "breaked"], "correctIndex": 1},
+        {"question": "We have ___ (write) the letter.", "options": ["wrote", "written", "writed"], "correctIndex": 1},
+        {"question": "I have never ___ (speak) to him.", "options": ["spoke", "spoken", "speaked"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

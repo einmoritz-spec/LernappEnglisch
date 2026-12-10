@@ -1,0 +1,43 @@
+{
+  "title": "Young People and Climate Change",
+  "grade": 9,
+  "text": "In recent years, climate change has become one of the most important topics for teenagers around the world. Many young people feel worried about the future of the planet, and some have even started to take action themselves.\n\nOne well-known example began in Sweden, where a teenage girl decided to skip school every Friday to protest outside her country's parliament. She wanted politicians to take the climate crisis more seriously. Within a few months, thousands of students in other countries had joined similar protests, organising strikes and marches in cities all over the world.\n\nCritics have argued that missing school is not the right way to solve such a serious problem, and that students should stay in class instead. Supporters, however, believe that these protests have successfully drawn attention to an issue that adults had been ignoring for far too long. According to several surveys, young people today are more likely than previous generations to change their daily habits – for example, by eating less meat, avoiding plastic packaging, or choosing to walk instead of taking the car.\n\nWhatever people think about school strikes, it seems clear that climate change will remain a central issue for this generation. Many experts agree that real change will only happen if governments, companies and individuals all work together – and that young people's voices are likely to keep growing louder in the years ahead.",
+  "questions": [
+    {"question": "Where did the famous school strike movement begin?", "options": ["Germany", "Sweden", "the United States", "Australia"], "correctIndex": 1},
+    {
+      "question": "What is one criticism of the school strikes mentioned in the text?",
+      "options": ["They are too expensive", "Students should stay in class", "Politicians ignore them completely", "They only happen once a year"],
+      "correctIndex": 1
+    },
+    {
+      "question": "According to the text, what have young people started doing differently?",
+      "options": ["Eating more meat", "Driving more often", "Eating less meat and avoiding plastic", "Ignoring environmental issues"],
+      "correctIndex": 2
+    },
+    {
+      "question": "What does the text suggest about the future?",
+      "options": [
+        "Climate change will disappear soon",
+        "Young people's influence will probably decrease",
+        "Climate change will likely remain an important issue",
+        "Only governments can solve the problem alone"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "In the text, what does the phrase 'drawn attention to' most likely mean?",
+      "options": ["Ignored completely", "Made people notice and think about something", "Created a drawing or picture of something", "Avoided discussing a topic"],
+      "correctIndex": 1
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "Do you agree with school strikes as a way to protest? Why or why not?",
+      "sample": "I partly agree, because they clearly get public attention, as the text explains. However, I also understand the criticism that missing school has downsides, so I think there might be other ways to protest that don't affect education."
+    },
+    {
+      "question": "What is one change you personally could make to help fight climate change?",
+      "sample": "I could try to use my bike or walk more often instead of asking for a car ride, and I could try to reduce how much plastic packaging I use when shopping."
+    }
+  ]
+}

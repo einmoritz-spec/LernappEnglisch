@@ -1,0 +1,18 @@
+{
+  "title": "Schule & Alltag",
+  "grade": 5,
+  "words": [
+    {"en": "school", "de": "Schule"},
+    {"en": "teacher", "de": "Lehrer / Lehrerin"},
+    {"en": "classroom", "de": "Klassenzimmer"},
+    {"en": "homework", "de": "Hausaufgabe"},
+    {"en": "timetable", "de": "Stundenplan"},
+    {"en": "break", "de": "Pause"},
+    {"en": "subject", "de": "Schulfach"},
+    {"en": "pencil case", "de": "Federmäppchen"},
+    {"en": "exercise book", "de": "Heft"},
+    {"en": "exam", "de": "Klassenarbeit / Prüfung"},
+    {"en": "to learn", "de": "lernen"},
+    {"en": "to forget", "de": "vergessen"}
+  ]
+}

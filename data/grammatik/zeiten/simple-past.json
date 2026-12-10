@@ -1,0 +1,165 @@
+{
+  "id": "simple-past",
+  "title": "Simple Past",
+  "grade": 5,
+  "explanation": "simple-past.html",
+  "gapTexts": {
+    "leicht": [
+      {
+        "title": "Our school trip",
+        "text": "Last Friday, our class ___ (go) on a school trip to London. We ___ (visit) the Tower of London and ___ (see) many old things. In the evening, we ___ (eat) fish and chips. It ___ (be) a great day!",
+        "blanks": [["went"], ["visited"], ["saw"], ["ate"], ["was"]]
+      }
+    ],
+    "mittel": [
+      {
+        "title": "Yesterday at the Beach",
+        "text": "Yesterday, we went to the beach. We ___ (swim) in the sea and ___ (build) a big sandcastle. My little brother ___ (find) a beautiful shell. The weather ___ (be) sunny and warm all day.",
+        "blanks": [["swam"], ["built"], ["found"], ["was"]]
+      }
+    ],
+    "schwer": [
+      {
+        "title": "A Difficult Exam",
+        "text": "Last Monday, the exam ___ (be) much harder than we expected. Many students ___ (not / finish) in time. I ___ (try) my best, but I ___ (forget) two important dates. ___ you ___ (pass) the exam in the end?",
+        "blanks": [["was"], ["didn't finish"], ["tried"], ["forgot"], ["Did"], ["pass"]]
+      }
+    ]
+  },
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "Yesterday, she ___ (watch) a film.", "answers": ["watched"]},
+        {"sentence": "Last year, we ___ (go) to Spain.", "answers": ["went"]},
+        {"sentence": "He ___ (play) football on Sunday.", "answers": ["played"]},
+        {"sentence": "They ___ (visit) their grandma last week.", "answers": ["visited"]},
+        {"sentence": "I ___ (walk) to school this morning.", "answers": ["walked"]},
+        {"sentence": "We ___ (watch) a great documentary last night.", "answers": ["watched"]},
+        {"sentence": "She ___ (call) me two days ago.", "answers": ["called"]}
+      ],
+      [
+        {"sentence": "Last night, he ___ (cook) dinner.", "answers": ["cooked"]},
+        {"sentence": "We ___ (visit) the museum on Friday.", "answers": ["visited"]},
+        {"sentence": "She ___ (clean) her room yesterday.", "answers": ["cleaned"]},
+        {"sentence": "They ___ (arrive) late last night.", "answers": ["arrived"]},
+        {"sentence": "I ___ (finish) my homework an hour ago.", "answers": ["finished"]}
+      ],
+      [
+        {"sentence": "Yesterday, I ___ (help) my mum in the kitchen.", "answers": ["helped"]},
+        {"sentence": "He ___ (listen) to music all evening.", "answers": ["listened"]},
+        {"sentence": "We ___ (stay) at a hotel last summer.", "answers": ["stayed"]},
+        {"sentence": "She ___ (open) the window this morning.", "answers": ["opened"]},
+        {"sentence": "They ___ (play) chess after school.", "answers": ["played"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "They ___ (see) a great film last week.", "answers": ["saw"]},
+        {"sentence": "I ___ (buy) a new bag on Monday.", "answers": ["bought"]},
+        {"sentence": "She ___ (not / go) to the party.", "answers": ["didn't go", "did not go"]},
+        {"sentence": "___ (you / have) a good weekend?", "answers": ["did you have"]},
+        {"sentence": "We ___ (eat) pizza for dinner yesterday.", "answers": ["ate"]},
+        {"sentence": "He ___ (not / finish) his homework in time.", "answers": ["didn't finish", "did not finish"]},
+        {"sentence": "___ (they / enjoy) the concert?", "answers": ["did they enjoy"]}
+      ],
+      [
+        {"sentence": "He ___ (not / call) me yesterday.", "answers": ["didn't call", "did not call"]},
+        {"sentence": "___ (she / enjoy) the film?", "answers": ["did she enjoy"]},
+        {"sentence": "We ___ (drive) to the coast last weekend.", "answers": ["drove"]},
+        {"sentence": "I ___ (not / hear) the alarm this morning.", "answers": ["didn't hear", "did not hear"]},
+        {"sentence": "___ (you / sleep) well last night?", "answers": ["did you sleep"]}
+      ],
+      [
+        {"sentence": "They ___ (not / win) the match.", "answers": ["didn't win", "did not win"]},
+        {"sentence": "___ (he / bring) his umbrella?", "answers": ["did he bring"]},
+        {"sentence": "We ___ (spend) all our money on the trip.", "answers": ["spent"]},
+        {"sentence": "She ___ (not / recognise) me at first.", "answers": ["didn't recognise", "did not recognise"]},
+        {"sentence": "___ (they / find) the keys?", "answers": ["did they find"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "He ___ (not / have) breakfast this morning.", "answers": ["didn't have", "did not have"]},
+        {"sentence": "They ___ (fly) to Australia three years ago.", "answers": ["flew"]},
+        {"sentence": "Where ___ (you / be) yesterday afternoon?", "answers": ["were you"]},
+        {"sentence": "She ___ (write) a letter to her friend last night.", "answers": ["wrote"]},
+        {"sentence": "The ancient Romans ___ (build) roads all over Europe.", "answers": ["built"]},
+        {"sentence": "Why ___ (you / leave) the party so early?", "answers": ["did you leave"]}
+      ],
+      [
+        {"sentence": "He ___ (not / expect) such a big surprise.", "answers": ["didn't expect", "did not expect"]},
+        {"sentence": "The workers ___ (build) this bridge in 1990.", "answers": ["built"]},
+        {"sentence": "Where ___ (you / grow up)?", "answers": ["did you grow up"]},
+        {"sentence": "She ___ (teach) at this school for years before she retired.", "answers": ["taught"]},
+        {"sentence": "Why ___ (they / cancel) the trip?", "answers": ["did they cancel"]}
+      ],
+      [
+        {"sentence": "He ___ (not / believe) the story at first.", "answers": ["didn't believe", "did not believe"]},
+        {"sentence": "The ancient Egyptians ___ (build) the pyramids.", "answers": ["built"]},
+        {"sentence": "When ___ (the war / end)?", "answers": ["did the war end"]},
+        {"sentence": "She ___ (send) the letter a week before it arrived.", "answers": ["sent"]},
+        {"sentence": "Why ___ (you / leave) so suddenly?", "answers": ["did you leave"]}
+      ]
+    ],
+    "profi": [
+      [
+        {
+          "sentence": "When I ___ (be) little, my family ___ (not / have) a car.",
+          "blanks": [["was"], ["didn't have", "did not have"]]
+        },
+        {
+          "sentence": "Who ___ (tell) you about the party? — Lisa ___ (do).",
+          "blanks": [["told"], ["did"]]
+        },
+        {
+          "sentence": "The thief ___ (hide) the money and ___ (flee) the country.",
+          "blanks": [["hid"], ["fled"]]
+        },
+        {
+          "sentence": "What ___ (you / do) last night? — I ___ (stay) at home.",
+          "blanks": [["did you do"], ["stayed"]]
+        },
+        {
+          "sentence": "We ___ (plan) the trip for weeks, so we ___ (feel) well prepared.",
+          "blanks": [["planned"], ["felt"]]
+        },
+        {
+          "sentence": "She ___ (lay) the baby on the bed and quickly ___ (shut) the window.",
+          "blanks": [["laid"], ["shut"]]
+        }
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "Simple Past",
+      "items": [
+        {"question": "She ___ to the party yesterday.", "options": ["go", "went", "gone"], "correctIndex": 1},
+        {"question": "___ you see that film?", "options": ["Do", "Did", "Does"], "correctIndex": 1},
+        {"question": "We ___ pizza last night.", "options": ["eat", "ate", "eaten"], "correctIndex": 1},
+        {"question": "He ___ his homework yesterday.", "options": ["finish", "finished", "finishes"], "correctIndex": 1},
+        {"question": "I ___ my keys this morning.", "options": ["lose", "lost", "losing"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Simple Past Runde 2",
+      "items": [
+        {"question": "They ___ to the beach last summer.", "options": ["go", "went", "gone"], "correctIndex": 1},
+        {"question": "___ she call you yesterday?", "options": ["Do", "Did", "Does"], "correctIndex": 1},
+        {"question": "We ___ a great time at the party.", "options": ["have", "had", "has"], "correctIndex": 1},
+        {"question": "He ___ his phone this morning.", "options": ["lose", "lost", "losing"], "correctIndex": 1},
+        {"question": "I ___ my grandma last weekend.", "options": ["visit", "visited", "visiting"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Simple Past Runde 3",
+      "items": [
+        {"question": "She ___ home late last night.", "options": ["come", "came", "comes"], "correctIndex": 1},
+        {"question": "___ you finish the book?", "options": ["Do", "Did", "Does"], "correctIndex": 1},
+        {"question": "We ___ pizza for dinner.", "options": ["make", "made", "makes"], "correctIndex": 1},
+        {"question": "He ___ the window by accident.", "options": ["break", "broke", "breaks"], "correctIndex": 1},
+        {"question": "I ___ a strange noise last night.", "options": ["hear", "heard", "hears"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

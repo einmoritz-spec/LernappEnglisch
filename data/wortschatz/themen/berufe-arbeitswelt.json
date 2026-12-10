@@ -1,0 +1,26 @@
+{
+  "title": "Berufe & Arbeitswelt",
+  "grade": 9,
+  "words": [
+    {"en": "job", "de": "Job, Arbeitsstelle"},
+    {"en": "career", "de": "Karriere, Laufbahn"},
+    {"en": "salary", "de": "Gehalt"},
+    {"en": "to apply for", "de": "sich bewerben um"},
+    {"en": "application", "de": "Bewerbung"},
+    {"en": "interview", "de": "Vorstellungsgespräch"},
+    {"en": "employer", "de": "Arbeitgeber(in)"},
+    {"en": "employee", "de": "Angestellte(r)"},
+    {"en": "to earn money", "de": "Geld verdienen"},
+    {"en": "skill", "de": "Fähigkeit"},
+    {"en": "experience", "de": "Erfahrung"},
+    {"en": "internship", "de": "Praktikum"},
+    {"en": "self-employed", "de": "selbstständig"},
+    {"en": "colleague", "de": "Kollege/Kollegin"},
+    {"en": "to be responsible for", "de": "verantwortlich sein für"},
+    {"en": "workplace", "de": "Arbeitsplatz"},
+    {"en": "to retire", "de": "in Rente gehen"},
+    {"en": "part-time job", "de": "Teilzeitjob/Nebenjob"},
+    {"en": "qualification", "de": "Qualifikation"},
+    {"en": "opportunity", "de": "Gelegenheit, Chance"}
+  ]
+}

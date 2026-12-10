@@ -1,0 +1,39 @@
+{
+  "title": "The Class Trip to the Museum",
+  "grade": 6,
+  "text": "On Wednesday, our class visited the Natural History Museum in the city. We travelled there by train, which took about forty minutes. When we arrived, a museum guide showed us around and explained many interesting facts about dinosaurs.\n\nOur favourite part was the huge dinosaur skeleton in the main hall. It was almost twenty metres long! After that, we watched a short film about volcanoes and did a quiz worksheet in small groups. My group answered all the questions correctly and won a small prize.\n\nBefore we left, we visited the museum shop, where some students bought postcards or small toys. Everyone agreed that it was one of the most exciting school trips of the year.",
+  "questions": [
+    {"question": "How did the class travel to the museum?", "options": ["By bus", "By train", "By bike", "On foot"], "correctIndex": 1},
+    {
+      "question": "What was the students' favourite part?",
+      "options": ["The museum shop", "The dinosaur skeleton", "The quiz worksheet", "The film about volcanoes"],
+      "correctIndex": 1
+    },
+    {
+      "question": "What did the students do in small groups?",
+      "options": ["Draw pictures", "Do a quiz worksheet", "Write a story", "Interview the guide"],
+      "correctIndex": 1
+    },
+    {"question": "What did some students buy at the end?", "options": ["Books", "Postcards or small toys", "Tickets for another museum", "Snacks"], "correctIndex": 1},
+    {
+      "question": "What can you infer about how the class felt about the trip overall?",
+      "options": [
+        "They found it boring and wanted to leave early",
+        "They found it exciting and consider it memorable",
+        "They were disappointed with the museum guide",
+        "They learned nothing new during the visit"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "Which part of a museum trip like this would interest you the most, and why?",
+      "sample": "I think I would enjoy the film about volcanoes the most, because moving images and sound can make a topic feel more real and exciting than just reading about it."
+    },
+    {
+      "question": "Why do you think teachers organise trips like this instead of just teaching from books?",
+      "sample": "Trips like this let students see real objects, like the dinosaur skeleton, and experience things directly, which can make the topic more memorable than just reading about it in a book."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Umwelt & Klimawandel",
+  "grade": 9,
+  "words": [
+    {"en": "environment", "de": "Umwelt"},
+    {"en": "climate change", "de": "Klimawandel"},
+    {"en": "pollution", "de": "Verschmutzung"},
+    {"en": "to recycle", "de": "recyceln"},
+    {"en": "waste", "de": "Abfall/Müll"},
+    {"en": "renewable energy", "de": "erneuerbare Energie"},
+    {"en": "to reduce", "de": "reduzieren, verringern"},
+    {"en": "packaging", "de": "Verpackung"},
+    {"en": "plastic", "de": "Plastik"},
+    {"en": "greenhouse gas", "de": "Treibhausgas"},
+    {"en": "sustainable", "de": "nachhaltig"},
+    {"en": "drought", "de": "Dürre"},
+    {"en": "flood", "de": "Überschwemmung"},
+    {"en": "to protect the environment", "de": "die Umwelt schützen"},
+    {"en": "endangered species", "de": "bedrohte Tierart"},
+    {"en": "to pollute", "de": "verschmutzen"},
+    {"en": "carbon footprint", "de": "CO₂-Fußabdruck"},
+    {"en": "solar power", "de": "Solarenergie"},
+    {"en": "to save energy", "de": "Energie sparen"},
+    {"en": "global warming", "de": "globale Erwärmung"}
+  ]
+}

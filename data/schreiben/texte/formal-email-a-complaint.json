@@ -1,0 +1,16 @@
+{
+  "title": "Formal Email: A Complaint",
+  "grade": 9,
+  "prompt": "Last week you ordered a pair of headphones online. They arrived late, and one side does not work. Write a formal email to the company. Explain the problem, say what you expect them to do and ask for a reply.",
+  "wordCount": "150–200 Wörter",
+  "timeLimit": "ca. 30 Minuten",
+  "sampleSolution": "Dear Sir or Madam,<br><br>I am writing to complain about an order I placed on your website on 2 March (order number 48213).<br><br>I ordered a pair of wireless headphones, which were supposed to arrive within three working days. However, the parcel was only delivered after ten days. Unfortunately, when I tried the headphones, I discovered that the left side does not work at all. I have charged them several times and followed all the instructions in the manual, but the problem has not been solved.<br><br>As you can imagine, I am very disappointed, especially because I bought the headphones as a birthday present. I would therefore be grateful if you could either send me a new pair as soon as possible or refund the full price, including the delivery costs.<br><br>I look forward to hearing from you.<br><br>Yours faithfully,<br>Lena Becker",
+  "checklist": [
+    "Formelle Anrede und passender Schluss (Yours faithfully/sincerely)?",
+    "Grund des Schreibens im ersten Satz genannt?",
+    "Problem genau beschrieben (Was? Wann?)?",
+    "Klare Forderung formuliert?",
+    "Keine Kurzformen und keine Umgangssprache?",
+    "Bitte um Antwort enthalten?"
+  ]
+}

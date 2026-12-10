@@ -1,0 +1,16 @@
+{
+  "title": "Reisen & Orte",
+  "grade": 6,
+  "words": [
+    {"en": "country", "de": "Land"},
+    {"en": "journey", "de": "Reise"},
+    {"en": "airport", "de": "Flughafen"},
+    {"en": "suitcase", "de": "Koffer"},
+    {"en": "map", "de": "Karte"},
+    {"en": "foreign", "de": "fremd / ausländisch"},
+    {"en": "to explore", "de": "erkunden"},
+    {"en": "coast", "de": "Küste"},
+    {"en": "village", "de": "Dorf"},
+    {"en": "souvenir", "de": "Andenken"}
+  ]
+}

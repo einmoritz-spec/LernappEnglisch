@@ -1,0 +1,21 @@
+{
+  "title": "Bedeutungen zuordnen",
+  "type": "match",
+  "sets": [
+    {
+      "title": "False Friends richtig zuordnen",
+      "pairs": [
+        {"left": "become", "right": "werden"},
+        {"left": "gift", "right": "Geschenk"},
+        {"left": "chef", "right": "Koch/Köchin"},
+        {"left": "actual", "right": "tatsächlich"},
+        {"left": "eventually", "right": "schließlich"},
+        {"left": "sensible", "right": "vernünftig"},
+        {"left": "art", "right": "Kunst"},
+        {"left": "brave", "right": "mutig"},
+        {"left": "mist", "right": "Nebel"},
+        {"left": "rock", "right": "Fels"}
+      ]
+    }
+  ]
+}

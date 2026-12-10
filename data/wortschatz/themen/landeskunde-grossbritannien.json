@@ -1,0 +1,26 @@
+{
+  "title": "Landeskunde Großbritannien",
+  "grade": 7,
+  "words": [
+    {"en": "the United Kingdom", "de": "das Vereinigte Königreich"},
+    {"en": "parliament", "de": "Parlament"},
+    {"en": "prime minister", "de": "Premierminister(in)"},
+    {"en": "monarchy", "de": "Monarchie"},
+    {"en": "the countryside", "de": "das Land, die ländliche Gegend"},
+    {"en": "population", "de": "Bevölkerung"},
+    {"en": "capital city", "de": "Hauptstadt"},
+    {"en": "currency", "de": "Währung"},
+    {"en": "tradition", "de": "Tradition"},
+    {"en": "to queue", "de": "anstehen, Schlange stehen"},
+    {"en": "pub", "de": "Kneipe/Wirtshaus"},
+    {"en": "landmark", "de": "Wahrzeichen"},
+    {"en": "underground/tube", "de": "U-Bahn (London)"},
+    {"en": "afternoon tea", "de": "Nachmittagstee"},
+    {"en": "public holiday", "de": "gesetzlicher Feiertag"},
+    {"en": "citizen", "de": "Bürger(in)"},
+    {"en": "nationwide", "de": "landesweit"},
+    {"en": "double-decker bus", "de": "Doppeldeckerbus"},
+    {"en": "accent", "de": "Akzent, Aussprache"},
+    {"en": "neighbouring country", "de": "Nachbarland"}
+  ]
+}

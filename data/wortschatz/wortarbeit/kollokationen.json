@@ -1,0 +1,38 @@
+{
+  "title": "Kollokations-Sprint",
+  "type": "speed",
+  "sets": [
+    {
+      "title": "make oder do?",
+      "mode": "choice",
+      "items": [
+        {"question": "___ a mistake", "options": ["make", "do"], "correctIndex": 0},
+        {"question": "___ your homework", "options": ["make", "do"], "correctIndex": 1},
+        {"question": "___ a decision", "options": ["make", "do"], "correctIndex": 0},
+        {"question": "___ the shopping", "options": ["make", "do"], "correctIndex": 1},
+        {"question": "___ a noise", "options": ["make", "do"], "correctIndex": 0},
+        {"question": "___ your best", "options": ["make", "do"], "correctIndex": 1},
+        {"question": "___ breakfast", "options": ["make", "do"], "correctIndex": 0},
+        {"question": "___ a favour", "options": ["make", "do"], "correctIndex": 0},
+        {"question": "___ sports", "options": ["make", "do"], "correctIndex": 1},
+        {"question": "___ a plan", "options": ["make", "do"], "correctIndex": 0}
+      ]
+    },
+    {
+      "title": "say, tell, bring, take, watch, look, see, hear, listen",
+      "mode": "choice",
+      "items": [
+        {"question": "___ me the truth", "options": ["say", "tell"], "correctIndex": 1},
+        {"question": "___ 'hello' to your parents", "options": ["say", "tell"], "correctIndex": 0},
+        {"question": "Please ___ your book to school tomorrow", "options": ["bring", "take"], "correctIndex": 0},
+        {"question": "Don't forget to ___ an umbrella when you leave", "options": ["bring", "take"], "correctIndex": 1},
+        {"question": "I ___ TV every evening", "options": ["watch", "look"], "correctIndex": 0},
+        {"question": "___ at that beautiful sunset!", "options": ["Watch", "Look"], "correctIndex": 1},
+        {"question": "Can you ___ that bird in the tree?", "options": ["see", "watch"], "correctIndex": 0},
+        {"question": "I ___ to music on my way to school", "options": ["hear", "listen"], "correctIndex": 1},
+        {"question": "Suddenly, I ___ a strange noise", "options": ["heard", "listened"], "correctIndex": 0},
+        {"question": "My mum ___ me how to cook", "options": ["learnt", "taught"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

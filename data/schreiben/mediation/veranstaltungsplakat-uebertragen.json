@@ -1,0 +1,13 @@
+{
+  "title": "Veranstaltungsplakat übertragen",
+  "grade": 7,
+  "germanText": "Sommerfest der Schulgemeinschaft — Samstag, 12. Juli, ab 14 Uhr auf dem Schulhof. Es gibt Live-Musik von der Schulband, einen Flohmarkt, gegrillte Speisen und Kuchen von den Eltern sowie ein großes Wasserspiel-Turnier für die jüngeren Klassen. Der Eintritt ist frei, für Essen und Getränke wird um eine kleine Spende gebeten. Alle sind herzlich willkommen — bringt Familie und Freunde mit!",
+  "prompt": "Ein neuer Austauschschüler aus Kanada versteht das Plakat nicht. Erkläre ihm auf Englisch, was an diesem Tag geboten wird.",
+  "sampleSolution": "There's a summer festival at our school on Saturday, July 12th, starting at 2 pm in the schoolyard. There will be live music from the school band, a flea market, barbecue food and cakes made by parents, and a big water game tournament for the younger students. Entry is free, but there's a small donation for food and drinks. Everyone is welcome, so feel free to bring your family and friends!",
+  "checklist": [
+    "Datum, Uhrzeit und Ort genannt?",
+    "Mindestens drei Angebote/Aktivitäten genannt?",
+    "Hinweis auf Eintritt/Kosten gegeben?",
+    "Einladung an Familie/Freunde erwähnt?"
+  ]
+}

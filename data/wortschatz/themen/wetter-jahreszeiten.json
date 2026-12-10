@@ -1,0 +1,16 @@
+{
+  "title": "Wetter & Jahreszeiten",
+  "grade": 5,
+  "words": [
+    {"en": "weather", "de": "Wetter"},
+    {"en": "rain", "de": "Regen"},
+    {"en": "snow", "de": "Schnee"},
+    {"en": "wind", "de": "Wind"},
+    {"en": "cloud", "de": "Wolke"},
+    {"en": "storm", "de": "Sturm"},
+    {"en": "temperature", "de": "Temperatur"},
+    {"en": "season", "de": "Jahreszeit"},
+    {"en": "spring", "de": "Frühling"},
+    {"en": "autumn", "de": "Herbst"}
+  ]
+}

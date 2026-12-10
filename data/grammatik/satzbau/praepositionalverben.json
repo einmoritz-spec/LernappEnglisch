@@ -1,0 +1,119 @@
+{
+  "id": "praepositionalverben",
+  "title": "Verben & Adjektive mit Präpositionen",
+  "grade": 8,
+  "explanation": "praepositionalverben.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "I'm interested ___ history.", "answers": ["in"]},
+        {"sentence": "She is afraid ___ spiders.", "answers": ["of"]},
+        {"sentence": "We are waiting ___ the bus.", "answers": ["for"]},
+        {"sentence": "He is good ___ maths.", "answers": ["at"]},
+        {"sentence": "She is married ___ a teacher.", "answers": ["to"]}
+      ],
+      [
+        {"sentence": "I'm scared ___ the dark.", "answers": ["of"]},
+        {"sentence": "She is good ___ drawing.", "answers": ["at"]},
+        {"sentence": "We are looking ___ our keys.", "answers": ["for"]},
+        {"sentence": "He is bored ___ this lesson.", "answers": ["with", "of"]},
+        {"sentence": "She is married ___ a doctor.", "answers": ["to"]}
+      ],
+      [
+        {"sentence": "He is fond ___ chocolate.", "answers": ["of"]},
+        {"sentence": "She is bad ___ maths.", "answers": ["at"]},
+        {"sentence": "We are searching ___ the answer.", "answers": ["for"]},
+        {"sentence": "He is tired ___ waiting.", "answers": ["of"]},
+        {"sentence": "She is engaged ___ a nice man.", "answers": ["to"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "This depends ___ the weather.", "answers": ["on"]},
+        {"sentence": "I don't agree ___ you.", "answers": ["with"]},
+        {"sentence": "She's proud ___ her achievements.", "answers": ["of"]},
+        {"sentence": "They complained ___ the noise.", "answers": ["about"]},
+        {"sentence": "He is tired ___ waiting.", "answers": ["of"]}
+      ],
+      [
+        {"sentence": "This decision depends ___ you.", "answers": ["on"]},
+        {"sentence": "I disagree ___ that opinion.", "answers": ["with"]},
+        {"sentence": "He's proud ___ his achievements.", "answers": ["of"]},
+        {"sentence": "They complained ___ the service.", "answers": ["about"]},
+        {"sentence": "She's worried ___ the exam.", "answers": ["about"]}
+      ],
+      [
+        {"sentence": "This choice depends ___ the budget.", "answers": ["on"]},
+        {"sentence": "I agree ___ your plan.", "answers": ["with"]},
+        {"sentence": "She's ashamed ___ her mistake.", "answers": ["of"]},
+        {"sentence": "They argued ___ the bill.", "answers": ["about"]},
+        {"sentence": "He's excited ___ the trip.", "answers": ["about"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "He apologized ___ being late.", "answers": ["for"]},
+        {"sentence": "The success of the project depends ___ everyone's effort.", "answers": ["on"]},
+        {"sentence": "This book consists ___ ten chapters.", "answers": ["of"]},
+        {"sentence": "The result depends ___ how hard you work.", "answers": ["on"]},
+        {"sentence": "She is famous ___ her paintings.", "answers": ["for"]}
+      ],
+      [
+        {"sentence": "He apologised ___ his behaviour.", "answers": ["for"]},
+        {"sentence": "Success depends ___ hard work.", "answers": ["on"]},
+        {"sentence": "This box consists ___ old letters.", "answers": ["of"]},
+        {"sentence": "The result depends ___ your effort.", "answers": ["on"]},
+        {"sentence": "She's famous ___ her novels.", "answers": ["for"]}
+      ],
+      [
+        {"sentence": "She apologised ___ forgetting the meeting.", "answers": ["for"]},
+        {"sentence": "Everything depends ___ the weather.", "answers": ["on"]},
+        {"sentence": "This meal consists ___ five courses.", "answers": ["of"]},
+        {"sentence": "Success depends ___ practice.", "answers": ["on"]},
+        {"sentence": "He's known ___ his kindness.", "answers": ["for"]}
+      ]
+    ],
+    "profi": [
+      [
+        {"sentence": "She is very good ___ explaining things.", "answers": ["at"]},
+        {"sentence": "I'm looking forward ___ meeting you.", "answers": ["to"]},
+        {"sentence": "He insisted ___ paying for the meal.", "answers": ["on"]},
+        {"sentence": "We're not used ___ getting up so early.", "answers": ["to"]},
+        {"sentence": "She succeeded ___ passing all her exams.", "answers": ["in"]},
+        {"sentence": "Who does this bag belong ___?", "answers": ["to"]}
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "Verben & Adjektive mit Präpositionen",
+      "items": [
+        {"question": "I'm interested ___ history.", "options": ["in", "on", "at"], "correctIndex": 0},
+        {"question": "She is afraid ___ spiders.", "options": ["of", "from", "at"], "correctIndex": 0},
+        {"question": "This depends ___ the weather.", "options": ["of", "on", "at"], "correctIndex": 1},
+        {"question": "He apologized ___ being late.", "options": ["of", "for", "about"], "correctIndex": 1},
+        {"question": "They complained ___ the noise.", "options": ["of", "about", "at"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Verben & Adjektive mit Präpositionen Runde 2",
+      "items": [
+        {"question": "I'm scared ___ spiders.", "options": ["of", "from", "at"], "correctIndex": 0},
+        {"question": "She is good ___ chess.", "options": ["in", "at", "on"], "correctIndex": 1},
+        {"question": "We are looking ___ the exit.", "options": ["for", "at", "of"], "correctIndex": 0},
+        {"question": "He apologised ___ being rude.", "options": ["of", "for", "about"], "correctIndex": 1},
+        {"question": "They complained ___ the food.", "options": ["of", "about", "at"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Verben & Adjektive mit Präpositionen Runde 3",
+      "items": [
+        {"question": "He is fond ___ music.", "options": ["of", "from", "at"], "correctIndex": 0},
+        {"question": "She is bad ___ sports.", "options": ["in", "at", "on"], "correctIndex": 1},
+        {"question": "We are searching ___ a solution.", "options": ["for", "at", "of"], "correctIndex": 0},
+        {"question": "She apologised ___ the delay.", "options": ["of", "for", "about"], "correctIndex": 1},
+        {"question": "They argued ___ the price.", "options": ["of", "about", "at"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

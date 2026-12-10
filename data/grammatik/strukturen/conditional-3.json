@@ -1,0 +1,131 @@
+{
+  "id": "conditional-3",
+  "title": "if-Sätze Typ III",
+  "grade": 9,
+  "explanation": "conditional-3.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "If I ___ (study) harder, I would have passed the exam.", "answers": ["had studied"]},
+        {"sentence": "She would have caught the train if she ___ (leave) earlier.", "answers": ["had left"]},
+        {"sentence": "We would have won if we ___ (play) better.", "answers": ["had played"]},
+        {"sentence": "If I ___ (know) about the party, I would have come.", "answers": ["had known"]},
+        {"sentence": "She would have called if she ___ (have) your number.", "answers": ["had had"]}
+      ],
+      [
+        {"sentence": "If I ___ (know), I would have told you.", "answers": ["had known"]},
+        {"sentence": "She would have come if she ___ (have) time.", "answers": ["had had"]},
+        {"sentence": "We would have won if we ___ (train) harder.", "answers": ["had trained"]},
+        {"sentence": "If he ___ (ask), I would have said yes.", "answers": ["had asked"]},
+        {"sentence": "They would have called if they ___ (have) your number.", "answers": ["had had"]}
+      ],
+      [
+        {"sentence": "If I ___ (see) you, I would have said hello.", "answers": ["had seen"]},
+        {"sentence": "She would have passed if she ___ (study) more.", "answers": ["had studied"]},
+        {"sentence": "We would have left if we ___ (know) about the storm.", "answers": ["had known"]},
+        {"sentence": "If he ___ (try), he would have succeeded.", "answers": ["had tried"]},
+        {"sentence": "They would have joined us if they ___ (know) about the party.", "answers": ["had known"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "If it ___ (not / rain), we would have gone to the beach.", "answers": ["hadn't rained"]},
+        {"sentence": "I ___ (help) you if you had asked me.", "answers": ["would have helped"]},
+        {"sentence": "If she had known, she ___ (not / say) that.", "answers": ["wouldn't have said"]},
+        {"sentence": "If we ___ (leave) earlier, we wouldn't have missed the flight.", "answers": ["had left"]},
+        {"sentence": "They would have won if they ___ (not / lose) concentration.", "answers": ["hadn't lost"]}
+      ],
+      [
+        {"sentence": "If it ___ (not / snow), we would have driven there.", "answers": ["hadn't snowed"]},
+        {"sentence": "I ___ (call) you if I had had your number.", "answers": ["would have called"]},
+        {"sentence": "If she had known, she ___ (not / go).", "answers": ["wouldn't have gone"]},
+        {"sentence": "If we ___ (book) earlier, we wouldn't have paid so much.", "answers": ["had booked"]},
+        {"sentence": "They would have arrived on time if they ___ (not / miss) the bus.", "answers": ["hadn't missed"]}
+      ],
+      [
+        {"sentence": "If it ___ (not / rain), we would have played outside.", "answers": ["hadn't rained"]},
+        {"sentence": "I ___ (help) you if I had known.", "answers": ["would have helped"]},
+        {"sentence": "If he had known, he ___ (not / say) that.", "answers": ["wouldn't have said"]},
+        {"sentence": "If we ___ (leave) earlier, we wouldn't have been late.", "answers": ["had left"]},
+        {"sentence": "They would have finished on time if they ___ (not / stop) for a break.", "answers": ["hadn't stopped"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "If they ___ (invite) me, I would have come to the party.", "answers": ["had invited"]},
+        {"sentence": "What would you have done if you ___ (lose) your passport?", "answers": ["had lost"]},
+        {"sentence": "We wouldn't have been late if the bus ___ (not / break) down.", "answers": ["hadn't broken"]},
+        {"sentence": "If he ___ (study) harder, he would have passed the exam.", "answers": ["had studied"]},
+        {"sentence": "I wouldn't have been late if the train ___ (not / be) delayed.", "answers": ["hadn't been"]}
+      ],
+      [
+        {"sentence": "If they ___ (tell) me, I would have understood.", "answers": ["had told"]},
+        {"sentence": "What would you have done if you ___ (miss) the flight?", "answers": ["had missed"]},
+        {"sentence": "We wouldn't have got lost if we ___ (not / lose) the map.", "answers": ["hadn't lost"]},
+        {"sentence": "If she ___ (practise) more, she would have won.", "answers": ["had practised"]},
+        {"sentence": "I wouldn't have been upset if you ___ (not / forget) my birthday.", "answers": ["hadn't forgotten"]}
+      ],
+      [
+        {"sentence": "If they ___ (warn) me, I would have been careful.", "answers": ["had warned"]},
+        {"sentence": "What would you have done if you ___ (find) a wallet?", "answers": ["had found"]},
+        {"sentence": "We wouldn't have been late if the car ___ (not / break) down.", "answers": ["hadn't broken"]},
+        {"sentence": "If he ___ (train) harder, he would have qualified.", "answers": ["had trained"]},
+        {"sentence": "I wouldn't have been surprised if you ___ (not / call) back.", "answers": ["hadn't called"]}
+      ]
+    ],
+    "profi": [
+      [
+        {
+          "sentence": "If you ___ (tell) me earlier, I ___ (help) you.",
+          "blanks": [["had told"], ["would have helped"]]
+        },
+        {
+          "sentence": "We ___ (not / get) lost if we ___ (take) a map.",
+          "blanks": [["wouldn't have got", "would not have got", "wouldn't have gotten", "would not have gotten"], ["had taken"]]
+        },
+        {"sentence": "What ___ (you / do) if you had missed the bus?", "answers": ["would you have done"]},
+        {
+          "sentence": "If she ___ (not / fall) asleep, she ___ (see) the end of the film.",
+          "blanks": [["hadn't fallen", "had not fallen"], ["would have seen"]]
+        },
+        {"sentence": "I wish I ___ (study) harder for the test.", "answers": ["had studied"]},
+        {
+          "sentence": "If they ___ (leave) on time, they ___ (catch) the train.",
+          "blanks": [["had left"], ["would have caught"]]
+        }
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "if-Sätze Typ III",
+      "items": [
+        {"question": "If I ___ harder, I would have passed.", "options": ["studied", "had studied"], "correctIndex": 1},
+        {"question": "She would have caught the train if she ___ earlier.", "options": ["left", "had left"], "correctIndex": 1},
+        {"question": "If it ___ rained, we would have gone.", "options": ["hadn't", "wouldn't"], "correctIndex": 0},
+        {"question": "We wouldn't have been late if the bus ___ broken down.", "options": ["didn't", "hadn't"], "correctIndex": 1},
+        {"question": "If they ___ me, I would have come.", "options": ["invited", "had invited"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "if-Sätze Typ III Runde 2",
+      "items": [
+        {"question": "If I ___ harder, I would have passed.", "options": ["studied", "had studied"], "correctIndex": 1},
+        {"question": "She would have come if she ___ time.", "options": ["had", "had had"], "correctIndex": 1},
+        {"question": "If it ___ rained, we'd have stayed in.", "options": ["hadn't", "wouldn't"], "correctIndex": 0},
+        {"question": "We wouldn't have been late if we ___ earlier.", "options": ["left", "had left"], "correctIndex": 1},
+        {"question": "If they ___ me, I would have come.", "options": ["invited", "had invited"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "if-Sätze Typ III Runde 3",
+      "items": [
+        {"question": "If I ___ you, I would have called.", "options": ["saw", "had seen"], "correctIndex": 1},
+        {"question": "He would have passed if he ___ harder.", "options": ["tried", "had tried"], "correctIndex": 1},
+        {"question": "If it ___ snowed, we'd have gone skiing.", "options": ["hadn't", "wouldn't"], "correctIndex": 0},
+        {"question": "We wouldn't have missed it if we ___ on time.", "options": ["arrived", "had arrived"], "correctIndex": 1},
+        {"question": "If she ___ me, I would have helped.", "options": ["asked", "had asked"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

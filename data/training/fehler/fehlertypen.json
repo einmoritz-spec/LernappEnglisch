@@ -1,0 +1,46 @@
+{
+  "title": "Fehlertyp erkennen",
+  "type": "sort",
+  "sets": [
+    {
+      "title": "Zeiten & Verbformen",
+      "categories": ["falsche Zeit", "fehlendes -s", "falsche Verbform", "Wortstellung falsch"],
+      "items": [
+        {"text": "She go to school every day.", "cat": 1},
+        {"text": "Yesterday, I go to the cinema.", "cat": 0},
+        {"text": "I have wrote a letter to my friend.", "cat": 2},
+        {"text": "Always she is late for school.", "cat": 3},
+        {"text": "He don't like spinach.", "cat": 1},
+        {"text": "I am liking this song very much.", "cat": 2},
+        {"text": "Never I have seen such a big dog.", "cat": 3},
+        {"text": "Last summer, we visit my grandparents.", "cat": 0}
+      ]
+    },
+    {
+      "title": "Präpositionen, Artikel & Modalverben",
+      "categories": ["Präposition falsch", "Artikel falsch", "Modalverb falsch", "Adjektiv/Adverb falsch"],
+      "items": [
+        {"text": "She is interested on music.", "cat": 0},
+        {"text": "I go to the school every day.", "cat": 1},
+        {"text": "You mustn't to smoke here.", "cat": 2},
+        {"text": "He drives very careful.", "cat": 3},
+        {"text": "We arrived to London at nine.", "cat": 0},
+        {"text": "My father is a doctor, and he works in an hospital.", "cat": 1},
+        {"text": "You don't must worry about it.", "cat": 2},
+        {"text": "This is the most best film ever.", "cat": 3}
+      ]
+    },
+    {
+      "title": "Present Perfect vs. Simple Past",
+      "categories": ["Present Perfect statt Simple Past", "Simple Past statt Present Perfect", "fehlendes Hilfsverb", "falsches Past Participle"],
+      "items": [
+        {"text": "I have seen him yesterday.", "cat": 0},
+        {"text": "She lived here since 2015.", "cat": 1},
+        {"text": "I never been to Australia.", "cat": 2},
+        {"text": "He has wrote three books.", "cat": 3},
+        {"text": "I have visited my aunt last weekend.", "cat": 0},
+        {"text": "Did you ever see a whale? (Lebenserfahrung)", "cat": 1}
+      ]
+    }
+  ]
+}

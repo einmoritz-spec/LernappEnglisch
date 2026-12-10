@@ -1,0 +1,33 @@
+{
+  "title": "Sätze verbinden",
+  "type": "free",
+  "instruction": "Verbinde die beiden Sätze mit dem angegebenen Wort.",
+  "sets": [
+    {
+      "title": "Sätze verbinden",
+      "items": [
+        {
+          "task": "Verbinde mit 'although': It was raining. We went for a walk.",
+          "answers": ["although it was raining, we went for a walk", "we went for a walk although it was raining"]
+        },
+        {
+          "task": "Verbinde mit 'because': She was tired. She went to bed early.",
+          "answers": ["she went to bed early because she was tired", "because she was tired, she went to bed early"]
+        },
+        {
+          "task": "Verbinde mit 'so that': He studied hard. He wanted to pass the exam.",
+          "answers": ["he studied hard so that he could pass the exam", "he studied hard so that he would pass the exam"]
+        },
+        {
+          "task": "Verbinde mit 'while': My mum was cooking. My dad was cleaning.",
+          "answers": ["my mum was cooking while my dad was cleaning", "while my mum was cooking, my dad was cleaning"]
+        },
+        {
+          "task": "Verbinde mit 'as soon as': I will call you. I arrive.",
+          "answers": ["i will call you as soon as i arrive", "as soon as i arrive, i will call you"]
+        },
+        {"task": "Verbinde mit 'unless': You won't pass. You don't study.", "answers": ["you won't pass unless you study", "unless you study, you won't pass"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Formen eintragen",
+  "type": "verbtable",
+  "sets": [
+    {
+      "title": "Gruppe 1: Simple Past = Past Participle",
+      "verbs": [
+        {"base": "buy", "past": "bought", "pp": "bought", "de": "kaufen"},
+        {"base": "bring", "past": "brought", "pp": "brought", "de": "bringen"},
+        {"base": "think", "past": "thought", "pp": "thought", "de": "denken"},
+        {"base": "teach", "past": "taught", "pp": "taught", "de": "lehren"},
+        {"base": "catch", "past": "caught", "pp": "caught", "de": "fangen"},
+        {"base": "find", "past": "found", "pp": "found", "de": "finden"},
+        {"base": "have", "past": "had", "pp": "had", "de": "haben"},
+        {"base": "make", "past": "made", "pp": "made", "de": "machen"},
+        {"base": "say", "past": "said", "pp": "said", "de": "sagen"},
+        {"base": "sit", "past": "sat", "pp": "sat", "de": "sitzen"},
+        {"base": "stand", "past": "stood", "pp": "stood", "de": "stehen"},
+        {"base": "lose", "past": "lost", "pp": "lost", "de": "verlieren"},
+        {"base": "sell", "past": "sold", "pp": "sold", "de": "verkaufen"},
+        {"base": "tell", "past": "told", "pp": "told", "de": "erzählen"},
+        {"base": "leave", "past": "left", "pp": "left", "de": "verlassen"},
+        {"base": "feel", "past": "felt", "pp": "felt", "de": "fühlen"},
+        {"base": "keep", "past": "kept", "pp": "kept", "de": "behalten"},
+        {"base": "sleep", "past": "slept", "pp": "slept", "de": "schlafen"},
+        {"base": "spend", "past": "spent", "pp": "spent", "de": "ausgeben"},
+        {"base": "send", "past": "sent", "pp": "sent", "de": "senden"},
+        {"base": "win", "past": "won", "pp": "won", "de": "gewinnen"}
+      ]
+    },
+    {
+      "title": "Gruppe 2: alle drei Formen unterschiedlich",
+      "verbs": [
+        {"base": "be", "past": "was/were", "pp": "been", "de": "sein"},
+        {"base": "begin", "past": "began", "pp": "begun", "de": "beginnen"},
+        {"base": "break", "past": "broke", "pp": "broken", "de": "brechen"},
+        {"base": "choose", "past": "chose", "pp": "chosen", "de": "wählen"},
+        {"base": "do", "past": "did", "pp": "done", "de": "tun"},
+        {"base": "drink", "past": "drank", "pp": "drunk", "de": "trinken"},
+        {"base": "drive", "past": "drove", "pp": "driven", "de": "fahren"},
+        {"base": "eat", "past": "ate", "pp": "eaten", "de": "essen"},
+        {"base": "fall", "past": "fell", "pp": "fallen", "de": "fallen"},
+        {"base": "fly", "past": "flew", "pp": "flown", "de": "fliegen"},
+        {"base": "forget", "past": "forgot", "pp": "forgotten", "de": "vergessen"},
+        {"base": "give", "past": "gave", "pp": "given", "de": "geben"},
+        {"base": "go", "past": "went", "pp": "gone", "de": "gehen"},
+        {"base": "know", "past": "knew", "pp": "known", "de": "wissen/kennen"},
+        {"base": "ride", "past": "rode", "pp": "ridden", "de": "reiten/fahren"},
+        {"base": "ring", "past": "rang", "pp": "rung", "de": "klingeln"},
+        {"base": "rise", "past": "rose", "pp": "risen", "de": "aufstehen/steigen"},
+        {"base": "see", "past": "saw", "pp": "seen", "de": "sehen"},
+        {"base": "sing", "past": "sang", "pp": "sung", "de": "singen"},
+        {"base": "speak", "past": "spoke", "pp": "spoken", "de": "sprechen"},
+        {"base": "swim", "past": "swam", "pp": "swum", "de": "schwimmen"},
+        {"base": "take", "past": "took", "pp": "taken", "de": "nehmen"},
+        {"base": "throw", "past": "threw", "pp": "thrown", "de": "werfen"},
+        {"base": "wake", "past": "woke", "pp": "woken", "de": "aufwachen"},
+        {"base": "wear", "past": "wore", "pp": "worn", "de": "tragen"},
+        {"base": "write", "past": "wrote", "pp": "written", "de": "schreiben"},
+        {"base": "steal", "past": "stole", "pp": "stolen", "de": "stehlen"}
+      ]
+    }
+  ]
+}

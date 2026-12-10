@@ -1,0 +1,128 @@
+{
+  "id": "conditional-2",
+  "title": "if-Sätze Typ II",
+  "grade": 8,
+  "explanation": "conditional-2.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "If I ___ (win) the lottery, I would buy a house.", "answers": ["won"]},
+        {"sentence": "If I ___ (be) you, I would apologize.", "answers": ["were"]},
+        {"sentence": "She would travel more if she ___ (have) more money.", "answers": ["had"]},
+        {"sentence": "If I ___ (have) a car, I would drive to work.", "answers": ["had"]},
+        {"sentence": "She would be happier if she ___ (live) closer to her family.", "answers": ["lived"]}
+      ],
+      [
+        {"sentence": "If I ___ (have) more time, I would learn Spanish.", "answers": ["had"]},
+        {"sentence": "If she ___ (be) taller, she would join the team.", "answers": ["were"]},
+        {"sentence": "He would travel more if he ___ (have) money.", "answers": ["had"]},
+        {"sentence": "If I ___ (win) a prize, I would celebrate.", "answers": ["won"]},
+        {"sentence": "She would help if she ___ (know) how.", "answers": ["knew"]}
+      ],
+      [
+        {"sentence": "If I ___ (have) a garden, I would grow vegetables.", "answers": ["had"]},
+        {"sentence": "If he ___ (be) older, he would drive.", "answers": ["were"]},
+        {"sentence": "She would read more if she ___ (have) time.", "answers": ["had"]},
+        {"sentence": "If I ___ (find) money, I would share it.", "answers": ["found"]},
+        {"sentence": "He would call if he ___ (know) the number.", "answers": ["knew"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "If we ___ (live) closer, we would meet more often.", "answers": ["lived"]},
+        {"sentence": "I would help you if I ___ (know) how.", "answers": ["knew"]},
+        {"sentence": "If he ___ (not / be) so shy, he would have more friends.", "answers": ["weren't", "wasn't"]},
+        {"sentence": "If he ___ (not / be) so lazy, he would get better grades.", "answers": ["weren't", "wasn't"]},
+        {"sentence": "What would you say if I ___ (tell) you a secret?", "answers": ["told"]}
+      ],
+      [
+        {"sentence": "If they ___ (live) nearby, we would meet often.", "answers": ["lived"]},
+        {"sentence": "I would understand if I ___ (speak) French.", "answers": ["spoke"]},
+        {"sentence": "If she ___ (not / be) so nervous, she would perform better.", "answers": ["weren't", "wasn't"]},
+        {"sentence": "If he ___ (not / be) so busy, he would visit more.", "answers": ["weren't", "wasn't"]},
+        {"sentence": "What would you do if you ___ (see) a ghost?", "answers": ["saw"]}
+      ],
+      [
+        {"sentence": "If we ___ (have) a car, we would travel more.", "answers": ["had"]},
+        {"sentence": "I would agree if I ___ (understand) the reasons.", "answers": ["understood"]},
+        {"sentence": "If he ___ (not / be) so stubborn, he would listen.", "answers": ["weren't", "wasn't"]},
+        {"sentence": "If she ___ (not / be) so shy, she would speak up.", "answers": ["weren't", "wasn't"]},
+        {"sentence": "What would you say if I ___ (ask) you a favour?", "answers": ["asked"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "If I ___ (can) fly, I would travel every weekend.", "answers": ["could"]},
+        {"sentence": "What would you do if you ___ (find) a wallet full of money?", "answers": ["found"]},
+        {"sentence": "If animals ___ (can) talk, which one would you like to talk to?", "answers": ["could"]},
+        {"sentence": "If I ___ (be) the president, I would change many things.", "answers": ["were"]},
+        {"sentence": "We would travel more if we ___ (have) more free time.", "answers": ["had"]}
+      ],
+      [
+        {"sentence": "If I ___ (can) speak every language, I would travel everywhere.", "answers": ["could"]},
+        {"sentence": "What would you do if you ___ (win) the lottery?", "answers": ["won"]},
+        {"sentence": "If animals ___ (can) vote, would they choose wisely?", "answers": ["could"]},
+        {"sentence": "If I ___ (be) the teacher, I would change the rules.", "answers": ["were"]},
+        {"sentence": "We would relax more if we ___ (have) less stress.", "answers": ["had"]}
+      ],
+      [
+        {"sentence": "If I ___ (can) fly like a bird, I would explore the world.", "answers": ["could"]},
+        {"sentence": "What would you do if you ___ (find) a treasure?", "answers": ["found"]},
+        {"sentence": "If robots ___ (can) think, would that be dangerous?", "answers": ["could"]},
+        {"sentence": "If I ___ (be) the manager, I would change things.", "answers": ["were"]},
+        {"sentence": "We would travel more if we ___ (have) more holidays.", "answers": ["had"]}
+      ]
+    ],
+    "profi": [
+      [
+        {
+          "sentence": "If I ___ (be) you, I ___ (not / accept) that offer.",
+          "blanks": [["were", "was"], ["wouldn't accept", "would not accept"]]
+        },
+        {"sentence": "What ___ (you / do) if you won a million euros?", "answers": ["would you do"]},
+        {
+          "sentence": "If she ___ (can) drive, she ___ (not / need) the bus.",
+          "blanks": [["could"], ["wouldn't need", "would not need"]]
+        },
+        {"sentence": "I wish I ___ (have) more free time.", "answers": ["had"]},
+        {
+          "sentence": "If people ___ (recycle) more, there ___ (be) less waste.",
+          "blanks": [["recycled"], ["would be"]]
+        },
+        {"sentence": "He would be healthier if he ___ (not / eat) so much fast food.", "answers": ["didn't eat", "did not eat"]}
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "if-Sätze Typ II",
+      "items": [
+        {"question": "If I ___ a million euros, I'd travel.", "options": ["have", "had"], "correctIndex": 1},
+        {"question": "If I were you, I ___ apologize.", "options": ["will", "would"], "correctIndex": 1},
+        {"question": "She would travel more if she ___ rich.", "options": ["is", "were"], "correctIndex": 1},
+        {"question": "If we lived closer, we ___ meet more often.", "options": ["will", "would"], "correctIndex": 1},
+        {"question": "I would help you if I ___ how.", "options": ["know", "knew"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "if-Sätze Typ II Runde 2",
+      "items": [
+        {"question": "If I ___ rich, I would travel.", "options": ["am", "were"], "correctIndex": 1},
+        {"question": "If I had time, I ___ help.", "options": ["will", "would"], "correctIndex": 1},
+        {"question": "She would smile if she ___ happy.", "options": ["is", "were"], "correctIndex": 1},
+        {"question": "If we lived closer, we ___ visit more.", "options": ["will", "would"], "correctIndex": 1},
+        {"question": "I would go if I ___ invited.", "options": ["am", "were"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "if-Sätze Typ II Runde 3",
+      "items": [
+        {"question": "If I ___ a bird, I would fly.", "options": ["am", "were"], "correctIndex": 1},
+        {"question": "If I knew, I ___ tell you.", "options": ["will", "would"], "correctIndex": 1},
+        {"question": "He would be happy if he ___ free.", "options": ["is", "were"], "correctIndex": 1},
+        {"question": "If they had money, they ___ travel.", "options": ["will", "would"], "correctIndex": 1},
+        {"question": "I would help if I ___ able to.", "options": ["am", "were"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

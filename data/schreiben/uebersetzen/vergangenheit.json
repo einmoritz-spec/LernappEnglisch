@@ -1,0 +1,17 @@
+{
+  "title": "Vergangenheit",
+  "type": "free",
+  "instruction": "Nutze das Simple Past (denk an unregelmäßige Verben!).",
+  "grade": 6,
+  "sets": [
+    {
+      "title": "Vergangenheit",
+      "items": [
+        {"task": "Gestern habe ich einen Film gesehen.", "answers": ["yesterday i saw a film", "i saw a film yesterday"]},
+        {"task": "Wir sind letztes Jahr nach Spanien gereist.", "answers": ["we travelled to spain last year", "we traveled to spain last year"]},
+        {"task": "Sie kaufte eine neue Tasche.", "answers": ["she bought a new bag"]},
+        {"task": "Er aß das ganze Frühstück.", "answers": ["he ate the whole breakfast"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "An Interview About Part-Time Jobs",
+  "grade": 9,
+  "listening": true,
+  "text": "Interviewer: So, you've had a part-time job since you turned sixteen. What made you decide to start working?\n\nStudent: Well, mainly I wanted a bit more independence. My parents give me some pocket money, but I wanted to be able to buy things without always asking them for cash.\n\nInterviewer: What exactly do you do?\n\nStudent: I work at a small café near my school two afternoons a week, and sometimes on Saturdays. I take orders, serve drinks, and clean the tables. It's not the most exciting job in the world, but the people I work with are really friendly.\n\nInterviewer: Do you think it's difficult to balance schoolwork and a job?\n\nStudent: Honestly, sometimes it is. During exam periods, I usually ask my manager for fewer shifts, and luckily she always understands. I've also learned to manage my time much better than before – I do my homework right after school now instead of leaving it until late at night.\n\nInterviewer: Would you recommend part-time jobs to other students?\n\nStudent: Definitely, as long as it doesn't take over too much of your time. It teaches you responsibility, and it feels great to earn your own money for once.",
+  "questions": [
+    {
+      "question": "Why did the student decide to get a part-time job?",
+      "options": ["To skip school", "For more independence and money", "Because her parents forced her", "To avoid homework"],
+      "correctIndex": 1
+    },
+    {"question": "Where does the student work?", "options": ["In a supermarket", "At a small café", "At a bookshop", "At a cinema"], "correctIndex": 1},
+    {
+      "question": "What does she do during exam periods?",
+      "options": ["She quits her job", "She asks for fewer shifts", "She works more hours", "She stops doing homework"],
+      "correctIndex": 1
+    },
+    {
+      "question": "What does the student say about recommending part-time jobs?",
+      "options": ["She wouldn't recommend it at all", "Only for adults", "Yes, if it doesn't take over too much time", "Only during the holidays"],
+      "correctIndex": 2
+    },
+    {
+      "question": "What does the phrase 'take over too much of your time' suggest about the student's view of part-time jobs?",
+      "options": [
+        "Jobs should always come before school",
+        "A job is fine as long as it doesn't harm your studies",
+        "Students shouldn't work while at school at all",
+        "Jobs are more important than free time"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "Do you think teenagers should have part-time jobs while at school? Why or why not?",
+      "sample": "I think it can be a good idea, as long as it doesn't affect schoolwork too much, similar to how the student in the interview asks for fewer shifts during exams instead of quitting entirely."
+    },
+    {
+      "question": "What skills do you think you could learn from having a part-time job?",
+      "sample": "I think a part-time job could teach me time management, since I would need to balance work and school, as well as communication skills from dealing with customers or colleagues."
+    }
+  ]
+}

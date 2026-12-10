@@ -1,0 +1,17 @@
+{
+  "title": "Alltag — einfache Sätze",
+  "type": "free",
+  "instruction": "Übersetze die Sätze ins Englische. Achte auf die richtige Zeitform.",
+  "grade": 5,
+  "sets": [
+    {
+      "title": "Alltag — einfache Sätze",
+      "items": [
+        {"task": "Ich gehe jeden Tag zur Schule.", "answers": ["i go to school every day"]},
+        {"task": "Sie spielt gern Fußball.", "answers": ["she likes playing football", "she likes to play football"]},
+        {"task": "Wir machen unsere Hausaufgaben.", "answers": ["we do our homework"]},
+        {"task": "Er hat einen Hund.", "answers": ["he has a dog"]}
+      ]
+    }
+  ]
+}

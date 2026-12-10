@@ -1,0 +1,130 @@
+{
+  "id": "praepositionen",
+  "title": "Präpositionen",
+  "grade": 5,
+  "explanation": "praepositionen.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "My birthday is ___ May.", "answers": ["in"]},
+        {"sentence": "We meet ___ Mondays.", "answers": ["on"]},
+        {"sentence": "The party starts ___ 6 pm.", "answers": ["at"]},
+        {"sentence": "She was born ___ 2011.", "answers": ["in"]},
+        {"sentence": "The shop closes ___ midnight.", "answers": ["at"]},
+        {"sentence": "We always celebrate Christmas ___ December.", "answers": ["in"]}
+      ],
+      [
+        {"sentence": "We usually meet ___ Fridays.", "answers": ["on"]},
+        {"sentence": "The concert is ___ 7 pm.", "answers": ["at"]},
+        {"sentence": "My sister was born ___ 2014.", "answers": ["in"]},
+        {"sentence": "The bakery opens ___ seven o'clock.", "answers": ["at"]},
+        {"sentence": "We celebrate New Year ___ January.", "answers": ["in"]}
+      ],
+      [
+        {"sentence": "The lesson starts ___ nine.", "answers": ["at"]},
+        {"sentence": "I usually go swimming ___ Saturdays.", "answers": ["on"]},
+        {"sentence": "He was born ___ 2010.", "answers": ["in"]},
+        {"sentence": "The shop closes ___ eight o'clock.", "answers": ["at"]},
+        {"sentence": "We go skiing ___ winter.", "answers": ["in"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "The film starts ___ 8 pm.", "answers": ["at"]},
+        {"sentence": "There's a spider ___ the wall.", "answers": ["on"]},
+        {"sentence": "I put the keys ___ the drawer.", "answers": ["in"]},
+        {"sentence": "We always have dinner ___ 7 o'clock.", "answers": ["at"]},
+        {"sentence": "The cat is sleeping ___ the sofa.", "answers": ["on"]},
+        {"sentence": "There are a lot of books ___ that box.", "answers": ["in"]}
+      ],
+      [
+        {"sentence": "There's a picture ___ the wall.", "answers": ["on"]},
+        {"sentence": "The cat is hiding ___ the box.", "answers": ["in"]},
+        {"sentence": "We always eat ___ half past six.", "answers": ["at"]},
+        {"sentence": "I found my glasses ___ the table.", "answers": ["on"]},
+        {"sentence": "There are some coins ___ my pocket.", "answers": ["in"]}
+      ],
+      [
+        {"sentence": "There's a poster ___ my bedroom wall.", "answers": ["on"]},
+        {"sentence": "The dog is sleeping ___ its basket.", "answers": ["in"]},
+        {"sentence": "We meet ___ midday every Monday.", "answers": ["at"]},
+        {"sentence": "I left my keys ___ the kitchen counter.", "answers": ["on"]},
+        {"sentence": "There's some money ___ this envelope.", "answers": ["in"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "He has lived here ___ 2019.", "answers": ["since"]},
+        {"sentence": "We waited ___ two hours.", "answers": ["for"]},
+        {"sentence": "She hasn't called me ___ Monday.", "answers": ["since"]},
+        {"sentence": "They travelled ___ three weeks last summer.", "answers": ["for"]},
+        {"sentence": "My grandparents have been married ___ over forty years.", "answers": ["for"]}
+      ],
+      [
+        {"sentence": "She has worked here ___ five years.", "answers": ["for"]},
+        {"sentence": "He hasn't seen her ___ last Christmas.", "answers": ["since"]},
+        {"sentence": "We've lived in this town ___ 2016.", "answers": ["since"]},
+        {"sentence": "They have been friends ___ a long time.", "answers": ["for"]},
+        {"sentence": "I haven't eaten anything ___ breakfast.", "answers": ["since"]}
+      ],
+      [
+        {"sentence": "She has studied English ___ three years.", "answers": ["for"]},
+        {"sentence": "He hasn't called ___ Tuesday.", "answers": ["since"]},
+        {"sentence": "We've known each other ___ we were children.", "answers": ["since"]},
+        {"sentence": "They have been married ___ twenty years.", "answers": ["for"]},
+        {"sentence": "I haven't slept well ___ a week.", "answers": ["for"]}
+      ]
+    ],
+    "profi": [
+      [
+        {
+          "sentence": "I'll see you ___ Monday morning ___ ten o'clock.",
+          "blanks": [["on"], ["at"]]
+        },
+        {"sentence": "She was born ___ 1 May 2012.", "answers": ["on"]},
+        {
+          "sentence": "We arrived ___ London late ___ night.",
+          "blanks": [["in"], ["at"]]
+        },
+        {"sentence": "There's a nice café ___ the corner of the street.", "answers": ["on", "at"]},
+        {"sentence": "My grandparents got married ___ 1975.", "answers": ["in"]},
+        {
+          "sentence": "We live ___ the third floor ___ a block of flats.",
+          "blanks": [["on"], ["in"]]
+        }
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "Präpositionen",
+      "items": [
+        {"question": "My birthday is ___ May.", "options": ["at", "on", "in"], "correctIndex": 2},
+        {"question": "We meet ___ Mondays.", "options": ["at", "on", "in"], "correctIndex": 1},
+        {"question": "The film starts ___ 8 pm.", "options": ["at", "on", "in"], "correctIndex": 0},
+        {"question": "He has lived here ___ 2019.", "options": ["for", "since", "at"], "correctIndex": 1},
+        {"question": "We waited ___ two hours.", "options": ["for", "since", "at"], "correctIndex": 0}
+      ]
+    },
+    {
+      "title": "Präpositionen Runde 2",
+      "items": [
+        {"question": "The party starts ___ 7 pm.", "options": ["at", "on", "in"], "correctIndex": 0},
+        {"question": "We meet ___ Fridays.", "options": ["at", "on", "in"], "correctIndex": 1},
+        {"question": "She was born ___ 2012.", "options": ["at", "on", "in"], "correctIndex": 2},
+        {"question": "We've lived here ___ 2018.", "options": ["for", "since", "at"], "correctIndex": 1},
+        {"question": "They waited ___ an hour.", "options": ["for", "since", "at"], "correctIndex": 0}
+      ]
+    },
+    {
+      "title": "Präpositionen Runde 3",
+      "items": [
+        {"question": "The lesson starts ___ nine.", "options": ["at", "on", "in"], "correctIndex": 0},
+        {"question": "I go swimming ___ Sundays.", "options": ["at", "on", "in"], "correctIndex": 1},
+        {"question": "He was born ___ 2009.", "options": ["at", "on", "in"], "correctIndex": 2},
+        {"question": "She has worked here ___ March.", "options": ["for", "since", "at"], "correctIndex": 1},
+        {"question": "We've been friends ___ years.", "options": ["for", "since", "at"], "correctIndex": 0}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Blitzrunde",
+  "type": "speed",
+  "sets": [
+    {
+      "title": "Simple Past",
+      "mode": "type",
+      "items": [
+        {"prompt": "go (yesterday)", "answer": "went"},
+        {"prompt": "see (last night)", "answer": "saw"},
+        {"prompt": "buy (last week)", "answer": "bought"},
+        {"prompt": "come (an hour ago)", "answer": "came"},
+        {"prompt": "take (this morning)", "answer": "took"},
+        {"prompt": "write (yesterday)", "answer": "wrote"},
+        {"prompt": "eat (at noon)", "answer": "ate"},
+        {"prompt": "give (last Monday)", "answer": "gave"},
+        {"prompt": "think (a moment ago)", "answer": "thought"},
+        {"prompt": "find (last year)", "answer": "found"},
+        {"prompt": "break (yesterday)", "answer": "broke"},
+        {"prompt": "begin (an hour ago)", "answer": "began"},
+        {"prompt": "speak (this morning)", "answer": "spoke"},
+        {"prompt": "know (back then)", "answer": "knew"},
+        {"prompt": "run (yesterday)", "answer": "ran"}
+      ]
+    }
+  ]
+}

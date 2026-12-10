@@ -1,0 +1,48 @@
+{
+  "title": "A Podcast About Sleep",
+  "grade": 9,
+  "listening": true,
+  "text": "Welcome back to the show. Today we're talking about something every single one of us does, but that many teenagers don't get enough of: sleep.\n\nExperts recommend that teenagers get between eight and ten hours of sleep every night. However, studies show that many students only get six or seven hours, especially on school nights. This is a real problem, because a lack of sleep can affect memory, mood, and even how well your immune system works.\n\nOne of the biggest reasons teenagers don't sleep enough is screen time before bed. The blue light from phones and laptops can trick your brain into thinking it's still daytime, which makes it harder to fall asleep. Doctors suggest turning off screens at least thirty minutes before going to bed.\n\nAnother useful tip is to try to go to bed and wake up at roughly the same time every day, even on weekends. This helps your body develop a healthy sleep rhythm. Finally, avoiding caffeine – for example in cola or energy drinks – in the afternoon and evening can also make a big difference.\n\nSo, if you've been feeling tired and grumpy lately, maybe it's time to take a closer look at your sleep habits.",
+  "questions": [
+    {
+      "question": "How many hours of sleep do experts recommend for teenagers?",
+      "options": ["Four to six hours", "Six to seven hours", "Eight to ten hours", "Twelve hours"],
+      "correctIndex": 2
+    },
+    {
+      "question": "What can a lack of sleep affect, according to the podcast?",
+      "options": ["Only eyesight", "Memory, mood and the immune system", "Only school grades", "Nothing important"],
+      "correctIndex": 1
+    },
+    {
+      "question": "Why does screen time before bed make it harder to fall asleep?",
+      "options": ["It makes you hungry", "The blue light tricks your brain into thinking it's daytime", "It's too quiet", "It causes headaches"],
+      "correctIndex": 1
+    },
+    {
+      "question": "What tip is given about caffeine?",
+      "options": ["Drink more in the evening", "Avoid it in the afternoon and evening", "It doesn't matter when you drink it", "Only drink it before bed"],
+      "correctIndex": 1
+    },
+    {
+      "question": "What does the podcast imply by mentioning that teenagers might feel 'tired and grumpy'?",
+      "options": [
+        "These moods are completely unrelated to sleep habits",
+        "Poor sleep can directly affect a person's mood and energy",
+        "Teenagers are naturally grumpy no matter what",
+        "Caffeine always improves a person's mood"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "What are your own sleep habits like? Do you think you get enough sleep?",
+      "sample": "I probably don't get quite enough sleep on school nights, similar to what the podcast describes, because I sometimes use my phone before bed, which the podcast says can make it harder to fall asleep."
+    },
+    {
+      "question": "Which of the tips mentioned in the podcast do you think would be easiest — or hardest — for you to follow?",
+      "sample": "I think going to bed at the same time every day would be hardest for me, especially on weekends, but avoiding caffeine in the evening would probably be easier since I don't drink much of it anyway."
+    }
+  ]
+}

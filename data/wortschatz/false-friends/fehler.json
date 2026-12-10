@@ -1,0 +1,57 @@
+{
+  "title": "Fehler korrigieren",
+  "type": "free",
+  "instruction": "Schreibe den Satz mit dem richtigen Wort.",
+  "sets": [
+    {
+      "title": "Finde den False-Friend-Fehler",
+      "items": [
+        {
+          "task": "I want to become a present for my birthday.",
+          "answers": ["I want to get a present for my birthday.", "I want to receive a present for my birthday."]
+        },
+        {"task": "Be careful, this mushroom contains gift!", "answers": ["Be careful, this mushroom contains poison!"]},
+        {"task": "My chef gave me the day off.", "answers": ["My boss gave me the day off."]},
+        {"task": "Also, I am going to the cinema tonight.", "answers": ["So, I am going to the cinema tonight."]},
+        {
+          "task": "She is a very sympathetic person, she is always so nice.",
+          "answers": ["She is a very likeable person, she is always so nice.", "She is a very nice person, she is always so nice."]
+        },
+        {"task": "He wore a green rock to the party.", "answers": ["He wore a green skirt to the party."]}
+      ]
+    },
+    {
+      "title": "Satz für Satz",
+      "items": [
+        {"task": "I become a present for my birthday.", "answers": ["I get a present for my birthday.", "I receive a present for my birthday."]},
+        {"task": "Be careful, this mushroom contains gift.", "answers": ["Be careful, this mushroom contains poison."]},
+        {"task": "My chef is very strict.", "answers": ["My boss is very strict."]},
+        {
+          "task": "She is a very sympathetic person, everyone likes her.",
+          "answers": ["She is a very likeable person, everyone likes her.", "She is a very nice person, everyone likes her."]
+        },
+        {"task": "This is an actual topic in the news.", "answers": ["This is a current topic in the news."]},
+        {"task": "He wore a blue rock to school.", "answers": ["He wore a blue skirt to school."]}
+      ]
+    },
+    {
+      "title": "Fortgeschrittene",
+      "items": [
+        {
+          "task": "I will eventually call you tomorrow.",
+          "answers": [
+            "I will maybe call you tomorrow.",
+            "I might call you tomorrow.",
+            "I may call you tomorrow.",
+            "Maybe I will call you tomorrow.",
+            "I will possibly call you tomorrow."
+          ]
+        },
+        {"task": "We went to the warehouse to buy new clothes.", "answers": ["We went to the department store to buy new clothes."]},
+        {"task": "Can you handle me the salt, please?", "answers": ["Can you hand me the salt, please?", "Can you pass me the salt, please?"]},
+        {"task": "I must control my homework before school.", "answers": ["I must check my homework before school."]},
+        {"task": "Can you give me the receipt for this cake? I want to bake it.", "answers": ["Can you give me the recipe for this cake? I want to bake it."]}
+      ]
+    }
+  ]
+}

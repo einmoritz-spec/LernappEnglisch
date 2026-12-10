@@ -1,0 +1,19 @@
+{
+  "title": "Vokale, die im Deutschen ähnlich klingen",
+  "type": "minpairs",
+  "instruction": "Diese Vokale werden im Deutschen kaum unterschieden — im Englischen verändern sie aber die Bedeutung.",
+  "sets": [
+    {
+      "title": "Vokale, die im Deutschen ähnlich klingen",
+      "pairs": [
+        {"a": "bad", "ade": "schlecht", "b": "bed", "bde": "Bett"},
+        {"a": "cat", "ade": "Katze", "b": "cut", "bde": "schneiden"},
+        {"a": "man", "ade": "Mann", "b": "men", "bde": "Männer"},
+        {"a": "hat", "ade": "Hut", "b": "hot", "bde": "heiß"},
+        {"a": "pen", "ade": "Stift", "b": "pan", "bde": "Pfanne"},
+        {"a": "work", "ade": "arbeiten", "b": "walk", "bde": "laufen"},
+        {"a": "cot", "ade": "Kinderbett", "b": "cut", "bde": "schneiden"}
+      ]
+    }
+  ]
+}

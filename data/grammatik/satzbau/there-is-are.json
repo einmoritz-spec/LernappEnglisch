@@ -1,0 +1,119 @@
+{
+  "id": "there-is-are",
+  "title": "there is / there are",
+  "grade": 5,
+  "explanation": "there-is-are.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "___ a cat in the garden.", "answers": ["there is", "there's"]},
+        {"sentence": "___ many books on the shelf.", "answers": ["there are"]},
+        {"sentence": "___ a park near our house.", "answers": ["there is", "there's"]},
+        {"sentence": "___ two dogs in the yard.", "answers": ["there are"]},
+        {"sentence": "___ a new student in our class.", "answers": ["there is", "there's"]}
+      ],
+      [
+        {"sentence": "___ a bird on the roof.", "answers": ["there is", "there's"]},
+        {"sentence": "___ many students in this class.", "answers": ["there are"]},
+        {"sentence": "___ a bakery near my house.", "answers": ["there is", "there's"]},
+        {"sentence": "___ three chairs in the room.", "answers": ["there are"]},
+        {"sentence": "___ a big garden behind the house.", "answers": ["there is", "there's"]}
+      ],
+      [
+        {"sentence": "___ a lamp on the desk.", "answers": ["there is", "there's"]},
+        {"sentence": "___ some flowers in the vase.", "answers": ["there are"]},
+        {"sentence": "___ a library in our town.", "answers": ["there is", "there's"]},
+        {"sentence": "___ four seasons in a year.", "answers": ["there are"]},
+        {"sentence": "___ a spider in the bathroom!", "answers": ["there is", "there's"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "___ any milk in the fridge.", "answers": ["there isn't", "there is not"]},
+        {"sentence": "___ any students in the classroom yet.", "answers": ["there aren't", "there are not"]},
+        {"sentence": "___ a good restaurant around here? (Frage)", "answers": ["is there"]},
+        {"sentence": "___ a lot of traffic this morning.", "answers": ["there was"]},
+        {"sentence": "___ enough chairs for everyone? (Frage)", "answers": ["are there"]}
+      ],
+      [
+        {"sentence": "___ any bread in the kitchen.", "answers": ["there isn't", "there is not"]},
+        {"sentence": "___ any tickets left? (Frage)", "answers": ["are there"]},
+        {"sentence": "___ a lot of noise outside last night.", "answers": ["there was"]},
+        {"sentence": "___ any sugar in this coffee.", "answers": ["there isn't", "there is not"]},
+        {"sentence": "___ enough time to finish? (Frage)", "answers": ["is there"]}
+      ],
+      [
+        {"sentence": "___ any coffee in the cupboard.", "answers": ["there isn't", "there is not"]},
+        {"sentence": "___ any seats free? (Frage)", "answers": ["are there"]},
+        {"sentence": "___ a big storm last weekend.", "answers": ["there was"]},
+        {"sentence": "___ any butter left.", "answers": ["there isn't", "there is not"]},
+        {"sentence": "___ a problem with the printer? (Frage)", "answers": ["is there"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "___ two windows in my bedroom.", "answers": ["there are"]},
+        {"sentence": "___ any tickets left for the concert? (Frage)", "answers": ["are there"]},
+        {"sentence": "___ nothing we can do about it.", "answers": ["there is", "there's"]},
+        {"sentence": "___ going to be a big storm tonight. (Vorhersage)", "answers": ["there is", "there's"]},
+        {"sentence": "___ been a lot of changes recently.", "answers": ["there have"]}
+      ],
+      [
+        {"sentence": "___ three bedrooms in this flat.", "answers": ["there are"]},
+        {"sentence": "___ any parking spaces left? (Frage)", "answers": ["are there"]},
+        {"sentence": "___ no reason to worry.", "answers": ["there is", "there's"]},
+        {"sentence": "___ going to be fireworks tonight. (Vorhersage)", "answers": ["there is", "there's"]},
+        {"sentence": "___ been some problems lately.", "answers": ["there have"]}
+      ],
+      [
+        {"sentence": "___ two bathrooms in this house.", "answers": ["there are"]},
+        {"sentence": "___ any seats available? (Frage)", "answers": ["are there"]},
+        {"sentence": "___ nothing left to say.", "answers": ["there is", "there's"]},
+        {"sentence": "___ going to be a meeting tomorrow. (Vorhersage)", "answers": ["there is", "there's"]},
+        {"sentence": "___ been a lot of rain this month.", "answers": ["there has been", "there's been"]}
+      ]
+    ],
+    "profi": [
+      [
+        {"sentence": "___ a lot of traffic in the city centre yesterday.", "answers": ["there was"]},
+        {"sentence": "___ enough chairs for everyone at the party tomorrow? (will)", "answers": ["will there be"]},
+        {"sentence": "___ any messages for me while I was out?", "answers": ["were there"]},
+        {"sentence": "___ been an accident on the motorway. (Present Perfect)", "answers": ["there has", "there's"]},
+        {"sentence": "I'm sure ___ a lot of people at the concert tonight. (will)", "answers": ["there will be", "there'll be"]},
+        {"sentence": "___ much milk left — can you buy some?", "answers": ["there isn't", "there is not"]}
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "there is / there are",
+      "items": [
+        {"question": "___ a cat in the garden.", "options": ["There is", "There are"], "correctIndex": 0},
+        {"question": "___ many books on the shelf.", "options": ["There is", "There are"], "correctIndex": 1},
+        {"question": "___ any milk in the fridge?", "options": ["Is there", "Are there"], "correctIndex": 0},
+        {"question": "___ two windows in my room.", "options": ["There is", "There are"], "correctIndex": 1},
+        {"question": "___ nothing we can do.", "options": ["There is", "There are"], "correctIndex": 0}
+      ]
+    },
+    {
+      "title": "there is / there are Runde 2",
+      "items": [
+        {"question": "___ a dog in the park.", "options": ["There is", "There are"], "correctIndex": 0},
+        {"question": "___ some apples in the bowl.", "options": ["There is", "There are"], "correctIndex": 1},
+        {"question": "___ any juice left?", "options": ["Is there", "Are there"], "correctIndex": 0},
+        {"question": "___ five rooms in the house.", "options": ["There is", "There are"], "correctIndex": 1},
+        {"question": "___ nothing to worry about.", "options": ["There is", "There are"], "correctIndex": 0}
+      ]
+    },
+    {
+      "title": "there is / there are Runde 3",
+      "items": [
+        {"question": "___ a car in the driveway.", "options": ["There is", "There are"], "correctIndex": 0},
+        {"question": "___ some books on the shelf.", "options": ["There is", "There are"], "correctIndex": 1},
+        {"question": "___ any milk left?", "options": ["Is there", "Are there"], "correctIndex": 0},
+        {"question": "___ six students absent today.", "options": ["There is", "There are"], "correctIndex": 1},
+        {"question": "___ no time to lose.", "options": ["There is", "There are"], "correctIndex": 0}
+      ]
+    }
+  ]
+}

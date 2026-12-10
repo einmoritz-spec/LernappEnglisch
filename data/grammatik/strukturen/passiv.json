@@ -1,0 +1,119 @@
+{
+  "id": "passiv",
+  "title": "Passiv (Passive Voice)",
+  "grade": 8,
+  "explanation": "passiv.html",
+  "exercises": {
+    "leicht": [
+      [
+        {"sentence": "The letter ___ (write) by Tom.", "answers": ["is written"]},
+        {"sentence": "These books ___ (sell) in every shop.", "answers": ["are sold"]},
+        {"sentence": "The window ___ (break) yesterday.", "answers": ["was broken"]},
+        {"sentence": "This cake ___ (make) with fresh strawberries.", "answers": ["is made"]},
+        {"sentence": "The cake ___ (eat) already.", "answers": ["has been eaten"]}
+      ],
+      [
+        {"sentence": "The cake ___ (bake) every morning.", "answers": ["is baked"]},
+        {"sentence": "These shoes ___ (make) in Italy.", "answers": ["are made"]},
+        {"sentence": "The car ___ (wash) yesterday.", "answers": ["was washed"]},
+        {"sentence": "This song ___ (sing) by a famous artist.", "answers": ["is sung"]},
+        {"sentence": "The email ___ (send) already.", "answers": ["has been sent"]}
+      ],
+      [
+        {"sentence": "The bread ___ (bake) fresh every day.", "answers": ["is baked"]},
+        {"sentence": "These toys ___ (produce) in China.", "answers": ["are produced"]},
+        {"sentence": "The room ___ (clean) this morning.", "answers": ["was cleaned"]},
+        {"sentence": "This book ___ (write) by a famous author.", "answers": ["is written"]},
+        {"sentence": "The parcel ___ (deliver) already.", "answers": ["has been delivered"]}
+      ]
+    ],
+    "mittel": [
+      [
+        {"sentence": "This song ___ (play) on the radio every day.", "answers": ["is played"]},
+        {"sentence": "The car ___ (repair) last week.", "answers": ["was repaired"]},
+        {"sentence": "The homework ___ (must / finish) by tomorrow.", "answers": ["must be finished"]},
+        {"sentence": "She ___ (give) a present for her birthday. (persönliches Passiv)", "answers": ["was given"]},
+        {"sentence": "New rules ___ (introduce) next term.", "answers": ["will be introduced"]}
+      ],
+      [
+        {"sentence": "This film ___ (show) in cinemas next month.", "answers": ["will be shown"]},
+        {"sentence": "The bridge ___ (repair) last year.", "answers": ["was repaired"]},
+        {"sentence": "The rules ___ (must / follow) at all times.", "answers": ["must be followed"]},
+        {"sentence": "He ___ (award) a prize for his work.", "answers": ["was awarded"]},
+        {"sentence": "New products ___ (launch) next season.", "answers": ["will be launched"]}
+      ],
+      [
+        {"sentence": "This app ___ (update) next week.", "answers": ["will be updated"]},
+        {"sentence": "The road ___ (close) last month.", "answers": ["was closed"]},
+        {"sentence": "The instructions ___ (must / read) carefully.", "answers": ["must be read"]},
+        {"sentence": "She ___ (offer) a scholarship for her results.", "answers": ["was offered"]},
+        {"sentence": "New rules ___ (introduce) soon.", "answers": ["will be introduced"]}
+      ]
+    ],
+    "schwer": [
+      [
+        {"sentence": "The Eiffel Tower ___ (build) in 1889.", "answers": ["was built"]},
+        {"sentence": "English ___ (speak) in many countries around the world.", "answers": ["is spoken"]},
+        {"sentence": "The parcel ___ (already / deliver) this morning.", "answers": ["has already been delivered"]},
+        {"sentence": "This problem ___ (can / solve) more easily than you think.", "answers": ["can be solved"]},
+        {"sentence": "The suspect ___ (question) by the police yesterday.", "answers": ["was questioned"]}
+      ],
+      [
+        {"sentence": "The Great Wall of China ___ (build) over many centuries.", "answers": ["was built"]},
+        {"sentence": "Spanish ___ (speak) in many countries.", "answers": ["is spoken"]},
+        {"sentence": "The report ___ (already / send) to the manager.", "answers": ["has already been sent"]},
+        {"sentence": "This issue ___ (can / fix) quickly.", "answers": ["can be fixed"]},
+        {"sentence": "The thief ___ (arrest) last night.", "answers": ["was arrested"]}
+      ],
+      [
+        {"sentence": "The pyramids ___ (build) thousands of years ago.", "answers": ["were built"]},
+        {"sentence": "German ___ (speak) in several countries.", "answers": ["is spoken"]},
+        {"sentence": "The package ___ (already / deliver) this morning.", "answers": ["has already been delivered"]},
+        {"sentence": "This problem ___ (can / solve) easily.", "answers": ["can be solved"]},
+        {"sentence": "The criminal ___ (catch) yesterday.", "answers": ["was caught"]}
+      ]
+    ],
+    "profi": [
+      [
+        {"sentence": "The new bridge ___ (build) at the moment.", "answers": ["is being built"]},
+        {"sentence": "My bike ___ (steal) last night — I'm so angry!", "answers": ["was stolen"]},
+        {"sentence": "I ___ (tell) about the meeting yesterday. (persönliches Passiv)", "answers": ["was told"]},
+        {"sentence": "The results ___ (publish) next week.", "answers": ["will be published"]},
+        {"sentence": "The house ___ (not / clean) for months — it's really dirty.", "answers": ["hasn't been cleaned", "has not been cleaned"]},
+        {"sentence": "This problem ___ (should / solve) as soon as possible.", "answers": ["should be solved"]}
+      ]
+    ]
+  },
+  "multipleChoice": [
+    {
+      "title": "Passiv",
+      "items": [
+        {"question": "The letter ___ by Tom.", "options": ["writes", "was written"], "correctIndex": 1},
+        {"question": "English ___ in many countries.", "options": ["speaks", "is spoken"], "correctIndex": 1},
+        {"question": "The homework must ___ by Friday.", "options": ["finish", "be finished"], "correctIndex": 1},
+        {"question": "This song ___ on the radio every day.", "options": ["plays", "is played"], "correctIndex": 1},
+        {"question": "The window ___ during the storm.", "options": ["broke", "was broken"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Passiv Runde 2",
+      "items": [
+        {"question": "This cake ___ every day.", "options": ["bakes", "is baked"], "correctIndex": 1},
+        {"question": "German ___ in many countries.", "options": ["speaks", "is spoken"], "correctIndex": 1},
+        {"question": "The report must ___ today.", "options": ["finish", "be finished"], "correctIndex": 1},
+        {"question": "This app ___ next month.", "options": ["updates", "will be updated"], "correctIndex": 1},
+        {"question": "The door ___ yesterday.", "options": ["broke", "was broken"], "correctIndex": 1}
+      ]
+    },
+    {
+      "title": "Passiv Runde 3",
+      "items": [
+        {"question": "This bread ___ fresh daily.", "options": ["bakes", "is baked"], "correctIndex": 1},
+        {"question": "French ___ in many countries.", "options": ["speaks", "is spoken"], "correctIndex": 1},
+        {"question": "The task must ___ soon.", "options": ["complete", "be completed"], "correctIndex": 1},
+        {"question": "This song ___ next year.", "options": ["releases", "will be released"], "correctIndex": 1},
+        {"question": "The window ___ last night.", "options": ["broke", "was broken"], "correctIndex": 1}
+      ]
+    }
+  ]
+}

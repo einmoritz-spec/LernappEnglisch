@@ -1,0 +1,26 @@
+{
+  "title": "Gefühle & Charakter",
+  "grade": 8,
+  "words": [
+    {"en": "confident", "de": "selbstbewusst"},
+    {"en": "shy", "de": "schüchtern"},
+    {"en": "jealous", "de": "eifersüchtig"},
+    {"en": "embarrassed", "de": "peinlich berührt"},
+    {"en": "proud", "de": "stolz"},
+    {"en": "ashamed", "de": "beschämt"},
+    {"en": "generous", "de": "großzügig"},
+    {"en": "selfish", "de": "egoistisch"},
+    {"en": "reliable", "de": "zuverlässig"},
+    {"en": "stubborn", "de": "stur, dickköpfig"},
+    {"en": "honest", "de": "ehrlich"},
+    {"en": "curious", "de": "neugierig"},
+    {"en": "anxious", "de": "ängstlich, besorgt"},
+    {"en": "relieved", "de": "erleichtert"},
+    {"en": "disappointed", "de": "enttäuscht"},
+    {"en": "to trust someone", "de": "jemandem vertrauen"},
+    {"en": "to argue", "de": "streiten"},
+    {"en": "to apologize", "de": "sich entschuldigen"},
+    {"en": "to forgive", "de": "vergeben, verzeihen"},
+    {"en": "mood", "de": "Stimmung, Laune"}
+  ]
+}

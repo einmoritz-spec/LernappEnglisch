@@ -1,0 +1,16 @@
+{
+  "title": "Familie & Personen",
+  "grade": 5,
+  "words": [
+    {"en": "cousin", "de": "Cousin / Cousine"},
+    {"en": "aunt", "de": "Tante"},
+    {"en": "uncle", "de": "Onkel"},
+    {"en": "neighbour", "de": "Nachbar / Nachbarin"},
+    {"en": "adult", "de": "Erwachsener / Erwachsene"},
+    {"en": "childhood", "de": "Kindheit"},
+    {"en": "relative", "de": "Verwandter / Verwandte"},
+    {"en": "twin", "de": "Zwilling"},
+    {"en": "pet", "de": "Haustier"},
+    {"en": "neighbourhood", "de": "Nachbarschaft"}
+  ]
+}

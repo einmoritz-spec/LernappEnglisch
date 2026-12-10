@@ -1,0 +1,47 @@
+{
+  "title": "The Rise of Social Media",
+  "grade": 10,
+  "text": "Twenty years ago, most teenagers spent their free time meeting friends in person, talking on the phone, or writing letters. Today, a large part of young people's social lives happens online, through apps and platforms that did not even exist a generation ago.\n\nSocial media has changed the way people communicate in several ways. It has become much easier to stay in touch with friends who live far away, to share photos and opinions instantly, and to discover new interests and communities. For many teenagers, social media is also an important source of news and entertainment.\n\nHowever, researchers have pointed out several possible downsides. Spending too much time online has been linked to poor sleep, increased anxiety, and difficulty concentrating on schoolwork. There is also growing concern about cyberbullying, as well as about the pressure some young people feel to look \"perfect\" in photos, which are often edited before being posted.\n\nAs a reaction to these problems, some schools have introduced rules limiting phone use during lessons, and a number of countries are now discussing whether social media should be restricted for younger users. Meanwhile, many teenagers themselves have started taking short breaks from social media, sometimes called a \"digital detox\", in order to spend more time with friends and family in real life.\n\nLike most new technologies, social media appears to bring both clear benefits and real risks – and finding the right balance seems to be the biggest challenge for this generation.",
+  "questions": [
+    {
+      "question": "How did most teenagers stay in touch with friends twenty years ago, according to the text?",
+      "options": ["Only through social media", "In person, by phone, or by writing letters", "Through video calls", "They didn't stay in touch"],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which of these is mentioned as a possible downside of social media?",
+      "options": ["Better sleep", "Improved concentration", "Poor sleep and anxiety", "More free time"],
+      "correctIndex": 2
+    },
+    {
+      "question": "What have some schools done in reaction to these problems?",
+      "options": ["Banned homework", "Introduced rules limiting phone use", "Given every student a new phone", "Cancelled all lessons"],
+      "correctIndex": 1
+    },
+    {
+      "question": "What is a 'digital detox', according to the text?",
+      "options": ["A new social media app", "A type of cyberbullying", "A short break from social media", "A school subject"],
+      "correctIndex": 2
+    },
+    {
+      "question": "What does the term 'digital detox' suggest about how some teenagers view social media?",
+      "options": [
+        "They think it's completely harmless and unproblematic",
+        "They recognise it can be overused and want a break from it",
+        "They want to delete their accounts forever",
+        "They believe it should be banned by law"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "What do you think are the biggest benefits and risks of social media for teenagers?",
+      "sample": "I think a big benefit is staying connected with friends and finding communities with similar interests. A big risk is comparing yourself to edited photos online, which the text mentions can create pressure to look 'perfect'."
+    },
+    {
+      "question": "Do you think schools should limit phone use during lessons? Why or why not?",
+      "sample": "I think some limits make sense because phones can be very distracting during lessons. However, I think students should still be allowed to use them during breaks to stay in touch with family if needed."
+    }
+  ]
+}
