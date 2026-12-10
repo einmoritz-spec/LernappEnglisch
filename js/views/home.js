@@ -66,6 +66,7 @@ export function homeView(main){
       <p>Grammatik verstehen, Wörter sammeln, Texte lesen und hören. Jedes Thema mit Erklärung und Übungen von „Einfach“ bis „Profi“.</p>
       <div class="hero-actions">
         <a class="continue daily" href="#/training/wiederholen/tagesmix">${icon(dayDone(today()) ? 'check' : 'play')}<span><small>${streak() ? `${streak()} Tag${streak() > 1 ? 'e' : ''} in Folge` : 'Jeden Tag neue Aufgaben'}</small>Tagesmix</span></a>
+        <a class="continue" href="#/lernpfad">${icon('list')}<span><small>Alles für deine Klasse</small>Lernpfad${store.settings().klasse ? ` Klasse ${store.settings().klasse}` : ''}</span></a>
         ${last ? `<a class="continue" href="${esc(last.href)}">${icon('play')}<span><small>Weitermachen</small>${esc(last.title)}</span></a>` : ''}
       </div>
       <div class="klasse-pick"><span>Meine Klasse</span>${[5, 6, 7, 8, 9, 10, 11, 12].map(k => `<button data-k="${k}" class="${store.settings().klasse === k ? 'on' : ''}">${k}</button>`).join('')}</div>
@@ -76,7 +77,7 @@ export function homeView(main){
           <span class="area-body"><h2>${esc(t.title)}</h2><p>${esc(TEXT[t.id] || '')}</p>
           <span class="bar" title="${pct(t.id)} % erledigt"><i style="width:${pct(t.id)}%"></i></span></span></a>`).join('')}</div>
       <div class="home-strip">
-        <a class="mini" href="#/training/pruefung">${icon('check')}<span><b>Prüfung</b><small>3 Prüfungen</small></span></a>
+        <a class="mini" href="#/training/pruefung">${icon('check')}<span><b>Prüfung</b><small>Klassenarbeit & Prüfungen</small></span></a>
         <a class="mini" href="#/wortliste">${icon('list')}<span><b>Wortliste</b><small>${store.words().length} Wörter</small></span></a>
         <a class="mini" href="#/karteikarten">${icon('cards')}<span><b>Karteikarten</b><small>Leitner-System</small></span></a>
         <a class="mini" href="#/training/wiederholen/meine-fehler">${icon('reset')}<span><b>Meine Fehler</b><small>${store.mistakes().length} offen</small></span></a>

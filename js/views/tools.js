@@ -75,6 +75,51 @@ export function wordListView(main){
   de.addEventListener('keydown', e => { if(e.key === 'Enter') card.querySelector('[data-add]').click(); });
 }
 
+// ------------------------------------------------------------------ Lernpfad: alle Inhalte einer Klasse in sinnvoller Reihenfolge
+const KAT = [
+  ['G', 'Grammatik', e => e.tab === 'grammatik' && e.type === 'topic'],
+  ['W', 'Wortschatz', e => e.tab === 'wortschatz' && e.type !== 'guide'],
+  ['L', 'Lesen', e => e.tab === 'lesen' && e.type !== 'guide'],
+  ['H', 'Hören', e => e.tab === 'hoeren' && e.type !== 'guide'],
+  ['S', 'Schreiben', e => e.tab === 'schreiben' && e.type !== 'guide']
+];
+const PRE = { diktat: 'Diktat', aussprache: 'Aussprache', dialoge: 'Dialog', mediation: 'Sprachmittlung', uebersetzen: 'Übersetzen', literatur: 'Literatur', werkstatt: '' };
+const label = e => { const [a, b] = e.title.split(' – '), pre = PRE[e.area];
+  if(pre && b && a.trim() === pre) return `<small class="lp-pre">${pre}</small> ${esc(b)}`;
+  return `${pre ? `<small class="lp-pre">${pre}</small> ` : ''}${esc(a)}`; };
+export function learnPathView(main, g){
+  renderSidebar(null);
+  const grade = +g || store.settings().klasse || 5;
+  const pools = KAT.map(([k, name, f]) => entries.filter(e => (e.grade === grade) && f(e)).map(e => ({ e, k, name })));
+  // Etappen: reihum je ein Grammatikthema, ein Wortschatzthema, ein Text und eine Schreibaufgabe
+  const stages = [];
+  const n = Math.max(pools[0].length, Math.ceil(pools.reduce((a, p) => a + p.length, 0) / 4), 1);
+  for(let i = 0; i < n; i++) stages.push([]);
+  const texts = []; for(let i = 0; i < Math.max(pools[2].length, pools[3].length); i++){ if(pools[2][i]) texts.push(pools[2][i]); if(pools[3][i]) texts.push(pools[3][i]); }
+  // gleichmäßig verteilen, Reihenfolge bleibt erhalten (Lesen und Hören abwechselnd)
+  [pools[0], pools[1], texts, pools[4]].forEach(p => p.forEach((it, i) => stages[Math.min(n - 1, Math.floor(i * n / p.length))].push(it)));
+  const order = 'GWLHS';
+  stages.forEach(s => s.sort((a, b) => order.indexOf(a.k) - order.indexOf(b.k)));
+  const all = stages.flat();
+  const prog = it => it.e.n ? Math.min(1, store.share([it.e])) : 0;
+  const done = it => store.prefixDone(it.e.key) || prog(it) >= 1;
+  const nextIt = all.find(it => !done(it));
+  const total = all.length ? Math.round(all.reduce((a, it) => a + (done(it) ? 1 : prog(it)), 0) / all.length * 100) : 0;
+  main.innerHTML = pageHead({ title: `Lernpfad Klasse ${grade}`, meta: `${all.length} Einträge in ${stages.filter(s => s.length).length} Etappen` });
+  const box = el(`<div class="lp">
+    <div class="lp-top"><div class="gen-levels">${[5, 6, 7, 8, 9, 10, 11, 12].map(k => `<a class="chip-btn${k === grade ? ' on' : ''}" href="#/lernpfad/${k}">${k}</a>`).join('')}</div>
+      <span class="stat-bar lp-bar"><i style="width:${total}%"></i></span><b class="lp-pct">${total} %</b>
+      ${nextIt ? `<a class="btn red" href="${href(nextIt.e)}">${icon('play')} Weiter: ${esc(nextIt.e.title.split(' – ')[0])}</a>` : '<span class="lp-done">Alles geschafft!</span>'}</div>
+    <div class="lp-grid">${stages.filter(s => s.length).map((s, i) => {
+      const d = s.filter(done).length;
+      return `<section class="card lp-stage${d === s.length ? ' complete' : ''}"><div class="ex-head"><h3>Etappe ${i + 1}</h3><span class="score">${d} / ${s.length}</span></div>
+        <ul>${s.map(it => `<li class="${done(it) ? 'ok' : ''}${it === nextIt ? ' next' : ''}"><span class="lp-k k${it.k}">${it.name}</span>
+          <a href="${href(it.e)}">${label(it.e)}</a>
+          ${done(it) ? `<svg class="done"><use href="#i-check"/></svg>` : prog(it) > 0 ? `<small>${Math.round(prog(it) * 100)} %</small>` : ''}</li>`).join('')}</ul></section>`;
+    }).join('')}</div></div>`);
+  main.append(box);
+}
+
 // ------------------------------------------------------------------ Vokabeltest mit der eigenen Wortliste
 export function vocabTestView(main){
   renderSidebar(null);
