@@ -2,6 +2,7 @@
 import { $, el, esc, icon, paragraphs, words, tts, toast, shuffle } from '../util.js';
 import { load, href } from '../data.js';
 import { store } from '../store.js';
+import { vocabTest } from '../ex/vocabtest.js';
 import { renderSet } from '../ex/index.js';
 import { pageHead, metaLine, sidebarFor, setTotals } from './common.js';
 
@@ -23,7 +24,8 @@ export async function vocabView(entry, main){
   const hasEx = data.words.some(w => w.example);
   setTotals(entry.key, hasEx ? [id, idS] : [id]);
   sidebarFor(entry, [{ title: 'Wörter', href: href(entry), anchor: 'woerter' }, { title: 'Zuordnen', href: href(entry), anchor: 'zuordnen', done: store.isDone(id) },
-    ...(hasEx ? [{ title: 'Lückensätze', href: href(entry), anchor: 'saetze', done: store.isDone(idS) }] : [])]);
+    ...(hasEx ? [{ title: 'Lückensätze', href: href(entry), anchor: 'saetze', done: store.isDone(idS) }] : []),
+    { title: 'Vokabeltest', href: href(entry), anchor: 'test', done: store.isDone(`${entry.key}/test`) }]);
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry, `${data.words.length} Wörter`) });
   const card = el(`<section class="card" id="woerter">
       <div class="toolbar">
@@ -62,6 +64,7 @@ export async function vocabView(entry, main){
     });
     main.append(renderSet('sentences', { items }, { id: idS, anchor: 'saetze', title: 'Lückensätze', src: entry.key }));
   }
+  main.append(vocabTest(data.words, { id: `${entry.key}/test`, anchor: 'test', title: 'Vokabeltest' }));
 }
 
 // ------------------------------------------------------------------ Lese- und Hörtexte

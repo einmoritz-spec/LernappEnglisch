@@ -3231,6 +3231,13 @@
      "title": "Prüfung",
      "entries": [
       {
+       "id": "klassenarbeit",
+       "title": "Klassenarbeit",
+       "type": "exam",
+       "mode": "klassenarbeit",
+       "n": 1
+      },
+      {
        "id": "mc",
        "title": "Grammatik-Prüfung",
        "type": "exam",

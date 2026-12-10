@@ -9,7 +9,7 @@ import { topicView } from './views/topic.js';
 import { exerciseView, vocabView, textView, openView, verbListView, guideView } from './views/pages.js';
 import { examView } from './views/exam.js';
 import { dailyView } from './views/daily.js';
-import { wordListView, flashcardsView, statsView, mistakesView } from './views/tools.js';
+import { wordListView, flashcardsView, statsView, mistakesView, vocabTestView } from './views/tools.js';
 import { errorBox } from './views/common.js';
 
 const main = $('#main');
@@ -27,6 +27,7 @@ async function route(){
     if(!a){ setNav({}); return homeView(main); }
     if(a === 'wortliste'){ setNav({ page: a }); return wordListView(main); }
     if(a === 'karteikarten'){ setNav({ page: a }); return flashcardsView(main, b && c ? `${b}/${c}` : null); }
+    if(a === 'vokabeltest'){ setNav({ page: 'wortliste' }); return vocabTestView(main); }
     if(a === 'statistik'){ setNav({ page: a }); return statsView(main); }
 
     const tab = tabById(a);

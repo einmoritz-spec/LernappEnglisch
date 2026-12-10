@@ -6,6 +6,7 @@ import { renderSidebar } from '../shell.js';
 import { translate } from '../dictionary.js';
 import { pageHead, sidebarFor } from './common.js';
 import { renderSet } from '../ex/index.js';
+import { vocabTest } from '../ex/vocabtest.js';
 
 // ------------------------------------------------------------------ Wortliste
 export function wordListView(main){
@@ -19,6 +20,7 @@ export function wordListView(main){
       <button class="btn ghost small" data-dir></button>
       <button class="icon-btn plain" data-hide></button>
       <a class="btn small" href="#/karteikarten">${icon('cards')} Üben</a>
+      <a class="btn ghost small" href="#/vokabeltest">${icon('check')} Test</a>
       <button class="icon-btn plain" data-csv data-tip="Als CSV herunterladen">${icon('down')}</button>
       <button class="icon-btn plain" data-clear data-tip="Liste leeren">${icon('trash')}</button>
     </div><div data-list></div></section>`);
@@ -71,6 +73,15 @@ export function wordListView(main){
     }
   });
   de.addEventListener('keydown', e => { if(e.key === 'Enter') card.querySelector('[data-add]').click(); });
+}
+
+// ------------------------------------------------------------------ Vokabeltest mit der eigenen Wortliste
+export function vocabTestView(main){
+  renderSidebar(null);
+  main.innerHTML = pageHead({ title: 'Vokabeltest', meta: 'Aus deiner Wortliste' });
+  const words = store.words();
+  if(!words.length){ main.append(el(`<section class="card"><p class="empty">Deine Wortliste ist noch leer.</p></section>`)); return; }
+  main.append(vocabTest(words, { title: `${words.length} Wörter`, leitner: true }));
 }
 
 // ------------------------------------------------------------------ Karteikarten (Leitner-System)

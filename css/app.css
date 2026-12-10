@@ -557,3 +557,31 @@ body.no-sub{--sub:0px}
 .gen-fb span{font-size:13.5px;color:var(--muted)}
 .gen-fb.good{background:var(--ok-bg);color:var(--ok)}
 .gen-fb.bad{background:var(--bad-bg);color:var(--bad)}
+/* Vokabeltest */
+.vt-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.vt-top .btn svg{width:15px;height:15px;margin:0 2px}
+.vt-count{font-size:14px;color:var(--muted);font-weight:700}
+.vt-q{font-family:var(--display);font-size:28px;font-weight:700;margin:8px 0 12px;display:flex;align-items:center;gap:8px}
+.vt-row{display:flex;gap:10px;align-items:center}
+.vt-row .vt-in{flex:1;max-width:420px;height:44px;font-size:18px;text-align:left;padding:0 12px}
+/* Klassenarbeit */
+.ka-opts{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:14px}
+.ka-opts label{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.ka-opts select{width:auto;padding:6px 10px}
+.ka-check{font-weight:400 !important}
+.ka-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.ka-col h4{margin:0 0 8px}
+.ka-col details{border-top:1px solid var(--line);padding:6px 0}
+.ka-col summary{cursor:pointer;font-weight:700;font-size:15px;padding:4px 0}
+.ka-col summary small{color:var(--muted);font-weight:400;margin-left:6px}
+.ka-item{display:flex;gap:8px;align-items:center;padding:3px 0 3px 4px;font-size:15px;cursor:pointer}
+.ka-msg{color:var(--bad);font-weight:700;margin:0 0 10px}
+.ka-list{display:flex;flex-direction:column;gap:14px}
+.ka-q{padding-bottom:12px;border-bottom:1px solid var(--line)}
+.ka-q p{margin:0 0 8px}
+.ka-from{color:var(--faint);font-size:12.5px;margin-left:6px}
+.ka-note{padding:2px 10px;border-radius:999px;color:#fff;background:var(--ink)}
+.ka-note.n1,.ka-note.n2{background:var(--ok)}.ka-note.n3,.ka-note.n4{background:#c98a14}.ka-note.n5,.ka-note.n6{background:var(--bad)}
+.ka-q p{font-weight:400;font-size:inherit}
+.ka-q{font-size:16.5px;line-height:1.9}
+.ka-type .solution{margin-left:6px}
