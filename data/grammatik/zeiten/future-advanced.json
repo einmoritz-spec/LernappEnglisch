@@ -102,6 +102,142 @@
       "will be traveling"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "At 8 p.m. tonight I ___ (watch) the match.",
+     "answers": [
+      "will be watching",
+      "'ll be watching"
+     ]
+    },
+    {
+     "sentence": "This time tomorrow we ___ (travel) to Rome.",
+     "answers": [
+      "will be travelling",
+      "'ll be travelling",
+      "will be traveling",
+      "'ll be traveling"
+     ]
+    },
+    {
+     "sentence": "Don't call at six – we ___ (have) dinner.",
+     "answers": [
+      "will be having",
+      "'ll be having"
+     ]
+    },
+    {
+     "sentence": "Next Monday she ___ (start) her new job.",
+     "answers": [
+      "will be starting",
+      "'ll be starting",
+      "will start",
+      "'ll start"
+     ]
+    },
+    {
+     "sentence": "At noon the students ___ (write) their exam.",
+     "answers": [
+      "will be writing",
+      "'ll be writing"
+     ]
+    },
+    {
+     "sentence": "In an hour he ___ (sleep).",
+     "answers": [
+      "will be sleeping",
+      "'ll be sleeping"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "By Friday I ___ (finish) the book.",
+     "answers": [
+      "will have finished",
+      "'ll have finished"
+     ]
+    },
+    {
+     "sentence": "By 2030 she ___ (become) a doctor.",
+     "answers": [
+      "will have become",
+      "'ll have become"
+     ]
+    },
+    {
+     "sentence": "By the time you arrive, we ___ (eat).",
+     "answers": [
+      "will have eaten",
+      "'ll have eaten"
+     ]
+    },
+    {
+     "sentence": "By tonight they ___ (paint) the whole house.",
+     "answers": [
+      "will have painted",
+      "'ll have painted"
+     ]
+    },
+    {
+     "sentence": "By next week the snow ___ (melt).",
+     "answers": [
+      "will have melted",
+      "'ll have melted"
+     ]
+    },
+    {
+     "sentence": "In June we ___ (live) here for ten years.",
+     "answers": [
+      "will have lived",
+      "'ll have lived"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (not / work) tomorrow at ten.",
+     "answers": [
+      "won't be working",
+      "will not be working"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / finish) by Monday.",
+     "answers": [
+      "won't have finished",
+      "will not have finished"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / use) the car this weekend.",
+     "answers": [
+      "won't be using",
+      "will not be using"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / arrive) by six.",
+     "answers": [
+      "won't have arrived",
+      "will not have arrived"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / sleep) when you get home.",
+     "answers": [
+      "won't be sleeping",
+      "will not be sleeping"
+     ]
+    },
+    {
+     "sentence": "The work ___ (not / be) done by then.",
+     "answers": [
+      "won't have been",
+      "will not have been"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -175,6 +311,162 @@
       "will have painted"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ you ___ (use) the laptop tonight?",
+     "blanks": [
+      [
+       "Will"
+      ],
+      [
+       "be using"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ (do) this time next year?",
+     "blanks": [
+      [
+       "will"
+      ],
+      [
+       "be doing"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ they ___ (finish) by tomorrow?",
+     "blanks": [
+      [
+       "Will"
+      ],
+      [
+       "have finished"
+      ]
+     ]
+    },
+    {
+     "sentence": "How long ___ you ___ (work) here by next June?",
+     "blanks": [
+      [
+       "will"
+      ],
+      [
+       "have worked",
+       "have been working"
+      ]
+     ]
+    },
+    {
+     "sentence": "Where ___ she ___ (stay) in London?",
+     "blanks": [
+      [
+       "will"
+      ],
+      [
+       "be staying"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ the film ___ (start) by the time we get there?",
+     "blanks": [
+      [
+       "Will"
+      ],
+      [
+       "have started"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "By 9 o'clock I ___ (do) all my homework.",
+     "answers": [
+      "will have done",
+      "'ll have done"
+     ]
+    },
+    {
+     "sentence": "By the end of the year we ___ (save) 500 euros.",
+     "answers": [
+      "will have saved",
+      "'ll have saved"
+     ]
+    },
+    {
+     "sentence": "By the time he's 30, he ___ (visit) every continent.",
+     "answers": [
+      "will have visited",
+      "'ll have visited"
+     ]
+    },
+    {
+     "sentence": "By then, the shop ___ (close).",
+     "answers": [
+      "will have closed",
+      "'ll have closed"
+     ]
+    },
+    {
+     "sentence": "By Sunday the plants ___ (grow) a lot.",
+     "answers": [
+      "will have grown",
+      "'ll have grown"
+     ]
+    },
+    {
+     "sentence": "By the time the guests arrive, Mum ___ (cook) everything.",
+     "answers": [
+      "will have cooked",
+      "'ll have cooked"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "This time next week I ___ (lie) on a beach.",
+     "answers": [
+      "will be lying",
+      "'ll be lying"
+     ]
+    },
+    {
+     "sentence": "This time tomorrow they ___ (fly) over the Atlantic.",
+     "answers": [
+      "will be flying",
+      "'ll be flying"
+     ]
+    },
+    {
+     "sentence": "At 3 p.m. on Saturday we ___ (play) the final.",
+     "answers": [
+      "will be playing",
+      "'ll be playing"
+     ]
+    },
+    {
+     "sentence": "This time next month she ___ (live) in Canada.",
+     "answers": [
+      "will be living",
+      "'ll be living"
+     ]
+    },
+    {
+     "sentence": "Tomorrow at this time I ___ (sit) in a maths test.",
+     "answers": [
+      "will be sitting",
+      "'ll be sitting"
+     ]
+    },
+    {
+     "sentence": "In ten years' time robots ___ (drive) our cars.",
+     "answers": [
+      "will be driving"
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -241,6 +533,163 @@
       "will have developed"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "At midnight I ___ (sleep).",
+     "answers": [
+      "will be sleeping",
+      "'ll be sleeping"
+     ]
+    },
+    {
+     "sentence": "By midnight I ___ (go) to bed.",
+     "answers": [
+      "will have gone",
+      "'ll have gone"
+     ]
+    },
+    {
+     "sentence": "Tomorrow at 10 she ___ (take) her driving test.",
+     "answers": [
+      "will be taking",
+      "'ll be taking"
+     ]
+    },
+    {
+     "sentence": "By tomorrow at 11 she ___ (pass) her driving test – I'm sure.",
+     "answers": [
+      "will have passed",
+      "'ll have passed"
+     ]
+    },
+    {
+     "sentence": "This time next year we ___ (build) our house.",
+     "answers": [
+      "will be building",
+      "'ll be building"
+     ]
+    },
+    {
+     "sentence": "By next summer we ___ (build) our house.",
+     "answers": [
+      "will have built",
+      "'ll have built"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ you ___ (go) to the supermarket later? Could you buy some milk?",
+     "blanks": [
+      [
+       "Will"
+      ],
+      [
+       "be going"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ___ (need) the car tonight?",
+     "blanks": [
+      [
+       "Will"
+      ],
+      [
+       "be needing"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ___ (come) to the meeting?",
+     "blanks": [
+      [
+       "Will"
+      ],
+      [
+       "be coming"
+      ]
+     ]
+    },
+    {
+     "sentence": "How long ___ you ___ (stay) in Berlin?",
+     "blanks": [
+      [
+       "will"
+      ],
+      [
+       "be staying"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ___ (pass) the post office?",
+     "blanks": [
+      [
+       "Will"
+      ],
+      [
+       "be passing"
+      ]
+     ]
+    },
+    {
+     "sentence": "When ___ you ___ (leave)?",
+     "blanks": [
+      [
+       "will"
+      ],
+      [
+       "be leaving"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "By June I ___ (learn) English for eight years.",
+     "answers": [
+      "will have been learning",
+      "'ll have been learning"
+     ]
+    },
+    {
+     "sentence": "By 6 p.m. she ___ (work) for ten hours.",
+     "answers": [
+      "will have been working",
+      "'ll have been working"
+     ]
+    },
+    {
+     "sentence": "Next month we ___ (live) here for a year.",
+     "answers": [
+      "will have been living",
+      "'ll have been living",
+      "will have lived"
+     ]
+    },
+    {
+     "sentence": "By the time he arrives, we ___ (wait) for two hours.",
+     "answers": [
+      "will have been waiting",
+      "'ll have been waiting"
+     ]
+    },
+    {
+     "sentence": "In May my parents ___ (run) the café for 20 years.",
+     "answers": [
+      "will have been running",
+      "will have run"
+     ]
+    },
+    {
+     "sentence": "By the end of the race they ___ (cycle) for six hours.",
+     "answers": [
+      "will have been cycling",
+      "'ll have been cycling"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -284,7 +733,139 @@
       "will you be using"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "This time tomorrow I ___ (sit) on the plane, and by evening I ___ (arrive) in Lisbon.",
+     "blanks": [
+      [
+       "will be sitting",
+       "'ll be sitting"
+      ],
+      [
+       "will have arrived",
+       "'ll have arrived"
+      ]
+     ]
+    },
+    {
+     "sentence": "Don't phone at eight – we ___ (eat), but by nine we ___ (finish).",
+     "blanks": [
+      [
+       "will be eating",
+       "'ll be eating"
+      ],
+      [
+       "will have finished",
+       "'ll have finished"
+      ]
+     ]
+    },
+    {
+     "sentence": "By the time you ___ (get) this letter, I ___ (leave) the country.",
+     "blanks": [
+      [
+       "get"
+      ],
+      [
+       "will have left",
+       "'ll have left"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ___ (use) your bike tomorrow? If not, ___ I borrow it?",
+     "blanks": [
+      [
+       "Will"
+      ],
+      [
+       "be using"
+      ],
+      [
+       "can",
+       "could",
+       "may"
+      ]
+     ]
+    },
+    {
+     "sentence": "When I ___ (retire), I ___ (work) here for 40 years.",
+     "blanks": [
+      [
+       "retire"
+      ],
+      [
+       "will have worked",
+       "'ll have worked",
+       "will have been working"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "By the time we ___ (arrive), the party will have ended.",
+     "answers": [
+      "arrive"
+     ]
+    },
+    {
+     "sentence": "I'll call you when I ___ (finish) work.",
+     "answers": [
+      "finish",
+      "have finished"
+     ]
+    },
+    {
+     "sentence": "This time next week she ___ (relax) in Spain.",
+     "answers": [
+      "will be relaxing",
+      "'ll be relaxing"
+     ]
+    },
+    {
+     "sentence": "By 2040 scientists ___ (find) a cure for many diseases.",
+     "answers": [
+      "will have found"
+     ]
+    },
+    {
+     "sentence": "Will you ___ (see) Tom later? Can you give him this?",
+     "answers": [
+      "be seeing"
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "",
+   "will be + -ing",
+   "will have + 3. Form",
+   "Verneinung"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Fragen",
+   "by + Zeitpunkt",
+   "this time tomorrow / next week"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Progressive oder Perfect?",
+   "Höfliche Fragen nach Plänen",
+   "Future Perfect Progressive"
+  ],
+  "profi": [
+   "",
+   "Mehrere Lücken",
+   "Typische Fallen"
   ]
  },
  "multipleChoice": [
@@ -401,6 +982,183 @@
      "correctIndex": 0
     }
    ]
+  },
+  {
+   "title": "Formen",
+   "items": [
+    {
+     "question": "This time tomorrow I ___ to Paris.",
+     "options": [
+      "will fly",
+      "will be flying",
+      "will have flown"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "By Friday she ___ the report.",
+     "options": [
+      "will be finishing",
+      "will have finished",
+      "finishes"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We won't ___ dinner at eight.",
+     "options": [
+      "having",
+      "be having",
+      "have had"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Will you have ___ by noon?",
+     "options": [
+      "finish",
+      "finished",
+      "finishing"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "By 2030 they ___ a new stadium.",
+     "options": [
+      "will be building",
+      "will have built",
+      "build"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "At midnight we ___.",
+     "options": [
+      "will have slept",
+      "will be sleeping",
+      "sleep"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Signalwörter",
+   "items": [
+    {
+     "question": "___ next week, I'll have moved.",
+     "options": [
+      "This time",
+      "By",
+      "At"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ tomorrow, we'll be sitting in the sun.",
+     "options": [
+      "By",
+      "This time",
+      "Until"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "By the time you ___, I'll have left.",
+     "options": [
+      "will arrive",
+      "arrive",
+      "arrived"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "In June we'll have lived here ___ five years.",
+     "options": [
+      "since",
+      "for",
+      "by"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ you be using the printer later?",
+     "options": [
+      "Do",
+      "Will",
+      "Are"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "By then, I ___ for three hours.",
+     "options": [
+      "will be waiting",
+      "will have been waiting",
+      "wait"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Bedeutung",
+   "items": [
+    {
+     "question": "Which sentence says the action will be in progress?",
+     "options": [
+      "At 9 I'll be working.",
+      "By 9 I'll have worked.",
+      "At 9 I work."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence says the action will be completed?",
+     "options": [
+      "At 9 I'll be finishing.",
+      "By 9 I'll have finished.",
+      "At 9 I finish."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which is a polite question about plans?",
+     "options": [
+      "Will you be coming to the party?",
+      "Will you come to the party, or else!",
+      "Do you come to the party?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "By the time she will arrive, we'll have left.",
+      "By the time she arrives, we'll have left.",
+      "By the time she arrives, we leave."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "This time tomorrow I will lying on the beach.",
+      "This time tomorrow I will be lying on the beach.",
+      "This time tomorrow I will have lie on the beach."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "By June I will have been learn English for five years.",
+      "By June I will have been learning English for five years.",
+      "By June I will learning English for five years."
+     ],
+     "correctIndex": 1
+    }
+   ]
   }
  ],
  "more": [
@@ -506,6 +1264,148 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Zukunft im Verlauf und abgeschlossen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "This time tomorrow I will be flying to London.",
+    "By Friday we will have finished the project.",
+    "Will you be using the car tonight?",
+    "She won't have arrived by six.",
+    "At midnight everyone will be sleeping.",
+    "By next year they will have built the bridge.",
+    "What will you be doing at eight?",
+    "By June I will have lived here for ten years."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Ins Future Progressive / Perfect",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Future Progressive mit this time tomorrow: I sit in the train.",
+     "answers": [
+      "This time tomorrow I will be sitting in the train.",
+      "I will be sitting in the train this time tomorrow.",
+      "This time tomorrow I'll be sitting in the train."
+     ]
+    },
+    {
+     "task": "Future Perfect mit by Friday: She finishes the book.",
+     "answers": [
+      "She will have finished the book by Friday.",
+      "By Friday she will have finished the book.",
+      "She'll have finished the book by Friday."
+     ]
+    },
+    {
+     "task": "Verneinung: We will be working tomorrow.",
+     "answers": [
+      "We won't be working tomorrow.",
+      "We will not be working tomorrow."
+     ]
+    },
+    {
+     "task": "Frage: They will have arrived by then.",
+     "answers": [
+      "Will they have arrived by then?"
+     ]
+    },
+    {
+     "task": "Frage mit What: You will be doing something at eight.",
+     "answers": [
+      "What will you be doing at eight?"
+     ]
+    },
+    {
+     "task": "Future Perfect mit by 2030: Scientists find a cure.",
+     "answers": [
+      "Scientists will have found a cure by 2030.",
+      "By 2030 scientists will have found a cure."
+     ]
+    },
+    {
+     "task": "Höfliche Frage: Are you using the printer later?",
+     "answers": [
+      "Will you be using the printer later?"
+     ]
+    },
+    {
+     "task": "Future Perfect: The film starts before we get there.",
+     "answers": [
+      "The film will have started before we get there.",
+      "The film will have started by the time we get there."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "This time tomorrow I will lying on the beach.",
+     "answers": [
+      "This time tomorrow I will be lying on the beach.",
+      "This time tomorrow I'll be lying on the beach."
+     ]
+    },
+    {
+     "task": "By Friday I will finished the work.",
+     "answers": [
+      "By Friday I will have finished the work.",
+      "By Friday I'll have finished the work."
+     ]
+    },
+    {
+     "task": "By the time you will arrive, I'll have left.",
+     "answers": [
+      "By the time you arrive, I'll have left.",
+      "By the time you arrive, I will have left."
+     ]
+    },
+    {
+     "task": "Will you be use the car tonight?",
+     "answers": [
+      "Will you be using the car tonight?"
+     ]
+    },
+    {
+     "task": "She will have went home by then.",
+     "answers": [
+      "She will have gone home by then.",
+      "She'll have gone home by then."
+     ]
+    },
+    {
+     "task": "By June I will have been live here for a year.",
+     "answers": [
+      "By June I will have been living here for a year.",
+      "By June I will have lived here for a year."
+     ]
+    },
+    {
+     "task": "At eight we will be have dinner.",
+     "answers": [
+      "At eight we will be having dinner.",
+      "At eight we'll be having dinner."
+     ]
+    },
+    {
+     "task": "They won't have finish by Monday.",
+     "answers": [
+      "They won't have finished by Monday.",
+      "They will not have finished by Monday."
+     ]
+    }
+   ]
   }
  ],
  "gapTexts": {
@@ -536,6 +1436,46 @@
      "will have swum",
      "eat"
     ]
+   },
+   {
+    "title": "Tomorrow at this time",
+    "text": "Tomorrow at this time I ___ (sit) in a plane to New York. My parents ___ (wait) for me at the airport. By the evening I ___ (arrive) at my aunt's flat. I hope she ___ (cook) something nice!",
+    "blanks": [
+     [
+      "will be sitting",
+      "'ll be sitting"
+     ],
+     [
+      "will be waiting",
+      "'ll be waiting"
+     ],
+     [
+      "will have arrived",
+      "'ll have arrived"
+     ],
+     [
+      "will have cooked",
+      "'ll have cooked"
+     ]
+    ]
+   },
+   {
+    "title": "The project deadline",
+    "text": "Our project is due on Friday. By Wednesday we ___ (collect) all the information. On Thursday we ___ (write) the text all day. By Friday morning we ___ (print) everything.",
+    "blanks": [
+     [
+      "will have collected",
+      "'ll have collected"
+     ],
+     [
+      "will be writing",
+      "'ll be writing"
+     ],
+     [
+      "will have printed",
+      "'ll have printed"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -556,6 +1496,51 @@
      [
       "will probably be sitting",
       "will be sitting"
+     ]
+    ]
+   },
+   {
+    "title": "A day in the life of a pilot",
+    "text": "Tomorrow Captain Lee ___ (fly) from Frankfurt to Tokyo. At 10 a.m. she ___ (check) the plane. By lunchtime the passengers ___ (board). By the time she lands, she ___ (work) for twelve hours.",
+    "blanks": [
+     [
+      "will be flying",
+      "'ll be flying"
+     ],
+     [
+      "will be checking",
+      "'ll be checking"
+     ],
+     [
+      "will have boarded",
+      "'ll have boarded"
+     ],
+     [
+      "will have been working",
+      "'ll have been working"
+     ]
+    ]
+   },
+   {
+    "title": "Life in 2060",
+    "text": "In 2060 I ___ (retire). I ___ (live) by the sea, I hope. Cars ___ (drive) themselves, and doctors ___ (find) cures for many diseases. Maybe people ___ (spend) holidays on the moon!",
+    "blanks": [
+     [
+      "will have retired",
+      "'ll have retired"
+     ],
+     [
+      "will be living",
+      "'ll be living"
+     ],
+     [
+      "will be driving"
+     ],
+     [
+      "will have found"
+     ],
+     [
+      "will be spending"
      ]
     ]
    }
@@ -582,6 +1567,42 @@
      ],
      [
       "will have collected"
+     ]
+    ]
+   },
+   {
+    "title": "Graduation",
+    "text": "In July my sister ___ (finish) her studies. By then she ___ (study) medicine for six years. Next autumn she ___ (work) in a hospital in Hamburg. By the time she is 35, she ___ (become) a specialist – at least that is her plan.",
+    "blanks": [
+     [
+      "will have finished"
+     ],
+     [
+      "will have been studying"
+     ],
+     [
+      "will be working"
+     ],
+     [
+      "will have become"
+     ]
+    ]
+   },
+   {
+    "title": "The marathon",
+    "text": "On Sunday at 9 a.m. thousands of runners ___ (start) the Berlin Marathon. By noon the fastest runners ___ (cross) the finish line. My dad ___ (run) too. By the time he finishes, he ___ (run) for about four hours.",
+    "blanks": [
+     [
+      "will be starting"
+     ],
+     [
+      "will have crossed"
+     ],
+     [
+      "will be running"
+     ],
+     [
+      "will have been running"
      ]
     ]
    }

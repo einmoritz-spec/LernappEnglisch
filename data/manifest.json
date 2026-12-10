@@ -219,12 +219,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/future-advanced.json",
        "parts": {
-        "uebungen": 8,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 19,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 16
+       "n": 39
       },
       {
        "id": "zukunft-vergleich",
@@ -233,11 +233,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/zukunft-vergleich.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 3
        },
-       "n": 12
+       "n": 35
       }
      ]
     },

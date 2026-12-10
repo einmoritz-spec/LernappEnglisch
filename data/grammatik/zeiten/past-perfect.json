@@ -973,9 +973,9 @@
     {
      "question": "He had ___ the book before.",
      "options": [
+      "readed",
       "read",
-      "read (3. Form)",
-      "reads"
+      "reading"
      ],
      "correctIndex": 1
     },
