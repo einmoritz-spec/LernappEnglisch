@@ -63,7 +63,6 @@ export function homeView(main){
   main.append(el(`<div class="home">
     <section class="hero">${HERO}<div class="hero-inner">
       <h1>Englisch üben – <span>Klasse 5 bis 12.</span></h1>
-      <p>Grammatik verstehen, Wörter sammeln, Texte lesen und hören. Jedes Thema mit Erklärung und Übungen von „Einfach“ bis „Profi“.</p>
       <div class="hero-actions">
         <a class="continue daily" href="#/training/wiederholen/tagesmix">${icon(dayDone(today()) ? 'check' : 'play')}<span><small>${streak() ? `${streak()} Tag${streak() > 1 ? 'e' : ''} in Folge` : 'Jeden Tag neue Aufgaben'}</small>Tagesmix</span></a>
         <a class="continue" href="#/lernpfad">${icon('list')}<span><small>Alles für deine Klasse</small>Lernpfad${store.settings().klasse ? ` Klasse ${store.settings().klasse}` : ''}</span></a>
