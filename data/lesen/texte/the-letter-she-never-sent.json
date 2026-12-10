@@ -1,0 +1,123 @@
+{
+ "title": "The Letter She Never Sent",
+ "grade": 11,
+ "text": "Nora found the letter on a Sunday afternoon, while she was clearing out her grandmother's flat. It was hidden in a cookery book between the pages for apple pie and lemon cake, the envelope yellow with age, the stamp never cancelled. It was addressed to a man called Thomas Hale in Toronto.\n\nShe knew she shouldn't open it. She opened it anyway.\n\n\"Dear Tom,\" it began, in her grandmother's neat, sloping handwriting. \"By the time you read this, I will be married. You asked me to come with you to Canada, and I told you I needed time to think. The truth is that I didn't need time. I knew the moment you asked. I wanted to say yes more than I have ever wanted anything. But my mother is ill, and my father cannot manage the shop alone, and George is a good, kind man who will never leave this town. Sometimes love is not about what you want. It is about who needs you.\"\n\nThe letter was dated 14 June 1961. Nora sat on the floor among the boxes and read it three times. She thought of her grandfather, George, who had always brought her grandmother a cup of tea in bed, every morning for fifty-two years, and who had died the winter before last. She had never once heard her grandmother complain.\n\nThat evening, she typed \"Thomas Hale Toronto\" into a search engine. The first result was an obituary from 2009. Thomas Hale, architect, had died at the age of seventy-four. He had never married. In the last line, it said that he had spent every summer of his life in a small English town that nobody in his family could explain.\n\nNora put the letter back between the pages for apple pie and lemon cake, and closed the book.",
+ "questions": [
+  {
+   "question": "Where did Nora find the letter?",
+   "options": [
+    "In a drawer",
+    "In a cookery book",
+    "In a box of photos",
+    "At the post office"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why didn't the grandmother go to Canada?",
+   "options": [
+    "She didn't love Thomas",
+    "Her family needed her at home",
+    "She was afraid of flying",
+    "George forbade it"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the grandmother mean by \"Sometimes love is not about what you want\"?",
+   "options": [
+    "Love is always selfish",
+    "Duty and other people's needs can be more important than your own wishes",
+    "She never loved anyone",
+    "Money is more important than love"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Nora find out about Thomas Hale?",
+   "options": [
+    "He married her grandmother's sister",
+    "He never married and spent every summer in a small English town",
+    "He is still alive",
+    "He moved back to England"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does Nora put the letter back at the end?",
+   "options": [
+    "She wants to send it",
+    "She decides to keep her grandmother's secret",
+    "She is angry with her grandmother",
+    "She wants to throw the book away"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The letter had never been sent.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The grandmother was married for fifty-two years.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "George often complained about the shop.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Thomas Hale was a teacher.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Nora read the letter only once.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Thomas Hale died in 2009.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain what the ending suggests about Thomas Hale.",
+   "sample": "The ending suggests that Thomas never stopped loving Nora's grandmother. He never married and spent every summer in a small English town – probably her town – hoping to see her or simply to be near her."
+  },
+  {
+   "question": "\"Sometimes love is not about what you want. It is about who needs you.\" Discuss this statement.",
+   "sample": "On the one hand, love often means putting other people first, as the grandmother did for her family. On the other hand, giving up your own happiness completely can lead to lifelong regret, as Thomas's story shows. In my view, a good decision considers both duty and one's own feelings."
+  }
+ ]
+}

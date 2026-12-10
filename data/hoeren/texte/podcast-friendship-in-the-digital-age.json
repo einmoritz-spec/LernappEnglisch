@@ -1,0 +1,124 @@
+{
+ "title": "Podcast: Friendship in the Digital Age",
+ "grade": 11,
+ "listening": true,
+ "text": "Host: Welcome to \"Mind Matters\". Today we're talking about friendship – and whether social media brings us closer together or pushes us apart. My guest is Dr Laura Kim, a psychologist who studies young people's relationships. Laura, do teenagers today have more friends than previous generations?\n\nLaura: On paper, yes. The average teenager has hundreds of contacts or followers. But when we ask them how many people they could call in the middle of the night if something went wrong, the number is usually between two and five – about the same as fifty years ago. So the circle of close friends hasn't really grown.\n\nHost: Has it become weaker?\n\nLaura: Not necessarily. Messaging apps make it much easier to stay in touch, especially with friends who move away. Many of the young people I interview say that their best friend lives in another city, and they talk every day. That would have been almost impossible in the past.\n\nHost: But?\n\nLaura: But there are risks. Some studies show that teenagers who spend many hours on social media feel lonelier, not less lonely. One reason is comparison: you constantly see other people's parties and holidays, and you feel left out. Another is that online communication lacks things like eye contact, tone of voice and physical presence – and those are important for building trust.\n\nHost: So what's your advice?\n\nLaura: Use technology to support friendships, not to replace them. Arrange to meet in person whenever you can. And remember that a quick message saying \"How are you – really?\" can mean more than a hundred likes.",
+ "questions": [
+  {
+   "question": "How many close friends do teenagers typically have according to Dr Kim?",
+   "options": [
+    "Hundreds",
+    "Between two and five",
+    "About twenty",
+    "None"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What positive effect of messaging apps does she mention?",
+   "options": [
+    "They replace school",
+    "They make it easier to stay in touch with friends far away",
+    "They make people more popular",
+    "They stop bullying"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why can social media make teenagers feel lonely?",
+   "options": [
+    "Because messages are too long",
+    "Because of constant comparison with others",
+    "Because apps are expensive",
+    "Because friends don't answer"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does online communication lack?",
+   "options": [
+    "Emojis",
+    "Eye contact and tone of voice",
+    "Speed",
+    "Photos"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is Dr Kim's main advice?",
+   "options": [
+    "Delete all social media",
+    "Use technology to support friendships, not replace them",
+    "Make as many online friends as possible",
+    "Never meet friends in person"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Dr Kim is a psychologist.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The number of close friends has doubled in fifty years.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Many young people talk to a best friend in another city every day.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "All studies show that social media makes teenagers happier.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Dr Kim has three children.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "She suggests meeting in person whenever possible.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Summarise Dr Kim's view of friendship and social media.",
+   "sample": "Dr Kim says that teenagers have many online contacts but still only a few close friends. Social media helps people stay in touch over long distances, but it can also cause loneliness through comparison and the lack of face-to-face contact. She advises using technology to support friendships, not to replace them."
+  },
+  {
+   "question": "What makes a real friend in your opinion?",
+   "sample": "A real friend is someone who is honest with me, listens when I have problems and is there when I need help – not only when everything is going well. Trust and time together are more important than the number of messages."
+  }
+ ]
+}

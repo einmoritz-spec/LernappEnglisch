@@ -1,0 +1,80 @@
+{
+ "title": "Oberstufe – Betonung und gehobener Stil",
+ "type": "free",
+ "instruction": "Achte auf Inversion (Never have I …), Spaltsätze (It was … who / What I … is) und das betonende do.",
+ "grade": 11,
+ "sets": [
+  {
+   "title": "Oberstufe – Betonung und gehobener Stil",
+   "items": [
+    {
+     "task": "Noch nie habe ich so einen Sonnenuntergang gesehen.",
+     "answers": [
+      "Never have I seen such a sunset",
+      "Never have I seen a sunset like this",
+      "Never before have I seen such a sunset",
+      "Never have I seen a sunset like that"
+     ]
+    },
+    {
+     "task": "Es war meine Schwester, die mir die Nachricht erzählt hat.",
+     "answers": [
+      "It was my sister who told me the news",
+      "It was my sister that told me the news"
+     ]
+    },
+    {
+     "task": "Was ich wirklich brauche, ist mehr Zeit.",
+     "answers": [
+      "What I really need is more time"
+     ]
+    },
+    {
+     "task": "Er hat nicht nur das Spiel gewonnen, sondern auch einen Rekord aufgestellt.",
+     "answers": [
+      "Not only did he win the match, but he also set a record",
+      "Not only did he win the game, but he also set a record",
+      "Not only did he win the match but he also set a record",
+      "He not only won the match but also set a record"
+     ]
+    },
+    {
+     "task": "Ich habe dich wirklich angerufen!",
+     "answers": [
+      "I did call you",
+      "I really did call you",
+      "I did really call you"
+     ]
+    },
+    {
+     "task": "Unter keinen Umständen darfst du diese Tür öffnen.",
+     "answers": [
+      "Under no circumstances may you open this door",
+      "Under no circumstances must you open this door",
+      "Under no circumstances should you open this door",
+      "Under no circumstances are you allowed to open this door"
+     ]
+    },
+    {
+     "task": "Kaum waren wir angekommen, als es zu regnen begann.",
+     "answers": [
+      "Hardly had we arrived when it started to rain",
+      "Hardly had we arrived when it began to rain",
+      "No sooner had we arrived than it started to rain",
+      "No sooner had we arrived than it began to rain"
+     ]
+    },
+    {
+     "task": "Alles, was ich will, ist ein bisschen Ruhe.",
+     "answers": [
+      "All I want is a bit of peace",
+      "All I want is some peace and quiet",
+      "All I want is a little peace",
+      "All I want is some peace",
+      "All I want is a bit of peace and quiet"
+     ]
+    }
+   ]
+  }
+ ]
+}

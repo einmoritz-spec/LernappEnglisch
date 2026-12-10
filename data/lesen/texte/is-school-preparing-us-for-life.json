@@ -1,0 +1,123 @@
+{
+ "title": "Is School Preparing Us for Life?",
+ "grade": 12,
+ "text": "Every year, millions of teenagers sit exams that test how well they can remember facts, solve equations and analyse poems. Yet when they leave school, many feel unprepared for the questions that really shape their lives: how to manage money, how to deal with stress, how to find a job, or how to tell reliable information from fake news.\n\nCritics argue that the school system was designed for a different age. In the nineteenth century, schools were built to train obedient factory workers and civil servants: pupils sat in rows, followed fixed timetables and moved on when a bell rang. Today's world, they say, needs creativity, teamwork and the ability to learn new skills throughout life – qualities that are hard to measure in a written exam.\n\nSome countries have reacted. Finland, often praised for its education system, has introduced \"phenomenon-based learning\", in which students study topics such as climate change or the European Union across several subjects at once. Many British schools now teach \"life skills\" lessons on personal finance and mental health. In Germany, too, the debate about a school subject called \"everyday life skills\" comes up regularly.\n\nDefenders of traditional education warn against throwing out the baby with the bathwater. Knowledge, they argue, is the foundation of critical thinking: you cannot judge whether a news story is true if you know nothing about history, science or politics. Learning a difficult poem or a mathematical proof also teaches patience and concentration – skills that are useful far beyond the classroom.\n\nPerhaps the real question is not \"knowledge or skills?\" but how to combine them. A school that teaches students to think critically about what they learn may prepare them for life better than one that simply adds another subject to the timetable.",
+ "questions": [
+  {
+   "question": "What do many school leavers feel unprepared for?",
+   "options": [
+    "Exams",
+    "Everyday questions such as money, stress and jobs",
+    "Analysing poems",
+    "Solving equations"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "According to critics, what were schools in the 19th century designed for?",
+   "options": [
+    "To train artists",
+    "To train obedient workers and civil servants",
+    "To teach life skills",
+    "To prepare students for university"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is \"phenomenon-based learning\"?",
+   "options": [
+    "Learning only through exams",
+    "Studying topics across several subjects at once",
+    "Learning without teachers",
+    "Studying science only"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do defenders of traditional education argue?",
+   "options": [
+    "Knowledge is the basis of critical thinking",
+    "Life skills are more important than knowledge",
+    "Exams should be abolished",
+    "Schools should teach fewer subjects"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What is the author's conclusion?",
+   "options": [
+    "Schools should only teach skills",
+    "Traditional education is perfect",
+    "Knowledge and skills should be combined",
+    "More subjects should be added"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The author thinks exams test only creativity.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Finland is mentioned as an example of reform.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Many British schools teach life skills lessons.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Germany has already introduced a subject called \"everyday life skills\" everywhere.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Defenders say learning poems teaches patience.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The author is a teacher in Finland.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Outline the arguments for and against teaching more \"life skills\" at school.",
+   "sample": "Supporters argue that school leavers feel unprepared for real life, such as money, stress, jobs and fake news, and that modern society needs creativity and teamwork. Opponents argue that knowledge is the foundation of critical thinking and that traditional subjects also teach important skills like patience and concentration."
+  },
+  {
+   "question": "Which life skill should be taught at your school? Justify your choice.",
+   "sample": "I think personal finance should be taught, because many young people do not know how to plan a budget, understand a contract or avoid debt. These skills are essential for an independent life and cannot be taken for granted at home."
+  }
+ ]
+}

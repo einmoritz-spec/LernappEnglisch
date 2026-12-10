@@ -1,0 +1,76 @@
+{
+ "title": "Oberstufe – Vermutungen und Berichte",
+ "type": "free",
+ "instruction": "must have done, can't have done, should have done – und unpersönliche Berichte mit „is said to …“.",
+ "grade": 11,
+ "sets": [
+  {
+   "title": "Oberstufe – Vermutungen und Berichte",
+   "items": [
+    {
+     "task": "Sie muss den Zug verpasst haben.",
+     "answers": [
+      "She must have missed the train"
+     ]
+    },
+    {
+     "task": "Er kann das nicht gesagt haben.",
+     "answers": [
+      "He can't have said that",
+      "He cannot have said that",
+      "He couldn't have said that"
+     ]
+    },
+    {
+     "task": "Du hättest es mir früher sagen sollen.",
+     "answers": [
+      "You should have told me earlier",
+      "You should have told me sooner"
+     ]
+    },
+    {
+     "task": "Wir hätten gewinnen können.",
+     "answers": [
+      "We could have won"
+     ]
+    },
+    {
+     "task": "Man sagt, dass das Schloss 800 Jahre alt ist.",
+     "answers": [
+      "It is said that the castle is 800 years old",
+      "The castle is said to be 800 years old",
+      "People say that the castle is 800 years old",
+      "They say that the castle is 800 years old"
+     ]
+    },
+    {
+     "task": "Der Dieb soll durch ein Fenster entkommen sein.",
+     "answers": [
+      "The thief is said to have escaped through a window",
+      "The thief is reported to have escaped through a window",
+      "The thief is believed to have escaped through a window",
+      "The thief is thought to have escaped through a window"
+     ]
+    },
+    {
+     "task": "Man erwartet, dass die Preise steigen.",
+     "answers": [
+      "It is expected that prices will rise",
+      "Prices are expected to rise",
+      "It is expected that the prices will rise",
+      "The prices are expected to rise"
+     ]
+    },
+    {
+     "task": "Du hättest keine Blumen kaufen müssen.",
+     "answers": [
+      "You needn't have bought flowers",
+      "You need not have bought flowers",
+      "You needn't have bought any flowers",
+      "You didn't need to buy flowers"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1194,11 +1194,27 @@
        "n": 2
       },
       {
+       "id": "the-letter-she-never-sent",
+       "title": "The Letter She Never Sent",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/the-letter-she-never-sent.json",
+       "n": 2
+      },
+      {
        "id": "conformity-and-rebellion-the-uniform",
        "title": "Conformity and Rebellion: The Uniform",
        "grade": 12,
        "type": "text",
        "file": "lesen/texte/conformity-and-rebellion-the-uniform.json",
+       "n": 2
+      },
+      {
+       "id": "is-school-preparing-us-for-life",
+       "title": "Is School Preparing Us for Life?",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/is-school-preparing-us-for-life.json",
        "n": 2
       }
      ]
@@ -1412,11 +1428,27 @@
        "n": 3
       },
       {
+       "id": "podcast-friendship-in-the-digital-age",
+       "title": "Podcast: Friendship in the Digital Age",
+       "grade": 11,
+       "type": "text",
+       "file": "hoeren/texte/podcast-friendship-in-the-digital-age.json",
+       "n": 3
+      },
+      {
        "id": "debate-should-robots-pay-taxes",
        "title": "Debate: Should Robots Pay Taxes?",
        "grade": 12,
        "type": "text",
        "file": "hoeren/texte/debate-should-robots-pay-taxes.json",
+       "n": 3
+      },
+      {
+       "id": "interview-choosing-a-path-after-school",
+       "title": "Interview: Choosing a Path after School",
+       "grade": 12,
+       "type": "text",
+       "file": "hoeren/texte/interview-choosing-a-path-after-school.json",
        "n": 3
       }
      ]
@@ -1425,6 +1457,12 @@
      "id": "dialoge",
      "title": "Dialoge",
      "entries": [
+      {
+       "id": "redemittel-muendlich",
+       "title": "Redemittel – mündliche Prüfung",
+       "type": "guide",
+       "file": "hoeren/dialoge/redemittel-muendlich.html"
+      },
       {
        "id": "im-klassenzimmer",
        "title": "Der erste Schultag",
@@ -1855,6 +1893,22 @@
        "type": "open",
        "file": "schreiben/mediation/mediation-ki-im-unterricht.json",
        "n": 1
+      },
+      {
+       "id": "mediation-ehrenamt",
+       "title": "Sprachmittlung – Freiwilliges Engagement",
+       "grade": 12,
+       "type": "open",
+       "file": "schreiben/mediation/mediation-ehrenamt.json",
+       "n": 1
+      },
+      {
+       "id": "mediation-wohnungsnot",
+       "title": "Sprachmittlung – Wohnungsnot in Studentenstädten",
+       "grade": 12,
+       "type": "open",
+       "file": "schreiben/mediation/mediation-wohnungsnot.json",
+       "n": 1
       }
      ]
     },
@@ -1959,6 +2013,33 @@
        "format": "free",
        "file": "schreiben/uebersetzen/indirekte-rede.json",
        "grade": 10,
+       "n": 1
+      },
+      {
+       "id": "oberstufe-betonung",
+       "title": "Oberstufe – Betonung und gehobener Stil",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/oberstufe-betonung.json",
+       "grade": 11,
+       "n": 1
+      },
+      {
+       "id": "oberstufe-vermutungen",
+       "title": "Oberstufe – Vermutungen und Berichte",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/oberstufe-vermutungen.json",
+       "grade": 11,
+       "n": 1
+      },
+      {
+       "id": "oberstufe-sachtexte",
+       "title": "Oberstufe – Sachtexte und Kommentare",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/oberstufe-sachtexte.json",
+       "grade": 12,
        "n": 1
       }
      ]

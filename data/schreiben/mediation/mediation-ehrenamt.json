@@ -1,0 +1,17 @@
+{
+ "title": "Sprachmittlung – Freiwilliges Engagement",
+ "grade": 12,
+ "germanText": "Immer mehr junge Menschen in Deutschland engagieren sich ehrenamtlich. Laut einer aktuellen Studie ist fast jede zweite Person zwischen 14 und 29 Jahren freiwillig aktiv – in Sportvereinen, bei der Freiwilligen Feuerwehr, in der Flüchtlingshilfe oder im Umweltschutz. Besonders beliebt ist das Freiwillige Soziale Jahr (FSJ), das viele nach dem Schulabschluss absolvieren, um sich beruflich zu orientieren.\n\nDie Motive sind unterschiedlich. Die meisten wollen anderen helfen und die Gesellschaft mitgestalten. Viele geben aber auch an, dass sie neue Leute kennenlernen, Erfahrungen für den Lebenslauf sammeln und Spaß haben wollen. Arbeitgeber schätzen ehrenamtliches Engagement, weil es Teamfähigkeit und Verantwortungsbewusstsein zeigt.\n\nDoch es gibt auch Probleme. Vereine klagen, dass sich junge Leute zunehmend nur noch für kurze Projekte und nicht mehr für viele Jahre binden wollen. Zudem fehlt vielen wegen Ganztagsschule, Nebenjob oder Studium schlicht die Zeit. Die Bundesregierung diskutiert deshalb, ob ein verpflichtendes Gesellschaftsjahr für alle jungen Menschen eingeführt werden soll. Kritiker halten dies für einen unzulässigen Eingriff in die Freiheit; Befürworter sehen darin eine Chance, den Zusammenhalt der Gesellschaft zu stärken.",
+ "prompt": "You are taking part in an international online forum on \"Young People and Their Communities\". Write a contribution in which you inform the other participants about volunteering among young people in Germany and the current debate. Do not translate word for word.",
+ "wordCount": "ca. 250 Wörter",
+ "timeLimit": "ca. 50 Minuten",
+ "sampleSolution": "<b>Volunteering in Germany – More Popular Than You Might Think</b><br><br>Hi everyone! I'd like to tell you a bit about volunteering among young people in Germany. According to a recent study, almost half of all 14- to 29-year-olds do some kind of voluntary work, for example in sports clubs, the volunteer fire brigade, helping refugees or protecting the environment. A popular option after school is the \"Voluntary Social Year\" – a kind of gap year in which young people work for a charity or social institution, often to find out which career would suit them.<br><br>People volunteer for different reasons. Most want to help others and play an active part in society, but many also want to meet new people, gain experience for their CV and have fun. Employers value volunteering because it shows that you can work in a team and take responsibility.<br><br>However, there are also problems. Clubs complain that young people are no longer willing to commit themselves for many years and prefer short projects. Many simply lack time because of all-day school, part-time jobs or university.<br><br>That is why the German government is currently discussing a compulsory year of community service for all young people. Critics think this would restrict personal freedom too much, while supporters believe it would strengthen social cohesion.<br><br>What is the situation like in your countries? Is there anything similar to the Voluntary Social Year? I'm looking forward to your replies!",
+ "checklist": [
+  "Textsorte Forumsbeitrag (Anrede, persönlicher Ton, Frage an die Leser)?",
+  "Zahlen und Bereiche des Engagements genannt?",
+  "FSJ für ausländische Leser erklärt?",
+  "Motive und Probleme wiedergegeben?",
+  "Debatte um das Pflichtjahr mit beiden Seiten?",
+  "Nicht wörtlich übersetzt, sondern sinngemäß?"
+ ]
+}

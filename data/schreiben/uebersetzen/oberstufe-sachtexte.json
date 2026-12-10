@@ -1,0 +1,90 @@
+{
+ "title": "Oberstufe – Sachtexte und Kommentare",
+ "type": "free",
+ "instruction": "Typische Formulierungen für Analysen und Kommentare. Achte auf den formellen Stil.",
+ "grade": 12,
+ "sets": [
+  {
+   "title": "Oberstufe – Sachtexte und Kommentare",
+   "items": [
+    {
+     "task": "Der Autor behauptet, dass soziale Medien junge Menschen einsam machen.",
+     "answers": [
+      "The author claims that social media makes young people lonely",
+      "The author claims that social media make young people lonely",
+      "The author argues that social media makes young people lonely",
+      "The author states that social media makes young people lonely",
+      "The author maintains that social media makes young people lonely"
+     ]
+    },
+    {
+     "task": "Einerseits bietet die Globalisierung viele Chancen, andererseits vergrößert sie die Ungleichheit.",
+     "answers": [
+      "On the one hand, globalisation offers many opportunities; on the other hand, it increases inequality",
+      "On the one hand, globalisation offers many opportunities, on the other hand, it increases inequality",
+      "On the one hand globalisation offers many opportunities, on the other hand it increases inequality",
+      "On the one hand, globalization offers many opportunities; on the other hand, it increases inequality",
+      "On the one hand, globalisation offers a lot of opportunities; on the other hand, it increases inequality"
+     ]
+    },
+    {
+     "task": "Es lässt sich nicht leugnen, dass der Klimawandel eine der größten Herausforderungen unserer Zeit ist.",
+     "answers": [
+      "It cannot be denied that climate change is one of the greatest challenges of our time",
+      "It can't be denied that climate change is one of the greatest challenges of our time",
+      "There is no denying that climate change is one of the greatest challenges of our time",
+      "It is undeniable that climate change is one of the biggest challenges of our time",
+      "It cannot be denied that climate change is one of the biggest challenges of our time"
+     ]
+    },
+    {
+     "task": "Meiner Meinung nach sollte Bildung für alle kostenlos sein.",
+     "answers": [
+      "In my opinion, education should be free for everyone",
+      "In my view, education should be free for everyone",
+      "In my opinion, education should be free for everybody",
+      "In my opinion education should be free for all",
+      "In my opinion, education should be free for all"
+     ]
+    },
+    {
+     "task": "Die Rede soll die Zuhörer davon überzeugen, selbst aktiv zu werden.",
+     "answers": [
+      "The speech is meant to persuade the audience to become active themselves",
+      "The speech is intended to convince the audience to take action themselves",
+      "The speech aims to persuade the listeners to become active themselves",
+      "The speech is supposed to persuade the audience to take action themselves",
+      "The speech is meant to convince the audience to take action"
+     ]
+    },
+    {
+     "task": "Abschließend lässt sich sagen, dass beide Seiten gute Argumente haben.",
+     "answers": [
+      "To sum up, both sides have good arguments",
+      "In conclusion, both sides have good arguments",
+      "In conclusion, it can be said that both sides have good arguments",
+      "All in all, both sides have good arguments",
+      "To conclude, it can be said that both sides have good arguments"
+     ]
+    },
+    {
+     "task": "Je mehr wir konsumieren, desto mehr Müll produzieren wir.",
+     "answers": [
+      "The more we consume, the more waste we produce",
+      "The more we consume, the more rubbish we produce"
+     ]
+    },
+    {
+     "task": "Nicht der Staat, sondern die Bürger müssen den ersten Schritt machen.",
+     "answers": [
+      "It is not the state but the citizens who must take the first step",
+      "Not the state but the citizens must take the first step",
+      "It is the citizens, not the state, who have to take the first step",
+      "It is not the state but the citizens who have to take the first step",
+      "It is the citizens, not the state, who must take the first step"
+     ]
+    }
+   ]
+  }
+ ]
+}
