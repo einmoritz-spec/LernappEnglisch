@@ -80,10 +80,6 @@ body.no-head{--head:0px}
 /* Startseite: Kopfzeile durchsichtig über dem Titelbild */
 body.home .topbar{background:transparent}
 body.home .subbar{display:none}
-@media (hover:hover){
-  body.home .topbar .logo{opacity:0}
-  body.home .topbar:hover .logo{opacity:1}
-}
 
 /* ------------------------------------------------------------- Layout */
 .layout{display:flex;padding-top:calc(var(--head));min-height:100vh}

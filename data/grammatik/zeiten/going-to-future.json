@@ -22,6 +22,54 @@
       "aren't going to travel"
      ]
     ]
+   },
+   {
+    "title": "A party plan",
+    "text": "On Saturday we ___ (have) a party. I ___ (make) pizza. Tom ___ (bring) his speakers. My sister ___ (decorate) the room. It ___ (be) great!",
+    "blanks": [
+     [
+      "are going to have",
+      "'re going to have"
+     ],
+     [
+      "am going to make",
+      "'m going to make"
+     ],
+     [
+      "is going to bring",
+      "'s going to bring"
+     ],
+     [
+      "is going to decorate",
+      "'s going to decorate"
+     ],
+     [
+      "is going to be",
+      "'s going to be"
+     ]
+    ]
+   },
+   {
+    "title": "New Year",
+    "text": "Next year I ___ (be) a better person! I ___ (do) my homework on time. I ___ (not / eat) so many sweets. And my dad ___ (stop) smoking.",
+    "blanks": [
+     [
+      "am going to be",
+      "'m going to be"
+     ],
+     [
+      "am going to do",
+      "'m going to do"
+     ],
+     [
+      "am not going to eat",
+      "'m not going to eat"
+     ],
+     [
+      "is going to stop",
+      "'s going to stop"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -37,6 +85,60 @@
      ],
      [
       "am going to help"
+     ]
+    ]
+   },
+   {
+    "title": "Our trip to Scotland",
+    "text": "In July my family ___ (travel) to Scotland. We ___ (drive) to Hull and take the ferry. In Edinburgh we ___ (visit) the castle. ___ you ___ (come) with us? We ___ (not / stay) in hotels – we ___ (camp)!",
+    "blanks": [
+     [
+      "is going to travel",
+      "'s going to travel"
+     ],
+     [
+      "are going to drive",
+      "'re going to drive"
+     ],
+     [
+      "are going to visit",
+      "'re going to visit"
+     ],
+     [
+      "Are"
+     ],
+     [
+      "going to come"
+     ],
+     [
+      "aren't going to stay",
+      "are not going to stay"
+     ],
+     [
+      "are going to camp",
+      "'re going to camp"
+     ]
+    ]
+   },
+   {
+    "title": "Watch out!",
+    "text": "Look at the little boy! He ___ (climb) that fence. Oh no, it's too high – he ___ (fall)! And look at the sky. It ___ (rain) any minute. We ___ (get) wet.",
+    "blanks": [
+     [
+      "is going to climb",
+      "'s going to climb"
+     ],
+     [
+      "is going to fall",
+      "'s going to fall"
+     ],
+     [
+      "is going to rain",
+      "'s going to rain"
+     ],
+     [
+      "are going to get",
+      "'re going to get"
      ]
     ]
    }
@@ -57,6 +159,48 @@
      ],
      [
       "Are"
+     ]
+    ]
+   },
+   {
+    "title": "My future job",
+    "text": "After school I ___ (do) an apprenticeship as a carpenter. My parents ___ (help) me find a company. I ___ (not / study) at university because I prefer practical work. One day I ___ (open) my own workshop.",
+    "blanks": [
+     [
+      "am going to do",
+      "'m going to do"
+     ],
+     [
+      "are going to help",
+      "'re going to help"
+     ],
+     [
+      "am not going to study",
+      "'m not going to study"
+     ],
+     [
+      "am going to open",
+      "'m going to open"
+     ]
+    ]
+   },
+   {
+    "title": "Plans that failed",
+    "text": "Last weekend I ___ (finish) my project, but my laptop broke. My friends ___ (help) me, but they were ill. So now I ___ (ask) my teacher for more time. I hope she ___ (say) yes!",
+    "blanks": [
+     [
+      "was going to finish"
+     ],
+     [
+      "were going to help"
+     ],
+     [
+      "am going to ask",
+      "'m going to ask"
+     ],
+     [
+      "is going to say",
+      "'s going to say"
      ]
     ]
    }
@@ -172,6 +316,137 @@
       "is learning"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I ___ (visit) my cousin tomorrow.",
+     "answers": [
+      "am going to visit",
+      "'m going to visit"
+     ]
+    },
+    {
+     "sentence": "She ___ (buy) a new bike.",
+     "answers": [
+      "is going to buy",
+      "'s going to buy"
+     ]
+    },
+    {
+     "sentence": "We ___ (have) a barbecue.",
+     "answers": [
+      "are going to have",
+      "'re going to have"
+     ]
+    },
+    {
+     "sentence": "They ___ (play) tennis after school.",
+     "answers": [
+      "are going to play",
+      "'re going to play"
+     ]
+    },
+    {
+     "sentence": "He ___ (cook) dinner tonight.",
+     "answers": [
+      "is going to cook",
+      "'s going to cook"
+     ]
+    },
+    {
+     "sentence": "You ___ (love) this film!",
+     "answers": [
+      "are going to love",
+      "'re going to love"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (not / watch) TV tonight.",
+     "answers": [
+      "am not going to watch",
+      "'m not going to watch"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / come) to the party.",
+     "answers": [
+      "isn't going to come",
+      "is not going to come"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / take) the bus.",
+     "answers": [
+      "aren't going to take",
+      "are not going to take"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / tell) anyone.",
+     "answers": [
+      "isn't going to tell",
+      "is not going to tell"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / wait) for us.",
+     "answers": [
+      "aren't going to wait",
+      "are not going to wait"
+     ]
+    },
+    {
+     "sentence": "It ___ (not / be) easy.",
+     "answers": [
+      "isn't going to be",
+      "is not going to be"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "This summer we ___ (travel) to Norway.",
+     "answers": [
+      "are going to travel",
+      "'re going to travel"
+     ]
+    },
+    {
+     "sentence": "My brother ___ (learn) to surf.",
+     "answers": [
+      "is going to learn",
+      "'s going to learn"
+     ]
+    },
+    {
+     "sentence": "I ___ (read) lots of books.",
+     "answers": [
+      "am going to read",
+      "'m going to read"
+     ]
+    },
+    {
+     "sentence": "My parents ___ (paint) the kitchen.",
+     "answers": [
+      "are going to paint"
+     ]
+    },
+    {
+     "sentence": "Lisa ___ (work) in a café.",
+     "answers": [
+      "is going to work",
+      "'s going to work"
+     ]
+    },
+    {
+     "sentence": "We ___ (sleep) in a tent.",
+     "answers": [
+      "are going to sleep",
+      "'re going to sleep"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -270,6 +545,159 @@
       "are not going to sell"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ you ___ (help) me?",
+     "blanks": [
+      [
+       "Are"
+      ],
+      [
+       "going to help"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ she ___ (wear) to the party?",
+     "blanks": [
+      [
+       "is"
+      ],
+      [
+       "going to wear"
+      ]
+     ]
+    },
+    {
+     "sentence": "When ___ they ___ (move) house?",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "going to move"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ he ___ (tell) his parents?",
+     "blanks": [
+      [
+       "Is"
+      ],
+      [
+       "going to tell"
+      ]
+     ]
+    },
+    {
+     "sentence": "Where ___ we ___ (meet)?",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "going to meet"
+      ]
+     ]
+    },
+    {
+     "sentence": "How ___ you ___ (get) there?",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "going to get"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Look at those clouds! It ___ (rain).",
+     "answers": [
+      "is going to rain",
+      "'s going to rain"
+     ]
+    },
+    {
+     "sentence": "Be careful! You ___ (fall).",
+     "answers": [
+      "are going to fall",
+      "'re going to fall"
+     ]
+    },
+    {
+     "sentence": "She's so pale. I think she ___ (faint).",
+     "answers": [
+      "is going to faint",
+      "'s going to faint"
+     ]
+    },
+    {
+     "sentence": "The glass is too full. It ___ (overflow).",
+     "answers": [
+      "is going to overflow",
+      "'s going to overflow"
+     ]
+    },
+    {
+     "sentence": "We're late. We ___ (miss) the train.",
+     "answers": [
+      "are going to miss",
+      "'re going to miss"
+     ]
+    },
+    {
+     "sentence": "Look at the score! Our team ___ (win).",
+     "answers": [
+      "is going to win",
+      "'s going to win"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Are you going to play? – Yes, I ___.",
+     "answers": [
+      "am"
+     ]
+    },
+    {
+     "sentence": "Is she going to call? – No, she ___.",
+     "answers": [
+      "isn't",
+      "is not"
+     ]
+    },
+    {
+     "sentence": "Are they going to stay? – Yes, they ___.",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "Is it going to snow? – No, it ___.",
+     "answers": [
+      "isn't",
+      "is not"
+     ]
+    },
+    {
+     "sentence": "Are we going to win? – Yes, we ___.",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "Is Tom going to come? – No, he ___.",
+     "answers": [
+      "isn't",
+      "is not"
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -360,6 +788,129 @@
       "are not going to repeat"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I've decided – I ___ (study) medicine.",
+     "answers": [
+      "am going to study",
+      "'m going to study"
+     ]
+    },
+    {
+     "sentence": "Watch out! That tree ___ (fall) over.",
+     "answers": [
+      "is going to fall",
+      "'s going to fall"
+     ]
+    },
+    {
+     "sentence": "We've bought paint because we ___ (redecorate) my room.",
+     "answers": [
+      "are going to redecorate",
+      "'re going to redecorate"
+     ]
+    },
+    {
+     "sentence": "He's eaten three burgers. He ___ (be) sick.",
+     "answers": [
+      "is going to be",
+      "'s going to be"
+     ]
+    },
+    {
+     "sentence": "She's saving money because she ___ (buy) a laptop.",
+     "answers": [
+      "is going to buy",
+      "'s going to buy"
+     ]
+    },
+    {
+     "sentence": "The sky is clear – it ___ (be) a hot day.",
+     "answers": [
+      "is going to be",
+      "'s going to be"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Nobody ___ (believe) this story.",
+     "answers": [
+      "is going to believe"
+     ]
+    },
+    {
+     "sentence": "My friends and I ___ (start) a band.",
+     "answers": [
+      "are going to start",
+      "'re going to start"
+     ]
+    },
+    {
+     "sentence": "Everyone ___ (get) a certificate.",
+     "answers": [
+      "is going to get"
+     ]
+    },
+    {
+     "sentence": "The twins ___ (celebrate) their birthday on Saturday.",
+     "answers": [
+      "are going to celebrate"
+     ]
+    },
+    {
+     "sentence": "My aunt ___ (have) a baby.",
+     "answers": [
+      "is going to have",
+      "'s going to have"
+     ]
+    },
+    {
+     "sentence": "Who ___ (clean) up this mess?",
+     "answers": [
+      "is going to clean"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (call) you, but I forgot.",
+     "answers": [
+      "was going to call"
+     ]
+    },
+    {
+     "sentence": "We ___ (go) swimming, but it rained.",
+     "answers": [
+      "were going to go"
+     ]
+    },
+    {
+     "sentence": "She ___ (tell) him, but she didn't dare.",
+     "answers": [
+      "was going to tell"
+     ]
+    },
+    {
+     "sentence": "They ___ (leave) early, but the bus was late.",
+     "answers": [
+      "were going to leave"
+     ]
+    },
+    {
+     "sentence": "He ___ (buy) a ticket, but they were sold out.",
+     "answers": [
+      "was going to buy"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / come), but then I changed my mind.",
+     "answers": [
+      "wasn't going to come",
+      "was not going to come"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -417,7 +968,149 @@
       ]
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ you ___ (tell) her, or ___ I ___ (do) it?",
+     "blanks": [
+      [
+       "Are"
+      ],
+      [
+       "going to tell"
+      ],
+      [
+       "am"
+      ],
+      [
+       "going to"
+      ]
+     ]
+    },
+    {
+     "sentence": "It ___ (be) a long night – we ___ (not / finish) before midnight.",
+     "blanks": [
+      [
+       "is going to be",
+       "'s going to be"
+      ],
+      [
+       "aren't going to finish",
+       "are not going to finish"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ (do) with all that money? – I ___ (save) it.",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "going to do"
+      ],
+      [
+       "am going to save",
+       "'m going to save"
+      ]
+     ]
+    },
+    {
+     "sentence": "Look out! That car ___ (hit) the bin!",
+     "answers": [
+      "is going to hit",
+      "'s going to hit"
+     ]
+    },
+    {
+     "sentence": "We ___ (stay) at home because it ___ (snow) heavily.",
+     "blanks": [
+      [
+       "are going to stay",
+       "'re going to stay"
+      ],
+      [
+       "is going to snow",
+       "'s going to snow"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (go) to the dentist tomorrow – I've made an appointment.",
+     "answers": [
+      "am going to go",
+      "'m going to go",
+      "am going",
+      "'m going"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / be) happy when she sees this.",
+     "answers": [
+      "isn't going to be",
+      "is not going to be"
+     ]
+    },
+    {
+     "sentence": "They ___ (sell) their house, but then they changed their plans.",
+     "answers": [
+      "were going to sell"
+     ]
+    },
+    {
+     "sentence": "___ it ___ (take) long? – No, it ___.",
+     "blanks": [
+      [
+       "Is"
+      ],
+      [
+       "going to take"
+      ],
+      [
+       "isn't",
+       "is not"
+      ]
+     ]
+    },
+    {
+     "sentence": "My sister ___ (become) a vet – she's always loved animals.",
+     "answers": [
+      "is going to become",
+      "'s going to become"
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "",
+   "am / is / are going to",
+   "Verneinung",
+   "Pläne für die Ferien"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Fragen",
+   "Vorhersage nach Anzeichen",
+   "Kurzantworten"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Absicht oder Vorhersage?",
+   "Gemischte Personen",
+   "Aus der Vergangenheit: was going to"
+  ],
+  "profi": [
+   "",
+   "Mehrere Lücken",
+   "Typische Fallen"
   ]
  },
  "multipleChoice": [
@@ -556,6 +1249,183 @@
      "correctIndex": 0
     }
    ]
+  },
+  {
+   "title": "Formen",
+   "items": [
+    {
+     "question": "I ___ going to visit Grandma.",
+     "options": [
+      "is",
+      "am",
+      "are"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They are going ___ football.",
+     "options": [
+      "play",
+      "to play",
+      "playing"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ going to come.",
+     "options": [
+      "aren't",
+      "isn't",
+      "don't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ you going to help me?",
+     "options": [
+      "Do",
+      "Are",
+      "Is"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We are going to ___ a cake.",
+     "options": [
+      "baking",
+      "bake",
+      "baked"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He's ___ to be a doctor.",
+     "options": [
+      "go",
+      "going",
+      "gone"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Absicht oder Anzeichen?",
+   "items": [
+    {
+     "question": "Look at the sky! It ___.",
+     "options": [
+      "rains",
+      "is going to rain",
+      "rained"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ a new phone – I've saved enough money.",
+     "options": [
+      "buy",
+      "am going to buy",
+      "bought"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Careful! You ___ that glass!",
+     "options": [
+      "drop",
+      "are going to drop",
+      "dropped"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "What ___ after school?",
+     "options": [
+      "you do",
+      "are you going to do",
+      "you going to do"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My sister ___ a teacher.",
+     "options": [
+      "is going be",
+      "is going to be",
+      "going to be"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's 7:55 – we ___ late!",
+     "options": [
+      "be",
+      "are going to be",
+      "going to be"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Fallen",
+   "items": [
+    {
+     "question": "I was going to call you, ___ I forgot.",
+     "options": [
+      "and",
+      "but",
+      "so"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "She going to sing.",
+      "She is going to sing.",
+      "She is going sing."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Is it going to snow? – No, it ___.",
+     "options": [
+      "doesn't",
+      "isn't",
+      "won't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is a prediction from what you see?",
+     "options": [
+      "The bus is full – it's going to be late.",
+      "I'm going to buy bread.",
+      "We're going to watch a film."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "They ___ going to sell their car.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ going to be late!",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "correctIndex": 1
+    }
+   ]
   }
  ],
  "more": [
@@ -656,6 +1526,146 @@
      "task": "They are going travel to Spain.",
      "answers": [
       "They are going to travel to Spain."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Pläne und Vorhersagen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "We are going to visit our grandparents.",
+    "What are you going to do this weekend?",
+    "It is going to rain soon.",
+    "She isn't going to tell anyone.",
+    "Are you going to take the bus?",
+    "My brother is going to study in Leipzig.",
+    "I was going to call you yesterday.",
+    "They aren't going to win this match."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Mit going to",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "going to: I visit my aunt.",
+     "answers": [
+      "I am going to visit my aunt.",
+      "I'm going to visit my aunt."
+     ]
+    },
+    {
+     "task": "Verneinung: She is going to sing.",
+     "answers": [
+      "She isn't going to sing.",
+      "She is not going to sing.",
+      "She's not going to sing."
+     ]
+    },
+    {
+     "task": "Frage: They are going to stay.",
+     "answers": [
+      "Are they going to stay?"
+     ]
+    },
+    {
+     "task": "Frage mit What: You are going to cook something.",
+     "answers": [
+      "What are you going to cook?"
+     ]
+    },
+    {
+     "task": "going to: We play cards tonight.",
+     "answers": [
+      "We are going to play cards tonight.",
+      "We're going to play cards tonight."
+     ]
+    },
+    {
+     "task": "he statt I: I am going to call her.",
+     "answers": [
+      "He is going to call her.",
+      "He's going to call her."
+     ]
+    },
+    {
+     "task": "Frage mit Where: They are going to meet somewhere.",
+     "answers": [
+      "Where are they going to meet?"
+     ]
+    },
+    {
+     "task": "Vergangenheit: I am going to call you.",
+     "answers": [
+      "I was going to call you."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I going to visit my aunt.",
+     "answers": [
+      "I am going to visit my aunt.",
+      "I'm going to visit my aunt."
+     ]
+    },
+    {
+     "task": "She is going to plays tennis.",
+     "answers": [
+      "She is going to play tennis.",
+      "She's going to play tennis."
+     ]
+    },
+    {
+     "task": "We are going visit Rome.",
+     "answers": [
+      "We are going to visit Rome.",
+      "We're going to visit Rome."
+     ]
+    },
+    {
+     "task": "Is you going to help me?",
+     "answers": [
+      "Are you going to help me?"
+     ]
+    },
+    {
+     "task": "He don't going to come.",
+     "answers": [
+      "He isn't going to come.",
+      "He is not going to come.",
+      "He's not going to come."
+     ]
+    },
+    {
+     "task": "They is going to move.",
+     "answers": [
+      "They are going to move.",
+      "They're going to move."
+     ]
+    },
+    {
+     "task": "What you are going to do?",
+     "answers": [
+      "What are you going to do?"
+     ]
+    },
+    {
+     "task": "It is going to raining.",
+     "answers": [
+      "It is going to rain.",
+      "It's going to rain."
      ]
     }
    ]

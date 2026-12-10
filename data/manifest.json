@@ -107,12 +107,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/present-perfect.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 15
+       "n": 38
       },
       {
        "id": "going-to-future",
@@ -121,12 +121,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/going-to-future.json",
        "parts": {
-        "uebungen": 8,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 19,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 16
+       "n": 39
       },
       {
        "id": "will-future",
@@ -135,12 +135,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/will-future.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 15
+       "n": 38
       },
       {
        "id": "perfect-past-contrast",
@@ -149,12 +149,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/perfect-past-contrast.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 15
+       "n": 38
       },
       {
        "id": "zeiten-mix",
@@ -163,12 +163,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/zeiten-mix.json",
        "parts": {
-        "uebungen": 10,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 21,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 18
+       "n": 41
       },
       {
        "id": "present-perfect-progressive",
@@ -177,12 +177,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/present-perfect-progressive.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 15
+       "n": 38
       },
       {
        "id": "past-perfect",
@@ -191,12 +191,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/past-perfect.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 15
+       "n": 38
       },
       {
        "id": "used-to",
@@ -205,12 +205,12 @@
        "type": "topic",
        "file": "grammatik/zeiten/used-to.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 3
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 15
+       "n": 38
       },
       {
        "id": "future-advanced",

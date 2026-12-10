@@ -74,6 +74,132 @@
       "have been reading"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I ___ (wait) for an hour.",
+     "answers": [
+      "have been waiting",
+      "'ve been waiting"
+     ]
+    },
+    {
+     "sentence": "She ___ (talk) on the phone all morning.",
+     "answers": [
+      "has been talking",
+      "'s been talking"
+     ]
+    },
+    {
+     "sentence": "We ___ (walk) for three hours.",
+     "answers": [
+      "have been walking",
+      "'ve been walking"
+     ]
+    },
+    {
+     "sentence": "It ___ (snow) since yesterday.",
+     "answers": [
+      "has been snowing",
+      "'s been snowing"
+     ]
+    },
+    {
+     "sentence": "They ___ (play) computer games all day.",
+     "answers": [
+      "have been playing",
+      "'ve been playing"
+     ]
+    },
+    {
+     "sentence": "He ___ (learn) Spanish for two years.",
+     "answers": [
+      "has been learning",
+      "'s been learning"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I've been reading ___ two hours.",
+     "answers": [
+      "for"
+     ]
+    },
+    {
+     "sentence": "She's been working here ___ June.",
+     "answers": [
+      "since"
+     ]
+    },
+    {
+     "sentence": "We've been waiting ___ ten o'clock.",
+     "answers": [
+      "since"
+     ]
+    },
+    {
+     "sentence": "It's been raining ___ three days.",
+     "answers": [
+      "for"
+     ]
+    },
+    {
+     "sentence": "They've been living in Rome ___ 2021.",
+     "answers": [
+      "since"
+     ]
+    },
+    {
+     "sentence": "He's been sleeping ___ ages.",
+     "answers": [
+      "for"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (not / sleep) well lately.",
+     "answers": [
+      "haven't been sleeping",
+      "have not been sleeping"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / feel) well recently.",
+     "answers": [
+      "hasn't been feeling",
+      "has not been feeling"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / wait) long.",
+     "answers": [
+      "haven't been waiting",
+      "have not been waiting"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / study) enough.",
+     "answers": [
+      "hasn't been studying",
+      "has not been studying"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / listen) to me.",
+     "answers": [
+      "haven't been listening",
+      "have not been listening"
+     ]
+    },
+    {
+     "sentence": "It ___ (not / work) properly.",
+     "answers": [
+      "hasn't been working",
+      "has not been working"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -154,6 +280,180 @@
      "sentence": "___ (you / study) all night?",
      "answers": [
       "have you been studying"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "How long ___ you ___ (wait)?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "been waiting"
+      ]
+     ]
+    },
+    {
+     "sentence": "How long ___ she ___ (play) the violin?",
+     "blanks": [
+      [
+       "has"
+      ],
+      [
+       "been playing"
+      ]
+     ]
+    },
+    {
+     "sentence": "How long ___ they ___ (live) here?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "been living"
+      ]
+     ]
+    },
+    {
+     "sentence": "How long ___ it ___ (rain)?",
+     "blanks": [
+      [
+       "has"
+      ],
+      [
+       "been raining"
+      ]
+     ]
+    },
+    {
+     "sentence": "How long ___ your dad ___ (work) at the hospital?",
+     "blanks": [
+      [
+       "has"
+      ],
+      [
+       "been working"
+      ]
+     ]
+    },
+    {
+     "sentence": "How long ___ we ___ (drive)?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "been driving"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "You're out of breath. ___ you ___ (run)?",
+     "blanks": [
+      [
+       "Have"
+      ],
+      [
+       "been running"
+      ]
+     ]
+    },
+    {
+     "sentence": "The ground is wet. It ___ (rain).",
+     "answers": [
+      "has been raining",
+      "'s been raining"
+     ]
+    },
+    {
+     "sentence": "His hands are dirty. He ___ (fix) his bike.",
+     "answers": [
+      "has been fixing",
+      "'s been fixing"
+     ]
+    },
+    {
+     "sentence": "She looks tired. She ___ (work) too hard.",
+     "answers": [
+      "has been working",
+      "'s been working"
+     ]
+    },
+    {
+     "sentence": "Your eyes are red. ___ you ___ (cry)?",
+     "blanks": [
+      [
+       "Have"
+      ],
+      [
+       "been crying"
+      ]
+     ]
+    },
+    {
+     "sentence": "It smells good in here. Dad ___ (bake).",
+     "answers": [
+      "has been baking",
+      "'s been baking"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "What ___ you ___ (do) all afternoon?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "been doing"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (tidy) my room.",
+     "answers": [
+      "have been tidying",
+      "'ve been tidying"
+     ]
+    },
+    {
+     "sentence": "Who ___ (use) my laptop?",
+     "answers": [
+      "has been using"
+     ]
+    },
+    {
+     "sentence": "Who ___ (eat) my chocolate? There's only half left!",
+     "answers": [
+      "has been eating"
+     ]
+    },
+    {
+     "sentence": "What ___ he ___ (watch)?",
+     "blanks": [
+      [
+       "has"
+      ],
+      [
+       "been watching"
+      ]
+     ]
+    },
+    {
+     "sentence": "Why ___ you ___ (avoid) me?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "been avoiding"
+      ]
      ]
     }
    ]
@@ -249,6 +549,152 @@
       "have been searching"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I ___ (read) your book. I'm on page 80.",
+     "answers": [
+      "have been reading",
+      "'ve been reading"
+     ]
+    },
+    {
+     "sentence": "I ___ (read) your book. Here it is back.",
+     "answers": [
+      "have read",
+      "'ve read"
+     ]
+    },
+    {
+     "sentence": "She ___ (write) emails all morning.",
+     "answers": [
+      "has been writing",
+      "'s been writing"
+     ]
+    },
+    {
+     "sentence": "She ___ (write) ten emails this morning.",
+     "answers": [
+      "has written",
+      "'s written"
+     ]
+    },
+    {
+     "sentence": "We ___ (paint) the fence. We're nearly done.",
+     "answers": [
+      "have been painting",
+      "'ve been painting"
+     ]
+    },
+    {
+     "sentence": "We ___ (paint) the fence. It looks great now.",
+     "answers": [
+      "have painted",
+      "'ve painted"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (know) her for years.",
+     "answers": [
+      "have known",
+      "'ve known"
+     ]
+    },
+    {
+     "sentence": "We ___ (have) this car since 2015.",
+     "answers": [
+      "have had",
+      "'ve had"
+     ]
+    },
+    {
+     "sentence": "He ___ (be) ill since Monday.",
+     "answers": [
+      "has been",
+      "'s been"
+     ]
+    },
+    {
+     "sentence": "They ___ (want) a dog for ages.",
+     "answers": [
+      "have wanted",
+      "'ve wanted"
+     ]
+    },
+    {
+     "sentence": "She ___ (learn) French for three years.",
+     "answers": [
+      "has been learning",
+      "'s been learning",
+      "has learned",
+      "has learnt"
+     ]
+    },
+    {
+     "sentence": "I ___ (own) this bike for two years.",
+     "answers": [
+      "have owned",
+      "'ve owned"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "How many pages ___ you ___ (read)?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "read"
+      ]
+     ]
+    },
+    {
+     "sentence": "How long ___ you ___ (read)?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "been reading"
+      ]
+     ]
+    },
+    {
+     "sentence": "How many cups of tea ___ you ___ (drink) today?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "drunk"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (phone) Tom three times.",
+     "answers": [
+      "has phoned",
+      "'s phoned"
+     ]
+    },
+    {
+     "sentence": "She ___ (phone) Tom all evening.",
+     "answers": [
+      "has been phoning",
+      "'s been phoning"
+     ]
+    },
+    {
+     "sentence": "I ___ (make) five cakes this week.",
+     "answers": [
+      "have made",
+      "'ve made"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -305,7 +751,162 @@
       ]
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I ___ (try) to call you all day! Where ___ you ___ (be)?",
+     "blanks": [
+      [
+       "have been trying",
+       "'ve been trying"
+      ],
+      [
+       "have"
+      ],
+      [
+       "been"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (study) for hours and she ___ (not / finish) yet.",
+     "blanks": [
+      [
+       "has been studying",
+       "'s been studying"
+      ],
+      [
+       "hasn't finished",
+       "has not finished"
+      ]
+     ]
+    },
+    {
+     "sentence": "How long ___ you ___ (learn) the piano, and how many pieces ___ you ___ (learn)?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "been learning"
+      ],
+      [
+       "have"
+      ],
+      [
+       "learned",
+       "learnt"
+      ]
+     ]
+    },
+    {
+     "sentence": "We ___ (walk) since 8 a.m. and we ___ (only / cover) ten kilometres.",
+     "blanks": [
+      [
+       "have been walking",
+       "'ve been walking"
+      ],
+      [
+       "have only covered",
+       "'ve only covered"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (know) about the problem for weeks, but he ___ (not / do) anything.",
+     "blanks": [
+      [
+       "has known",
+       "'s known"
+      ],
+      [
+       "hasn't done",
+       "has not done"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Sorry I'm late. ___ you ___ (wait) long?",
+     "blanks": [
+      [
+       "Have"
+      ],
+      [
+       "been waiting"
+      ]
+     ]
+    },
+    {
+     "sentence": "My brother ___ (play) video games since he got up.",
+     "answers": [
+      "has been playing",
+      "'s been playing"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / understand) the rules since the beginning.",
+     "answers": [
+      "haven't understood",
+      "have not understood"
+     ]
+    },
+    {
+     "sentence": "It ___ (rain) all day, so the match ___ (be) cancelled.",
+     "blanks": [
+      [
+       "has been raining",
+       "'s been raining"
+      ],
+      [
+       "has been",
+       "'s been"
+      ]
+     ]
+    },
+    {
+     "sentence": "Ever since she ___ (start) running, she ___ (feel) much fitter.",
+     "blanks": [
+      [
+       "started"
+      ],
+      [
+       "has been feeling",
+       "'s been feeling",
+       "has felt"
+      ]
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "have / has been + -ing",
+   "for oder since?",
+   "Verneinung"
+  ],
+  "mittel": [
+   "",
+   "",
+   "How long …?",
+   "Sichtbare Folgen",
+   "Was hast du gemacht?"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Progressive oder einfaches Perfect?",
+   "Zustandsverben: kein -ing",
+   "Wie viel? oder Wie lange?"
+  ],
+  "profi": [
+   "",
+   "Mehrere Lücken",
+   "Typische Fallen"
   ]
  },
  "multipleChoice": [
@@ -418,6 +1019,183 @@
      "correctIndex": 1
     }
    ]
+  },
+  {
+   "title": "Formen",
+   "items": [
+    {
+     "question": "I have been ___ for hours.",
+     "options": [
+      "wait",
+      "waiting",
+      "waited"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ been working all day.",
+     "options": [
+      "have",
+      "has",
+      "is"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "How long have you ___ learning English?",
+     "options": [
+      "being",
+      "been",
+      "be"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's been raining ___ Monday.",
+     "options": [
+      "for",
+      "since",
+      "ago"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We've been playing ___ two hours.",
+     "options": [
+      "since",
+      "for",
+      "ago"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ been sleeping long.",
+     "options": [
+      "hasn't",
+      "haven't",
+      "didn't"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Progressive oder einfaches Perfect?",
+   "items": [
+    {
+     "question": "I ___ three letters today.",
+     "options": [
+      "have been writing",
+      "have written",
+      "write"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ letters all morning.",
+     "options": [
+      "have written",
+      "have been writing",
+      "write"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ Tom since 2010.",
+     "options": [
+      "has been knowing",
+      "has known",
+      "knows"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Your hands are black! What ___?",
+     "options": [
+      "have you done",
+      "have you been doing",
+      "do you do"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He ___ ten kilometres today.",
+     "options": [
+      "has been running",
+      "has run",
+      "runs"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ here for years.",
+     "options": [
+      "have been having",
+      "have had",
+      "had"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Fallen",
+   "items": [
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I am waiting here since 2 o'clock.",
+      "I have been waiting here since 2 o'clock.",
+      "I wait here since 2 o'clock."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "She has been being ill.",
+      "She has been ill.",
+      "She is ill since Monday."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "How long are you learning German?",
+      "How long have you been learning German?",
+      "How long you have been learning German?"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Your face is red. ___?",
+     "options": [
+      "Did you run",
+      "Have you been running",
+      "Are you running"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ my keys for an hour, but I can't find them.",
+     "options": [
+      "have looked",
+      "have been looking",
+      "am looking"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "They have been owning the house for years.",
+      "They have owned the house for years.",
+      "They own the house for years."
+     ],
+     "correctIndex": 1
+    }
+   ]
   }
  ],
  "more": [
@@ -521,6 +1299,146 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "How long und since",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "How long have you been waiting here?",
+    "It has been raining since this morning.",
+    "She has been learning German for two years.",
+    "We haven't been sleeping well recently.",
+    "What have you been doing all day?",
+    "My dad has been working in the garden.",
+    "They have been living in Spain since 2020.",
+    "Have you been crying?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Ins Present Perfect Progressive",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Present Perfect Progressive: I wait for you.",
+     "answers": [
+      "I have been waiting for you.",
+      "I've been waiting for you."
+     ]
+    },
+    {
+     "task": "Mit for two hours: She is reading.",
+     "answers": [
+      "She has been reading for two hours.",
+      "She's been reading for two hours."
+     ]
+    },
+    {
+     "task": "Mit since 9 o'clock: We are working.",
+     "answers": [
+      "We have been working since 9 o'clock.",
+      "We've been working since 9 o'clock."
+     ]
+    },
+    {
+     "task": "Frage mit How long: You have been learning English.",
+     "answers": [
+      "How long have you been learning English?"
+     ]
+    },
+    {
+     "task": "Verneinung: He has been sleeping well.",
+     "answers": [
+      "He hasn't been sleeping well.",
+      "He has not been sleeping well."
+     ]
+    },
+    {
+     "task": "Frage: It has been raining.",
+     "answers": [
+      "Has it been raining?"
+     ]
+    },
+    {
+     "task": "Frage mit What: You have been doing something.",
+     "answers": [
+      "What have you been doing?"
+     ]
+    },
+    {
+     "task": "Mit for ages: They are talking.",
+     "answers": [
+      "They have been talking for ages.",
+      "They've been talking for ages."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I am waiting here since two o'clock.",
+     "answers": [
+      "I have been waiting here since two o'clock.",
+      "I've been waiting here since two o'clock."
+     ]
+    },
+    {
+     "task": "She has been work all day.",
+     "answers": [
+      "She has been working all day.",
+      "She's been working all day."
+     ]
+    },
+    {
+     "task": "How long are you learning English?",
+     "answers": [
+      "How long have you been learning English?"
+     ]
+    },
+    {
+     "task": "We have been living here since five years.",
+     "answers": [
+      "We have been living here for five years.",
+      "We've been living here for five years."
+     ]
+    },
+    {
+     "task": "He have been playing all day.",
+     "answers": [
+      "He has been playing all day.",
+      "He's been playing all day."
+     ]
+    },
+    {
+     "task": "I have been knowing her for years.",
+     "answers": [
+      "I have known her for years.",
+      "I've known her for years."
+     ]
+    },
+    {
+     "task": "It is raining since Monday.",
+     "answers": [
+      "It has been raining since Monday.",
+      "It's been raining since Monday."
+     ]
+    },
+    {
+     "task": "They has been waiting for an hour.",
+     "answers": [
+      "They have been waiting for an hour.",
+      "They've been waiting for an hour."
+     ]
+    }
+   ]
   }
  ],
  "gapTexts": {
@@ -550,6 +1468,50 @@
      "waited",
      "is raining",
      "stood"
+    ]
+   },
+   {
+    "title": "Waiting for the bus",
+    "text": "We ___ (wait) for the bus for 30 minutes. It ___ (rain) the whole time. My little sister ___ (complain) since we got here. I ___ (read) my book to pass the time.",
+    "blanks": [
+     [
+      "have been waiting",
+      "'ve been waiting"
+     ],
+     [
+      "has been raining",
+      "'s been raining"
+     ],
+     [
+      "has been complaining",
+      "'s been complaining"
+     ],
+     [
+      "have been reading",
+      "'ve been reading"
+     ]
+    ]
+   },
+   {
+    "title": "A tired mum",
+    "text": "Mum is exhausted. She ___ (work) since six o'clock this morning. She ___ (clean) the house and we ___ (help) her. Dad ___ (cook) for the guests.",
+    "blanks": [
+     [
+      "has been working",
+      "'s been working"
+     ],
+     [
+      "has been cleaning",
+      "'s been cleaning"
+     ],
+     [
+      "have been helping",
+      "'ve been helping"
+     ],
+     [
+      "has been cooking",
+      "'s been cooking"
+     ]
     ]
    }
   ],
@@ -583,6 +1545,58 @@
       "'s been doing"
      ]
     ]
+   },
+   {
+    "title": "Learning the guitar",
+    "text": "I ___ (learn) the guitar for two years. I ___ (practise) every day since the summer. My teacher says I ___ (make) good progress. ___ you ___ (play) any instrument recently?",
+    "blanks": [
+     [
+      "have been learning",
+      "'ve been learning"
+     ],
+     [
+      "have been practising",
+      "'ve been practising",
+      "have been practicing",
+      "'ve been practicing"
+     ],
+     [
+      "have been making",
+      "'ve been making"
+     ],
+     [
+      "Have"
+     ],
+     [
+      "been playing"
+     ]
+    ]
+   },
+   {
+    "title": "Why are you so dirty?",
+    "text": "Mum: Why are you so dirty? What ___ you ___ (do)? – Tim: We ___ (play) football in the park. It ___ (rain) all afternoon, so the pitch is very muddy. – Mum: How long ___ you ___ (play)? – Tim: Since lunch!",
+    "blanks": [
+     [
+      "have"
+     ],
+     [
+      "been doing"
+     ],
+     [
+      "have been playing",
+      "'ve been playing"
+     ],
+     [
+      "has been raining",
+      "'s been raining"
+     ],
+     [
+      "have"
+     ],
+     [
+      "been playing"
+     ]
+    ]
    }
   ],
   "schwer": [
@@ -613,6 +1627,52 @@
      [
       "has known",
       "'s known"
+     ]
+    ]
+   },
+   {
+    "title": "Volunteering",
+    "text": "My cousin ___ (volunteer) at an animal shelter since March. She ___ (look) after cats and dogs, and she ___ (find) new homes for twelve animals so far. She ___ (think) about becoming a vet.",
+    "blanks": [
+     [
+      "has been volunteering",
+      "'s been volunteering"
+     ],
+     [
+      "has been looking",
+      "'s been looking"
+     ],
+     [
+      "has found",
+      "'s found"
+     ],
+     [
+      "has been thinking",
+      "'s been thinking"
+     ]
+    ]
+   },
+   {
+    "title": "Climate protest",
+    "text": "Students around the world ___ (protest) for better climate protection for several years. They ___ (demand) action from politicians. Some governments ___ already ___ (introduce) new laws, but many young people feel that too little ___ (happen).",
+    "blanks": [
+     [
+      "have been protesting",
+      "'ve been protesting"
+     ],
+     [
+      "have been demanding",
+      "'ve been demanding"
+     ],
+     [
+      "have"
+     ],
+     [
+      "introduced"
+     ],
+     [
+      "has happened",
+      "'s happened"
      ]
     ]
    }

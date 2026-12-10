@@ -61,7 +61,7 @@ export function homeView(main){
   const count = tab => entries.filter(e => e.tab === tab).length;
   main.innerHTML = '';
   main.append(el(`<div class="home">
-    <section class="hero">${HERO}<div class="hero-inner">
+    <section class="hero"><div class="hero-inner">
       <h1>Englisch üben – <span>Klasse 5 bis 12.</span></h1>
       <div class="hero-actions">
         <a class="continue daily" href="#/training/wiederholen/tagesmix">${icon(dayDone(today()) ? 'check' : 'play')}<span><small>${streak() ? `${streak()} Tag${streak() > 1 ? 'e' : ''} in Folge` : 'Jeden Tag neue Aufgaben'}</small>Tagesmix</span></a>
