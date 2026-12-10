@@ -97,7 +97,7 @@ body.side-collapsed.has-side .sidebar-open{display:grid;place-items:center;posit
   width:20px;height:44px;border:1px solid var(--line);border-left:0;border-radius:0 8px 8px 0;background:var(--surface);color:var(--muted);cursor:pointer;padding:0}
 body.side-collapsed .sidebar-open svg{transform:rotate(180deg);width:14px;height:14px}
 
-.side-item{display:block;position:relative;padding:9px 40px 9px 18px;text-decoration:none;color:var(--ink);font-size:14.5px;line-height:1.3;border-left:3px solid transparent}
+.side-item{display:block;position:relative;padding:9px 46px 9px 18px;hyphens:auto;-webkit-hyphens:auto;text-decoration:none;color:var(--ink);font-size:14.5px;line-height:1.3;border-left:3px solid transparent}
 .side-item:hover{background:#f0ece2}
 .side-item.active{font-weight:700;border-left-color:var(--red);background:#fff}
 .side-item .grade{position:absolute;right:12px;top:10px;font-size:11px;color:var(--faint);font-weight:400}
@@ -434,3 +434,22 @@ body.no-sub{--sub:0px}
 .diff .extra{color:var(--bad);text-decoration:line-through}
 .diff .wrong{color:var(--bad);font-weight:700}
 .diff .right{color:var(--ok)}
+
+/* Meine Klasse, Tagesmix */
+.side-item.later{color:var(--faint)}
+.side-item.later.active{color:var(--ink)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-actions .continue{margin-top:0}
+.hero .continue.daily{background:var(--accent);color:var(--navy-900);border-color:var(--accent)}
+.hero .continue.daily small{color:rgba(15,27,51,.7)}
+.hero .continue.daily:hover{background:#ffd56b}
+.klasse-pick{display:flex;align-items:center;gap:6px;margin-top:18px;font-size:13px;color:rgba(255,255,255,.6)}
+.klasse-pick span{margin-right:6px}
+.klasse-pick button{width:34px;height:30px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:none;color:rgba(255,255,255,.8);font:inherit;font-weight:700;cursor:pointer}
+.klasse-pick button:hover{background:rgba(255,255,255,.1)}
+.klasse-pick button.on{background:#fff;color:var(--navy-900);border-color:#fff}
+.daily-head{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.daily-head b{display:block;font-size:18px}
+.daily-head small{color:var(--muted);font-size:13px}
+.daily-state{color:var(--ok);font-weight:700;display:flex;align-items:center;gap:6px}
+.daily-state svg{width:18px;height:18px;stroke-width:2.6}

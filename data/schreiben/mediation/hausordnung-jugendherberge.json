@@ -1,0 +1,15 @@
+{
+ "title": "Hausordnung der Jugendherberge erklären",
+ "grade": 9,
+ "germanText": "Hausordnung Jugendherberge Seeblick: Die Zimmer stehen ab 15 Uhr zur Verfügung und müssen am Abreisetag bis 10 Uhr geräumt werden. Frühstück gibt es von 7 bis 9 Uhr, Abendessen um 18:30 Uhr. Bettwäsche ist im Preis enthalten, Handtücher können für 2 Euro an der Rezeption ausgeliehen werden. Ab 22 Uhr herrscht Nachtruhe. Rauchen und Alkohol sind im gesamten Gebäude verboten. Der Fahrradkeller ist nur mit Schlüssel zugänglich; diesen erhalten Sie gegen ein Pfand von 10 Euro. Bei Verlust der Zimmerkarte berechnen wir 15 Euro.",
+ "prompt": "Deine Austauschpartnerin aus Irland kommt mit auf die Klassenfahrt und versteht kein Deutsch. Schreib ihr eine kurze Nachricht auf Englisch mit den wichtigsten Regeln und Infos. Übersetze nicht Wort für Wort.",
+ "sampleSolution": "Hi Aoife! Here are the most important rules for the youth hostel: We can go to our rooms from 3 pm, and on the last day we have to leave them by 10 am. Breakfast is from 7 to 9, dinner is at 6:30. Sheets are included, but if you need a towel, you have to pay €2 at reception – so better bring your own! We have to be quiet after 10 pm, and smoking and alcohol aren't allowed anywhere. If you want to use the bike cellar, you need a key – you pay a €10 deposit for it. And don't lose your room card, or you'll have to pay €15! See you soon!",
+ "checklist": [
+  "Zeiten für Zimmer, Frühstück und Abendessen genannt?",
+  "Handtücher und Kosten erwähnt?",
+  "Nachtruhe und Verbote erklärt?",
+  "Fahrradkeller mit Pfand erklärt?",
+  "Gebühr bei verlorener Zimmerkarte genannt?",
+  "Freundlicher, persönlicher Ton statt wörtlicher Übersetzung?"
+ ]
+}

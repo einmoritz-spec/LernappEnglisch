@@ -40,8 +40,9 @@ export function renderSidebar(items){
   document.body.classList.toggle('has-side', !!(items && items.length));
   if(!items || !items.length){ side.innerHTML = ''; return; }
   const tick = `<svg class="done"><use href="#i-check"/></svg>`;
+  const klasse = store.settings().klasse;
   side.innerHTML = items.map((it, i) => `
-    <a class="side-item ${it.active ? 'active' : ''}" href="${it.href}">${sideTitle(it.title)}${
+    <a class="side-item ${it.active ? 'active' : ''} ${klasse && it.grade > klasse ? 'later' : ''}" href="${it.href}">${sideTitle(it.title)}${
       it.done ? tick : (it.grade ? `<span class="grade">${gradeLabel(it.grade)}</span>` : '')}</a>
     ${i === 0 ? `<button class="side-collapse" title="Seitenleiste einklappen">${icon('chev')}</button>` : ''}
     ${it.active && it.subs && it.subs.length ? `<div class="side-subs">${it.subs.map(s =>
@@ -166,6 +167,8 @@ function openSettings(){
   const box = openOverlay(`<div class="dialog" role="dialog" aria-label="Einstellungen">
     <div class="dialog-head"><h3>Einstellungen</h3><button class="icon-btn" data-close>${icon('x')}</button></div>
     <div class="dialog-body pad">
+      <div class="setting"><label>Meine Klasse<small>Tagesmix und Prüfungen passen sich an, spätere Themen werden blasser</small></label>
+        <select data-klasse><option value="">keine Auswahl</option>${[5, 6, 7, 8, 9, 10].map(k => `<option value="${k}" ${k === s.klasse ? 'selected' : ''}>Klasse ${k}</option>`).join('')}</select></div>
       <div class="setting"><label>Stimme</label>
         <select data-voice><option value="">automatisch (britisch)</option>${voices.map(v => `<option ${v.name === s.voice ? 'selected' : ''}>${esc(v.name)}</option>`).join('')}</select></div>
       <div class="setting"><label>Sprechtempo</label>
@@ -190,6 +193,7 @@ function openSettings(){
     if(e.target.closest('[data-reset]') && confirm('Wirklich den gesamten Fortschritt löschen?')){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); }
   });
   box.querySelector('[data-voice]').addEventListener('change', e => store.set('voice', e.target.value));
+  box.querySelector('[data-klasse]').addEventListener('change', e => { store.set('klasse', +e.target.value || null); window.dispatchEvent(new HashChangeEvent('hashchange')); });
   box.querySelector('[data-rate]').addEventListener('change', e => store.set('rate', +e.target.value));
   box.querySelector('[data-import]').addEventListener('change', e => {
     const f = e.target.files[0]; if(!f) return;

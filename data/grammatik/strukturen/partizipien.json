@@ -1,0 +1,522 @@
+{
+ "id": "partizipien",
+ "title": "Partizipialkonstruktionen",
+ "grade": 10,
+ "explanation": "partizipien.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "At the Party",
+    "text": "The boy ___ next to the door is my cousin. The girl ___ the red dress is his sister. The band ___ tonight is from London. The cake ___ by my mum was delicious. A dog ___ Max ran around the garden all evening.",
+    "blanks": [
+     [
+      "standing"
+     ],
+     [
+      "wearing"
+     ],
+     [
+      "playing"
+     ],
+     [
+      "made"
+     ],
+     [
+      "called"
+     ]
+    ],
+    "words": [
+     "wearing",
+     "standing",
+     "made",
+     "called",
+     "playing"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "A Mysterious Letter",
+    "text": "___ (walk) home from school, Mia found an old envelope. ___ (write) in pencil, the address was hard to read. ___ (not / know) what to do, she opened it. ___ (read, vorzeitig) the letter twice, she ran to the police station. The officer ___ (sit) at the desk smiled: the letter, ___ (lose) more than fifty years ago, was for his grandmother.",
+    "blanks": [
+     [
+      "Walking"
+     ],
+     [
+      "Written"
+     ],
+     [
+      "Not knowing"
+     ],
+     [
+      "Having read"
+     ],
+     [
+      "sitting"
+     ],
+     [
+      "lost"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "The History of the Bicycle",
+    "text": "___ (invent) in Germany in 1817, the first bicycle had no pedals. Riders moved forward by pushing their feet against the ground, ___ (make) it slow and tiring. ___ (realise, vorzeitig) this, inventors added pedals in the 1860s. Many of the bicycles ___ (sell) today look very similar to models ___ (develop) around 1885. ___ (be) cheap and healthy, bikes are still one of the most popular ways to travel.",
+    "blanks": [
+     [
+      "Invented"
+     ],
+     [
+      "making"
+     ],
+     [
+      "Having realised"
+     ],
+     [
+      "sold"
+     ],
+     [
+      "developed"
+     ],
+     [
+      "Being"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "The man ___ (stand) at the bus stop is my teacher.",
+     "answers": [
+      "standing"
+     ]
+    },
+    {
+     "sentence": "The girl ___ (sing) on stage is my sister.",
+     "answers": [
+      "singing"
+     ]
+    },
+    {
+     "sentence": "The cars ___ (make) here are sold everywhere.",
+     "answers": [
+      "made"
+     ]
+    },
+    {
+     "sentence": "The book ___ (write) by her is very popular.",
+     "answers": [
+      "written"
+     ]
+    },
+    {
+     "sentence": "Who is the boy ___ (talk) to Anna?",
+     "answers": [
+      "talking"
+     ]
+    },
+    {
+     "sentence": "The window ___ (break) yesterday is still not fixed.",
+     "answers": [
+      "broken"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I saw a man ___ (run) down the street.",
+     "answers": [
+      "running"
+     ]
+    },
+    {
+     "sentence": "The language ___ (speak) in Brazil is Portuguese.",
+     "answers": [
+      "spoken"
+     ]
+    },
+    {
+     "sentence": "People ___ (live) here love the beach.",
+     "answers": [
+      "living"
+     ]
+    },
+    {
+     "sentence": "The pictures ___ (take) on holiday are great.",
+     "answers": [
+      "taken"
+     ]
+    },
+    {
+     "sentence": "The dog ___ (sleep) on the sofa is ours.",
+     "answers": [
+      "sleeping"
+     ]
+    },
+    {
+     "sentence": "The pizza ___ (order) for us arrived cold.",
+     "answers": [
+      "ordered"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "___ (walk) through the park, I saw a fox.",
+     "answers": [
+      "Walking"
+     ]
+    },
+    {
+     "sentence": "___ (build) in 1890, the house needs a lot of repairs.",
+     "answers": [
+      "Built"
+     ]
+    },
+    {
+     "sentence": "___ (not / know) the way, we asked a woman.",
+     "answers": [
+      "Not knowing"
+     ]
+    },
+    {
+     "sentence": "___ (finish) her work, she went home. (vorzeitig)",
+     "answers": [
+      "Having finished"
+     ]
+    },
+    {
+     "sentence": "___ (feel) tired, he went to bed early.",
+     "answers": [
+      "Feeling"
+     ]
+    },
+    {
+     "sentence": "___ (surprise) by the news, she didn't say a word.",
+     "answers": [
+      "Surprised"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (see) the police, the thief ran away.",
+     "answers": [
+      "Seeing"
+     ]
+    },
+    {
+     "sentence": "___ (lose) my key, I couldn't get into the flat. (vorzeitig)",
+     "answers": [
+      "Having lost"
+     ]
+    },
+    {
+     "sentence": "___ (tell) to wait, we sat down.",
+     "answers": [
+      "Told"
+     ]
+    },
+    {
+     "sentence": "___ (be) the oldest, Tom always has to help.",
+     "answers": [
+      "Being"
+     ]
+    },
+    {
+     "sentence": "___ (not / want) to be late, I took a taxi.",
+     "answers": [
+      "Not wanting"
+     ]
+    },
+    {
+     "sentence": "___ (write) in simple English, the book is easy to read.",
+     "answers": [
+      "Written"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Kürze: After she had read the email, she called me. → ___, she called me.",
+     "answers": [
+      "Having read the email"
+     ]
+    },
+    {
+     "sentence": "Kürze: Because I didn't have any money, I stayed at home. → ___, I stayed at home.",
+     "answers": [
+      "Not having any money",
+      "Having no money"
+     ]
+    },
+    {
+     "sentence": "Kürze: The students who are waiting outside are from Spain. → The students ___ are from Spain.",
+     "answers": [
+      "waiting outside"
+     ]
+    },
+    {
+     "sentence": "Kürze: The houses which were destroyed by the storm will be rebuilt. → The houses ___ will be rebuilt.",
+     "answers": [
+      "destroyed by the storm"
+     ]
+    },
+    {
+     "sentence": "Kürze: While I was cooking dinner, I listened to the radio. → ___, I listened to the radio.",
+     "answers": [
+      "Cooking dinner",
+      "While cooking dinner"
+     ]
+    },
+    {
+     "sentence": "Kürze: As he was born in Italy, he speaks Italian. → ___, he speaks Italian.",
+     "answers": [
+      "Born in Italy",
+      "Having been born in Italy"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Kürze: When it is seen from above, the city looks tiny. → ___, the city looks tiny.",
+     "answers": [
+      "Seen from above",
+      "When seen from above"
+     ]
+    },
+    {
+     "sentence": "Kürze: Since he had never flown before, he was nervous. → ___, he was nervous.",
+     "answers": [
+      "Never having flown before",
+      "Having never flown before"
+     ]
+    },
+    {
+     "sentence": "Kürze: The man who was arrested yesterday has been released. → The man ___ has been released.",
+     "answers": [
+      "arrested yesterday"
+     ]
+    },
+    {
+     "sentence": "Kürze: She left the room and slammed the door. → She left the room, ___.",
+     "answers": [
+      "slamming the door"
+     ]
+    },
+    {
+     "sentence": "Kürze: Anyone who wants to join should sign up today. → Anyone ___ should sign up today.",
+     "answers": [
+      "wanting to join"
+     ]
+    },
+    {
+     "sentence": "Kürze: After they had been warned, the climbers turned back. → ___, the climbers turned back.",
+     "answers": [
+      "Having been warned"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "___ (not / have) a map and ___ (lose) in the fog, we decided to wait.",
+     "blanks": [
+      [
+       "Not having"
+      ],
+      [
+       "lost"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (finish) the exam, the students ___ (sit) in the hall were allowed to leave. (vorzeitig)",
+     "blanks": [
+      [
+       "Having finished"
+      ],
+      [
+       "sitting"
+      ]
+     ]
+    },
+    {
+     "sentence": "The bridge, ___ (complete) in 1932, is the city's most ___ (photograph) landmark.",
+     "blanks": [
+      [
+       "completed"
+      ],
+      [
+       "photographed"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (warn) about the storm, the fishermen stayed at home, ___ (hope) for better weather.",
+     "blanks": [
+      [
+       "Warned",
+       "Having been warned"
+      ],
+      [
+       "hoping"
+      ]
+     ]
+    },
+    {
+     "sentence": "Most of the people ___ (invite) to the party didn't know anyone ___ (live) in the house.",
+     "blanks": [
+      [
+       "invited"
+      ],
+      [
+       "living"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (be) unable to sleep, she got up, ___ (switch) on the light.",
+     "blanks": [
+      [
+       "Being"
+      ],
+      [
+       "switching"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "The man ___ next to me was very friendly.",
+     "options": [
+      "sat",
+      "sitting",
+      "sits"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ in 1880, the house is very old.",
+     "options": [
+      "Building",
+      "Built",
+      "Having building"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ my homework, I went out.",
+     "options": [
+      "Finished",
+      "Having finished",
+      "Having finish"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ what to say, she stayed silent.",
+     "options": [
+      "Knowing not",
+      "Not knowing",
+      "Not known"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The language ___ in Mexico is Spanish.",
+     "options": [
+      "speaking",
+      "spoken",
+      "spoke"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "Walking into the room, the lights went out.",
+      "Walking into the room, I switched on the lights.",
+      "Walked into the room, I switched on the lights."
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "The children ___ in the garden are my nephews.",
+     "options": [
+      "play",
+      "playing",
+      "played"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ by the noise, the baby started to cry.",
+     "options": [
+      "Frightening",
+      "Frightened",
+      "Having frightening"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which means \"After I had eaten …\"?",
+     "options": [
+      "Eating",
+      "Having eaten",
+      "Eaten"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The letters ___ yesterday arrived today.",
+     "options": [
+      "sending",
+      "sent",
+      "having sent"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She left the house, ___ the door behind her.",
+     "options": [
+      "locked",
+      "locking",
+      "having lock"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Partizipialkonstruktionen findet man vor allem …",
+     "options": [
+      "in Smalltalk",
+      "in geschriebenen Texten",
+      "in Fragen"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

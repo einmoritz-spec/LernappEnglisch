@@ -12,7 +12,7 @@ function pruefeSatz(datei, it, wo){
   if(!blanks || blanks.some(b => !Array.isArray(b) || !b.length)) return melde(datei, `${wo}: Antworten fehlen – „${it.sentence}“`);
   if(lueckenZahl(it.sentence) !== blanks.length) melde(datei, `${wo}: ${lueckenZahl(it.sentence)} Lücke(n), aber ${blanks.length} Antwort-Gruppe(n) – „${it.sentence}“`);
   for(const m of String(it.sentence).matchAll(/\(([^)]*)\)/g))
-    if(/\b\w+(ing|ed)\b/.test(m[1]) && !/\b(going|allowed|interesting|boring|exciting|surprising|amazing|bring|sing|ring|need|succeed|hard-working)\b/.test(m[1]))
+    if(/\b\w+(ing|ed)\b/.test(m[1]) && !/\b(going|allowed|interesting|boring|exciting|surprising|amazing|bring|sing|ring|need|succeed|feed|bleed|speed|proceed|hard-working)\b/.test(m[1]))
       melde(datei, `${wo}: Hinweis „(${m[1]})“ enthält vermutlich eine schon gebeugte Form`);
 }
 function pruefeMC(datei, it, wo){

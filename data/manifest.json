@@ -178,6 +178,19 @@
        "n": 9
       },
       {
+       "id": "used-to",
+       "title": "used to und would – früher",
+       "grade": 8,
+       "type": "topic",
+       "file": "grammatik/zeiten/used-to.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
+      {
        "id": "future-advanced",
        "title": "Future Progressive & Perfect",
        "grade": 9,
@@ -249,6 +262,32 @@
        "n": 14
       },
       {
+       "id": "mengenwoerter",
+       "title": "some, any, much, many – Mengenwörter",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/satzbau/mengenwoerter.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
+      {
+       "id": "s-genitiv",
+       "title": "s-Genitiv und of – Tom's bike",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/satzbau/s-genitiv.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
+      {
        "id": "adjektive",
        "title": "Adjektive & Vergleiche",
        "grade": 6,
@@ -280,6 +319,19 @@
        "grade": 7,
        "type": "topic",
        "file": "grammatik/satzbau/question-tags.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
+      {
+       "id": "linking-words",
+       "title": "Linking Words – Sätze verbinden",
+       "grade": 7,
+       "type": "topic",
+       "file": "grammatik/satzbau/linking-words.json",
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
@@ -435,6 +487,32 @@
         "multiple-choice": 2
        },
        "n": 12
+      },
+      {
+       "id": "partizipien",
+       "title": "Partizipialkonstruktionen",
+       "grade": 10,
+       "type": "topic",
+       "file": "grammatik/strukturen/partizipien.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
+      {
+       "id": "have-something-done",
+       "title": "have / get something done",
+       "grade": 10,
+       "type": "topic",
+       "file": "grammatik/strukturen/have-something-done.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
       }
      ]
     }
@@ -505,11 +583,27 @@
        "n": 2
       },
       {
+       "id": "kleidung-einkaufen",
+       "title": "Kleidung & Einkaufen",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/kleidung-einkaufen.json",
+       "n": 2
+      },
+      {
        "id": "landeskunde-grossbritannien",
        "title": "Landeskunde Großbritannien",
        "grade": 7,
        "type": "vocab",
        "file": "wortschatz/themen/landeskunde-grossbritannien.json",
+       "n": 2
+      },
+      {
+       "id": "stadt-verkehr",
+       "title": "Stadt & Verkehr",
+       "grade": 7,
+       "type": "vocab",
+       "file": "wortschatz/themen/stadt-verkehr.json",
        "n": 2
       },
       {
@@ -550,6 +644,22 @@
        "grade": 9,
        "type": "vocab",
        "file": "wortschatz/themen/berufe-arbeitswelt.json",
+       "n": 2
+      },
+      {
+       "id": "gesellschaft-politik",
+       "title": "Gesellschaft & Politik",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/gesellschaft-politik.json",
+       "n": 2
+      },
+      {
+       "id": "technik-wissenschaft",
+       "title": "Technik & Wissenschaft",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/technik-wissenschaft.json",
        "n": 2
       }
      ]
@@ -1046,19 +1156,21 @@
      "title": "Diktat",
      "entries": [
       {
-       "id": "praesens-present-perfect-kontraktionen",
-       "title": "Präsens & Present Perfect — Kontraktionen",
-       "type": "exercise",
-       "format": "dictation",
-       "file": "hoeren/diktat/praesens-present-perfect-kontraktionen.json",
-       "n": 1
-      },
-      {
        "id": "3-person-singular-das-kleine-s",
        "title": "3. Person Singular — das kleine -s",
        "type": "exercise",
        "format": "dictation",
        "file": "hoeren/diktat/3-person-singular-das-kleine-s.json",
+       "grade": 5,
+       "n": 1
+      },
+      {
+       "id": "praesens-present-perfect-kontraktionen",
+       "title": "Präsens & Present Perfect — Kontraktionen",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/praesens-present-perfect-kontraktionen.json",
+       "grade": 6,
        "n": 1
       },
       {
@@ -1067,6 +1179,34 @@
        "type": "exercise",
        "format": "dictation",
        "file": "hoeren/diktat/praepositionen-modalverben-signalwoerter.json",
+       "grade": 6,
+       "n": 1
+      },
+      {
+       "id": "simple-past-unregelmaessig",
+       "title": "Simple Past – unregelmäßige Verben",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/simple-past-unregelmaessig.json",
+       "grade": 7,
+       "n": 1
+      },
+      {
+       "id": "linking-words-kommas",
+       "title": "Lange Sätze mit Linking Words",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/linking-words-kommas.json",
+       "grade": 8,
+       "n": 1
+      },
+      {
+       "id": "nachrichten-diktat",
+       "title": "Nachrichten – Passiv und Zahlen",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/nachrichten-diktat.json",
+       "grade": 10,
        "n": 1
       }
      ]
@@ -1112,6 +1252,14 @@
      "title": "Texte schreiben",
      "entries": [
       {
+       "id": "my-daily-routine",
+       "title": "My Daily Routine",
+       "grade": 5,
+       "type": "open",
+       "file": "schreiben/texte/my-daily-routine.json",
+       "n": 1
+      },
+      {
        "id": "a-letter-to-your-pen-friend",
        "title": "A Letter to Your Pen Friend",
        "grade": 6,
@@ -1128,6 +1276,14 @@
        "n": 1
       },
       {
+       "id": "blog-post-my-favourite-place",
+       "title": "Blog Post: My Favourite Place",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/texte/blog-post-my-favourite-place.json",
+       "n": 1
+      },
+      {
        "id": "opinion-essay-should-students-wear-schoo",
        "title": "Opinion Essay: Should Students Wear School Uniforms?",
        "grade": 9,
@@ -1141,6 +1297,22 @@
        "grade": 9,
        "type": "open",
        "file": "schreiben/texte/formal-email-a-complaint.json",
+       "n": 1
+      },
+      {
+       "id": "argumentative-essay-homework",
+       "title": "Argumentative Essay: Should Homework Be Abolished?",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/texte/argumentative-essay-homework.json",
+       "n": 1
+      },
+      {
+       "id": "application-summer-job",
+       "title": "Application: A Summer Job",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/texte/application-summer-job.json",
        "n": 1
       }
      ]
@@ -1163,6 +1335,22 @@
        "grade": 7,
        "type": "open",
        "file": "schreiben/mediation/veranstaltungsplakat-uebertragen.json",
+       "n": 1
+      },
+      {
+       "id": "hausordnung-jugendherberge",
+       "title": "Hausordnung der Jugendherberge erklären",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/mediation/hausordnung-jugendherberge.json",
+       "n": 1
+      },
+      {
+       "id": "zeitungsartikel-handyverbot",
+       "title": "Zeitungsartikel zum Handyverbot zusammenfassen",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/mediation/zeitungsartikel-handyverbot.json",
        "n": 1
       }
      ]
@@ -1233,6 +1421,42 @@
        "file": "schreiben/uebersetzen/modalverben.json",
        "grade": 7,
        "n": 1
+      },
+      {
+       "id": "present-perfect-since-for",
+       "title": "Present Perfect mit since und for",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/present-perfect-since-for.json",
+       "grade": 8,
+       "n": 1
+      },
+      {
+       "id": "if-saetze",
+       "title": "if-Sätze",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/if-saetze.json",
+       "grade": 9,
+       "n": 1
+      },
+      {
+       "id": "passiv",
+       "title": "Passiv",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/passiv.json",
+       "grade": 9,
+       "n": 1
+      },
+      {
+       "id": "indirekte-rede",
+       "title": "Indirekte Rede",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/indirekte-rede.json",
+       "grade": 10,
+       "n": 1
       }
      ]
     },
@@ -1260,6 +1484,11 @@
      "id": "wiederholen",
      "title": "Wiederholen",
      "entries": [
+      {
+       "id": "tagesmix",
+       "title": "Tagesmix",
+       "type": "daily"
+      },
       {
        "id": "meine-fehler",
        "title": "Meine Fehler",

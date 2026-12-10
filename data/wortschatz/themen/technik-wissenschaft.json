@@ -1,0 +1,106 @@
+{
+ "title": "Technik & Wissenschaft",
+ "grade": 10,
+ "words": [
+  {
+   "en": "research",
+   "de": "Forschung",
+   "example": "Scientists are doing [research] on new medicines."
+  },
+  {
+   "en": "experiment",
+   "de": "Experiment, Versuch",
+   "example": "We did an [experiment] with magnets in physics."
+  },
+  {
+   "en": "scientist",
+   "de": "Wissenschaftler(in)",
+   "example": "She wants to become a [scientist]."
+  },
+  {
+   "en": "invention",
+   "de": "Erfindung",
+   "example": "The telephone was a great [invention]."
+  },
+  {
+   "en": "to invent",
+   "de": "erfinden",
+   "example": "Who [invented] the light bulb?"
+  },
+  {
+   "en": "to discover",
+   "de": "entdecken",
+   "example": "Penicillin was [discovered] by accident."
+  },
+  {
+   "en": "device",
+   "de": "Gerät",
+   "example": "Please switch off all electronic [devices]."
+  },
+  {
+   "en": "artificial intelligence",
+   "de": "künstliche Intelligenz",
+   "example": "[Artificial intelligence] can translate texts in seconds."
+  },
+  {
+   "en": "robot",
+   "de": "Roboter",
+   "example": "In some factories, [robots] do most of the work."
+  },
+  {
+   "en": "data",
+   "de": "Daten",
+   "example": "Apps collect a lot of [data] about their users."
+  },
+  {
+   "en": "renewable energy",
+   "de": "erneuerbare Energie",
+   "example": "Wind and sun are sources of [renewable energy]."
+  },
+  {
+   "en": "to develop",
+   "de": "entwickeln",
+   "example": "The company is [developing] a new battery."
+  },
+  {
+   "en": "progress",
+   "de": "Fortschritt",
+   "example": "Medicine has made great [progress]."
+  },
+  {
+   "en": "to replace",
+   "de": "ersetzen",
+   "example": "Will machines [replace] teachers one day?"
+  },
+  {
+   "en": "reliable",
+   "de": "zuverlässig",
+   "example": "Is this website a [reliable] source?"
+  },
+  {
+   "en": "to store",
+   "de": "speichern",
+   "example": "You can [store] your photos in the cloud."
+  },
+  {
+   "en": "risk",
+   "de": "Risiko",
+   "example": "Every new technology has [risks]."
+  },
+  {
+   "en": "to predict",
+   "de": "vorhersagen",
+   "example": "It is hard to [predict] the future."
+  },
+  {
+   "en": "space travel",
+   "de": "Raumfahrt",
+   "example": "[Space travel] is still very expensive."
+  },
+  {
+   "en": "to solve",
+   "de": "lösen",
+   "example": "Technology alone cannot [solve] every problem."
+  }
+ ]
+}

@@ -1,0 +1,539 @@
+{
+ "id": "used-to",
+ "title": "used to und would – früher",
+ "grade": 8,
+ "explanation": "used-to.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "When I Was Little",
+    "text": "When I was little, I ___ have a teddy bear called Bobo. I ___ take him everywhere. I ___ like vegetables, but now I love them. Did you ___ have a favourite toy?",
+    "blanks": [
+     [
+      "used to"
+     ],
+     [
+      "used to"
+     ],
+     [
+      "didn't use to"
+     ],
+     [
+      "use to"
+     ]
+    ],
+    "words": [
+     "used to",
+     "didn't use to",
+     "use to"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Grandpa Remembers",
+    "text": "\"When I was young, there ___ (be) only one shop in our village. We ___ (not / have) a television. In the evenings, my father ___ (read) stories to us. Grandpa, ___ (you / play) outside a lot?\" – \"Oh yes, we ___ (play) in the woods all day!\"",
+    "blanks": [
+     [
+      "used to be"
+     ],
+     [
+      "didn't use to have"
+     ],
+     [
+      "would read",
+      "used to read"
+     ],
+     [
+      "did you use to play"
+     ],
+     [
+      "used to play",
+      "would play"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "A Changed City",
+    "text": "Thirty years ago, this area ___ (be) full of factories. People ___ (walk) to work every morning, and the river ___ (smell) terrible. Now the factories have gone, and I ___ (gewohnt sein: see) cyclists everywhere. When I moved here, it took me a while to ___ (sich gewöhnen: live) without a car, but now I wouldn't want to change anything.",
+    "blanks": [
+     [
+      "used to be"
+     ],
+     [
+      "would walk",
+      "used to walk"
+     ],
+     [
+      "used to smell"
+     ],
+     [
+      "am used to seeing"
+     ],
+     [
+      "get used to living"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "I ___ (play) with dolls when I was five.",
+     "answers": [
+      "used to play"
+     ]
+    },
+    {
+     "sentence": "My dad ___ (have) long hair.",
+     "answers": [
+      "used to have"
+     ]
+    },
+    {
+     "sentence": "We ___ (live) in a small flat.",
+     "answers": [
+      "used to live"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / like) cats, but now she has two.",
+     "answers": [
+      "didn't use to like",
+      "did not use to like"
+     ]
+    },
+    {
+     "sentence": "___ you ___ (walk) to school?",
+     "blanks": [
+      [
+       "Did"
+      ],
+      [
+       "use to walk"
+      ]
+     ]
+    },
+    {
+     "sentence": "There ___ (be) a cinema here.",
+     "answers": [
+      "used to be"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (be) afraid of the dark.",
+     "answers": [
+      "used to be"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / eat) vegetables.",
+     "answers": [
+      "didn't use to eat",
+      "did not use to eat"
+     ]
+    },
+    {
+     "sentence": "My grandparents ___ (work) on a farm.",
+     "answers": [
+      "used to work"
+     ]
+    },
+    {
+     "sentence": "___ your mum ___ (wear) glasses?",
+     "blanks": [
+      [
+       "Did"
+      ],
+      [
+       "use to wear"
+      ]
+     ]
+    },
+    {
+     "sentence": "We ___ (go) to the same school.",
+     "answers": [
+      "used to go"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / have) a car.",
+     "answers": [
+      "didn't use to have",
+      "did not use to have"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "Every Sunday my grandma ___ (bake) a cake. (would)",
+     "answers": [
+      "would bake"
+     ]
+    },
+    {
+     "sentence": "I ___ (know) all the words of that song. (Zustand!)",
+     "answers": [
+      "used to know"
+     ]
+    },
+    {
+     "sentence": "Last year I ___ (visit) London twice.",
+     "answers": [
+      "visited"
+     ]
+    },
+    {
+     "sentence": "When we were kids, we ___ (climb) trees for hours. (would)",
+     "answers": [
+      "would climb"
+     ]
+    },
+    {
+     "sentence": "This building ___ (be) a hospital.",
+     "answers": [
+      "used to be"
+     ]
+    },
+    {
+     "sentence": "I ___ (meet) my best friend in 2019.",
+     "answers": [
+      "met"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He ___ (own) a big dog. (Zustand!)",
+     "answers": [
+      "used to own",
+      "used to have"
+     ]
+    },
+    {
+     "sentence": "Did she ___ (play) the guitar?",
+     "answers": [
+      "use to play"
+     ]
+    },
+    {
+     "sentence": "I ___ (usually / get) up at seven. (heute)",
+     "answers": [
+      "usually get"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / be) friends at first.",
+     "answers": [
+      "didn't use to be",
+      "did not use to be",
+      "weren't",
+      "were not"
+     ]
+    },
+    {
+     "sentence": "In winter we ___ (build) snowmen in the garden. (would)",
+     "answers": [
+      "would build",
+      "used to build"
+     ]
+    },
+    {
+     "sentence": "My brother ___ (break) his arm last summer.",
+     "answers": [
+      "broke"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "I'm from Scotland, so I ___ (gewohnt sein: be) cold weather.",
+     "answers": [
+      "am used to",
+      "'m used to"
+     ]
+    },
+    {
+     "sentence": "It took me weeks to ___ (sich gewöhnen: drive) on the left.",
+     "answers": [
+      "get used to driving"
+     ]
+    },
+    {
+     "sentence": "She ___ (gewohnt sein: work) at night.",
+     "answers": [
+      "is used to working",
+      "'s used to working"
+     ]
+    },
+    {
+     "sentence": "He ___ (früher: smoke), but he stopped years ago.",
+     "answers": [
+      "used to smoke"
+     ]
+    },
+    {
+     "sentence": "You'll soon ___ (sich gewöhnen: wear) a uniform.",
+     "answers": [
+      "get used to wearing"
+     ]
+    },
+    {
+     "sentence": "I ___ (nicht gewohnt sein: speak) English all day.",
+     "answers": [
+      "am not used to speaking",
+      "'m not used to speaking"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "There ___ (früher: not / be) so much traffic.",
+     "answers": [
+      "didn't use to be",
+      "did not use to be",
+      "used not to be"
+     ]
+    },
+    {
+     "sentence": "When I was ten, I ___ (spend) every summer at my aunt's. (would)",
+     "answers": [
+      "would spend",
+      "used to spend"
+     ]
+    },
+    {
+     "sentence": "We ___ (früher: have) a garden, but we sold the house.",
+     "answers": [
+      "used to have"
+     ]
+    },
+    {
+     "sentence": "Have you ___ (sich gewöhnen: live) in a big city yet?",
+     "answers": [
+      "got used to living",
+      "gotten used to living"
+     ]
+    },
+    {
+     "sentence": "She ___ (go) to Spain four times last year.",
+     "answers": [
+      "went"
+     ]
+    },
+    {
+     "sentence": "My parents ___ (früher: argue) a lot, but now they get on well.",
+     "answers": [
+      "used to argue"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "When I was little, my dad ___ (read) to me every night, and I ___ (fall) asleep before the end. (would)",
+     "blanks": [
+      [
+       "would read",
+       "used to read"
+      ],
+      [
+       "would fall",
+       "used to fall"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (früher: hate) coffee, but now I ___ (gewohnt sein: drink) three cups a day.",
+     "blanks": [
+      [
+       "used to hate"
+      ],
+      [
+       "am used to drinking",
+       "'m used to drinking"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ___ (live) here before you moved to Munich?",
+     "blanks": [
+      [
+       "Did"
+      ],
+      [
+       "use to live"
+      ]
+     ]
+    },
+    {
+     "sentence": "It ___ (früher: be) quiet here, but we have ___ (sich gewöhnen: hear) the noise.",
+     "blanks": [
+      [
+       "used to be"
+      ],
+      [
+       "got used to hearing",
+       "gotten used to hearing"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (früher: not / like) school, but in the end he ___ (pass) all his exams.",
+     "blanks": [
+      [
+       "didn't use to like",
+       "did not use to like"
+      ],
+      [
+       "passed"
+      ]
+     ]
+    },
+    {
+     "sentence": "My grandma ___ (früher: have) a farm, and every morning she ___ (feed) the chickens. (would)",
+     "blanks": [
+      [
+       "used to have"
+      ],
+      [
+       "would feed",
+       "used to feed"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "I ___ play tennis, but I stopped.",
+     "options": [
+      "use to",
+      "used to",
+      "am used to"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Did you ___ live in London?",
+     "options": [
+      "used to",
+      "use to",
+      "using to"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I would have a dog when I was young.",
+      "I used to have a dog when I was young.",
+      "I use to have a dog when I was young."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ like fish, but now she loves it.",
+     "options": [
+      "didn't use to",
+      "didn't used to",
+      "wasn't use to"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I'm a nurse, so I ___ working at night.",
+     "options": [
+      "used to",
+      "am used to",
+      "use to"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ to Rome three times last year.",
+     "options": [
+      "used to go",
+      "would go",
+      "went"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "It will take time to ___ the new teacher.",
+     "options": [
+      "use to",
+      "used to",
+      "get used to"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Every summer we ___ swim in the lake.",
+     "options": [
+      "would",
+      "will",
+      "are used to"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "He ___ be very shy, but now he's really confident.",
+     "options": [
+      "was used to",
+      "used to",
+      "would"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence describes the present?",
+     "options": [
+      "I usually walk to school.",
+      "I used to walk to school.",
+      "I would walk to school."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Are you used to ___ on the left?",
+     "options": [
+      "drive",
+      "driving",
+      "drove"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "There ___ a bakery here – now it's a phone shop.",
+     "options": [
+      "used to be",
+      "would be",
+      "is used to be"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

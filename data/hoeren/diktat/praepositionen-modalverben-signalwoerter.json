@@ -1,18 +1,31 @@
 {
-  "title": "Präpositionen & Modalverben — Signalwörter",
-  "type": "dictation",
-  "instruction": "Kleine Wörter, große Wirkung: Präpositionen und Modalverben werden oft überhört.",
-  "sets": [
+ "title": "Präpositionen & Modalverben — Signalwörter",
+ "type": "dictation",
+ "instruction": "Kleine Wörter, große Wirkung: Präpositionen und Modalverben werden oft überhört.",
+ "sets": [
+  {
+   "title": "Präpositionen & Modalverben — Signalwörter",
+   "items": [
     {
-      "title": "Präpositionen & Modalverben — Signalwörter",
-      "items": [
-        {"text": "You mustn't smoke in this building."},
-        {"text": "She is interested in ancient history."},
-        {"text": "We should arrive at the station by six."},
-        {"text": "He is afraid of spiders and snakes."},
-        {"text": "They must have missed the last bus home."},
-        {"text": "I'm looking forward to the summer holidays."}
-      ]
+     "text": "You mustn't smoke in this building."
+    },
+    {
+     "text": "She is interested in ancient history."
+    },
+    {
+     "text": "We should arrive at the station by six."
+    },
+    {
+     "text": "He is afraid of spiders and snakes."
+    },
+    {
+     "text": "They must have missed the last bus home."
+    },
+    {
+     "text": "I'm looking forward to the summer holidays."
     }
-  ]
+   ]
+  }
+ ],
+ "grade": 6
 }

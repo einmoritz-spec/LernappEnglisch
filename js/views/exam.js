@@ -45,7 +45,7 @@ export async function examView(entry, main){
   const start = el(`<section class="card"><p style="margin:0 0 14px">Die Aufgaben werden jedes Mal neu gemischt. Bestanden ist die Prüfung ab 80 %.</p>
     ${r && r.total ? `<p class="instruction" style="margin:0 0 14px">Bisher bestes Ergebnis: <b>${r.best} / ${r.total}</b></p>` : ''}
     <div class="exam-opts"><label for="exam-grade">Stoff bis</label>
-      <select id="exam-grade" class="field" style="width:auto;padding:6px 10px">${[5, 6, 7, 8, 9, 10].map(g => `<option value="${g}" ${g === (store.settings().examGrade || 10) ? 'selected' : ''}>Klasse ${g}</option>`).join('')}</select></div>
+      <select id="exam-grade" class="field" style="width:auto;padding:6px 10px">${[5, 6, 7, 8, 9, 10].map(g => `<option value="${g}" ${g === (store.settings().examGrade || store.settings().klasse || 10) ? 'selected' : ''}>Klasse ${g}</option>`).join('')}</select></div>
     <button class="btn red" data-start>Prüfung starten</button></section>`);
   main.append(start);
   start.querySelector('select').addEventListener('change', e => store.set('examGrade', +e.target.value));

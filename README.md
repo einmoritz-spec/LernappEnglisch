@@ -95,7 +95,7 @@ Mögliche Werte für `type`:
    ```json
    { "id": "mein-thema", "title": "Mein Thema", "grade": 7, "type": "topic", "file": "grammatik/zeiten/mein-thema.json" }
    ```
-   `type` ist `topic` (Grammatikthema), `exercise` (Übungssammlung), `vocab` (Vokabeln), `text` (Lese-/Hörtext), `open` (Schreibaufgabe), `verblist` oder `exam`.
+   `type` ist `topic` (Grammatikthema), `exercise` (Übungssammlung), `vocab` (Vokabeln), `text` (Lese-/Hörtext), `open` (Schreibaufgabe), `verblist`, `exam`, `mistakes` (Meine Fehler) oder `daily` (Tagesmix).
 3. `node tools/index.mjs` und danach `node tools/pruefen.mjs` ausführen. Das erste Skript muss nach **jeder** Änderung an `data/` laufen – sonst stimmen Fortschrittsbalken, Suche und Offline-Version nicht.
 
 Neue Reiter oder Unterbereiche entstehen ebenfalls nur über `manifest.json`.
@@ -115,6 +115,10 @@ Dann im Browser `http://localhost:8000` öffnen.
 - Vokabeln: jedes Wort kann ein `example` haben; das Wort im Satz steht in eckigen Klammern (`"I'm going to [apply for] a place."`). Daraus entstehen die Lückensätze.
 - Lese- und Hörtexte: optional `trueFalse` – Aussagen mit den Antworten `richtig` / `falsch` / `nicht im Text` (`correctIndex` 0–2).
 - Lückentexte und Lückensätze: mehrere richtige Lösungen als Liste (`["didn't go", "did not go"]`). Verschobene Zeitangaben („Yesterday I …“ / „I … yesterday“) und ein fehlendes „that“ nach *said/told* werden automatisch akzeptiert.
+
+## Meine Klasse und Tagesmix
+
+Auf der Startseite (oder in den Einstellungen) wählt man seine Klasse. Dann werden spätere Themen in der Seitenleiste blasser, die Prüfungen nehmen den Stoff bis zu dieser Klasse, und der **Tagesmix** (Training › Wiederholen) stellt jeden Tag eine feste Mischung zusammen: Grammatik aus noch nicht erledigten Themen, Multiple Choice, offene Fehler und Vokabeln aus niedrigen Karteikarten-Fächern. Wer an einem Tag ≥ 80 % schafft, verlängert seine Serie.
 
 ## Offline
 

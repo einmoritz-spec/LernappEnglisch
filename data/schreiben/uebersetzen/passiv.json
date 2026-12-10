@@ -1,0 +1,81 @@
+{
+ "title": "Passiv",
+ "type": "free",
+ "instruction": "Das deutsche „wird / wurde“ wird zu is / was + 3. Form. „man“ wird oft mit dem Passiv übersetzt.",
+ "grade": 9,
+ "sets": [
+  {
+   "title": "Passiv",
+   "items": [
+    {
+     "task": "Das Haus wurde 1900 gebaut.",
+     "answers": [
+      "the house was built in 1900"
+     ]
+    },
+    {
+     "task": "In Kanada wird Englisch und Französisch gesprochen.",
+     "answers": [
+      "english and french are spoken in canada",
+      "in canada, english and french are spoken",
+      "in canada english and french are spoken"
+     ]
+    },
+    {
+     "task": "Der Dieb ist noch nicht gefasst worden.",
+     "answers": [
+      "the thief hasn't been caught yet",
+      "the thief has not been caught yet",
+      "the thief hasn't been caught so far"
+     ]
+    },
+    {
+     "task": "Die Hausaufgaben müssen bis Freitag erledigt werden.",
+     "answers": [
+      "the homework must be done by friday",
+      "the homework has to be done by friday",
+      "the homework must be finished by friday",
+      "the homework has to be finished by friday"
+     ]
+    },
+    {
+     "task": "Man hat mir das Fahrrad gestohlen.",
+     "answers": [
+      "my bike has been stolen",
+      "my bike was stolen",
+      "my bicycle has been stolen",
+      "my bicycle was stolen",
+      "i had my bike stolen"
+     ]
+    },
+    {
+     "task": "Die Ergebnisse werden morgen veröffentlicht.",
+     "answers": [
+      "the results will be published tomorrow",
+      "the results are published tomorrow",
+      "the results are going to be published tomorrow"
+     ]
+    },
+    {
+     "task": "Das Fenster wird gerade repariert.",
+     "answers": [
+      "the window is being repaired",
+      "the window is being repaired at the moment",
+      "the window is being fixed",
+      "the window is being repaired right now"
+     ]
+    },
+    {
+     "task": "Wer wurde zum Klassensprecher gewählt?",
+     "answers": [
+      "who was elected class representative",
+      "who was chosen as class representative",
+      "who was elected as class representative",
+      "who was voted class representative",
+      "who was elected class rep"
+     ]
+    }
+   ]
+  }
+ ]
+}

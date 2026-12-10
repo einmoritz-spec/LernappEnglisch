@@ -1,0 +1,96 @@
+{
+ "title": "if-Sätze",
+ "type": "free",
+ "instruction": "Typ I (real), Typ II (unwahrscheinlich – würde) oder Typ III (Vergangenheit – hätte). Im if-Teil steht nie will oder would.",
+ "grade": 9,
+ "sets": [
+  {
+   "title": "if-Sätze",
+   "items": [
+    {
+     "task": "Wenn es morgen regnet, bleiben wir zu Hause.",
+     "answers": [
+      "if it rains tomorrow, we will stay at home",
+      "if it rains tomorrow, we'll stay at home",
+      "if it rains tomorrow, we will stay home",
+      "if it rains tomorrow, we'll stay home",
+      "we will stay at home if it rains tomorrow",
+      "we'll stay at home if it rains tomorrow"
+     ]
+    },
+    {
+     "task": "Wenn ich reich wäre, würde ich um die Welt reisen.",
+     "answers": [
+      "if i were rich, i would travel around the world",
+      "if i was rich, i would travel around the world",
+      "if i were rich, i'd travel around the world",
+      "if i was rich, i'd travel around the world",
+      "if i were rich, i would travel the world",
+      "if i were rich, i'd travel the world"
+     ]
+    },
+    {
+     "task": "Wenn du gelernt hättest, hättest du bestanden.",
+     "answers": [
+      "if you had studied, you would have passed",
+      "if you'd studied, you would have passed",
+      "if you had studied, you'd have passed",
+      "if you'd studied, you'd have passed",
+      "if you had learned, you would have passed",
+      "if you had learnt, you would have passed"
+     ]
+    },
+    {
+     "task": "Was würdest du tun, wenn du einen Löwen sehen würdest?",
+     "answers": [
+      "what would you do if you saw a lion",
+      "what would you do if you saw a lion"
+     ]
+    },
+    {
+     "task": "Wenn ich du wäre, würde ich ihn anrufen.",
+     "answers": [
+      "if i were you, i would call him",
+      "if i were you, i'd call him",
+      "if i were you, i would phone him",
+      "if i were you, i'd phone him",
+      "if i was you, i would call him"
+     ]
+    },
+    {
+     "task": "Wenn du nicht bald gehst, verpasst du den Bus.",
+     "answers": [
+      "if you don't go soon, you will miss the bus",
+      "if you don't leave soon, you will miss the bus",
+      "if you don't leave soon, you'll miss the bus",
+      "if you don't go soon, you'll miss the bus",
+      "unless you leave soon, you will miss the bus",
+      "unless you leave soon, you'll miss the bus"
+     ]
+    },
+    {
+     "task": "Wenn wir den Zug genommen hätten, wären wir pünktlich gewesen.",
+     "answers": [
+      "if we had taken the train, we would have been on time",
+      "if we'd taken the train, we would have been on time",
+      "if we had taken the train, we'd have been on time",
+      "if we'd taken the train, we'd have been on time"
+     ]
+    },
+    {
+     "task": "Ich würde mitkommen, wenn ich Zeit hätte.",
+     "answers": [
+      "i would come along if i had time",
+      "i'd come along if i had time",
+      "i would come with you if i had time",
+      "i'd come with you if i had time",
+      "i would come if i had time",
+      "i'd come if i had time",
+      "i would come along if i had the time",
+      "i'd come along if i had the time"
+     ]
+    }
+   ]
+  }
+ ]
+}

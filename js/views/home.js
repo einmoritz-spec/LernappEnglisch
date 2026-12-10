@@ -2,6 +2,7 @@
 import { el, esc, icon } from '../util.js';
 import { manifest, entries } from '../data.js';
 import { store } from '../store.js';
+import { streak, dayDone, today } from './daily.js';
 import { renderSidebar } from '../shell.js';
 
 const TEXT = {
@@ -63,7 +64,11 @@ export function homeView(main){
     <section class="hero">${HERO}<div class="hero-inner">
       <h1>Englisch üben – <span>Klasse 5 bis 10.</span></h1>
       <p>Grammatik verstehen, Wörter sammeln, Texte lesen und hören. Jedes Thema mit Erklärung und Übungen von „Einfach“ bis „Profi“.</p>
-      ${last ? `<a class="continue" href="${esc(last.href)}">${icon('play')}<span><small>Weitermachen</small>${esc(last.title)}</span></a>` : ''}
+      <div class="hero-actions">
+        <a class="continue daily" href="#/training/wiederholen/tagesmix">${icon(dayDone(today()) ? 'check' : 'play')}<span><small>${streak() ? `${streak()} Tag${streak() > 1 ? 'e' : ''} in Folge` : 'Jeden Tag neue Aufgaben'}</small>Tagesmix</span></a>
+        ${last ? `<a class="continue" href="${esc(last.href)}">${icon('play')}<span><small>Weitermachen</small>${esc(last.title)}</span></a>` : ''}
+      </div>
+      <div class="klasse-pick"><span>Meine Klasse</span>${[5, 6, 7, 8, 9, 10].map(k => `<button data-k="${k}" class="${store.settings().klasse === k ? 'on' : ''}">${k}</button>`).join('')}</div>
     </div></section>
     <div class="home-main">
       <div class="areas">${manifest.tabs.map(t => `
@@ -78,6 +83,10 @@ export function homeView(main){
         <a class="mini" href="#/statistik">${icon('chart')}<span><b>Fortschritt</b><small>${entries.length} Einträge</small></span></a>
       </div>
     </div></div>`));
+  main.querySelector('.klasse-pick').addEventListener('click', e => {
+    const b = e.target.closest('[data-k]'); if(!b) return;
+    store.set('klasse', store.settings().klasse === +b.dataset.k ? null : +b.dataset.k); homeView(main);
+  });
   // Kachelbilder sollen die Fläche ausfüllen
   main.querySelectorAll('.area-art svg').forEach(s => { s.style.width = '100%'; s.style.height = '120px'; s.style.display = 'block'; });
 }

@@ -12,7 +12,7 @@ export function note(ctx, kind, item, ok){
   else {
     const clean = kind === 's' ? { sentence: item.sentence, ...(item.blanks ? { blanks: item.blanks } : { answers: item.answers }) }
       : { question: item.question, options: item.options, correctIndex: item.correctIndex };
-    store.addMistake({ k, f: kind, it: clean, src: ctx.src || '' });
+    store.addMistake({ k, f: kind, it: clean, src: item._src || ctx.src || '' });
   }
 }
 

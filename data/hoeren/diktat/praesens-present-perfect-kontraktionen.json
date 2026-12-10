@@ -1,18 +1,31 @@
 {
-  "title": "Präsens & Present Perfect — Kontraktionen",
-  "type": "dictation",
-  "instruction": "Höre genau hin: Kontraktionen wie 'hasn't' oder 'doesn't' werden im gesprochenen Englisch verschliffen.",
-  "sets": [
+ "title": "Präsens & Present Perfect — Kontraktionen",
+ "type": "dictation",
+ "instruction": "Höre genau hin: Kontraktionen wie 'hasn't' oder 'doesn't' werden im gesprochenen Englisch verschliffen.",
+ "sets": [
+  {
+   "title": "Präsens & Present Perfect — Kontraktionen",
+   "items": [
     {
-      "title": "Präsens & Present Perfect — Kontraktionen",
-      "items": [
-        {"text": "She hasn't finished her homework yet."},
-        {"text": "He doesn't like spinach at all."},
-        {"text": "We haven't been to London before."},
-        {"text": "It's raining again, isn't it?"},
-        {"text": "They've already seen this film twice."},
-        {"text": "I'm not sure if she's coming tonight."}
-      ]
+     "text": "She hasn't finished her homework yet."
+    },
+    {
+     "text": "He doesn't like spinach at all."
+    },
+    {
+     "text": "We haven't been to London before."
+    },
+    {
+     "text": "It's raining again, isn't it?"
+    },
+    {
+     "text": "They've already seen this film twice."
+    },
+    {
+     "text": "I'm not sure if she's coming tonight."
     }
-  ]
+   ]
+  }
+ ],
+ "grade": 6
 }

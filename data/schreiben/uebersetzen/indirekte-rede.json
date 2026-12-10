@@ -1,0 +1,87 @@
+{
+ "title": "Indirekte Rede",
+ "type": "free",
+ "instruction": "Beim Zurückverschieben wird aus dem Präsens die Vergangenheit (backshift); Pronomen und Zeitangaben passen sich an.",
+ "grade": 10,
+ "sets": [
+  {
+   "title": "Indirekte Rede",
+   "items": [
+    {
+     "task": "Sie sagte, sie sei müde.",
+     "answers": [
+      "she said she was tired",
+      "she said that she was tired"
+     ]
+    },
+    {
+     "task": "Er sagte mir, er habe den Film schon gesehen.",
+     "answers": [
+      "he told me he had already seen the film",
+      "he told me that he had already seen the film",
+      "he told me he had seen the film already",
+      "he told me he had already seen the movie",
+      "he told me that he had already seen the movie"
+     ]
+    },
+    {
+     "task": "Tom fragte, ob ich mitkommen wolle.",
+     "answers": [
+      "tom asked if i wanted to come",
+      "tom asked whether i wanted to come",
+      "tom asked if i wanted to come along",
+      "tom asked whether i wanted to come along",
+      "tom asked if i wanted to come with him",
+      "tom asked me if i wanted to come"
+     ]
+    },
+    {
+     "task": "Sie fragte mich, wo ich wohne.",
+     "answers": [
+      "she asked me where i lived",
+      "she asked where i lived"
+     ]
+    },
+    {
+     "task": "Der Lehrer sagte uns, wir sollten leise sein.",
+     "answers": [
+      "the teacher told us to be quiet",
+      "the teacher told us we should be quiet",
+      "the teacher told us that we should be quiet"
+     ]
+    },
+    {
+     "task": "Er sagte, er werde am nächsten Tag anrufen.",
+     "answers": [
+      "he said he would call the next day",
+      "he said that he would call the next day",
+      "he said he would phone the next day",
+      "he said he would call the following day",
+      "he said that he would call the following day"
+     ]
+    },
+    {
+     "task": "Meine Mutter bat mich, nicht zu spät zu kommen.",
+     "answers": [
+      "my mother asked me not to be late",
+      "my mum asked me not to be late",
+      "my mother asked me not to come too late",
+      "my mum asked me not to come home late",
+      "my mother asked me not to come home late"
+     ]
+    },
+    {
+     "task": "Sie erzählte, sie habe ihr Handy verloren.",
+     "answers": [
+      "she said she had lost her phone",
+      "she said that she had lost her phone",
+      "she told me she had lost her phone",
+      "she told me that she had lost her phone",
+      "she told us she had lost her phone",
+      "she said she had lost her mobile"
+     ]
+    }
+   ]
+  }
+ ]
+}

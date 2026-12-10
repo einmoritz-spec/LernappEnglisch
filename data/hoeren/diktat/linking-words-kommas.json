@@ -1,0 +1,31 @@
+{
+ "title": "Lange Sätze mit Linking Words",
+ "type": "dictation",
+ "instruction": "Achte auf Kommas nach However, Although-Sätzen und Einleitungen.",
+ "grade": 8,
+ "sets": [
+  {
+   "title": "Lange Sätze mit Linking Words",
+   "items": [
+    {
+     "text": "Although it was raining, we decided to go for a walk."
+    },
+    {
+     "text": "The tickets were expensive. However, the concert was amazing."
+    },
+    {
+     "text": "First, preheat the oven. Then, mix the flour with the sugar."
+    },
+    {
+     "text": "She was tired, so she went to bed early."
+    },
+    {
+     "text": "If you need help, please don't hesitate to ask."
+    },
+    {
+     "text": "In addition, the hotel has a large swimming pool."
+    }
+   ]
+  }
+ ]
+}

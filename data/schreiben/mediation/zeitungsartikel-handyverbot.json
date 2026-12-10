@@ -1,0 +1,15 @@
+{
+ "title": "Zeitungsartikel zum Handyverbot zusammenfassen",
+ "grade": 10,
+ "germanText": "Ab dem kommenden Schuljahr dürfen Schülerinnen und Schüler an allen Grundschulen und weiterführenden Schulen des Landes ihre Smartphones während des Unterrichts und in den Pausen nicht mehr benutzen. Das Kultusministerium begründet die Entscheidung mit Studien, nach denen Handys die Konzentration verschlechtern und Mobbing begünstigen. Ausnahmen gelten für den Unterricht, wenn Lehrkräfte die Geräte ausdrücklich erlauben, sowie für medizinische Notfälle. Elternverbände begrüßen die Regel weitgehend. Der Landesschülerrat kritisiert dagegen, dass die Schülerinnen und Schüler nicht beteiligt wurden, und fordert stattdessen, den verantwortungsvollen Umgang mit Medien im Unterricht zu lernen. Eine erste Bilanz soll nach einem Jahr gezogen werden.",
+ "prompt": "Für ein internationales Schulprojekt sammelt ihr Nachrichten aus verschiedenen Ländern. Fasse den Artikel auf Englisch in einem kurzen, sachlichen Bericht (ca. 100 Wörter) zusammen.",
+ "sampleSolution": "From next school year, students at all schools in the state will no longer be allowed to use their smartphones during lessons or breaks. According to the Ministry of Education, studies have shown that phones reduce concentration and make bullying easier. However, teachers can allow phones for classwork, and there are exceptions for medical emergencies. Most parents' associations support the new rule. The state students' council, on the other hand, has criticised the decision because students were not involved. Instead, it wants schools to teach young people how to use media responsibly. The rule will be reviewed after one year.",
+ "checklist": [
+  "Neue Regel und ab wann sie gilt genannt?",
+  "Begründung des Ministeriums wiedergegeben?",
+  "Ausnahmen erwähnt?",
+  "Reaktionen von Eltern und Schülerrat gegenübergestellt?",
+  "Überprüfung nach einem Jahr genannt?",
+  "Sachlicher Stil, keine eigene Meinung, Passiv oder according to benutzt?"
+ ]
+}

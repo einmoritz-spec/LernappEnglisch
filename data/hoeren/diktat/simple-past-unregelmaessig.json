@@ -1,0 +1,31 @@
+{
+ "title": "Simple Past – unregelmäßige Verben",
+ "type": "dictation",
+ "instruction": "Achte auf die Formen der unregelmäßigen Verben – viele klingen anders, als man sie schreibt.",
+ "grade": 7,
+ "sets": [
+  {
+   "title": "Simple Past – unregelmäßige Verben",
+   "items": [
+    {
+     "text": "We bought some bread and ate it in the park."
+    },
+    {
+     "text": "She caught the bus and sat next to her friend."
+    },
+    {
+     "text": "They thought the film was too long."
+    },
+    {
+     "text": "I taught my little brother how to swim."
+    },
+    {
+     "text": "He brought his guitar and sang a song."
+    },
+    {
+     "text": "The children ran home because they were hungry."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "Kleidung & Einkaufen",
+ "grade": 6,
+ "words": [
+  {
+   "en": "trousers",
+   "de": "Hose",
+   "example": "I need new [trousers] for school."
+  },
+  {
+   "en": "jumper",
+   "de": "Pullover",
+   "example": "It's cold – put on a [jumper]."
+  },
+  {
+   "en": "shoes",
+   "de": "Schuhe",
+   "example": "These [shoes] are too small for me."
+  },
+  {
+   "en": "jacket",
+   "de": "Jacke",
+   "example": "Don't forget your [jacket], it's raining."
+  },
+  {
+   "en": "dress",
+   "de": "Kleid",
+   "example": "She wore a blue [dress] to the party."
+  },
+  {
+   "en": "skirt",
+   "de": "Rock",
+   "example": "My sister's [skirt] is very short."
+  },
+  {
+   "en": "to try on",
+   "de": "anprobieren",
+   "example": "Can I [try on] these jeans, please?"
+  },
+  {
+   "en": "changing room",
+   "de": "Umkleidekabine",
+   "example": "The [changing room] is at the back of the shop."
+  },
+  {
+   "en": "size",
+   "de": "Größe",
+   "example": "What [size] are you – small or medium?"
+  },
+  {
+   "en": "to fit",
+   "de": "passen (Größe)",
+   "example": "The shoes don't [fit] – they're too big."
+  },
+  {
+   "en": "to suit",
+   "de": "stehen (gut aussehen)",
+   "example": "That colour really [suits] you!"
+  },
+  {
+   "en": "price",
+   "de": "Preis",
+   "example": "The [price] is on the label."
+  },
+  {
+   "en": "cheap",
+   "de": "billig, günstig",
+   "example": "This T-shirt was really [cheap] – only five euros."
+  },
+  {
+   "en": "expensive",
+   "de": "teuer",
+   "example": "Designer clothes are very [expensive]."
+  },
+  {
+   "en": "to pay",
+   "de": "bezahlen",
+   "example": "Can I [pay] by card?"
+  },
+  {
+   "en": "receipt",
+   "de": "Kassenbon, Quittung",
+   "example": "Keep the [receipt] in case you want to return it."
+  },
+  {
+   "en": "sale",
+   "de": "Ausverkauf",
+   "example": "Everything is 50 % off in the [sale]."
+  },
+  {
+   "en": "customer",
+   "de": "Kunde/Kundin",
+   "example": "The shop was full of [customers]."
+  },
+  {
+   "en": "shop assistant",
+   "de": "Verkäufer(in)",
+   "example": "The [shop assistant] helped me find a bigger size."
+  },
+  {
+   "en": "to return",
+   "de": "zurückgeben, umtauschen",
+   "example": "I want to [return] this jumper – it has a hole."
+  }
+ ]
+}

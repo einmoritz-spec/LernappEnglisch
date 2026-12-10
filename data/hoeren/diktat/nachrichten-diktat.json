@@ -1,0 +1,31 @@
+{
+ "title": "Nachrichten – Passiv und Zahlen",
+ "type": "dictation",
+ "instruction": "Zahlen ab zehn als Ziffern schreiben. Achte auf die Passivformen.",
+ "grade": 10,
+ "sets": [
+  {
+   "title": "Nachrichten – Passiv und Zahlen",
+   "items": [
+    {
+     "text": "A new bridge will be opened in the city centre next month."
+    },
+    {
+     "text": "More than 2,000 people were evacuated after the floods."
+    },
+    {
+     "text": "The suspect has been arrested and is being questioned by police."
+    },
+    {
+     "text": "It is believed that the fire was caused by a cigarette."
+    },
+    {
+     "text": "Scientists have discovered a new species of frog in the rainforest."
+    },
+    {
+     "text": "The match had to be cancelled because of heavy snow."
+    }
+   ]
+  }
+ ]
+}

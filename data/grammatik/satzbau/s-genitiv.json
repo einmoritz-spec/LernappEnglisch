@@ -1,0 +1,523 @@
+{
+ "id": "s-genitiv",
+ "title": "s-Genitiv und of – Tom's bike",
+ "grade": 5,
+ "explanation": "s-genitiv.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "My Family",
+    "text": "This is my family. My sister is called Anna. ___ room is next to mine. My brother ___ bike is red. My ___ bedroom is upstairs. Our ___ name is Rocky. On Sundays we have lunch at my ___ house.",
+    "blanks": [
+     [
+      "Anna's"
+     ],
+     [
+      "Ben's"
+     ],
+     [
+      "parents'"
+     ],
+     [
+      "dog's"
+     ],
+     [
+      "grandma's"
+     ]
+    ],
+    "words": [
+     "Anna's",
+     "Ben's",
+     "parents'",
+     "dog's",
+     "grandma's"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "At School",
+    "text": "Our ___ (Lehrer) desk is near the window. The ___ (Schüler, Plural) bags are under their chairs. The ___ (Kinder) paintings are on the wall. At the end ___ lesson we go to the canteen. ___ (heute) lunch is pizza! After school I buy some bread at the ___ (Bäcker).",
+    "blanks": [
+     [
+      "teacher's"
+     ],
+     [
+      "students'"
+     ],
+     [
+      "children's"
+     ],
+     [
+      "of the"
+     ],
+     [
+      "Today's"
+     ],
+     [
+      "baker's"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "A Lost Wallet",
+    "text": "Yesterday I found a wallet on the floor ___ bus. Inside were a photo and a ___ (Frau) ID card. I took it to the ___ (Fahrer) seat. He said: \"It must be one of ___ (heute) passengers.\" In the end the owner, Mrs Jones, came back. It was her ___ (Ehemann) birthday present, and she was very happy to have ___ contents back. She even invited me to her ___ (Söhne, Plural) party.",
+    "blanks": [
+     [
+      "of the"
+     ],
+     [
+      "woman's"
+     ],
+     [
+      "driver's"
+     ],
+     [
+      "today's"
+     ],
+     [
+      "husband's"
+     ],
+     [
+      "its"
+     ],
+     [
+      "sons'"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "This is ___ bike. (Tom)",
+     "answers": [
+      "Tom's"
+     ]
+    },
+    {
+     "sentence": "Where is ___ bag? (my sister)",
+     "answers": [
+      "my sister's"
+     ]
+    },
+    {
+     "sentence": "The ___ bowl is empty. (dog)",
+     "answers": [
+      "dog's"
+     ]
+    },
+    {
+     "sentence": "That is ___ car. (Mr Smith)",
+     "answers": [
+      "Mr Smith's"
+     ]
+    },
+    {
+     "sentence": "I like ___ new haircut. (Lisa)",
+     "answers": [
+      "Lisa's"
+     ]
+    },
+    {
+     "sentence": "The ___ room is very big. (children)",
+     "answers": [
+      "children's"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The ___ bags are in the classroom. (students)",
+     "answers": [
+      "students'"
+     ]
+    },
+    {
+     "sentence": "My ___ names are Ann and Paul. (parents)",
+     "answers": [
+      "parents'"
+     ]
+    },
+    {
+     "sentence": "Is this ___ pencil case? (your brother)",
+     "answers": [
+      "your brother's"
+     ]
+    },
+    {
+     "sentence": "___ birthday is in May. (My mum)",
+     "answers": [
+      "My mum's"
+     ]
+    },
+    {
+     "sentence": "This is the ___ toilet. (boys)",
+     "answers": [
+      "boys'"
+     ]
+    },
+    {
+     "sentence": "The ___ ball is under the car. (cat)",
+     "answers": [
+      "cat's"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "I don't like the end ___ the film.",
+     "answers": [
+      "of"
+     ]
+    },
+    {
+     "sentence": "What is the name ___ this street?",
+     "answers": [
+      "of"
+     ]
+    },
+    {
+     "sentence": "Have you read ___ newspaper? (heute)",
+     "answers": [
+      "today's"
+     ]
+    },
+    {
+     "sentence": "We are having dinner at ___ tonight. (bei meiner Oma)",
+     "answers": [
+      "my grandma's",
+      "my granny's",
+      "my grandmother's"
+     ]
+    },
+    {
+     "sentence": "I bought some bread at the ___. (beim Bäcker)",
+     "answers": [
+      "baker's"
+     ]
+    },
+    {
+     "sentence": "Tom and ___ mum is a doctor. (Anna, gemeinsame Mutter)",
+     "answers": [
+      "Anna's"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The ___ clothes are in the bathroom. (men)",
+     "answers": [
+      "men's"
+     ]
+    },
+    {
+     "sentence": "The dog is playing with ___ ball. (sein)",
+     "answers": [
+      "its"
+     ]
+    },
+    {
+     "sentence": "The roof ___ the house is red.",
+     "answers": [
+      "of"
+     ]
+    },
+    {
+     "sentence": "___ test will be difficult. (nächste Woche)",
+     "answers": [
+      "Next week's"
+     ]
+    },
+    {
+     "sentence": "Those are the ___ T-shirts. (girls)",
+     "answers": [
+      "girls'"
+     ]
+    },
+    {
+     "sentence": "This is my best ___ house. (friend)",
+     "answers": [
+      "friend's"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "___ car is very old. (James)",
+     "answers": [
+      "James's",
+      "James'"
+     ]
+    },
+    {
+     "sentence": "The school is a ten ___ walk from here. (Minuten)",
+     "answers": [
+      "minutes'"
+     ]
+    },
+    {
+     "sentence": "The ___ toys are all over the floor. (babies)",
+     "answers": [
+      "babies'"
+     ]
+    },
+    {
+     "sentence": "The ___ new album is great. (band, Einzahl)",
+     "answers": [
+      "band's"
+     ]
+    },
+    {
+     "sentence": "I'm staying at ___ tonight. (bei Anna)",
+     "answers": [
+      "Anna's"
+     ]
+    },
+    {
+     "sentence": "The ___ shoes are in the shop window. (women)",
+     "answers": [
+      "women's"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "This is the beginning ___ a long story.",
+     "answers": [
+      "of"
+     ]
+    },
+    {
+     "sentence": "The ___ meeting is on Friday. (parents)",
+     "answers": [
+      "parents'"
+     ]
+    },
+    {
+     "sentence": "It's ___ turn, not mine. (my brother)",
+     "answers": [
+      "my brother's"
+     ]
+    },
+    {
+     "sentence": "The company changed ___ name last year. (ihren)",
+     "answers": [
+      "its"
+     ]
+    },
+    {
+     "sentence": "My ___ wedding was in June. (aunt and uncle, gemeinsam)",
+     "answers": [
+      "aunt and uncle's"
+     ]
+    },
+    {
+     "sentence": "I found a mistake on the first page ___ the book.",
+     "answers": [
+      "of"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "My ___ flat is near the ___ office. (parents / doctor)",
+     "blanks": [
+      [
+       "parents'"
+      ],
+      [
+       "doctor's"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ weather will be better than ___ . (heute / gestern)",
+     "blanks": [
+      [
+       "Today's"
+      ],
+      [
+       "yesterday's"
+      ]
+     ]
+    },
+    {
+     "sentence": "The ___ room is next to the ___ toilet. (teachers / boys)",
+     "blanks": [
+      [
+       "teachers'"
+      ],
+      [
+       "boys'"
+      ]
+     ]
+    },
+    {
+     "sentence": "The end ___ the story is in the ___ book. (Charles)",
+     "blanks": [
+      [
+       "of"
+      ],
+      [
+       "Charles's",
+       "Charles'"
+      ]
+     ]
+    },
+    {
+     "sentence": "The cat hurt ___ paw, so we took it to the ___ . (seine / Tierarzt)",
+     "blanks": [
+      [
+       "its"
+      ],
+      [
+       "vet's"
+      ]
+     ]
+    },
+    {
+     "sentence": "My ___ name is Max, and my ___ names are Lea and Mia. (brother / sisters)",
+     "blanks": [
+      [
+       "brother's"
+      ],
+      [
+       "sisters'"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "This is ___ bike.",
+     "options": [
+      "the bike of Tom",
+      "Tom's",
+      "Toms"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The ___ bags are in the classroom. (mehrere Schüler)",
+     "options": [
+      "student's",
+      "students'",
+      "students's"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The ___ toys are new.",
+     "options": [
+      "childrens'",
+      "children's",
+      "childs'"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I can't remember the name ___.",
+     "options": [
+      "of the street",
+      "the street's",
+      "of street"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The dog is wagging ___ tail.",
+     "options": [
+      "it's",
+      "its",
+      "its'"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We're having lunch at ___.",
+     "options": [
+      "my grandmas",
+      "my grandma's",
+      "the grandma of me"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "Have you seen today's newspaper?",
+      "Have you seen the newspaper of today's?",
+      "Have you seen todays newspaper?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Tom and Anna have the same mum. It's ___ mum.",
+     "options": [
+      "Tom's and Anna's",
+      "Tom and Anna's",
+      "Toms and Annas"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The ___ room is on the left. (Männer)",
+     "options": [
+      "mens'",
+      "men's",
+      "man's"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's a five ___ walk to the station.",
+     "options": [
+      "minute's",
+      "minutes'",
+      "minutes"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which is correct?",
+     "options": [
+      "the roof's house",
+      "the roof of the house",
+      "the house's of roof"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "This is ___ car. (meine Eltern)",
+     "options": [
+      "my parent's",
+      "my parents'",
+      "my parents's"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "Stadt & Verkehr",
+ "grade": 7,
+ "words": [
+  {
+   "en": "traffic",
+   "de": "Verkehr",
+   "example": "There is a lot of [traffic] in the morning."
+  },
+  {
+   "en": "traffic lights",
+   "de": "Ampel",
+   "example": "Turn left at the [traffic lights]."
+  },
+  {
+   "en": "crossroads",
+   "de": "Kreuzung",
+   "example": "Go straight on at the [crossroads]."
+  },
+  {
+   "en": "pavement",
+   "de": "Bürgersteig",
+   "example": "Children should walk on the [pavement]."
+  },
+  {
+   "en": "pedestrian",
+   "de": "Fußgänger(in)",
+   "example": "This street is only for [pedestrians]."
+  },
+  {
+   "en": "to turn left",
+   "de": "links abbiegen",
+   "example": "At the church, [turn left]."
+  },
+  {
+   "en": "opposite",
+   "de": "gegenüber",
+   "example": "The bank is [opposite] the post office."
+  },
+  {
+   "en": "next to",
+   "de": "neben",
+   "example": "The café is [next to] the cinema."
+  },
+  {
+   "en": "underground",
+   "de": "U-Bahn",
+   "example": "We took the [underground] to the museum."
+  },
+  {
+   "en": "ticket machine",
+   "de": "Fahrkartenautomat",
+   "example": "You can buy a ticket at the [ticket machine]."
+  },
+  {
+   "en": "return ticket",
+   "de": "Hin- und Rückfahrkarte",
+   "example": "A [return ticket] to Oxford, please."
+  },
+  {
+   "en": "platform",
+   "de": "Bahnsteig",
+   "example": "The train leaves from [platform] 4."
+  },
+  {
+   "en": "to change",
+   "de": "umsteigen",
+   "example": "You have to [change] at King's Cross."
+  },
+  {
+   "en": "delay",
+   "de": "Verspätung",
+   "example": "There is a [delay] of twenty minutes."
+  },
+  {
+   "en": "town hall",
+   "de": "Rathaus",
+   "example": "The [town hall] is in the market square."
+  },
+  {
+   "en": "sights",
+   "de": "Sehenswürdigkeiten",
+   "example": "We saw all the [sights] in one day."
+  },
+  {
+   "en": "neighbourhood",
+   "de": "Viertel, Nachbarschaft",
+   "example": "I live in a quiet [neighbourhood]."
+  },
+  {
+   "en": "rush hour",
+   "de": "Hauptverkehrszeit",
+   "example": "Avoid the buses during [rush hour]."
+  },
+  {
+   "en": "to get lost",
+   "de": "sich verlaufen",
+   "example": "Take a map so you don't [get lost]."
+  },
+  {
+   "en": "cycle path",
+   "de": "Radweg",
+   "example": "There's a new [cycle path] along the river."
+  }
+ ]
+}

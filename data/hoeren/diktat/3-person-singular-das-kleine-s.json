@@ -1,18 +1,31 @@
 {
-  "title": "3. Person Singular — das kleine -s",
-  "type": "dictation",
-  "instruction": "Achte besonders auf das -s am Verb, das im gesprochenen Deutsch keine Entsprechung hat und deshalb leicht vergessen wird.",
-  "sets": [
+ "title": "3. Person Singular — das kleine -s",
+ "type": "dictation",
+ "instruction": "Achte besonders auf das -s am Verb, das im gesprochenen Deutsch keine Entsprechung hat und deshalb leicht vergessen wird.",
+ "sets": [
+  {
+   "title": "3. Person Singular — das kleine -s",
+   "items": [
     {
-      "title": "3. Person Singular — das kleine -s",
-      "items": [
-        {"text": "My sister works in a hospital every weekend."},
-        {"text": "The train usually leaves at exactly nine o'clock."},
-        {"text": "He rarely watches television during the week."},
-        {"text": "She always brings her own lunch to school."},
-        {"text": "The shop opens early and closes late."},
-        {"text": "Nobody knows the answer to this question."}
-      ]
+     "text": "My sister works in a hospital every weekend."
+    },
+    {
+     "text": "The train usually leaves at exactly nine o'clock."
+    },
+    {
+     "text": "He rarely watches television during the week."
+    },
+    {
+     "text": "She always brings her own lunch to school."
+    },
+    {
+     "text": "The shop opens early and closes late."
+    },
+    {
+     "text": "Nobody knows the answer to this question."
     }
-  ]
+   ]
+  }
+ ],
+ "grade": 5
 }
