@@ -1,0 +1,124 @@
+{
+ "title": "Radio Interview: Growing Up in Multicultural London",
+ "grade": 11,
+ "listening": true,
+ "text": "Presenter: Today on \"City Voices\", I'm talking to Amara, an 18-year-old student from Tower Hamlets in East London. Amara, how would you describe the place where you grew up?\n\nAmara: Honestly, it's like the whole world in one postcode. My parents came from Bangladesh in the nineties. My best friend's family is from Nigeria, and my neighbours are Polish and Turkish. At my school, there were more than forty languages.\n\nPresenter: That sounds exciting. But is it always easy?\n\nAmara: Not always. When I was younger, I sometimes felt torn between two worlds. At home, we spoke Bengali and followed traditions my parents brought with them. At school, I was just a London teenager. My grandmother used to say I was \"too English\", and some people at school said I wasn't English enough.\n\nPresenter: How did you deal with that?\n\nAmara: Over time, I realised that I don't have to choose. I'm British and Bangladeshi, a Muslim and a Londoner. Identity isn't one box – it's more like a playlist with lots of different songs.\n\nPresenter: Some people say that multiculturalism has failed and that communities live side by side rather than together. What do you think?\n\nAmara: There are problems, of course. Rents are so high that families are being pushed out, and there's still racism – I've experienced it myself. But I also see so much mixing: at football clubs, in youth centres, in food. The best curry in London is cooked by a Polish guy I know!\n\nPresenter: What are your plans now?\n\nAmara: I'm starting a law degree in September. I'd like to work on housing rights, because I think everyone should be able to afford to live in the city they grew up in.",
+ "questions": [
+  {
+   "question": "Where are Amara's parents from?",
+   "options": [
+    "Nigeria",
+    "Bangladesh",
+    "Poland",
+    "Turkey"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How many languages were spoken at her school?",
+   "options": [
+    "About ten",
+    "More than forty",
+    "Only two",
+    "Over a hundred"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What problem did Amara have when she was younger?",
+   "options": [
+    "She couldn't speak English",
+    "She felt torn between two worlds",
+    "She had no friends",
+    "She didn't like school food"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does Amara describe identity?",
+   "options": [
+    "As one box",
+    "As a playlist with different songs",
+    "As a passport",
+    "As something you choose once"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does she want to study law?",
+   "options": [
+    "To become rich",
+    "To work on housing rights",
+    "To move abroad",
+    "Because her parents want her to"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Amara is 18 years old.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Her grandmother thought she was too English.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Amara has never experienced racism.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "High rents are pushing families out of the area.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Amara's best friend is from Poland.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Amara wants to study in Manchester.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Summarise Amara's view of multicultural London.",
+   "sample": "Amara sees East London as a very diverse place where many cultures mix. Although there are problems such as high rents and racism, she believes that people do live together, for example in clubs, youth centres and through food."
+  },
+  {
+   "question": "Amara says identity is \"like a playlist\". What does she mean, and do you agree?",
+   "sample": "She means that a person can have many identities at the same time, for example a nationality, a religion and a home city. I agree, because most people feel connected to different groups and do not have to choose only one."
+  }
+ ]
+}

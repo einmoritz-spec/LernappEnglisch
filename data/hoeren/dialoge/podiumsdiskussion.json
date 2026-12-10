@@ -1,0 +1,70 @@
+{
+ "title": "Podiumsdiskussion moderieren",
+ "type": "dialog",
+ "grade": 11,
+ "sets": [
+  {
+   "title": "Podiumsdiskussion moderieren",
+   "situation": "Du moderierst eine Schuldiskussion zum Thema „Sollte der Freiwilligendienst verpflichtend werden?“.",
+   "lines": [
+    {
+     "who": "you",
+     "options": [
+      "Good evening, everyone, and welcome to tonight's discussion.",
+      "Hi guys, let's start talking.",
+      "Good evening, today we make a discussion."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "you",
+     "options": [
+      "Let me briefly introduce our guests: Ms Patel, a social worker, and Mr Hughes, a local politician.",
+      "Here are two people.",
+      "Our guests are presenting themselves now alone."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Mr Hughes",
+     "text": "In my view, a compulsory year of service would strengthen our society."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you, Mr Hughes. Ms Patel, would you agree with that?",
+      "Ms Patel, you are against it, right?",
+      "Thank you. Next one."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Ms Patel",
+     "text": "Not entirely. Forcing young people into service could undermine the idea of volunteering."
+    },
+    {
+     "who": "you",
+     "options": [
+      "That's an interesting point. Could you elaborate on that?",
+      "Interesting. Say more.",
+      "Wrong, I think."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Ms Patel",
+     "text": "Of course. Volunteering works best when people choose it freely."
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'm afraid we're running out of time. Let me sum up the main arguments.",
+      "Time is over, bye.",
+      "We have no more time, so nobody won."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

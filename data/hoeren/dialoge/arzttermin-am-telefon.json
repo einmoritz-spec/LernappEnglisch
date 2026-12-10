@@ -1,0 +1,69 @@
+{
+ "title": "Am Telefon: einen Termin vereinbaren",
+ "type": "dialog",
+ "grade": 7,
+ "sets": [
+  {
+   "title": "Am Telefon: einen Termin vereinbaren",
+   "situation": "Du rufst beim Zahnarzt an, weil du Zahnschmerzen hast.",
+   "lines": [
+    {
+     "who": "Receptionist",
+     "text": "Good afternoon, Dr Miller's practice. How can I help you?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Hello, I'd like to make an appointment, please. I've got toothache.",
+      "Hello, I want a date with the doctor.",
+      "Hello, I have tooth pain since two days."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "I'm sorry to hear that. Could you come tomorrow at 9:30?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'm afraid I have school then. Is the afternoon possible?",
+      "No, I can't, I'm in school.",
+      "Tomorrow I am going in school."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "Let me check … 4 o'clock would be fine."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Perfect, 4 o'clock suits me.",
+      "Perfect, 4 o'clock fits me.",
+      "Perfect, I come at 4 clock."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "Could I have your name, please?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "It's Ben Schulz – S-C-H-U-L-Z.",
+      "My name is Schulz Ben.",
+      "I am called how Ben Schulz."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "Thank you, Ben. See you tomorrow."
+    }
+   ]
+  }
+ ]
+}

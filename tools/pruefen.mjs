@@ -22,6 +22,7 @@ function pruefeMC(datei, it, wo){
 for(const tab of manifest.tabs) for(const area of tab.areas) for(const e of area.entries){
   if(!e.file) continue;
   dateien++;
+  if(e.type === 'guide'){ try { readFileSync(new URL(e.file, root), 'utf8'); } catch { melde(e.file, 'Datei fehlt'); } continue; }
   let d;
   try { d = read(e.file); } catch(err){ melde(e.file, 'nicht lesbar: ' + err.message); continue; }
   if(e.type === 'topic'){

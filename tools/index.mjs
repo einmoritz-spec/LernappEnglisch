@@ -21,13 +21,14 @@ manifest.tabs.forEach(tab => tab.areas.forEach(area => area.entries.forEach(e =>
   delete e.n; delete e.parts;
   if(!e.file){ if(e.type === 'exam') e.n = 1; docs.push({ k: key, t: e.title.replace(/\u00ad/g, ''), w: where, x: '' }); return; }
   const d = read(e.file);
+  if(e.type === 'guide'){ docs.push({ k: key, t: e.title.replace(/\u00ad/g, ''), w: where, x: d.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ') }); return; }
   if(e.type === 'topic'){
     e.parts = { uebungen: sum(d.exercises), lueckentexte: sum(d.gapTexts), 'multiple-choice': (d.multipleChoice || []).length, ...(d.more ? { mehr: d.more.length } : {}) };
     e.n = Object.values(e.parts).reduce((a, b) => a + b, 0);
   }
   else if(e.type === 'exercise') e.n = d.sets.length;
   else if(e.type === 'vocab') e.n = d.words.some(w => w.example) ? 2 : 1;
-  else if(e.type === 'text') e.n = d.trueFalse ? 2 : 1;
+  else if(e.type === 'text') e.n = 1 + (d.trueFalse ? 1 : 0) + (d.listening ? 1 : 0);
   else if(e.type === 'open') e.n = 1;
   const texts = [];
   const walk = v => { if(typeof v === 'string') texts.push(v); else if(Array.isArray(v)) v.forEach(walk);

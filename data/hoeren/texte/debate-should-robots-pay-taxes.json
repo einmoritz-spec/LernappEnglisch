@@ -1,0 +1,124 @@
+{
+ "title": "Debate: Should Robots Pay Taxes?",
+ "grade": 12,
+ "listening": true,
+ "text": "Moderator: Good evening and welcome to our sixth-form debate. Tonight's motion: \"This house believes that companies should pay a tax on robots.\" Proposing the motion is Leah; opposing it is Sam. Leah, you have two minutes.\n\nLeah: Thank you. Experts estimate that automation and artificial intelligence could replace millions of jobs over the next two decades – not only in factories, but also in offices, shops and transport. When a human worker loses their job to a machine, the state loses income tax and has to pay unemployment benefits. The company, however, saves money. A robot tax would make sure that those who profit from automation also pay for its social costs. The money could be used to retrain workers and to fund education. Bill Gates has supported this idea, and so do I.\n\nModerator: Thank you, Leah. Sam?\n\nSam: Thank you. Nobody denies that automation changes the job market. But history shows that new technology has always created more jobs than it destroyed. The tractor did not lead to mass unemployment – it freed people to do other work. A robot tax would punish exactly the companies that invest in innovation. They might simply move to countries without such a tax, and we would lose jobs instead of protecting them. And how would we even define a robot? Is a self-service checkout a robot? Is software a robot? Instead of taxing machines, we should reform education so that young people learn the skills the future economy needs.\n\nModerator: Leah, a quick response?\n\nLeah: Sam says new technology always creates more jobs, but this time the change is faster than ever. Retraining costs money – so where should it come from, if not from those who profit?\n\nModerator: Thank you both. The audience will now vote.",
+ "questions": [
+  {
+   "question": "What is the motion of the debate?",
+   "options": [
+    "Robots should be banned",
+    "Companies should pay a tax on robots",
+    "Workers should pay more tax",
+    "Schools should teach robotics"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "According to Leah, what happens when a worker is replaced by a machine?",
+   "options": [
+    "The state earns more money",
+    "The state loses tax and pays benefits",
+    "The company pays more",
+    "Nothing changes"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What would Leah use the money for?",
+   "options": [
+    "Lower taxes for companies",
+    "Retraining workers and education",
+    "Building more robots",
+    "Pensions"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which historical example does Sam use?",
+   "options": [
+    "The printing press",
+    "The tractor",
+    "The steam engine",
+    "The internet"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What practical problem with a robot tax does Sam mention?",
+   "options": [
+    "Robots are too expensive",
+    "It is hard to define what a robot is",
+    "There are no robots in Britain",
+    "Taxes are always too high"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Leah proposes the motion.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Leah says only factory jobs are at risk.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Sam thinks companies might move abroad.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Sam suggests reforming education instead.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The audience votes for the robot tax.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Leah agrees with Sam in the end.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Compare the main arguments of Leah and Sam.",
+   "sample": "Leah argues that companies profit from automation while society pays its costs, so a robot tax should fund retraining and education. Sam argues that technology has always created new jobs, that a tax would punish innovation and drive companies abroad, and that a robot is hard to define; he prefers education reform."
+  },
+  {
+   "question": "Write a short statement for the vote: are you for or against the motion?",
+   "sample": "I am for the motion. Automation will change the job market very quickly, and the companies that save money through machines should help to pay for retraining. However, the tax should be designed carefully, so that it does not stop innovation."
+  }
+ ]
+}

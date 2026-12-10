@@ -1,0 +1,72 @@
+{
+ "title": "Abitur-Training – Comprehension, Analysis, Evaluation",
+ "grade": 12,
+ "sourceTitle": "The Myth of Meritocracy (comment from a British magazine)",
+ "tasks": [
+  {
+   "prompt": "1. Outline the author's view on meritocracy as presented in the text. (Comprehension)",
+   "sample": "In his comment \"The Myth of Meritocracy\", the author argues that the idea that talent and hard work are rewarded is more a myth than reality in Britain and the USA. He shows that children from privileged families have far better chances of reaching top positions and top universities, mainly because of private schools, tutoring and connections. Although he mentions that supporters see social mobility and motivation as arguments for meritocracy, he points out that the belief in merit can make people blame themselves for failure. He concludes that society should create equal starting conditions through better early education, more accessible universities and fair pay for interns."
+  },
+  {
+   "prompt": "2. Analyse how the author tries to convince the reader of his position. Consider structure, use of evidence and language. (Analysis)",
+   "sample": "The author structures his text like a classical argument. He starts with the common belief in meritocracy (\"so the story goes\", l. 2), which already signals scepticism, and then contradicts it with the thesis that it is \"more myth than reality\" (l. 6). In the main part, he supports this with evidence, presents the opposing view and refutes it, before ending with a constructive suggestion.<br><br>The author relies heavily on facts and figures to appear objective. Statistics about private-school pupils who become judges and columnists (ll. 8–10) and about access to top US universities make his claim credible. He also refers to an authority, the philosopher Michael Sandel, whose phrase \"tyranny of merit\" gives the argument intellectual weight.<br><br>By presenting the arguments of the \"defenders of the system\" (l. 17) fairly, the author appears balanced. However, he immediately weakens them with the critics' reply, so the reader is led to his conclusion.<br><br>His language is mostly formal, but he also uses imagery to make his point memorable: the metaphor of a \"head start\" (l. 15) and of everybody starting \"the race at the same line\" (l. 32) presents life as a competition in which some runners are given an unfair advantage. The final sentence uses repetition – \"the promise … may remain … just a promise\" – to end on a sceptical note that stays in the reader's mind."
+  },
+  {
+   "prompt": "3. \"Anyone can make it if they work hard enough.\" Discuss this statement with reference to the text and to what you know about the American Dream. (Evaluation)",
+   "sample": "The belief that anyone can make it through hard work lies at the heart of the American Dream. Stories like that of Oprah Winfrey, who grew up in poverty and became one of the richest women in the world, seem to prove it. Such examples show that social mobility is possible, and the idea motivates people to work hard and believe in themselves.<br><br>However, as the text convincingly argues, exceptional cases are not the rule. Starting conditions differ enormously: children from wealthy families benefit from better schools, private tutoring and useful contacts, while others have to work after school to support their families. In the USA, high university fees and huge student debts make it even harder for young people from low-income families. Studies show that children born into the poorest fifth of society rarely reach the top.<br><br>In my opinion, hard work is necessary for success, but it is not enough on its own. The danger of the statement is that it blames those who do not succeed for their own situation. A fair society should therefore not only praise effort but also give everyone a realistic chance – for example through free early education and grants for students from poorer families. Only then would the promise that anyone can make it be more than a myth."
+  }
+ ],
+ "wordCount": "insgesamt ca. 600–700 Wörter",
+ "timeLimit": "ca. 180 Minuten",
+ "checklist": [
+  "Aufgabe 1: nur Inhalt, sachlich, ohne Meinung?",
+  "Aufgabe 2: Aufbau, Belege und Sprache untersucht?",
+  "Aufgabe 2: Zitate mit Zeilenangaben und Wirkung?",
+  "Aufgabe 3: klare Position mit Bezug zum Text?",
+  "Aufgabe 3: Wissen aus dem Unterricht (American Dream) eingebracht?",
+  "Operatoren genau beachtet?"
+ ],
+ "guide": "<p>Im Abitur gehören drei Teilaufgaben zusammen. Sie steigen im Anforderungsbereich: I Wiedergeben (summarise, outline, describe), II Bearbeiten (analyse, examine, explain, characterise), III Bewerten (comment, discuss, assess, evaluate) oder kreatives Schreiben. Lies die Operatoren genau – sie bestimmen, was verlangt ist.</p>\n<h4>Aufbau</h4><table><tr><td><strong>1. Comprehension</strong></td><td>Inhalt knapp und sachlich wiedergeben – keine Deutung, keine Meinung.</td></tr><tr><td><strong>2. Analysis</strong></td><td>Wie argumentiert der Autor? Aufbau, Belege, Sprache, Stilmittel – mit Zitaten und Zeilenangaben.</td></tr><tr><td><strong>3. Evaluation / Comment</strong></td><td>Eigene begründete Stellungnahme – mit Bezug zum Text und eigenen Beispielen (Wissen aus dem Unterricht!).</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Comprehension</strong></p><ul class=\"phrases\"><li><em>The article … deals with / outlines …</em></li><li><em>The author first … and then …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Analysis</strong></p><ul class=\"phrases\"><li><em>The author supports his claim with statistics / an expert opinion (ll. …).</em></li><li><em>The text is structured like a classical argument: …</em></li><li><em>By using …, the author …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Evaluation</strong></p><ul class=\"phrases\"><li><em>The author is right in saying that …, but …</em></li><li><em>In the light of …, I would argue that …</em></li></ul>\n<h4>Tipps</h4><ul><li>Zeit einteilen: etwa 20 % – 40 % – 40 %.</li><li>Nichts aus Aufgabe 1 in Aufgabe 2 wiederholen.</li><li>In Aufgabe 3 Wissen aus dem Unterricht einbringen (z. B. American Dream, British class system).</li><li>Am Ende Grammatik und Rechtschreibung prüfen.</li></ul>",
+ "sourceLines": [
+  "In theory, modern societies reward talent and hard work.",
+  "Whoever studies hard and works long hours, so the story",
+  "goes, will be rewarded with a good job and a comfortable",
+  "life. This idea – meritocracy – is deeply rooted in both",
+  "British and American culture. Yet a growing number of",
+  "researchers argue that it is more myth than reality.",
+  "",
+  "Consider education. In the UK, around seven per cent of",
+  "children attend private schools, but former",
+  "private-school pupils make up roughly two thirds of",
+  "senior judges and almost half of newspaper columnists.",
+  "In the United States, students from the richest one per",
+  "cent of families are far more likely to attend a top",
+  "university than equally gifted students from low-income",
+  "families. Expensive tutoring, unpaid internships and",
+  "family connections give some young people a head start",
+  "that has little to do with merit.",
+  "",
+  "Defenders of the system point out that social mobility",
+  "still exists. Many successful entrepreneurs come from",
+  "modest backgrounds, and scholarships allow talented",
+  "students to attend elite institutions. They also warn",
+  "that without the promise of reward, people would lose",
+  "the motivation to work hard.",
+  "",
+  "Critics reply that the belief in meritocracy can even be",
+  "harmful. If success is seen as purely deserved, then",
+  "failure must also be deserved. Those who do not succeed",
+  "may blame themselves, while those at the top may feel",
+  "little responsibility for others. The philosopher",
+  "Michael Sandel has described this as the \"tyranny of",
+  "merit\".",
+  "",
+  "Perhaps the answer is not to abandon the ideal of",
+  "rewarding effort, but to make sure that everybody really",
+  "starts the race at the same line. That would mean",
+  "investing in early education, making top universities",
+  "more accessible and paying interns fairly. Until then,",
+  "the promise that anyone can make it may remain, for",
+  "many, just a promise."
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "title": "Is the American Dream Still Alive?",
+ "grade": 11,
+ "text": "For generations, the American Dream has been the story the United States tells about itself: anyone, no matter where they were born or how poor they are, can achieve success through hard work. Millions of immigrants who arrived at Ellis Island believed in this promise, and stories of \"self-made\" men and women – from Andrew Carnegie to Oprah Winfrey – seemed to prove it true.\n\nToday, however, many Americans are less sure. In surveys, a growing number say that the American Dream is out of reach for them. Economists point to several reasons. Wages for ordinary workers have hardly risen for decades, while the costs of housing, healthcare and higher education have exploded. Many young adults start their careers with tens of thousands of dollars of student debt. Research by the economist Raj Chetty suggests that while around 90 per cent of Americans born in 1940 earned more than their parents, only about half of those born in the 1980s do.\n\nWhere you grow up also matters. Children from low-income families in some cities have a much better chance of moving up than children in others, depending on factors such as the quality of local schools, the level of segregation and the share of two-parent families.\n\nAnd yet the dream has not disappeared. Immigrants still start businesses at higher rates than people born in the country, and many still see the USA as a land of opportunity. Perhaps the American Dream has simply changed: for many, it is no longer about becoming rich, but about having a secure job, a home and the chance to give their children a better life.",
+ "questions": [
+  {
+   "question": "What is the traditional idea of the American Dream?",
+   "options": [
+    "Everyone gets free healthcare",
+    "Anyone can succeed through hard work",
+    "Only immigrants can become rich",
+    "The government guarantees jobs"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why are many Americans less sure about the dream today?",
+   "options": [
+    "Wages have risen faster than costs",
+    "Wages have stagnated while costs have exploded",
+    "There are no immigrants any more",
+    "Education is free"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Raj Chetty's research suggest?",
+   "options": [
+    "Most young Americans earn more than their parents",
+    "Fewer Americans earn more than their parents than in the past",
+    "Everyone born in 1940 was rich",
+    "Student debt has disappeared"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which factor influences children's chances of moving up?",
+   "options": [
+    "The weather",
+    "The quality of local schools",
+    "Their favourite sport",
+    "The size of their house"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How has the American Dream changed according to the text?",
+   "options": [
+    "It is now only about becoming rich",
+    "It has completely disappeared",
+    "For many it means security and a better life for their children",
+    "It is only for people born in the USA"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Ellis Island was a place where immigrants arrived.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Healthcare and education have become cheaper.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "About 90 per cent of people born in 1940 earned more than their parents.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Where children grow up has no influence on their chances.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Immigrants start businesses at lower rates than people born in the USA.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Raj Chetty was born in 1940.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Outline the reasons why the American Dream seems harder to achieve today.",
+   "sample": "Wages for ordinary workers have hardly risen, while housing, healthcare and education have become much more expensive. Many young people have high student debts, and fewer Americans earn more than their parents. In addition, children's chances depend strongly on where they grow up."
+  },
+  {
+   "question": "Is there a \"German Dream\"? Compare it with the American Dream.",
+   "sample": "In Germany, success is often connected with a good education and a secure job rather than with becoming rich. The state offers more security, for example free universities and health insurance, but the idea of the self-made millionaire is less important than in the USA."
+  }
+ ]
+}

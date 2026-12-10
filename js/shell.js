@@ -168,7 +168,7 @@ function openSettings(){
     <div class="dialog-head"><h3>Einstellungen</h3><button class="icon-btn" data-close>${icon('x')}</button></div>
     <div class="dialog-body pad">
       <div class="setting"><label>Meine Klasse<small>Tagesmix und Prüfungen passen sich an, spätere Themen werden blasser</small></label>
-        <select data-klasse><option value="">keine Auswahl</option>${[5, 6, 7, 8, 9, 10].map(k => `<option value="${k}" ${k === s.klasse ? 'selected' : ''}>Klasse ${k}</option>`).join('')}</select></div>
+        <select data-klasse><option value="">keine Auswahl</option>${[5, 6, 7, 8, 9, 10, 11, 12].map(k => `<option value="${k}" ${k === s.klasse ? 'selected' : ''}>Klasse ${k}</option>`).join('')}</select></div>
       <div class="setting"><label>Stimme</label>
         <select data-voice><option value="">automatisch (britisch)</option>${voices.map(v => `<option ${v.name === s.voice ? 'selected' : ''}>${esc(v.name)}</option>`).join('')}</select></div>
       <div class="setting"><label>Sprechtempo</label>

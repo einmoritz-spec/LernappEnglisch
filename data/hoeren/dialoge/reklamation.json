@@ -1,0 +1,65 @@
+{
+ "title": "Eine Reklamation",
+ "type": "dialog",
+ "grade": 8,
+ "sets": [
+  {
+   "title": "Eine Reklamation",
+   "situation": "Die Kopfhörer, die du gestern gekauft hast, funktionieren nicht.",
+   "lines": [
+    {
+     "who": "Assistant",
+     "text": "Hi there. Can I help you?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, I bought these headphones yesterday, but the left side doesn't work.",
+      "Yes, your headphones are rubbish.",
+      "Yes, I have bought these headphones yesterday."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Assistant",
+     "text": "Oh, I'm sorry about that. Have you got the receipt?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, here it is.",
+      "Yes, here is the recipe.",
+      "No, but you must believe me."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Assistant",
+     "text": "Would you like a refund or a new pair?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'd prefer a new pair, please.",
+      "I would like that you give me new ones.",
+      "Both, please."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Assistant",
+     "text": "No problem – I'll just get them for you."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thanks, that's very kind of you.",
+      "Thanks, that's very nice from you.",
+      "Finally."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

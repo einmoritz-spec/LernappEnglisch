@@ -1,0 +1,638 @@
+{
+ "id": "modal-perfect",
+ "title": "must have done – Modalverben der Vergangenheit",
+ "grade": 11,
+ "explanation": "modal-perfect.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "Where Is My Phone?",
+    "text": "I can't find my phone. I ___ it at school – I had it in maths. My brother ___ it; he was at football all day. It ___ out of my bag on the bus. I really ___ it in my pocket!",
+    "blanks": [
+     [
+      "must have left"
+     ],
+     [
+      "can't have taken"
+     ],
+     [
+      "might have fallen"
+     ],
+     [
+      "should have put"
+     ]
+    ],
+    "words": [
+     "must have left",
+     "can't have taken",
+     "might have fallen",
+     "should have put",
+     "must leave",
+     "can take"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "The Missed Train",
+    "text": "We missed the train by one minute. We ___ (leave, Kritik) home earlier. The traffic ___ (be, sicher) terrible, because the bus was twenty minutes late. We ___ (take, verpasste Möglichkeit) a taxi, but we didn't think of it. Still, the next train ___ (be, unmöglich) much worse – it was almost empty!",
+    "blanks": [
+     [
+      "should have left"
+     ],
+     [
+      "must have been"
+     ],
+     [
+      "could have taken"
+     ],
+     [
+      "can't have been"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "A Mystery at the Museum",
+    "text": "When the guards arrived, the painting was gone. The thief ___ (know, sicher) the building well, because no alarm went off. He ___ (come, unmöglich) through the front door – it was locked. He ___ (hide, möglich) in the museum before closing time. The director said: \"We ___ (install, Kritik) more cameras. And we ___ (spend, unnötig) so much money on the new entrance.\"",
+    "blanks": [
+     [
+      "must have known"
+     ],
+     [
+      "can't have come",
+      "couldn't have come"
+     ],
+     [
+      "might have hidden",
+      "may have hidden",
+      "could have hidden"
+     ],
+     [
+      "should have installed"
+     ],
+     [
+      "needn't have spent"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "The ground is wet. It ___ (rain, sicher) last night.",
+     "answers": [
+      "must have rained"
+     ]
+    },
+    {
+     "sentence": "You ___ (tell, Kritik) me about the party!",
+     "answers": [
+      "should have told"
+     ]
+    },
+    {
+     "sentence": "She ___ (see, unmöglich) you – she was in London.",
+     "answers": [
+      "can't have seen",
+      "couldn't have seen",
+      "cannot have seen"
+     ]
+    },
+    {
+     "sentence": "He isn't here yet. He ___ (miss, möglich) the bus.",
+     "answers": [
+      "might have missed",
+      "may have missed",
+      "could have missed"
+     ]
+    },
+    {
+     "sentence": "I ___ (eat, Bedauern) so much cake.",
+     "answers": [
+      "shouldn't have eaten",
+      "should not have eaten"
+     ]
+    },
+    {
+     "sentence": "They ___ (forget, sicher) about the meeting.",
+     "answers": [
+      "must have forgotten"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "You ___ (win, verpasste Möglichkeit) if you had trained more.",
+     "answers": [
+      "could have won"
+     ]
+    },
+    {
+     "sentence": "The door is open. Someone ___ (break, sicher) in.",
+     "answers": [
+      "must have broken"
+     ]
+    },
+    {
+     "sentence": "She ___ (be, unmöglich) at the party – she was ill.",
+     "answers": [
+      "can't have been",
+      "couldn't have been",
+      "cannot have been"
+     ]
+    },
+    {
+     "sentence": "We ___ (take, Kritik) a map.",
+     "answers": [
+      "should have taken"
+     ]
+    },
+    {
+     "sentence": "He ___ (lose, möglich) his phone.",
+     "answers": [
+      "might have lost",
+      "may have lost",
+      "could have lost"
+     ]
+    },
+    {
+     "sentence": "I ___ (buy, Bedauern) these shoes – they hurt.",
+     "answers": [
+      "shouldn't have bought",
+      "should not have bought"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "You ___ (bring, unnötig) an umbrella – it didn't rain.",
+     "answers": [
+      "needn't have brought",
+      "need not have brought"
+     ]
+    },
+    {
+     "sentence": "Tom looks tired. He ___ (sleep, unmöglich) much.",
+     "answers": [
+      "can't have slept",
+      "couldn't have slept",
+      "cannot have slept"
+     ]
+    },
+    {
+     "sentence": "The lights are off. They ___ (go, sicher) to bed.",
+     "answers": [
+      "must have gone"
+     ]
+    },
+    {
+     "sentence": "I don't know where Lisa is. She ___ (go, möglich) home early.",
+     "answers": [
+      "might have gone",
+      "may have gone",
+      "could have gone"
+     ]
+    },
+    {
+     "sentence": "You ___ (drive, Kritik) so fast – it was dangerous.",
+     "answers": [
+      "shouldn't have driven",
+      "should not have driven"
+     ]
+    },
+    {
+     "sentence": "We ___ (stay, verpasste Möglichkeit) longer, but we were tired.",
+     "answers": [
+      "could have stayed"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He ___ (study, sicher) a lot – he got an A.",
+     "answers": [
+      "must have studied"
+     ]
+    },
+    {
+     "sentence": "She ___ (write, unmöglich) this – it's not her handwriting.",
+     "answers": [
+      "can't have written",
+      "couldn't have written",
+      "cannot have written"
+     ]
+    },
+    {
+     "sentence": "I ___ (cook, unnötig) so much food – only three people came.",
+     "answers": [
+      "needn't have cooked",
+      "need not have cooked"
+     ]
+    },
+    {
+     "sentence": "They ___ (get, möglich) lost on the way.",
+     "answers": [
+      "might have got",
+      "may have got",
+      "could have got",
+      "might have gotten"
+     ]
+    },
+    {
+     "sentence": "You ___ (ask, Kritik) for help earlier.",
+     "answers": [
+      "should have asked"
+     ]
+    },
+    {
+     "sentence": "The thief ___ (have, sicher) a key.",
+     "answers": [
+      "must have had"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "\"Ich hätte es dir sagen sollen.\" → I ___ you.",
+     "answers": [
+      "should have told"
+     ]
+    },
+    {
+     "sentence": "\"Er muss den Zug verpasst haben.\" → He ___ the train.",
+     "answers": [
+      "must have missed"
+     ]
+    },
+    {
+     "sentence": "\"Sie kann das nicht gesagt haben.\" → She ___ that.",
+     "answers": [
+      "can't have said",
+      "couldn't have said",
+      "cannot have said"
+     ]
+    },
+    {
+     "sentence": "\"Wir hätten gewinnen können.\" → We ___.",
+     "answers": [
+      "could have won"
+     ]
+    },
+    {
+     "sentence": "\"Du hättest nicht so viel ausgeben sollen.\" → You ___ so much.",
+     "answers": [
+      "shouldn't have spent",
+      "should not have spent"
+     ]
+    },
+    {
+     "sentence": "\"Sie könnten den Weg vergessen haben.\" → They ___ the way.",
+     "answers": [
+      "might have forgotten",
+      "may have forgotten",
+      "could have forgotten"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "\"Du hättest keinen Kuchen kaufen müssen.\" (du hast ihn gekauft) → You ___ a cake.",
+     "answers": [
+      "needn't have bought",
+      "need not have bought"
+     ]
+    },
+    {
+     "sentence": "\"Das muss teuer gewesen sein.\" → That ___ expensive.",
+     "answers": [
+      "must have been"
+     ]
+    },
+    {
+     "sentence": "\"Er kann nicht gelogen haben.\" → He ___.",
+     "answers": [
+      "can't have lied",
+      "couldn't have lied",
+      "cannot have lied"
+     ]
+    },
+    {
+     "sentence": "\"Ich hätte früher anfangen sollen.\" → I ___ earlier.",
+     "answers": [
+      "should have started",
+      "should have begun"
+     ]
+    },
+    {
+     "sentence": "\"Sie hätten anrufen können!\" → They ___!",
+     "answers": [
+      "could have called",
+      "could have phoned"
+     ]
+    },
+    {
+     "sentence": "\"Er könnte krank gewesen sein.\" → He ___ ill.",
+     "answers": [
+      "might have been",
+      "may have been",
+      "could have been"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "The window is broken and there are footprints. Someone ___ (climb, sicher) in, but it ___ (be, unmöglich) a child – the prints are too big.",
+     "blanks": [
+      [
+       "must have climbed"
+      ],
+      [
+       "can't have been",
+       "couldn't have been",
+       "cannot have been"
+      ]
+     ]
+    },
+    {
+     "sentence": "You ___ (cook, unnötig) – we ___ (eat, Vergangenheit) at the restaurant anyway.",
+     "blanks": [
+      [
+       "needn't have cooked",
+       "need not have cooked"
+      ],
+      [
+       "ate",
+       "had eaten"
+      ]
+     ]
+    },
+    {
+     "sentence": "If you had asked me, I ___ (help) you. You ___ (ask, Kritik) earlier!",
+     "blanks": [
+      [
+       "would have helped",
+       "could have helped"
+      ],
+      [
+       "should have asked"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (hear, möglich) the news on the radio, or someone ___ (tell, möglich) her.",
+     "blanks": [
+      [
+       "might have heard",
+       "may have heard",
+       "could have heard"
+      ],
+      [
+       "might have told",
+       "may have told",
+       "could have told"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (forget, unmöglich) – I reminded him twice. He ___ (decide, sicher) not to come.",
+     "blanks": [
+      [
+       "can't have forgotten",
+       "couldn't have forgotten",
+       "cannot have forgotten"
+      ],
+      [
+       "must have decided"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (not / need) to buy a ticket – it was free – but luckily I ___ (not / buy) one.",
+     "blanks": [
+      [
+       "didn't need",
+       "did not need"
+      ],
+      [
+       "didn't buy",
+       "did not buy"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "The street is wet. It ___ rained.",
+     "options": [
+      "must have",
+      "should have",
+      "needn't have"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "You ___ told me! Now it's too late.",
+     "options": [
+      "must have",
+      "should have",
+      "can't have"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ seen us – she was asleep.",
+     "options": [
+      "must have",
+      "can't have",
+      "should have"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I don't know where he is. He ___ gone home.",
+     "options": [
+      "might have",
+      "needn't have",
+      "shouldn't have"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "You ___ bought a present – but thank you!",
+     "options": [
+      "needn't have",
+      "can't have",
+      "mustn't have"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "We ___ won, but we made too many mistakes.",
+     "options": [
+      "could have",
+      "must have",
+      "needn't have"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "Which is correct?",
+     "options": [
+      "He must have went home.",
+      "He must have gone home.",
+      "He must of gone home."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ eaten that fish. I feel sick.",
+     "options": [
+      "shouldn't have",
+      "can't have",
+      "needn't have"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"I didn't need to hurry\" means …",
+     "options": [
+      "it wasn't necessary (maybe I hurried, maybe not)",
+      "I hurried, but it was unnecessary",
+      "I had to hurry"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "He knows everything about it. Someone ___ told him.",
+     "options": [
+      "must have",
+      "can't have",
+      "needn't have"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "They ___ left already – their car is still here.",
+     "options": [
+      "must have",
+      "can't have",
+      "should have"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You ___ driven so fast – you could have had an accident.",
+     "options": [
+      "shouldn't have",
+      "can't have",
+      "needn't have"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "He must have went home.",
+     "wrong": 3,
+     "answers": [
+      "gone"
+     ]
+    },
+    {
+     "sentence": "You should told me earlier!",
+     "wrong": 1,
+     "answers": [
+      "should have told"
+     ]
+    },
+    {
+     "sentence": "She must have seen us – she was asleep.",
+     "wrong": 1,
+     "answers": [
+      "can't",
+      "couldn't"
+     ]
+    },
+    {
+     "sentence": "I needn't bought a present – it was free.",
+     "wrong": 1,
+     "answers": [
+      "needn't have"
+     ]
+    },
+    {
+     "sentence": "They might have forget the time.",
+     "wrong": 3,
+     "answers": [
+      "forgotten"
+     ]
+    },
+    {
+     "sentence": "We could of won the match.",
+     "wrong": 2,
+     "answers": [
+      "have"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "The streets are wet –",
+     "right": "it must have rained."
+    },
+    {
+     "left": "You should have told me –",
+     "right": "now it's too late."
+    },
+    {
+     "left": "She can't have seen us –",
+     "right": "she was asleep."
+    },
+    {
+     "left": "You needn't have brought flowers –",
+     "right": "but thank you!"
+    },
+    {
+     "left": "We could have won –",
+     "right": "if we had played better."
+    },
+    {
+     "left": "I don't know where he is –",
+     "right": "he might have gone home."
+    }
+   ]
+  }
+ ]
+}

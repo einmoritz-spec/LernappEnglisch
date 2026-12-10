@@ -1,7 +1,7 @@
 {
   "name": "Lernapp Englisch",
   "short_name": "Englisch",
-  "description": "Englisch üben, Klasse 5 bis 10: Grammatik, Wortschatz, Lesen, Hören, Schreiben",
+  "description": "Englisch üben, Klasse 5 bis 12: Grammatik, Wortschatz, Lesen, Hören, Schreiben",
   "lang": "de",
   "start_url": "./",
   "scope": "./",

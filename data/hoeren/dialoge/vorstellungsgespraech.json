@@ -1,0 +1,78 @@
+{
+ "title": "Ein Vorstellungsgespräch",
+ "type": "dialog",
+ "grade": 10,
+ "sets": [
+  {
+   "title": "Ein Vorstellungsgespräch",
+   "situation": "Du bewirbst dich um ein Ferienpraktikum in einem Hotel in Edinburgh.",
+   "lines": [
+    {
+     "who": "Manager",
+     "text": "Thanks for coming in. Could you tell me a little about yourself?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Of course. I'm 16 and I'm in Year 10 at a grammar school in Germany.",
+      "I am Lisa and I am born in 2010.",
+      "Not much to say, really."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Manager",
+     "text": "Why would you like to work in our hotel?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'm interested in tourism, and I'd like to improve my English by working with international guests.",
+      "Because I need money and I like Scotland.",
+      "I want to make an experience."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Manager",
+     "text": "Have you got any experience working with customers?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, I've been helping out in my aunt's café on Saturdays for a year.",
+      "Yes, I help since one year in a café.",
+      "No, but I learn fast, I think so."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Manager",
+     "text": "What would you say is your biggest weakness?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Sometimes I'm a bit impatient, but I'm learning to plan my time better.",
+      "I have no weaknesses.",
+      "My weakness is that I am too perfect."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Manager",
+     "text": "Thank you. Do you have any questions for us?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes – what would a typical day look like for an intern?",
+      "No. When do I get the money?",
+      "Yes, how is the weather in Edinburgh?"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

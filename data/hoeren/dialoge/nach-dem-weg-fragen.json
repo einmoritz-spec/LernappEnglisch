@@ -1,0 +1,52 @@
+{
+ "title": "Nach dem Weg fragen",
+ "type": "dialog",
+ "grade": 6,
+ "sets": [
+  {
+   "title": "Nach dem Weg fragen",
+   "situation": "Du suchst in York das Museum.",
+   "lines": [
+    {
+     "who": "you",
+     "options": [
+      "Excuse me, could you tell me the way to the museum?",
+      "Hey, where is museum?",
+      "Excuse me, can you tell me where is the museum?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Man",
+     "text": "Sure. Go straight on and take the second street on the left."
+    },
+    {
+     "who": "you",
+     "options": [
+      "The second street on the left – is it far?",
+      "The second left street – is far?",
+      "Thank you, I don't want to go."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Man",
+     "text": "No, it's only about five minutes on foot."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Great, thank you very much!",
+      "Great, thank you very many!",
+      "OK. Bye."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Man",
+     "text": "You're welcome. Enjoy your visit!"
+    }
+   ]
+  }
+ ]
+}

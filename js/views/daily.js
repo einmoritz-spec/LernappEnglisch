@@ -1,6 +1,6 @@
 // Tagesmix: jeden Tag eine feste Mischung aus offenen Fehlern, Grammatik und Vokabeln der eigenen Klasse
 import { el, esc, icon } from '../util.js';
-import { load, entries } from '../data.js';
+import { load, entries, entryByKey } from '../data.js';
 import { store } from '../store.js';
 import { renderSet } from '../ex/index.js';
 import { pageHead, sidebarFor } from './common.js';
@@ -34,7 +34,7 @@ export function streak(){
 
 export async function dailyView(entry, main){
   sidebarFor(entry, null);
-  const klasse = store.settings().klasse || 10;
+  const klasse = store.settings().klasse || 12;
   const d = today(), rnd = seeded(d + klasse);
   const levels = g => g >= klasse ? ['leicht', 'mittel'] : g >= klasse - 2 ? ['mittel', 'schwer'] : ['schwer', 'profi'];
 
@@ -71,7 +71,31 @@ export async function dailyView(entry, main){
   main.append(head);
   const [ida, idb, idc] = IDS(d);
   const ctx = { noMistakes: false };
-  main.append(renderSet('sentences', { items: sentences.slice(0, 8) }, { ...ctx, id: ida, title: 'Grammatik', src: '' }));
+  // Falsch beantwortet? Dann gleich ein neuer Satz zur selben Regel
+  const poolOf = {}, shown = new Set(sentences.map(s => s.sentence));
+  tdata.forEach(({ t, x }) => poolOf[t.key] = levels(t.grade || 5).flatMap(lv => (x.exercises?.[lv] || []).flat()));
+  let retry = [], timer = null, anchor = null;
+  const onItem = (it, ok) => { if(ok || !it._src) return; retry.push(it._src); clearTimeout(timer); timer = setTimeout(showRetry, 0); };
+  async function showRetry(){
+    const items = [];
+    for(const key of retry){
+      let pool = poolOf[key];
+      if(!pool){ const e = entryByKey(key); if(!e || e.type !== 'topic') continue; const x = await load(e.file); pool = poolOf[key] = Object.values(x.exercises || {}).flat(2); }
+      const cand = pool.filter(p => !shown.has(p.sentence));
+      if(!cand.length) continue;
+      const p = cand[Math.floor(Math.random() * cand.length)];
+      shown.add(p.sentence); items.push({ ...p, _src: key });
+    }
+    retry = [];
+    if(!items.length) return;
+    const card = renderSet('sentences', { items }, { title: 'Noch einmal – gleiche Regel, neuer Satz', onItem });
+    card.classList.add('retry-card');
+    anchor.after(card); anchor = card;
+    card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+  const gram = renderSet('sentences', { items: sentences.slice(0, 8) }, { ...ctx, id: ida, title: 'Grammatik', src: '', onItem });
+  anchor = gram;
+  main.append(gram);
   main.append(renderSet('mc', { items: mcs.slice(0, 6) }, { ...ctx, id: idb, title: 'Multiple Choice' }));
   main.append(renderSet('sentences', { items: vocab }, { id: idc, title: 'Vokabeln', noMistakes: true,
     onItem: (it, ok) => { const b = store.box(it._en); store.setBox(it._en, ok ? Math.min(5, b + 1) : 1); } }));

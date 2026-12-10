@@ -1,0 +1,123 @@
+{
+ "title": "Scotland – A Nation Within a Nation",
+ "grade": 11,
+ "text": "Ask a Scot where they are from, and the answer will almost certainly be \"Scotland\" – not \"Britain\" and certainly not \"England\". Although Scotland has been part of the United Kingdom since the Act of Union in 1707, many Scots feel that their nation has its own history, culture and identity.\n\nThis feeling has deep roots. Scotland kept its own legal system, its own church and its own education system after 1707, and Scottish universities such as St Andrews, Glasgow and Edinburgh are among the oldest in the English-speaking world. Symbols like the tartan, the bagpipes and the poems of Robert Burns are proudly kept alive, not only for tourists.\n\nIn 1999, after a referendum, Scotland received its own parliament in Edinburgh. This process, known as devolution, gave the Scottish Parliament power over areas such as health, education and justice, while decisions on defence, foreign policy and most taxes are still made in London.\n\nFor some, this was not enough. In 2014, Scots voted in a referendum on full independence. The result was 55 per cent against and 45 per cent in favour, and many thought the question had been settled \"for a generation\". However, the Brexit referendum two years later changed the situation. While the UK as a whole voted to leave the European Union, 62 per cent of Scottish voters wanted to remain. Supporters of independence argue that Scotland was taken out of the EU against its will.\n\nOpponents warn that independence would bring economic risks, for example a new border with England, Scotland's most important trading partner, and difficult questions about currency. The debate is far from over, and it shows that the \"United\" Kingdom is perhaps less united than its name suggests.",
+ "questions": [
+  {
+   "question": "Since when has Scotland been part of the United Kingdom?",
+   "options": [
+    "Since 1999",
+    "Since the Act of Union in 1707",
+    "Since 2014",
+    "Since Robert Burns"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did Scotland keep after 1707?",
+   "options": [
+    "Its own army",
+    "Its own currency",
+    "Its own legal, church and education systems",
+    "Its own king"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What is \"devolution\"?",
+   "options": [
+    "Leaving the UK",
+    "Giving a Scottish parliament power over certain areas",
+    "A Scottish tax",
+    "Joining the EU"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why did Brexit change the independence debate?",
+   "options": [
+    "Because most Scots voted to leave the EU",
+    "Because most Scots voted to remain in the EU",
+    "Because Scotland left the EU first",
+    "Because the referendum was cancelled"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which argument do opponents of independence use?",
+   "options": [
+    "Scotland is too small",
+    "A border with England could harm trade",
+    "Scotland has no culture",
+    "Scotland would lose its parliament"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Most Scots describe themselves as English.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The Scottish Parliament decides on health and education.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "In 2014, a majority voted for independence.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Defence is decided in London.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Robert Burns was a Scottish king.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "A second referendum will take place in 2030.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain why many Scots feel that Scotland is \"a nation within a nation\".",
+   "sample": "Scotland has its own history, legal system, church, education system and cultural symbols, and since 1999 it has had its own parliament. Therefore many Scots see Scotland as a nation, although it is part of the UK."
+  },
+  {
+   "question": "Should a region be allowed to become independent if a majority of its people want it? Discuss.",
+   "sample": "On the one hand, democracy means that people should be able to decide on their own future. On the other hand, independence affects everybody in the country, for example through trade and borders, so the decision should be prepared very carefully."
+  }
+ ]
+}

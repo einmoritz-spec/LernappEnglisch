@@ -1,0 +1,17 @@
+{
+ "title": "Sprachmittlung – KI im Unterricht",
+ "grade": 11,
+ "germanText": "Künstliche Intelligenz hält Einzug in die Klassenzimmer. Nach einer aktuellen Umfrage nutzen bereits drei von vier Schülerinnen und Schülern ab Klasse 9 regelmäßig KI-Programme für ihre Hausaufgaben. Viele Lehrkräfte sehen darin eine große Herausforderung: Wenn Aufsätze in Sekunden von einer Maschine geschrieben werden können, verlieren klassische Hausaufgaben ihren Sinn.\n\nDas Bildungsministerium reagiert nun mit neuen Leitlinien. Statt KI zu verbieten, sollen Schulen den verantwortungsvollen Umgang damit unterrichten. Schülerinnen und Schüler sollen lernen, Ergebnisse kritisch zu prüfen, Quellen anzugeben und zu erkennen, wo KI Fehler macht. Gleichzeitig sollen mehr Leistungen im Unterricht erbracht werden, etwa durch mündliche Prüfungen oder Aufsätze, die in der Schule geschrieben werden.\n\nKritik kommt vom Lehrerverband. Er bemängelt, dass viele Schulen weder die nötige Technik noch geschultes Personal hätten. Außerdem fürchtet er, dass Kinder aus Familien ohne Zugang zu kostenpflichtigen KI-Programmen benachteiligt werden. Die Landesschülervertretung begrüßt die Leitlinien dagegen ausdrücklich: Es sei höchste Zeit, dass Schule die Lebenswirklichkeit junger Menschen ernst nehme.",
+ "prompt": "Your English partner school is preparing a project on \"Schools and Technology around the World\". Write an article for their school magazine in which you present the German debate about AI at school. Do not translate word for word.",
+ "wordCount": "ca. 200–250 Wörter",
+ "timeLimit": "ca. 45 Minuten",
+ "sampleSolution": "<b>AI in the Classroom – How German Schools Are Reacting</b><br><br>Artificial intelligence has arrived in German classrooms. According to a recent survey, three out of four students from Year 9 upwards regularly use AI tools to do their homework. For many teachers, this is a serious problem: if a machine can write an essay in seconds, traditional homework loses its purpose.<br><br>The Ministry of Education has now published new guidelines. Instead of banning AI, schools are supposed to teach students how to use it responsibly. Students should learn to check AI results critically, name their sources and recognise the mistakes AI makes. At the same time, more work is to be done in class, for example in oral exams or essays written at school.<br><br>Not everybody is happy about this. The teachers' union complains that many schools lack both the technology and trained staff. It is also worried that children from families who cannot afford paid AI programs might be at a disadvantage. The state students' council, on the other hand, welcomes the guidelines. In their opinion, it is high time that schools took young people's everyday lives seriously.<br><br>It will be interesting to see whether the new approach works – and how schools in other countries are dealing with the same challenge.",
+ "checklist": [
+  "Textsorte Artikel mit Überschrift?",
+  "Situation (Umfrage, Problem) verständlich erklärt?",
+  "Leitlinien des Ministeriums wiedergegeben?",
+  "Kritik und Zustimmung gegenübergestellt?",
+  "Nicht wörtlich übersetzt, für englische Leser angepasst?",
+  "Sachlicher Stil?"
+ ]
+}

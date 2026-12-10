@@ -1,0 +1,123 @@
+{
+ "title": "Conformity and Rebellion: The Uniform",
+ "grade": 12,
+ "text": "On the first day of term, Ellie arrived at St Mary's Academy in a bright yellow raincoat over her uniform. By the end of registration, everybody knew her name.\n\n\"The coat,\" said Mr Bradshaw, the deputy head, standing in the doorway of the classroom. \"Take it off, please. You know the rules.\"\n\n\"It's raining,\" Ellie said. \"The rules say we have to wear a navy coat. Mine is at the cleaner's.\" It was not true, and they both knew it.\n\nThirty heads turned from Ellie to Mr Bradshaw, waiting. Ellie felt her heart beating in her ears, but she kept her eyes on his. For three years she had worn the grey skirt, the white blouse, the striped tie, the navy coat. For three years she had been one grey figure in a grey crowd. She had not planned the yellow coat; she had seen it on a market stall on Saturday and bought it without thinking. But now that she was wearing it, she understood why.\n\nMr Bradshaw sighed. He looked suddenly tired, older than she had imagined. \"Miss Parker,\" he said quietly, \"do you know why we have uniforms?\"\n\n\"So that everyone looks the same?\"\n\n\"So that nobody can see who has money and who hasn't,\" he said. \"So that nobody is laughed at for their trainers or their jacket. Some of the students in this room have one coat, Ellie. One.\"\n\nEllie looked down. Then, slowly, she unbuttoned the yellow coat and folded it over her chair.\n\nAt lunchtime, she found a note in her bag, written in pencil: \"Nice coat. Don't stop.\" There was no name.",
+ "questions": [
+  {
+   "question": "Why does Ellie wear the yellow coat?",
+   "options": [
+    "Her navy coat is really at the cleaner's",
+    "She wants to break out of the grey sameness",
+    "Her mother told her to",
+    "It is part of the new uniform"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does Ellie feel when Mr Bradshaw confronts her?",
+   "options": [
+    "Completely calm",
+    "Nervous, but she stays determined",
+    "Bored",
+    "Angry and aggressive"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What reason for uniforms does Mr Bradshaw give?",
+   "options": [
+    "To make students look smart for visitors",
+    "To hide differences between rich and poor students",
+    "To make the school famous",
+    "To save money for the school"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does Mr Bradshaw react to Ellie?",
+   "options": [
+    "He shouts at her",
+    "He sends her home",
+    "He explains his view calmly",
+    "He laughs at her"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does the note at the end suggest?",
+   "options": [
+    "Ellie is in trouble",
+    "Someone secretly supports her rebellion",
+    "Mr Bradshaw wrote it",
+    "The coat was stolen"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Ellie had planned the yellow coat for weeks.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Ellie lies about her navy coat.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Mr Bradshaw is the head teacher.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Ellie takes the coat off in the end.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Ellie's family is poor.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "The note is signed by a classmate.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain how the conflict between conformity and rebellion is presented in the story.",
+   "sample": "Ellie rebels against the uniform, which makes everybody look \"grey\", by wearing a bright yellow coat. Mr Bradshaw represents the rules, but he explains that uniforms protect poorer students. Ellie gives in, but the anonymous note shows that her rebellion has encouraged others, so the conflict remains open."
+  },
+  {
+   "question": "Continue the story: what happens the next day? (about 150 words)",
+   "sample": "The next morning, Ellie hesitated at the school gate with the yellow coat in her bag. Then she noticed a boy from her class. Under his navy jacket, he was wearing a yellow scarf. He looked at her and smiled. By the end of the week, there were yellow socks, yellow hairbands and a yellow umbrella in every corridor – all within the rules. Mr Bradshaw saw them and said nothing, but Ellie was almost sure that he was trying not to smile."
+  }
+ ]
+}

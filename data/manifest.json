@@ -391,6 +391,20 @@
         "mehr": 2
        },
        "n": 14
+      },
+      {
+       "id": "emphasis-inversion",
+       "title": "Emphasis und Inversion – Betonen und gehobener Stil",
+       "grade": 10,
+       "type": "topic",
+       "file": "grammatik/satzbau/emphasis-inversion.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
       }
      ]
     },
@@ -525,6 +539,20 @@
        "n": 14
       },
       {
+       "id": "verbs-of-perception",
+       "title": "I saw him leave / leaving – Verben der Wahrnehmung",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/strukturen/verbs-of-perception.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
        "id": "partizipien",
        "title": "Partizipial­konstruktionen",
        "grade": 10,
@@ -544,6 +572,34 @@
        "grade": 10,
        "type": "topic",
        "file": "grammatik/strukturen/have-something-done.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "modal-perfect",
+       "title": "must have done – Modalverben der Vergangenheit",
+       "grade": 11,
+       "type": "topic",
+       "file": "grammatik/strukturen/modal-perfect.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "passiv-berichtsverben",
+       "title": "It is said that … – Passiv mit Berichtsverben",
+       "grade": 11,
+       "type": "topic",
+       "file": "grammatik/strukturen/passiv-berichtsverben.json",
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
@@ -698,6 +754,46 @@
        "grade": 10,
        "type": "vocab",
        "file": "wortschatz/themen/technik-wissenschaft.json",
+       "n": 2
+      },
+      {
+       "id": "growing-up-identitaet",
+       "title": "Growing up & Identität",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/growing-up-identitaet.json",
+       "n": 2
+      },
+      {
+       "id": "great-britain",
+       "title": "Great Britain – Gesellschaft & Geschichte",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/great-britain.json",
+       "n": 2
+      },
+      {
+       "id": "american-way-of-life",
+       "title": "The American Way of Life",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/american-way-of-life.json",
+       "n": 2
+      },
+      {
+       "id": "textanalyse",
+       "title": "Textanalyse & Interpretation",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/textanalyse.json",
+       "n": 2
+      },
+      {
+       "id": "challenges-of-our-time",
+       "title": "Challenges of Our Time",
+       "grade": 12,
+       "type": "vocab",
+       "file": "wortschatz/themen/challenges-of-our-time.json",
        "n": 2
       }
      ]
@@ -1080,6 +1176,30 @@
        "type": "text",
        "file": "lesen/texte/is-space-tourism-worth-it.json",
        "n": 2
+      },
+      {
+       "id": "scotland-a-nation-within-a-nation",
+       "title": "Scotland – A Nation Within a Nation",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/scotland-a-nation-within-a-nation.json",
+       "n": 2
+      },
+      {
+       "id": "is-the-american-dream-still-alive",
+       "title": "Is the American Dream Still Alive?",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/is-the-american-dream-still-alive.json",
+       "n": 2
+      },
+      {
+       "id": "conformity-and-rebellion-the-uniform",
+       "title": "Conformity and Rebellion: The Uniform",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/conformity-and-rebellion-the-uniform.json",
+       "n": 2
       }
      ]
     },
@@ -1121,7 +1241,7 @@
        "grade": 5,
        "type": "text",
        "file": "hoeren/texte/a-letter-from-london.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "max-s-weekend",
@@ -1129,7 +1249,7 @@
        "grade": 5,
        "type": "text",
        "file": "hoeren/texte/max-s-weekend.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "a-day-at-the-zoo",
@@ -1137,7 +1257,7 @@
        "grade": 5,
        "type": "text",
        "file": "hoeren/texte/a-day-at-the-zoo.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "at-the-caf",
@@ -1145,7 +1265,7 @@
        "grade": 5,
        "type": "text",
        "file": "hoeren/texte/at-the-caf.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "planning-a-birthday-party",
@@ -1153,7 +1273,7 @@
        "grade": 6,
        "type": "text",
        "file": "hoeren/texte/planning-a-birthday-party.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "the-lost-backpack",
@@ -1161,7 +1281,7 @@
        "grade": 6,
        "type": "text",
        "file": "hoeren/texte/the-lost-backpack.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "my-first-day-at-a-new-school",
@@ -1169,7 +1289,7 @@
        "grade": 6,
        "type": "text",
        "file": "hoeren/texte/my-first-day-at-a-new-school.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "asking-the-way",
@@ -1177,7 +1297,7 @@
        "grade": 6,
        "type": "text",
        "file": "hoeren/texte/asking-the-way.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "cooking-with-grandpa",
@@ -1185,7 +1305,7 @@
        "grade": 7,
        "type": "text",
        "file": "hoeren/texte/cooking-with-grandpa.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "losing-a-football-match",
@@ -1193,7 +1313,7 @@
        "grade": 7,
        "type": "text",
        "file": "hoeren/texte/losing-a-football-match.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "volunteering-at-the-animal-shelter",
@@ -1201,7 +1321,7 @@
        "grade": 7,
        "type": "text",
        "file": "hoeren/texte/volunteering-at-the-animal-shelter.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "school-radio-sports-day",
@@ -1209,7 +1329,7 @@
        "grade": 7,
        "type": "text",
        "file": "hoeren/texte/school-radio-sports-day.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "radio-report-the-school-garden",
@@ -1217,7 +1337,7 @@
        "grade": 8,
        "type": "text",
        "file": "hoeren/texte/radio-report-the-school-garden.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "phone-call-booking-a-trip",
@@ -1225,7 +1345,7 @@
        "grade": 8,
        "type": "text",
        "file": "hoeren/texte/phone-call-booking-a-trip.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "interview-a-junior-firefighter",
@@ -1233,7 +1353,7 @@
        "grade": 8,
        "type": "text",
        "file": "hoeren/texte/interview-a-junior-firefighter.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "an-interview-about-part-time-jobs",
@@ -1241,7 +1361,7 @@
        "grade": 9,
        "type": "text",
        "file": "hoeren/texte/an-interview-about-part-time-jobs.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "a-podcast-about-sleep",
@@ -1249,7 +1369,7 @@
        "grade": 9,
        "type": "text",
        "file": "hoeren/texte/a-podcast-about-sleep.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "podcast-living-without-plastic",
@@ -1257,7 +1377,7 @@
        "grade": 9,
        "type": "text",
        "file": "hoeren/texte/podcast-living-without-plastic.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "debate-votes-at-sixteen",
@@ -1265,7 +1385,7 @@
        "grade": 10,
        "type": "text",
        "file": "hoeren/texte/debate-votes-at-sixteen.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "podcast-how-your-memory-works",
@@ -1273,7 +1393,7 @@
        "grade": 10,
        "type": "text",
        "file": "hoeren/texte/podcast-how-your-memory-works.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "radio-feature-a-four-day-school-week",
@@ -1281,7 +1401,110 @@
        "grade": 10,
        "type": "text",
        "file": "hoeren/texte/radio-feature-a-four-day-school-week.json",
-       "n": 2
+       "n": 3
+      },
+      {
+       "id": "radio-interview-growing-up-in-multicultural-london",
+       "title": "Radio Interview: Growing Up in Multicultural London",
+       "grade": 11,
+       "type": "text",
+       "file": "hoeren/texte/radio-interview-growing-up-in-multicultural-london.json",
+       "n": 3
+      },
+      {
+       "id": "debate-should-robots-pay-taxes",
+       "title": "Debate: Should Robots Pay Taxes?",
+       "grade": 12,
+       "type": "text",
+       "file": "hoeren/texte/debate-should-robots-pay-taxes.json",
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "dialoge",
+     "title": "Dialoge",
+     "entries": [
+      {
+       "id": "im-klassenzimmer",
+       "title": "Der erste Schultag",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 5,
+       "file": "hoeren/dialoge/im-klassenzimmer.json",
+       "n": 1
+      },
+      {
+       "id": "beim-baecker",
+       "title": "Einkaufen beim Bäcker",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 5,
+       "file": "hoeren/dialoge/beim-baecker.json",
+       "n": 1
+      },
+      {
+       "id": "nach-dem-weg-fragen",
+       "title": "Nach dem Weg fragen",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 6,
+       "file": "hoeren/dialoge/nach-dem-weg-fragen.json",
+       "n": 1
+      },
+      {
+       "id": "arzttermin-am-telefon",
+       "title": "Am Telefon: einen Termin vereinbaren",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 7,
+       "file": "hoeren/dialoge/arzttermin-am-telefon.json",
+       "n": 1
+      },
+      {
+       "id": "reklamation",
+       "title": "Eine Reklamation",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 8,
+       "file": "hoeren/dialoge/reklamation.json",
+       "n": 1
+      },
+      {
+       "id": "meinung-in-der-diskussion",
+       "title": "In einer Diskussion höflich widersprechen",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 9,
+       "file": "hoeren/dialoge/meinung-in-der-diskussion.json",
+       "n": 1
+      },
+      {
+       "id": "vorstellungsgespraech",
+       "title": "Ein Vorstellungsgespräch",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 10,
+       "file": "hoeren/dialoge/vorstellungsgespraech.json",
+       "n": 1
+      },
+      {
+       "id": "podiumsdiskussion",
+       "title": "Podiumsdiskussion moderieren",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 11,
+       "file": "hoeren/dialoge/podiumsdiskussion.json",
+       "n": 1
+      },
+      {
+       "id": "sprachmittlung-gastfamilie",
+       "title": "Dolmetschen für die Gastfamilie",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 12,
+       "file": "hoeren/dialoge/sprachmittlung-gastfamilie.json",
+       "n": 1
       }
      ]
     },
@@ -1452,6 +1675,144 @@
      ]
     },
     {
+     "id": "werkstatt",
+     "title": "Schreibwerkstatt",
+     "entries": [
+      {
+       "id": "operatoren",
+       "title": "Operatoren – Arbeitsanweisungen",
+       "type": "guide",
+       "file": "schreiben/werkstatt/operatoren.html"
+      },
+      {
+       "id": "stilmittel",
+       "title": "Stilmittel – stylistic devices",
+       "type": "guide",
+       "file": "schreiben/werkstatt/stilmittel.html"
+      },
+      {
+       "id": "summary",
+       "title": "Summary – einen Text zusammenfassen",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/werkstatt/summary.json",
+       "n": 1
+      },
+      {
+       "id": "statistik-beschreiben",
+       "title": "Statistiken und Diagramme beschreiben",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/werkstatt/statistik-beschreiben.json",
+       "n": 1
+      },
+      {
+       "id": "formal-enquiry",
+       "title": "Formal Letter – Anfrage schreiben",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/werkstatt/formal-enquiry.json",
+       "n": 1
+      },
+      {
+       "id": "comment",
+       "title": "Comment – einen Kommentar schreiben",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/werkstatt/comment.json",
+       "n": 1
+      },
+      {
+       "id": "letter-to-the-editor",
+       "title": "Letter to the Editor – Leserbrief",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/werkstatt/letter-to-the-editor.json",
+       "n": 1
+      },
+      {
+       "id": "review",
+       "title": "Review – Film oder Buch besprechen",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/werkstatt/review.json",
+       "n": 1
+      },
+      {
+       "id": "creative-continuation",
+       "title": "Geschichte weiterschreiben – Creative Writing",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/werkstatt/creative-continuation.json",
+       "n": 1
+      },
+      {
+       "id": "diary-entry",
+       "title": "Tagebucheintrag – innerer Monolog",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/werkstatt/diary-entry.json",
+       "n": 1
+      },
+      {
+       "id": "cartoon-description",
+       "title": "Cartoon beschreiben und deuten",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/werkstatt/cartoon-description.json",
+       "n": 1
+      },
+      {
+       "id": "characterisation",
+       "title": "Characterisation – eine Figur charakterisieren",
+       "grade": 11,
+       "type": "open",
+       "file": "schreiben/werkstatt/characterisation.json",
+       "n": 1
+      },
+      {
+       "id": "speech-analysis",
+       "title": "Analysis – Stilmittel einer Rede untersuchen",
+       "grade": 11,
+       "type": "open",
+       "file": "schreiben/werkstatt/speech-analysis.json",
+       "n": 1
+      },
+      {
+       "id": "speech-writing",
+       "title": "Speech – eine Rede schreiben",
+       "grade": 11,
+       "type": "open",
+       "file": "schreiben/werkstatt/speech-writing.json",
+       "n": 1
+      },
+      {
+       "id": "application-cv",
+       "title": "Bewerbung mit Lebenslauf (CV)",
+       "grade": 11,
+       "type": "open",
+       "file": "schreiben/werkstatt/application-cv.json",
+       "n": 1
+      },
+      {
+       "id": "text-transformation",
+       "title": "Text umgestalten – Perspektive wechseln",
+       "grade": 12,
+       "type": "open",
+       "file": "schreiben/werkstatt/text-transformation.json",
+       "n": 1
+      },
+      {
+       "id": "abitur-komplettaufgabe",
+       "title": "Abitur-Training – Comprehension, Analysis, Evaluation",
+       "grade": 12,
+       "type": "open",
+       "file": "schreiben/werkstatt/abitur-komplettaufgabe.json",
+       "n": 1
+      }
+     ]
+    },
+    {
      "id": "mediation",
      "title": "Mediation",
      "entries": [
@@ -1485,6 +1846,14 @@
        "grade": 10,
        "type": "open",
        "file": "schreiben/mediation/zeitungsartikel-handyverbot.json",
+       "n": 1
+      },
+      {
+       "id": "mediation-ki-im-unterricht",
+       "title": "Sprachmittlung – KI im Unterricht",
+       "grade": 11,
+       "type": "open",
+       "file": "schreiben/mediation/mediation-ki-im-unterricht.json",
        "n": 1
       }
      ]

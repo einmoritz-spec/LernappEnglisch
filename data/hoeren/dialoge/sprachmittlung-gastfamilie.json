@@ -1,0 +1,52 @@
+{
+ "title": "Dolmetschen für die Gastfamilie",
+ "type": "dialog",
+ "grade": 12,
+ "sets": [
+  {
+   "title": "Dolmetschen für die Gastfamilie",
+   "situation": "Deine Gastmutter aus Manchester besucht dich in Deutschland. Du übersetzt für sie beim Arzt. Der Arzt sagt: „Sie sollte die Tabletten dreimal täglich nach dem Essen nehmen und viel trinken. Wenn das Fieber in drei Tagen nicht sinkt, soll sie wiederkommen.“",
+   "lines": [
+    {
+     "who": "Host mum",
+     "text": "What did the doctor say?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "He says you should take the tablets three times a day after meals and drink plenty of water.",
+      "He says you must eat three tablets a day.",
+      "He says you should drink after the tablets three times."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "And what if I don't feel better?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "If your temperature hasn't gone down in three days, you should come back.",
+      "If the fever doesn't sink, come again in three days.",
+      "Then you are very ill."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "Do I need to pay for this now?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Let me ask the receptionist for you.",
+      "Yes, sure, everything is free.",
+      "I don't know, it's not my problem."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

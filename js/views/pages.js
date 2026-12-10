@@ -65,12 +65,31 @@ export async function vocabView(entry, main){
 }
 
 // ------------------------------------------------------------------ Lese- und Hörtexte
+// Hör-Lückentext: aus dem Hörtext werden inhaltlich wichtige Wörter herausgenommen (immer dieselben)
+const STOP = new Set('about after again always because before being between could didn every first going great little maybe might never other people really should something still their there these thing things think those through today together tomorrow usually where which while would years yesterday'.split(' '));
+export function makeCloze(text, n = 10){
+  const sents = text.replace(/\n+/g, ' ').replace(/\b[A-Z][a-z]+:\s/g, '').split(/(?<=[.!?])\s+/);
+  const step = Math.max(1, Math.floor(sents.length / n));
+  const blanks = [];
+  const out = sents.map((s, i) => {
+    if(i % step || blanks.length >= n) return s;
+    // längstes passendes Wort im Satz (kein Name, kein Füllwort)
+    const cands = [...s.matchAll(/(?<![A-Za-z'’-])([a-z][a-z]{4,})(?![A-Za-z'’-])/g)].filter(m => !STOP.has(m[1]));
+    if(!cands.length) return s;
+    const m = cands.sort((a, b) => b[1].length - a[1].length)[0];
+    blanks.push([m[1]]);
+    return s.slice(0, m.index) + '___' + s.slice(m.index + m[1].length);
+  });
+  return { title: 'Hör-Lückentext', text: out.join(' '), blanks };
+}
+
 export async function textView(entry, main){
   const data = await load(entry.file);
-  const id = `${entry.key}/fragen`, idT = `${entry.key}/richtig-falsch`;
-  setTotals(entry.key, data.trueFalse ? [id, idT] : [id]);
+  const id = `${entry.key}/fragen`, idT = `${entry.key}/richtig-falsch`, idL = `${entry.key}/hoerluecken`;
+  setTotals(entry.key, [id, ...(data.trueFalse ? [idT] : []), ...(data.listening ? [idL] : [])]);
   const subs = [{ title: data.listening ? 'Hören' : 'Text', href: href(entry), anchor: 'text' }, { title: 'Fragen', href: href(entry), anchor: 'fragen', done: store.isDone(id) }];
   if(data.trueFalse) subs.push({ title: 'Richtig oder falsch?', href: href(entry), anchor: 'richtig-falsch', done: store.isDone(idT) });
+  if(data.listening) subs.push({ title: 'Hör-Lückentext', href: href(entry), anchor: 'hoerluecken', done: store.isDone(idL) });
   if(data.openQuestions?.length) subs.push({ title: 'Eigene Meinung', href: href(entry), anchor: 'vertiefung' });
   sidebarFor(entry, subs);
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry) });
@@ -95,6 +114,12 @@ export async function textView(entry, main){
   });
   right.append(renderSet('mc', { items: data.questions }, { id, anchor: 'fragen', title: 'Fragen zum Text', single: true, noMistakes: true }));
   if(data.trueFalse) right.append(renderSet('mc', { items: data.trueFalse }, { id: idT, anchor: 'richtig-falsch', title: 'Richtig, falsch oder nicht im Text?', single: true, keepOrder: true }));
+  if(data.listening){
+    // Lückentext zum Mithören: Abspielen und dabei die fehlenden Wörter eintragen
+    const cl = renderSet('gaptext', makeCloze(data.text), { id: idL, anchor: 'hoerluecken', noMistakes: true });
+    cl.querySelector('.ex-body').insertAdjacentHTML('beforebegin', `<p class="instruction" style="margin:-4px 0 12px">Hör den Text noch einmal (oben auf „Abspielen“) und trage die fehlenden Wörter ein.</p>`);
+    left.append(cl);
+  }
   if(data.openQuestions?.length){
     const oq = el(`<section class="card" id="vertiefung"><div class="ex-head"><h3>Eigene Meinung</h3></div>
       ${data.openQuestions.map((q, i) => `<div class="open-q"><p>${i + 1}. ${words(q.question)}</p>
@@ -108,31 +133,38 @@ export async function textView(entry, main){
 }
 
 // ------------------------------------------------------------------ Schreiben & Mediation
+// Felder: prompt | tasks:[{prompt, sample}], guide (HTML: Aufbau, Redemittel), sourceTitle + sourceText | sourceHtml,
+// germanText (Mediation), wordCount, timeLimit, sampleSolution, checklist
 export async function openView(entry, main){
   const data = await load(entry.file);
   const id = `${entry.key}/fertig`;
   setTotals(entry.key, [id]);
-  sidebarFor(entry, null);
+  const tasks = data.tasks || [{ prompt: data.prompt, sample: data.sampleSolution }];
+  const subs = [
+    ...(data.guide ? [{ title: 'So geht\'s', href: href(entry), anchor: 'guide' }] : []),
+    ...(data.sourceText || data.sourceHtml || data.sourceLines || data.germanText ? [{ title: 'Vorlage', href: href(entry), anchor: 'vorlage' }] : []),
+    { title: tasks.length > 1 ? 'Aufgaben' : 'Aufgabe', href: href(entry), anchor: 'aufgabe' }];
+  sidebarFor(entry, subs.length > 1 ? subs : null);
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry, [data.wordCount, data.timeLimit].filter(Boolean).join(' · ')) });
-  const draftKey = entry.key;
+  const en = t => /[äöüß]/.test(t) || /\b(der|die|das|und|ist|nicht|eine?)\b/.test(t) ? esc(t) : words(t);
   const g = el(`<div class="write-grid">
     <div>
-      ${data.germanText ? `<section class="card"><div class="ex-head"><h3>Ausgangstext</h3></div><div class="source">${esc(data.germanText)}</div></section>` : ''}
-      <section class="card"><div class="ex-head"><h3>Aufgabe</h3></div><p style="margin:0 0 12px">${data.germanText ? esc(data.prompt) : words(data.prompt)}</p>
-        <textarea class="field" style="min-height:300px" placeholder="Dein Text …">${esc(store.draft(draftKey))}</textarea>
-        <div class="counter"></div></section>
+      ${data.guide ? `<details class="card guide" id="guide"><summary><h3>So geht's <small>Aufbau, Redemittel, Tipps</small></h3></summary><div class="explain">${data.guide}</div></details>` : ''}
+      ${data.germanText ? `<section class="card" id="vorlage"><div class="ex-head"><h3>Ausgangstext</h3></div><div class="source">${esc(data.germanText).replace(/\n\n/g, '<br><br>')}</div></section>` : ''}
+      ${data.sourceText || data.sourceHtml || data.sourceLines ? `<section class="card" id="vorlage"><div class="ex-head"><h3>${esc(data.sourceTitle || 'Text')}</h3></div><div class="source reading">${data.sourceLines ? numbered(data.sourceLines) : data.sourceHtml || paragraphs(data.sourceText)}</div></section>` : ''}
+      <section class="card" id="aufgabe">${tasks.map((t, i) => `<div class="w-task">
+        <div class="ex-head"><h3>${tasks.length > 1 ? `Aufgabe ${i + 1}` : 'Aufgabe'}</h3></div><p style="margin:0 0 12px">${en(tasks.length > 1 ? t.prompt.replace(/^\d+\.\s*/, '') : t.prompt)}</p>
+        <textarea class="field" style="min-height:${tasks.length > 1 ? 200 : 300}px" placeholder="Dein Text …" data-k="${i}">${esc(store.draft(i ? `${entry.key}/${i}` : entry.key))}</textarea>
+        <div class="counter"></div>
+        ${t.sample ? `<button class="btn ghost small" data-sample style="margin-top:8px">Musterlösung zeigen</button><div class="sample" hidden style="margin-top:10px">${t.sample}</div>` : ''}</div>`).join('<hr class="w-sep">')}</section>
     </div>
-    <div>
+    <div class="w-side">
       <section class="card"><div class="ex-head"><h3>Checkliste</h3><span class="score"></span></div>
         <ul class="checklist">${data.checklist.map((c, i) => `<li><input type="checkbox" id="c${i}"><label for="c${i}">${esc(c)}</label></li>`).join('')}</ul></section>
-      <section class="card"><button class="btn ghost" data-sample>Musterlösung zeigen</button>
-        <div class="sample" hidden style="margin-top:12px">${data.sampleSolution}</div></section>
     </div></div>`);
   main.append(g);
-  const ta = g.querySelector('textarea'), counter = g.querySelector('.counter');
-  const count = () => { const n = (ta.value.match(/[A-Za-zÄÖÜäöüß0-9'’-]+/g) || []).length; counter.textContent = `${n} Wörter`; };
-  count();
-  ta.addEventListener('input', () => { store.setDraft(draftKey, ta.value); count(); });
+  const count = ta => { const n = (ta.value.match(/[A-Za-zÄÖÜäöüß0-9'’-]+/g) || []).length; ta.nextElementSibling.textContent = `${n} Wörter`; };
+  g.querySelectorAll('textarea').forEach(ta => { count(ta); ta.addEventListener('input', () => { store.setDraft(+ta.dataset.k ? `${entry.key}/${ta.dataset.k}` : entry.key, ta.value); count(ta); }); });
   const boxes = [...g.querySelectorAll('.checklist input')];
   const score = g.querySelector('.score');
   if(store.isDone(id)){ boxes.forEach(b => b.checked = true); score.textContent = 'geschafft'; score.className = 'score full'; }
@@ -141,6 +173,21 @@ export async function openView(entry, main){
     if(boxes.every(b => b.checked)){ store.markDone(id); score.textContent = 'geschafft'; score.className = 'score full'; toast('Alle Punkte erfüllt – stark!'); }
   });
   g.addEventListener('click', e => { const b = e.target.closest('[data-sample]'); if(b){ const s = b.nextElementSibling; s.hidden = !s.hidden; b.textContent = s.hidden ? 'Musterlösung zeigen' : 'Musterlösung verbergen'; } });
+}
+
+// Text mit Zeilennummern (jede 5. Zeile), Absätze als Abstand – wie in Klausuren
+function numbered(lines){
+  let n = 0;
+  return `<div class="lined">${lines.map(l => l === '' ? '<div class="ln-gap"></div>'
+    : (n++, `<div class="ln"><span>${n % 5 === 0 ? n : ''}</span><p>${words(l)}</p></div>`)).join('')}</div>`;
+}
+
+// ------------------------------------------------------------------ Nachschlagen (Operatoren, Stilmittel …)
+export async function guideView(entry, main){
+  const html = await load(entry.file);
+  sidebarFor(entry, null);
+  main.innerHTML = pageHead({ title: entry.title.replace(/\u00ad/g, ''), meta: metaLine(entry) });
+  main.append(el(`<article class="card explain">${html}</article>`));
 }
 
 // ------------------------------------------------------------------ Liste aller unregelmäßigen Verben

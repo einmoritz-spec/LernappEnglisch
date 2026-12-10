@@ -6,7 +6,7 @@ import { initShell, setNav, renderSidebar, closeOverlay } from './shell.js';
 import { initDictionary } from './dictionary.js';
 import { homeView } from './views/home.js';
 import { topicView } from './views/topic.js';
-import { exerciseView, vocabView, textView, openView, verbListView } from './views/pages.js';
+import { exerciseView, vocabView, textView, openView, verbListView, guideView } from './views/pages.js';
 import { examView } from './views/exam.js';
 import { dailyView } from './views/daily.js';
 import { wordListView, flashcardsView, statsView, mistakesView } from './views/tools.js';
@@ -46,6 +46,7 @@ async function route(){
     else if(entry.type === 'text') await textView(entry, main);
     else if(entry.type === 'open') await openView(entry, main);
     else if(entry.type === 'verblist') await verbListView(entry, main);
+    else if(entry.type === 'guide') await guideView(entry, main);
     else if(entry.type === 'exam') await examView(entry, main);
     else if(entry.type === 'mistakes') mistakesView(entry, main);
     else if(entry.type === 'daily') await dailyView(entry, main);

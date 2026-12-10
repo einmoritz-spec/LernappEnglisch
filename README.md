@@ -1,4 +1,4 @@
-# Englisch – Lernapp für Klasse 5 bis 10
+# Englisch – Lernapp für Klasse 5 bis 12
 
 Eine Web-App zum Englischüben: Grammatik mit Erklärungen und Übungen in vier Stufen (Einfach, Mittel, Schwer, Profi), Themenwortschatz, False Friends, unregelmäßige Verben, Lese- und Hörtexte, Schreibaufgaben, Mediation, Übersetzen, Blitzrunden und Prüfungen.
 
@@ -82,6 +82,7 @@ Mögliche Werte für `type`:
 | `gaptext` | `text` mit `___`, `blanks`, optional `words` (Wortkasten) |
 | `spot` | Fehler finden: `items: [{sentence, wrong, answers}]` – `wrong` ist die Nummer des falschen Worts (ab 0) oder `[von, bis]` |
 | `match` | Zuordnen / Satzhälften: `pairs: [{left, right}]` |
+| `dialog` | Dialog mit Antwortauswahl: `situation`, `lines: [{who, text} \| {who: "you", options, correctIndex}]` |
 | `speed` | `mode: "type"` mit `items: [{prompt, answer}]` oder `mode: "choice"` mit MC-Items |
 | `anagram` | `items: [{context, answer}]` |
 | `dictation` | `items: [{text}]` |
@@ -118,6 +119,12 @@ Dann im Browser `http://localhost:8000` öffnen.
 - Wortkästen (`words`) immer mit ein paar falschen Ablenkern, sonst ergibt sich die letzte Lösung von selbst. `tools/pruefen.mjs` meldet das.
 - Multiple Choice: Ablenker ähnlich lang und ähnlich gebaut wie die Lösung; keine zweite Option, die ebenfalls richtig ist.
 
+### Schreibaufgaben (`type: "open"`)
+
+`prompt` oder `tasks: [{prompt, sample}]` (mehrere Teilaufgaben), `checklist`, optional `guide` (HTML: Aufbau, Redemittel, Tipps), `sourceTitle` + `sourceText` (Vorlage), `sourceLines` (Vorlage mit Zeilennummern), `sourceHtml` (z. B. Diagramm als SVG), `germanText` (Sprachmittlung), `wordCount`, `timeLimit`, `sampleSolution`.
+
+Nachschlageseiten (Operatoren, Stilmittel) haben `type: "guide"` und zeigen eine HTML-Datei.
+
 ### Weitere Felder
 
 - Grammatikthemen: optional `more` – weitere Übungen in beliebigen Formaten (`order`, `free`, `sort` …), jeweils mit `format`, `title`, `instruction`. Sie erscheinen unter „Mehr Übungen“.
@@ -125,6 +132,10 @@ Dann im Browser `http://localhost:8000` öffnen.
 - Vokabeln: jedes Wort kann ein `example` haben; das Wort im Satz steht in eckigen Klammern (`"I'm going to [apply for] a place."`). Daraus entstehen die Lückensätze.
 - Lese- und Hörtexte: optional `trueFalse` – Aussagen mit den Antworten `richtig` / `falsch` / `nicht im Text` (`correctIndex` 0–2).
 - Lückentexte und Lückensätze: mehrere richtige Lösungen als Liste (`["didn't go", "did not go"]`). Verschobene Zeitangaben („Yesterday I …“ / „I … yesterday“) und ein fehlendes „that“ nach *said/told* werden automatisch akzeptiert.
+
+## Inhalte bis Klasse 12
+
+Die Oberstufe (Klasse 10 Einführungsphase, 11/12 Qualifikationsphase) orientiert sich am Fachlehrplan Englisch Gymnasium Sachsen-Anhalt: Growing up, The Individual and Society, Aspects of Great Britain, The American Way of Life, The Human Experience, Challenges of Our Time – und vor allem die Textsorten der Schreibwerkstatt (Summary, Comment, Letter to the Editor, Review, kreatives Schreiben, Cartoon- und Statistikbeschreibung, Characterisation, Analysis, Speech, Bewerbung mit CV, Text umgestalten, Abitur-Komplettaufgabe, Sprachmittlung).
 
 ## Meine Klasse und Tagesmix
 

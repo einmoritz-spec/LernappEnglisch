@@ -1,0 +1,599 @@
+{
+ "id": "passiv-berichtsverben",
+ "title": "It is said that … – Passiv mit Berichtsverben",
+ "grade": 11,
+ "explanation": "passiv-berichtsverben.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "The Old House",
+    "text": "___ said that the old house at the end of our street is haunted. It ___ to be more than 300 years old. The owners ___ to live abroad. The house is thought ___ empty, but some people claim ___ seen lights in the windows.",
+    "blanks": [
+     [
+      "It is"
+     ],
+     [
+      "is said"
+     ],
+     [
+      "are believed"
+     ],
+     [
+      "to be"
+     ],
+     [
+      "to have"
+     ]
+    ],
+    "words": [
+     "is said",
+     "to be",
+     "It is",
+     "are believed",
+     "to have",
+     "says"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "News in Brief",
+    "text": "A famous painting ___ (report, Vergangenheit, Passiv: be) stolen from a museum in Rome. The thieves ___ (believe, Vergangenheit: use) a ladder. ___ (think, it) that they knew the building well. The painting ___ (say, Gegenwart: be) worth over five million euros.",
+    "blanks": [
+     [
+      "is reported to have been",
+      "is said to have been"
+     ],
+     [
+      "are believed to have used",
+      "are thought to have used"
+     ],
+     [
+      "It is thought",
+      "It is believed"
+     ],
+     [
+      "is said to be"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Climate Report",
+    "text": "___ (expect, it) that temperatures will continue to rise. Global sea levels ___ (know, Vergangenheit: rise) by more than 20 centimetres since 1900. Many species ___ (think, im Verlauf: disappear) faster than ever before. In the past, the effects of CO₂ ___ (consider, Vergangenheit: be) small, but today ___ (accept, it, weithin) that human activity is the main cause.",
+    "blanks": [
+     [
+      "It is expected"
+     ],
+     [
+      "are known to have risen"
+     ],
+     [
+      "are thought to be disappearing",
+      "are believed to be disappearing"
+     ],
+     [
+      "were considered to be",
+      "were thought to be"
+     ],
+     [
+      "it is widely accepted",
+      "it is generally accepted"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "___ said that the hotel is very expensive.",
+     "answers": [
+      "It is"
+     ]
+    },
+    {
+     "sentence": "The hotel is said ___ very expensive.",
+     "answers": [
+      "to be"
+     ]
+    },
+    {
+     "sentence": "He is believed ___ (live) in Canada.",
+     "answers": [
+      "to live"
+     ]
+    },
+    {
+     "sentence": "It is thought ___ the shop will close soon.",
+     "answers": [
+      "that"
+     ]
+    },
+    {
+     "sentence": "The singer is said ___ (be) very shy.",
+     "answers": [
+      "to be"
+     ]
+    },
+    {
+     "sentence": "It ___ (believe) that the treasure is still on the island.",
+     "answers": [
+      "is believed"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She is known ___ (speak) six languages.",
+     "answers": [
+      "to speak"
+     ]
+    },
+    {
+     "sentence": "They are expected ___ (arrive) tomorrow.",
+     "answers": [
+      "to arrive"
+     ]
+    },
+    {
+     "sentence": "It is said ___ the lake is very deep.",
+     "answers": [
+      "that"
+     ]
+    },
+    {
+     "sentence": "The castle ___ (think) to be 800 years old.",
+     "answers": [
+      "is thought"
+     ]
+    },
+    {
+     "sentence": "Chocolate is said ___ (make) people happy.",
+     "answers": [
+      "to make"
+     ]
+    },
+    {
+     "sentence": "It ___ (report) that the road is closed.",
+     "answers": [
+      "is reported"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "The thief is believed ___ (escape, vorher) through the window.",
+     "answers": [
+      "to have escaped"
+     ]
+    },
+    {
+     "sentence": "She is said ___ (write, im Verlauf) a new book.",
+     "answers": [
+      "to be writing"
+     ]
+    },
+    {
+     "sentence": "The ship is thought ___ (sink, vorher) in a storm.",
+     "answers": [
+      "to have sunk"
+     ]
+    },
+    {
+     "sentence": "It ___ (once / think) that the earth was flat.",
+     "answers": [
+      "was once thought"
+     ]
+    },
+    {
+     "sentence": "The earth ___ (once / think) to be flat.",
+     "answers": [
+      "was once thought"
+     ]
+    },
+    {
+     "sentence": "The president is reported ___ (be, im Verlauf) on holiday.",
+     "answers": [
+      "to be"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The band is said ___ (sell, vorher) ten million albums.",
+     "answers": [
+      "to have sold"
+     ]
+    },
+    {
+     "sentence": "He is known ___ (work, vorher) for the government.",
+     "answers": [
+      "to have worked"
+     ]
+    },
+    {
+     "sentence": "The suspects are believed ___ (hide, im Verlauf) in the mountains.",
+     "answers": [
+      "to be hiding"
+     ]
+    },
+    {
+     "sentence": "It ___ (expect) that prices will rise next year.",
+     "answers": [
+      "is expected"
+     ]
+    },
+    {
+     "sentence": "Prices ___ (expect) to rise next year.",
+     "answers": [
+      "are expected"
+     ]
+    },
+    {
+     "sentence": "The Vikings are thought ___ (reach, vorher) America before Columbus.",
+     "answers": [
+      "to have reached"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Umformen: People say that he is a millionaire. → He ___ a millionaire.",
+     "answers": [
+      "is said to be"
+     ]
+    },
+    {
+     "sentence": "Umformen: People believe that the painting was stolen in 1990. → The painting ___ stolen in 1990.",
+     "answers": [
+      "is believed to have been"
+     ]
+    },
+    {
+     "sentence": "Umformen: They report that the minister is resigning. → The minister ___ .",
+     "answers": [
+      "is reported to be resigning"
+     ]
+    },
+    {
+     "sentence": "Umformen: Experts think that the fire started in the kitchen. → The fire ___ in the kitchen.",
+     "answers": [
+      "is thought to have started"
+     ]
+    },
+    {
+     "sentence": "Umformen: People know that she has a bad temper. → She ___ a bad temper.",
+     "answers": [
+      "is known to have"
+     ]
+    },
+    {
+     "sentence": "Umformen: People expected that the team would win. → The team ___ win.",
+     "answers": [
+      "was expected to"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Umformen: They say the company is losing money. → It ___ the company is losing money.",
+     "answers": [
+      "is said that"
+     ]
+    },
+    {
+     "sentence": "Umformen: Scientists consider the new drug safe. → The new drug ___ safe.",
+     "answers": [
+      "is considered to be",
+      "is considered"
+     ]
+    },
+    {
+     "sentence": "Umformen: People thought that the old bridge was safe. → The old bridge ___ safe.",
+     "answers": [
+      "was thought to be"
+     ]
+    },
+    {
+     "sentence": "Umformen: They claim that the man stole the car. → The man ___ the car.",
+     "answers": [
+      "is claimed to have stolen"
+     ]
+    },
+    {
+     "sentence": "Umformen: Everybody knows that smoking causes cancer. → Smoking ___ cancer.",
+     "answers": [
+      "is known to cause"
+     ]
+    },
+    {
+     "sentence": "Umformen: People believe that the escaped prisoner is hiding in the forest. → The escaped prisoner ___ in the forest.",
+     "answers": [
+      "is believed to be hiding"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "Shakespeare ___ (believe, vorher: write) 39 plays, but some of them ___ (think, vorher: be) co-written.",
+     "blanks": [
+      [
+       "is believed to have written"
+      ],
+      [
+       "are thought to have been"
+      ]
+     ]
+    },
+    {
+     "sentence": "It ___ (report) that the storm ___ (cause) damage worth millions.",
+     "blanks": [
+      [
+       "is reported"
+      ],
+      [
+       "has caused",
+       "caused"
+      ]
+     ]
+    },
+    {
+     "sentence": "The missing climbers ___ (fear, vorher: die), but they ___ (now / think, Gegenwart: be) alive.",
+     "blanks": [
+      [
+       "are feared to have died"
+      ],
+      [
+       "are now thought to be"
+      ]
+     ]
+    },
+    {
+     "sentence": "The new law ___ (expect) to come into force next year, and it ___ (say) to be very strict.",
+     "blanks": [
+      [
+       "is expected"
+      ],
+      [
+       "is said"
+      ]
+     ]
+    },
+    {
+     "sentence": "The pyramids ___ (think, vorher: build) by paid workers, not by slaves, as ___ (once / believe).",
+     "blanks": [
+      [
+       "are thought to have been built"
+      ],
+      [
+       "was once believed"
+      ]
+     ]
+    },
+    {
+     "sentence": "The company ___ (report, im Verlauf: plan) to cut 500 jobs.",
+     "answers": [
+      "is reported to be planning"
+     ]
+    }
+   ]
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "___ said that the hotel is haunted.",
+     "options": [
+      "He is",
+      "It is",
+      "There is"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The hotel is said ___ haunted.",
+     "options": [
+      "that it is",
+      "to be",
+      "being"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He is believed ___ the money last year.",
+     "options": [
+      "to steal",
+      "to have stolen",
+      "stealing"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She is thought ___ on a new film at the moment.",
+     "options": [
+      "to work",
+      "to be working",
+      "to have worked"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "He is said that he is rich.",
+      "He is said to be rich.",
+      "It is said him to be rich."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The earth ___ to be flat in the Middle Ages.",
+     "options": [
+      "is thought",
+      "was thought",
+      "thinks"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "It ___ that prices will rise.",
+     "options": [
+      "expects",
+      "is expected",
+      "is expecting"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The ship is reported ___ in the storm.",
+     "options": [
+      "to sink",
+      "sinking",
+      "to have sunk"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Why do newspapers use these structures?",
+     "options": [
+      "to sound informal",
+      "to report without saying who exactly claims something",
+      "to make texts longer"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The singer ___ known to have a big collection of cars.",
+     "options": [
+      "is",
+      "has",
+      "was been"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "People believe she is the best player. → She ___ the best player.",
+     "options": [
+      "is believing to be",
+      "is believed to be",
+      "believed to be"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It ___ that the castle was built in 1200.",
+     "options": [
+      "thinks",
+      "is thought",
+      "is thinking"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "He is said that he is rich.",
+     "wrong": [
+      3,
+      5
+     ],
+     "answers": [
+      "to be"
+     ]
+    },
+    {
+     "sentence": "It says that the castle is haunted.",
+     "wrong": 1,
+     "answers": [
+      "is said"
+     ]
+    },
+    {
+     "sentence": "The thief is believed to escape yesterday.",
+     "wrong": 5,
+     "answers": [
+      "have escaped"
+     ]
+    },
+    {
+     "sentence": "She is thought to work on a new album at the moment.",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "to be working"
+     ]
+    },
+    {
+     "sentence": "The earth is thought to be flat in the Middle Ages.",
+     "wrong": 2,
+     "answers": [
+      "was"
+     ]
+    },
+    {
+     "sentence": "Prices are expected rising next year.",
+     "wrong": 3,
+     "answers": [
+      "to rise"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "It is said",
+     "right": "that the castle is haunted."
+    },
+    {
+     "left": "The castle is said",
+     "right": "to be over 800 years old."
+    },
+    {
+     "left": "The thief is believed",
+     "right": "to have escaped through a window."
+    },
+    {
+     "left": "The singer is thought",
+     "right": "to be working on a new album."
+    },
+    {
+     "left": "In the past, the earth was thought",
+     "right": "to be flat."
+    },
+    {
+     "left": "Prices are expected",
+     "right": "to rise next year."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "title": "In einer Diskussion höflich widersprechen",
+ "type": "dialog",
+ "grade": 9,
+ "sets": [
+  {
+   "title": "In einer Diskussion höflich widersprechen",
+   "situation": "In eurer Klasse wird über ein Handyverbot an der Schule diskutiert.",
+   "lines": [
+    {
+     "who": "Jake",
+     "text": "I think phones should be banned completely at school. They're just a distraction."
+    },
+    {
+     "who": "you",
+     "options": [
+      "I see your point, but I'm not sure I agree. Phones can be useful for research.",
+      "That's stupid. You are wrong.",
+      "I agree with you, but I think you are wrong."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Jake",
+     "text": "Research? Most people just use them for social media."
+    },
+    {
+     "who": "you",
+     "options": [
+      "That may be true, but a complete ban seems a bit extreme to me.",
+      "That is maybe true but I mean not so.",
+      "Yes. No. Maybe."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Jake",
+     "text": "So what would you suggest?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "What about allowing them only in certain lessons?",
+      "I suggest that we make nothing.",
+      "You should suggest something."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Jake",
+     "text": "Hmm, that sounds like a reasonable compromise."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Exactly – that way we get the advantages without the distraction.",
+      "Exactly – that way we have the advantages without distract.",
+      "Yes, I always win discussions."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

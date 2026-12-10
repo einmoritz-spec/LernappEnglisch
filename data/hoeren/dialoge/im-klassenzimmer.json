@@ -1,0 +1,65 @@
+{
+ "title": "Der erste Schultag",
+ "type": "dialog",
+ "grade": 5,
+ "sets": [
+  {
+   "title": "Der erste Schultag",
+   "situation": "Du bist neu in der Klasse und sprichst mit Emily.",
+   "lines": [
+    {
+     "who": "Emily",
+     "text": "Hi! Are you new here?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, I am. I'm Paul.",
+      "Yes, I'm new. My name are Paul.",
+      "No, I'm not here."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Emily",
+     "text": "Nice to meet you, Paul. Where are you from?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'm from Leipzig. And you?",
+      "I come of Leipzig.",
+      "I'm twelve years old."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Emily",
+     "text": "I'm from here. Do you like our school?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, it's really nice.",
+      "Yes, I do like it not.",
+      "It's ten o'clock."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Emily",
+     "text": "Do you want to sit next to me?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Sure, thanks!",
+      "Yes, I want sit.",
+      "No problem, goodbye!"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

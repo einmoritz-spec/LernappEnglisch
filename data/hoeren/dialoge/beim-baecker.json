@@ -1,0 +1,65 @@
+{
+ "title": "Einkaufen beim Bäcker",
+ "type": "dialog",
+ "grade": 5,
+ "sets": [
+  {
+   "title": "Einkaufen beim Bäcker",
+   "situation": "Du kaufst in einer Bäckerei in London ein.",
+   "lines": [
+    {
+     "who": "Shop assistant",
+     "text": "Good morning! What can I get you?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Can I have two rolls, please?",
+      "Give me two rolls.",
+      "I want two roll."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Shop assistant",
+     "text": "Of course. Anything else?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, a piece of chocolate cake, please.",
+      "Yes, a piece chocolate cake.",
+      "No, I don't like you."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Shop assistant",
+     "text": "That's three pounds twenty."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Here you are.",
+      "Here are you.",
+      "That's too much, no!"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Shop assistant",
+     "text": "Thank you. Have a nice day!"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thanks, you too!",
+      "Thanks, me too!",
+      "Yes, I have."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}
