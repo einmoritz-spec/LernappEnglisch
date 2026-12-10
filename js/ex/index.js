@@ -10,8 +10,9 @@ import { dictation, minpairs } from './audio.js';
 import { verbtable } from './verbtable.js';
 import { spot } from './spot.js';
 import { dialog } from './dialog.js';
+import { generator } from './generator.js';
 
-export const FORMATS = { sentences, gaptext, mc, truefalse, mcreason, match, order, anagram, free, deen, sort, speed, dictation, minpairs, verbtable, spot, dialog };
+export const FORMATS = { sentences, gaptext, mc, truefalse, mcreason, match, order, anagram, free, deen, sort, speed, dictation, minpairs, verbtable, spot, dialog, generator };
 
 export function renderSet(format, set, ctx){
   const fn = FORMATS[format];

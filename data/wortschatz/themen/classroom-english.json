@@ -1,0 +1,106 @@
+{
+ "title": "Classroom English",
+ "grade": 5,
+ "words": [
+  {
+   "en": "Can you help me, please?",
+   "de": "Kannst du / Können Sie mir bitte helfen?",
+   "example": "[Can you help me, please]? I don't understand the task."
+  },
+  {
+   "en": "How do you say … in English?",
+   "de": "Wie sagt man … auf Englisch?",
+   "example": "[How do you say] „Hausaufgaben“ in English? – Homework."
+  },
+  {
+   "en": "What does … mean?",
+   "de": "Was bedeutet …?",
+   "example": "[What does] \"curious\" mean?"
+  },
+  {
+   "en": "Can you say that again, please?",
+   "de": "Können Sie das bitte wiederholen?",
+   "example": "Sorry, [can you say that again, please]?"
+  },
+  {
+   "en": "I don't understand.",
+   "de": "Ich verstehe das nicht.",
+   "example": "Sorry, [I don't understand]."
+  },
+  {
+   "en": "I don't know.",
+   "de": "Ich weiß es nicht.",
+   "example": "[I don't know] the answer."
+  },
+  {
+   "en": "Can I go to the toilet, please?",
+   "de": "Darf ich bitte auf die Toilette gehen?",
+   "example": "[Can I go to the toilet, please]?"
+  },
+  {
+   "en": "Sorry, I'm late.",
+   "de": "Entschuldigung, ich bin zu spät.",
+   "example": "[Sorry, I'm late]. The bus didn't come."
+  },
+  {
+   "en": "I've forgotten my book.",
+   "de": "Ich habe mein Buch vergessen.",
+   "example": "Sorry, [I've forgotten my book]."
+  },
+  {
+   "en": "Can I open the window?",
+   "de": "Darf ich das Fenster öffnen?",
+   "example": "It's hot. [Can I open the window]?"
+  },
+  {
+   "en": "Whose turn is it?",
+   "de": "Wer ist dran?",
+   "example": "[Whose turn is it]? – It's yours."
+  },
+  {
+   "en": "It's my turn.",
+   "de": "Ich bin dran.",
+   "example": "[It's my turn] to read."
+  },
+  {
+   "en": "Work with a partner.",
+   "de": "Arbeitet zu zweit.",
+   "example": "[Work with a partner] and compare your answers."
+  },
+  {
+   "en": "Listen and repeat.",
+   "de": "Hört zu und sprecht nach.",
+   "example": "[Listen and repeat] the words."
+  },
+  {
+   "en": "Fill in the gaps.",
+   "de": "Füllt die Lücken aus.",
+   "example": "[Fill in the gaps] with the correct words."
+  },
+  {
+   "en": "Match the words.",
+   "de": "Ordnet die Wörter zu.",
+   "example": "[Match the words] and the pictures."
+  },
+  {
+   "en": "Tick the right answer.",
+   "de": "Kreuzt die richtige Antwort an.",
+   "example": "[Tick the right answer]."
+  },
+  {
+   "en": "What page are we on?",
+   "de": "Auf welcher Seite sind wir?",
+   "example": "Sorry, [what page are we on]?"
+  },
+  {
+   "en": "Can you spell that, please?",
+   "de": "Können Sie das bitte buchstabieren?",
+   "example": "[Can you spell that, please]?"
+  },
+  {
+   "en": "I've finished.",
+   "de": "Ich bin fertig.",
+   "example": "[I've finished]. What should I do now?"
+  }
+ ]
+}

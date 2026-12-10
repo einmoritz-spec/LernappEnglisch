@@ -1,0 +1,11 @@
+{
+ "title": "if-Sätze-Generator",
+ "type": "generator",
+ "instruction": "Immer neue if-Sätze: Setze die fehlende Form ein.",
+ "sets": [
+  {
+   "title": "if-Sätze",
+   "mode": "if"
+  }
+ ]
+}

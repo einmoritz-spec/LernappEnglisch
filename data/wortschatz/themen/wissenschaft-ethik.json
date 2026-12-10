@@ -1,0 +1,106 @@
+{
+ "title": "Science & Ethics",
+ "grade": 12,
+ "words": [
+  {
+   "en": "bioethics",
+   "de": "Bioethik",
+   "example": "[Bioethics] deals with questions of life and medicine."
+  },
+  {
+   "en": "gene editing",
+   "de": "Genomeditierung",
+   "example": "[Gene editing] could cure hereditary diseases."
+  },
+  {
+   "en": "embryo",
+   "de": "Embryo",
+   "example": "Changes to an [embryo] are passed on."
+  },
+  {
+   "en": "designer baby",
+   "de": "Designerbaby",
+   "example": "Critics warn against [designer babies]."
+  },
+  {
+   "en": "hereditary disease",
+   "de": "Erbkrankheit",
+   "example": "Cystic fibrosis is a [hereditary disease]."
+  },
+  {
+   "en": "to clone",
+   "de": "klonen",
+   "example": "Dolly the sheep was the first [cloned] mammal."
+  },
+  {
+   "en": "animal testing",
+   "de": "Tierversuche",
+   "example": "[Animal testing] is banned for cosmetics in the EU."
+  },
+  {
+   "en": "organ donation",
+   "de": "Organspende",
+   "example": "Should [organ donation] be the default?"
+  },
+  {
+   "en": "artificial intelligence",
+   "de": "künstliche Intelligenz",
+   "example": "Who is responsible when [artificial intelligence] makes mistakes?"
+  },
+  {
+   "en": "algorithm",
+   "de": "Algorithmus",
+   "example": "An [algorithm] decides what you see online."
+  },
+  {
+   "en": "data protection",
+   "de": "Datenschutz",
+   "example": "[Data protection] laws are strict in the EU."
+  },
+  {
+   "en": "surveillance",
+   "de": "Überwachung",
+   "example": "Facial recognition makes mass [surveillance] possible."
+  },
+  {
+   "en": "to regulate",
+   "de": "regulieren",
+   "example": "Governments must [regulate] new technologies."
+  },
+  {
+   "en": "consent",
+   "de": "Einwilligung",
+   "example": "Patients must give their [consent]."
+  },
+  {
+   "en": "slippery slope",
+   "de": "Dammbruch",
+   "example": "Critics see a [slippery slope] towards designer babies."
+  },
+  {
+   "en": "to play God",
+   "de": "Gott spielen",
+   "example": "Some say scientists should not [play God]."
+  },
+  {
+   "en": "moral dilemma",
+   "de": "moralisches Dilemma",
+   "example": "Doctors often face a [moral dilemma]."
+  },
+  {
+   "en": "unintended consequences",
+   "de": "unbeabsichtigte Folgen",
+   "example": "New technologies can have [unintended consequences]."
+  },
+  {
+   "en": "to weigh risks against benefits",
+   "de": "Risiken gegen Nutzen abwägen",
+   "example": "We must [weigh risks against benefits]."
+  },
+  {
+   "en": "scientific breakthrough",
+   "de": "wissenschaftlicher Durchbruch",
+   "example": "CRISPR was a [scientific breakthrough]."
+  }
+ ]
+}

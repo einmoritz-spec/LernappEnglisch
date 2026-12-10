@@ -1,18 +1,216 @@
 {
-  "title": "Schule & Alltag",
-  "grade": 5,
-  "words": [
-    {"en": "school", "de": "Schule", "example": "My little brother starts [school] next year."},
-    {"en": "teacher", "de": "Lehrer / Lehrerin", "example": "Our English [teacher] comes from Ireland."},
-    {"en": "classroom", "de": "Klassenzimmer", "example": "There are 28 desks in our [classroom]."},
-    {"en": "homework", "de": "Hausaufgabe", "example": "I always do my [homework] after lunch."},
-    {"en": "timetable", "de": "Stundenplan", "example": "Let's check the [timetable] — do we have PE today?"},
-    {"en": "break", "de": "Pause", "example": "We play football in the [break]."},
-    {"en": "subject", "de": "Schulfach", "example": "My favourite [subject] is biology."},
-    {"en": "pencil case", "de": "Federmäppchen", "example": "I can't find my pens — where is my [pencil case]?"},
-    {"en": "exercise book", "de": "Heft", "example": "Write the new words in your [exercise book]."},
-    {"en": "exam", "de": "Klassenarbeit / Prüfung", "example": "We have a maths [exam] on Friday."},
-    {"en": "to learn", "de": "lernen", "example": "I want to [learn] how to play the piano."},
-    {"en": "to forget", "de": "vergessen", "example": "Don't [forget] your sports bag!"}
-  ]
+ "title": "Schule & Alltag",
+ "grade": 5,
+ "words": [
+  {
+   "en": "school",
+   "de": "Schule",
+   "example": "My little brother starts [school] next year."
+  },
+  {
+   "en": "teacher",
+   "de": "Lehrer / Lehrerin",
+   "example": "Our English [teacher] comes from Ireland."
+  },
+  {
+   "en": "classroom",
+   "de": "Klassenzimmer",
+   "example": "There are 28 desks in our [classroom]."
+  },
+  {
+   "en": "homework",
+   "de": "Hausaufgabe",
+   "example": "I always do my [homework] after lunch."
+  },
+  {
+   "en": "timetable",
+   "de": "Stundenplan",
+   "example": "Let's check the [timetable] — do we have PE today?"
+  },
+  {
+   "en": "break",
+   "de": "Pause",
+   "example": "We play football in the [break]."
+  },
+  {
+   "en": "subject",
+   "de": "Schulfach",
+   "example": "My favourite [subject] is biology."
+  },
+  {
+   "en": "pencil case",
+   "de": "Federmäppchen",
+   "example": "I can't find my pens — where is my [pencil case]?"
+  },
+  {
+   "en": "exercise book",
+   "de": "Heft",
+   "example": "Write the new words in your [exercise book]."
+  },
+  {
+   "en": "exam",
+   "de": "Klassenarbeit / Prüfung",
+   "example": "We have a maths [exam] on Friday."
+  },
+  {
+   "en": "to learn",
+   "de": "lernen",
+   "example": "I want to [learn] how to play the piano."
+  },
+  {
+   "en": "to forget",
+   "de": "vergessen",
+   "example": "Don't [forget] your sports bag!"
+  },
+  {
+   "en": "pupil",
+   "de": "Schüler(in)",
+   "example": "There are 28 [pupils] in my class."
+  },
+  {
+   "en": "headteacher",
+   "de": "Schulleiter(in)",
+   "example": "The [headteacher] gave a speech."
+  },
+  {
+   "en": "lesson",
+   "de": "Unterrichtsstunde",
+   "example": "Our first [lesson] is maths."
+  },
+  {
+   "en": "ruler",
+   "de": "Lineal",
+   "example": "Draw a line with a [ruler]."
+  },
+  {
+   "en": "rubber",
+   "de": "Radiergummi",
+   "example": "Can I borrow your [rubber]?"
+  },
+  {
+   "en": "pen",
+   "de": "Stift, Füller",
+   "example": "Write your name with a [pen]."
+  },
+  {
+   "en": "pencil",
+   "de": "Bleistift",
+   "example": "Use a [pencil] for drawing."
+  },
+  {
+   "en": "schoolbag",
+   "de": "Schultasche",
+   "example": "My [schoolbag] is very heavy."
+  },
+  {
+   "en": "board",
+   "de": "Tafel",
+   "example": "The teacher writes on the [board]."
+  },
+  {
+   "en": "desk",
+   "de": "Schreibtisch, Pult",
+   "example": "Put your books on your [desk]."
+  },
+  {
+   "en": "canteen",
+   "de": "Mensa, Kantine",
+   "example": "We eat lunch in the [canteen]."
+  },
+  {
+   "en": "playground",
+   "de": "Schulhof, Spielplatz",
+   "example": "The children play in the [playground]."
+  },
+  {
+   "en": "uniform",
+   "de": "Schuluniform",
+   "example": "In Britain, most pupils wear a school [uniform]."
+  },
+  {
+   "en": "to answer",
+   "de": "antworten",
+   "example": "Can you [answer] the question?"
+  },
+  {
+   "en": "to ask",
+   "de": "fragen",
+   "example": "Don't be afraid to [ask]."
+  },
+  {
+   "en": "to listen",
+   "de": "zuhören",
+   "example": "Please [listen] carefully."
+  },
+  {
+   "en": "to repeat",
+   "de": "wiederholen",
+   "example": "Could you [repeat] that, please?"
+  },
+  {
+   "en": "to spell",
+   "de": "buchstabieren",
+   "example": "How do you [spell] your name?"
+  },
+  {
+   "en": "mistake",
+   "de": "Fehler",
+   "example": "I made a [mistake] in my test."
+  },
+  {
+   "en": "mark",
+   "de": "Note",
+   "example": "She got a good [mark] in English."
+  },
+  {
+   "en": "test",
+   "de": "Test, Arbeit",
+   "example": "We have a vocabulary [test] tomorrow."
+  },
+  {
+   "en": "to get up",
+   "de": "aufstehen",
+   "example": "I [get up] at half past six."
+  },
+  {
+   "en": "to have a shower",
+   "de": "duschen",
+   "example": "I [have a shower] every morning."
+  },
+  {
+   "en": "to brush your teeth",
+   "de": "Zähne putzen",
+   "example": "Don't forget to [brush your teeth]."
+  },
+  {
+   "en": "to go to bed",
+   "de": "ins Bett gehen",
+   "example": "I [go to bed] at nine."
+  },
+  {
+   "en": "always",
+   "de": "immer",
+   "example": "He is [always] late."
+  },
+  {
+   "en": "usually",
+   "de": "normalerweise",
+   "example": "I [usually] walk to school."
+  },
+  {
+   "en": "often",
+   "de": "oft",
+   "example": "We [often] play football after school."
+  },
+  {
+   "en": "sometimes",
+   "de": "manchmal",
+   "example": "I [sometimes] take the bus."
+  },
+  {
+   "en": "never",
+   "de": "nie",
+   "example": "She [never] eats meat."
+  }
+ ]
 }

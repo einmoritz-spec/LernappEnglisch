@@ -546,3 +546,14 @@ body.no-sub{--sub:0px}
 .source svg.pic{width:100%;height:auto;stroke:none;fill:initial;stroke-width:0}
 .speed-text{font-size:16.5px;line-height:1.6;background:var(--surface-2);border:1px solid var(--line);padding:12px 16px;border-radius:10px;margin:0 0 10px;white-space:pre-line}
 .speed-q.small{font-size:20px}
+/* Satz-Generator */
+.gen-levels{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.chip-btn{border:1px solid var(--line-strong);background:#fff;border-radius:999px;padding:4px 13px;font-size:14px;cursor:pointer;color:var(--ink)}
+.chip-btn.on{background:var(--navy-800);border-color:var(--navy-800);color:#fff}
+.gen-stats{font-size:14px;color:var(--muted);margin-bottom:6px}
+.gen-sentence{font-size:21px;line-height:1.9;margin:6px 0 4px}
+.gen-sentence .blank{min-width:150px;width:16ch}
+.gen-fb{border-radius:10px;padding:10px 14px;font-size:15.5px;display:flex;flex-direction:column;gap:3px;margin-top:8px}
+.gen-fb span{font-size:13.5px;color:var(--muted)}
+.gen-fb.good{background:var(--ok-bg);color:var(--ok)}
+.gen-fb.bad{background:var(--bad-bg);color:var(--bad)}

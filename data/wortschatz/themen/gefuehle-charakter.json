@@ -1,26 +1,126 @@
 {
-  "title": "Gefühle & Charakter",
-  "grade": 8,
-  "words": [
-    {"en": "confident", "de": "selbstbewusst", "example": "She gave a [confident] speech in front of the whole school."},
-    {"en": "shy", "de": "schüchtern", "example": "My little brother is [shy] with strangers."},
-    {"en": "jealous", "de": "eifersüchtig", "example": "He was [jealous] of his friend's new bike."},
-    {"en": "embarrassed", "de": "peinlich berührt", "example": "I was so [embarrassed] when I fell on stage."},
-    {"en": "proud", "de": "stolz", "example": "My parents are [proud] of me."},
-    {"en": "ashamed", "de": "beschämt", "example": "He was [ashamed] of his rude behaviour."},
-    {"en": "generous", "de": "großzügig", "example": "My grandpa is very [generous] — he always shares."},
-    {"en": "selfish", "de": "egoistisch", "example": "Don't be so [selfish]! Share the sweets."},
-    {"en": "reliable", "de": "zuverlässig", "example": "You can count on her — she's very [reliable]."},
-    {"en": "stubborn", "de": "stur, dickköpfig", "example": "He's too [stubborn] to admit he's wrong."},
-    {"en": "honest", "de": "ehrlich", "example": "Thank you for your [honest] answer."},
-    {"en": "curious", "de": "neugierig", "example": "Cats are very [curious] animals."},
-    {"en": "anxious", "de": "ängstlich, besorgt", "example": "She felt [anxious] before the exam."},
-    {"en": "relieved", "de": "erleichtert", "example": "I was [relieved] when I found my phone."},
-    {"en": "disappointed", "de": "enttäuscht", "example": "We were [disappointed] that the trip was cancelled."},
-    {"en": "to trust someone", "de": "jemandem vertrauen", "example": "You can [trust] me — I won't tell anyone."},
-    {"en": "to argue", "de": "streiten", "example": "My brother and I often [argue] about the TV."},
-    {"en": "to apologize", "de": "sich entschuldigen", "example": "You should [apologize] to your sister."},
-    {"en": "to forgive", "de": "vergeben, verzeihen", "example": "Can you ever [forgive] me?"},
-    {"en": "mood", "de": "Stimmung, Laune", "example": "She's in a good [mood] today."}
-  ]
+ "title": "Gefühle & Charakter",
+ "grade": 8,
+ "words": [
+  {
+   "en": "confident",
+   "de": "selbstbewusst",
+   "example": "She gave a [confident] speech in front of the whole school."
+  },
+  {
+   "en": "shy",
+   "de": "schüchtern",
+   "example": "My little brother is [shy] with strangers."
+  },
+  {
+   "en": "jealous",
+   "de": "eifersüchtig",
+   "example": "He was [jealous] of his friend's new bike."
+  },
+  {
+   "en": "embarrassed",
+   "de": "peinlich berührt",
+   "example": "I was so [embarrassed] when I fell on stage."
+  },
+  {
+   "en": "proud",
+   "de": "stolz",
+   "example": "My parents are [proud] of me."
+  },
+  {
+   "en": "ashamed",
+   "de": "beschämt",
+   "example": "He was [ashamed] of his rude behaviour."
+  },
+  {
+   "en": "generous",
+   "de": "großzügig",
+   "example": "My grandpa is very [generous] — he always shares."
+  },
+  {
+   "en": "selfish",
+   "de": "egoistisch",
+   "example": "Don't be so [selfish]! Share the sweets."
+  },
+  {
+   "en": "reliable",
+   "de": "zuverlässig",
+   "example": "You can count on her — she's very [reliable]."
+  },
+  {
+   "en": "stubborn",
+   "de": "stur, dickköpfig",
+   "example": "He's too [stubborn] to admit he's wrong."
+  },
+  {
+   "en": "honest",
+   "de": "ehrlich",
+   "example": "Thank you for your [honest] answer."
+  },
+  {
+   "en": "curious",
+   "de": "neugierig",
+   "example": "Cats are very [curious] animals."
+  },
+  {
+   "en": "anxious",
+   "de": "ängstlich, besorgt",
+   "example": "She felt [anxious] before the exam."
+  },
+  {
+   "en": "relieved",
+   "de": "erleichtert",
+   "example": "I was [relieved] when I found my phone."
+  },
+  {
+   "en": "disappointed",
+   "de": "enttäuscht",
+   "example": "We were [disappointed] that the trip was cancelled."
+  },
+  {
+   "en": "to trust someone",
+   "de": "jemandem vertrauen",
+   "example": "You can [trust] me — I won't tell anyone."
+  },
+  {
+   "en": "to argue",
+   "de": "streiten",
+   "example": "My brother and I often [argue] about the TV."
+  },
+  {
+   "en": "to apologize",
+   "de": "sich entschuldigen",
+   "example": "You should [apologize] to your sister."
+  },
+  {
+   "en": "to forgive",
+   "de": "vergeben, verzeihen",
+   "example": "Can you ever [forgive] me?"
+  },
+  {
+   "en": "mood",
+   "de": "Stimmung, Laune",
+   "example": "She's in a good [mood] today."
+  },
+  {
+   "en": "patient",
+   "de": "geduldig",
+   "example": "A good teacher is [patient]."
+  },
+  {
+   "en": "moody",
+   "de": "launisch",
+   "example": "Teenagers are sometimes [moody]."
+  },
+  {
+   "en": "to cheer up",
+   "de": "aufheitern",
+   "example": "Let's [cheer her up]."
+  },
+  {
+   "en": "to calm down",
+   "de": "sich beruhigen",
+   "example": "Take a deep breath and [calm down]."
+  }
+ ]
 }

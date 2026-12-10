@@ -101,6 +101,116 @@
    "en": "to return",
    "de": "zurückgeben, umtauschen",
    "example": "I want to [return] this jumper – it has a hole."
+  },
+  {
+   "en": "shirt",
+   "de": "Hemd",
+   "example": "He wore a white [shirt]."
+  },
+  {
+   "en": "T-shirt",
+   "de": "T-Shirt",
+   "example": "It's hot – I'll wear a [T-shirt]."
+  },
+  {
+   "en": "jeans",
+   "de": "Jeans",
+   "example": "These [jeans] are too long."
+  },
+  {
+   "en": "shorts",
+   "de": "kurze Hose",
+   "example": "Kids wear [shorts] in summer."
+  },
+  {
+   "en": "coat",
+   "de": "Mantel",
+   "example": "Put on your [coat], it's cold."
+  },
+  {
+   "en": "hat",
+   "de": "Hut, Mütze",
+   "example": "She is wearing a red [hat]."
+  },
+  {
+   "en": "scarf",
+   "de": "Schal",
+   "example": "My grandma knitted me a [scarf]."
+  },
+  {
+   "en": "gloves",
+   "de": "Handschuhe",
+   "example": "I need [gloves] in winter."
+  },
+  {
+   "en": "socks",
+   "de": "Socken",
+   "example": "Where are my blue [socks]?"
+  },
+  {
+   "en": "trainers",
+   "de": "Turnschuhe",
+   "example": "I need new [trainers] for PE."
+  },
+  {
+   "en": "boots",
+   "de": "Stiefel",
+   "example": "Wear [boots] when it snows."
+  },
+  {
+   "en": "hoodie",
+   "de": "Kapuzenpullover",
+   "example": "He always wears a black [hoodie]."
+  },
+  {
+   "en": "to wear",
+   "de": "tragen (Kleidung)",
+   "example": "What are you [wearing] to the party?"
+  },
+  {
+   "en": "to put on",
+   "de": "anziehen",
+   "example": "[Put on] your jacket."
+  },
+  {
+   "en": "to take off",
+   "de": "ausziehen",
+   "example": "[Take off] your shoes, please."
+  },
+  {
+   "en": "fashion",
+   "de": "Mode",
+   "example": "She is interested in [fashion]."
+  },
+  {
+   "en": "shopping centre",
+   "de": "Einkaufszentrum",
+   "example": "Let's meet at the [shopping centre]."
+  },
+  {
+   "en": "bakery",
+   "de": "Bäckerei",
+   "example": "I bought rolls at the [bakery]."
+  },
+  {
+   "en": "money",
+   "de": "Geld",
+   "example": "I haven't got enough [money]."
+  },
+  {
+   "en": "to cost",
+   "de": "kosten",
+   "example": "How much does it [cost]?"
+  },
+  {
+   "en": "to spend",
+   "de": "ausgeben",
+   "example": "Don't [spend] all your money."
+  },
+  {
+   "en": "pocket money",
+   "de": "Taschengeld",
+   "example": "I get ten euros [pocket money] a week."
   }
  ]
 }

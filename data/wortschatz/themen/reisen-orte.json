@@ -1,16 +1,206 @@
 {
-  "title": "Reisen & Orte",
-  "grade": 6,
-  "words": [
-    {"en": "country", "de": "Land", "example": "Canada is a very big [country]."},
-    {"en": "journey", "de": "Reise", "example": "The [journey] to Scotland took nine hours."},
-    {"en": "airport", "de": "Flughafen", "example": "We have to be at the [airport] two hours early."},
-    {"en": "suitcase", "de": "Koffer", "example": "My [suitcase] is too heavy!"},
-    {"en": "map", "de": "Karte", "example": "Can you show me the way on the [map]?"},
-    {"en": "foreign", "de": "fremd / ausländisch", "example": "It's exciting to speak a [foreign] language on holiday."},
-    {"en": "to explore", "de": "erkunden", "example": "Let's [explore] the old town this afternoon."},
-    {"en": "coast", "de": "Küste", "example": "We spent a week on the [coast] of Cornwall."},
-    {"en": "village", "de": "Dorf", "example": "My grandparents live in a small [village]."},
-    {"en": "souvenir", "de": "Andenken", "example": "I bought a little bus as a [souvenir]."}
-  ]
+ "title": "Reisen & Orte",
+ "grade": 6,
+ "words": [
+  {
+   "en": "country",
+   "de": "Land",
+   "example": "Canada is a very big [country]."
+  },
+  {
+   "en": "journey",
+   "de": "Reise",
+   "example": "The [journey] to Scotland took nine hours."
+  },
+  {
+   "en": "airport",
+   "de": "Flughafen",
+   "example": "We have to be at the [airport] two hours early."
+  },
+  {
+   "en": "suitcase",
+   "de": "Koffer",
+   "example": "My [suitcase] is too heavy!"
+  },
+  {
+   "en": "map",
+   "de": "Karte",
+   "example": "Can you show me the way on the [map]?"
+  },
+  {
+   "en": "foreign",
+   "de": "fremd / ausländisch",
+   "example": "It's exciting to speak a [foreign] language on holiday."
+  },
+  {
+   "en": "to explore",
+   "de": "erkunden",
+   "example": "Let's [explore] the old town this afternoon."
+  },
+  {
+   "en": "coast",
+   "de": "Küste",
+   "example": "We spent a week on the [coast] of Cornwall."
+  },
+  {
+   "en": "village",
+   "de": "Dorf",
+   "example": "My grandparents live in a small [village]."
+  },
+  {
+   "en": "souvenir",
+   "de": "Andenken",
+   "example": "I bought a little bus as a [souvenir]."
+  },
+  {
+   "en": "holiday",
+   "de": "Urlaub, Ferien",
+   "example": "We went to Spain on [holiday]."
+  },
+  {
+   "en": "trip",
+   "de": "Ausflug, Reise",
+   "example": "Our class went on a [trip] to London."
+  },
+  {
+   "en": "to travel",
+   "de": "reisen",
+   "example": "I love to [travel]."
+  },
+  {
+   "en": "plane",
+   "de": "Flugzeug",
+   "example": "We went there by [plane]."
+  },
+  {
+   "en": "train",
+   "de": "Zug",
+   "example": "The [train] was late."
+  },
+  {
+   "en": "ship",
+   "de": "Schiff",
+   "example": "The [ship] left the harbour."
+  },
+  {
+   "en": "ferry",
+   "de": "Fähre",
+   "example": "We took the [ferry] to Ireland."
+  },
+  {
+   "en": "ticket",
+   "de": "Fahrkarte",
+   "example": "I bought a return [ticket]."
+  },
+  {
+   "en": "passport",
+   "de": "Reisepass",
+   "example": "Don't forget your [passport]."
+  },
+  {
+   "en": "hotel",
+   "de": "Hotel",
+   "example": "Our [hotel] was near the beach."
+  },
+  {
+   "en": "campsite",
+   "de": "Campingplatz",
+   "example": "We stayed at a [campsite]."
+  },
+  {
+   "en": "tent",
+   "de": "Zelt",
+   "example": "We slept in a [tent]."
+  },
+  {
+   "en": "beach",
+   "de": "Strand",
+   "example": "We spent the day at the [beach]."
+  },
+  {
+   "en": "sea",
+   "de": "Meer",
+   "example": "The [sea] was cold."
+  },
+  {
+   "en": "island",
+   "de": "Insel",
+   "example": "Mallorca is an [island]."
+  },
+  {
+   "en": "city",
+   "de": "Großstadt",
+   "example": "London is a huge [city]."
+  },
+  {
+   "en": "capital",
+   "de": "Hauptstadt",
+   "example": "Berlin is the [capital] of Germany."
+  },
+  {
+   "en": "sights",
+   "de": "Sehenswürdigkeiten",
+   "example": "We saw all the [sights] of Paris."
+  },
+  {
+   "en": "to pack",
+   "de": "packen",
+   "example": "Have you [packed] your suitcase?"
+  },
+  {
+   "en": "to arrive",
+   "de": "ankommen",
+   "example": "We [arrived] at midnight."
+  },
+  {
+   "en": "to leave",
+   "de": "abreisen, verlassen",
+   "example": "The bus [leaves] at eight."
+  },
+  {
+   "en": "abroad",
+   "de": "im Ausland",
+   "example": "Have you ever been [abroad]?"
+  },
+  {
+   "en": "tourist",
+   "de": "Tourist(in)",
+   "example": "The town is full of [tourists]."
+  },
+  {
+   "en": "guide",
+   "de": "Reiseführer(in)",
+   "example": "Our [guide] showed us the castle."
+  },
+  {
+   "en": "postcard",
+   "de": "Postkarte",
+   "example": "I sent my grandma a [postcard]."
+  },
+  {
+   "en": "to book",
+   "de": "buchen",
+   "example": "We [booked] the hotel online."
+  },
+  {
+   "en": "luggage",
+   "de": "Gepäck",
+   "example": "Our [luggage] got lost."
+  },
+  {
+   "en": "youth hostel",
+   "de": "Jugendherberge",
+   "example": "We stayed in a [youth hostel]."
+  },
+  {
+   "en": "sightseeing",
+   "de": "Besichtigungen",
+   "example": "We did some [sightseeing] in Rome."
+  },
+  {
+   "en": "to take photos",
+   "de": "Fotos machen",
+   "example": "I [took lots of photos] in London."
+  }
+ ]
 }

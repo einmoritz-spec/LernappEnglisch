@@ -1,0 +1,156 @@
+{
+ "title": "Haus & Wohnen",
+ "grade": 5,
+ "words": [
+  {
+   "en": "house",
+   "de": "Haus",
+   "example": "We live in a small [house]."
+  },
+  {
+   "en": "flat",
+   "de": "Wohnung",
+   "example": "They have a [flat] in the city centre."
+  },
+  {
+   "en": "room",
+   "de": "Zimmer",
+   "example": "My [room] is upstairs."
+  },
+  {
+   "en": "kitchen",
+   "de": "Küche",
+   "example": "Mum is cooking in the [kitchen]."
+  },
+  {
+   "en": "living room",
+   "de": "Wohnzimmer",
+   "example": "We watch TV in the [living room]."
+  },
+  {
+   "en": "bedroom",
+   "de": "Schlafzimmer",
+   "example": "My [bedroom] is small but cosy."
+  },
+  {
+   "en": "bathroom",
+   "de": "Badezimmer",
+   "example": "The [bathroom] is next to my room."
+  },
+  {
+   "en": "garden",
+   "de": "Garten",
+   "example": "We have apple trees in our [garden]."
+  },
+  {
+   "en": "stairs",
+   "de": "Treppe",
+   "example": "Go up the [stairs]."
+  },
+  {
+   "en": "floor",
+   "de": "Boden; Stockwerk",
+   "example": "My clothes are on the [floor]."
+  },
+  {
+   "en": "wall",
+   "de": "Wand",
+   "example": "There are posters on the [wall]."
+  },
+  {
+   "en": "window",
+   "de": "Fenster",
+   "example": "Open the [window], please."
+  },
+  {
+   "en": "door",
+   "de": "Tür",
+   "example": "Close the [door]."
+  },
+  {
+   "en": "bed",
+   "de": "Bett",
+   "example": "I make my [bed] every morning."
+  },
+  {
+   "en": "chair",
+   "de": "Stuhl",
+   "example": "Sit on this [chair]."
+  },
+  {
+   "en": "table",
+   "de": "Tisch",
+   "example": "Dinner is on the [table]."
+  },
+  {
+   "en": "cupboard",
+   "de": "Schrank",
+   "example": "The cups are in the [cupboard]."
+  },
+  {
+   "en": "wardrobe",
+   "de": "Kleiderschrank",
+   "example": "Hang your clothes in the [wardrobe]."
+  },
+  {
+   "en": "shelf / shelves",
+   "de": "Regal(e)",
+   "example": "My books are on the [shelf]."
+  },
+  {
+   "en": "lamp",
+   "de": "Lampe",
+   "example": "Switch on the [lamp]."
+  },
+  {
+   "en": "fridge",
+   "de": "Kühlschrank",
+   "example": "The milk is in the [fridge]."
+  },
+  {
+   "en": "sofa",
+   "de": "Sofa",
+   "example": "The dog is sleeping on the [sofa]."
+  },
+  {
+   "en": "carpet",
+   "de": "Teppich",
+   "example": "There's a red [carpet] in the hall."
+  },
+  {
+   "en": "upstairs",
+   "de": "oben",
+   "example": "My room is [upstairs]."
+  },
+  {
+   "en": "downstairs",
+   "de": "unten",
+   "example": "Dinner is ready – come [downstairs]!"
+  },
+  {
+   "en": "to tidy up",
+   "de": "aufräumen",
+   "example": "Please [tidy up] your room."
+  },
+  {
+   "en": "to clean",
+   "de": "putzen",
+   "example": "I help to [clean] the house on Saturdays."
+  },
+  {
+   "en": "to do the washing-up",
+   "de": "abwaschen",
+   "example": "It's your turn to [do the washing-up]."
+  },
+  {
+   "en": "address",
+   "de": "Adresse",
+   "example": "What's your [address]?"
+  },
+  {
+   "en": "neighbour",
+   "de": "Nachbar(in)",
+   "example": "Our [neighbours] are very nice."
+  }
+ ]
+}

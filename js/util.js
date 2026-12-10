@@ -28,7 +28,7 @@ export function shuffleNew(arr, same = (a, b) => a === b){
 
 // Englische Wörter anklickbar machen (Rechtsklick = Übersetzung)
 export function words(text){
-  return String(text ?? '').split(/([A-Za-z][A-Za-z'’-]*)/).map((part, i) =>
+  return String(text ?? '').split(/([A-Za-zÀ-ÖØ-öø-ÿ][A-Za-zÀ-ÖØ-öø-ÿ'’-]*)/).map((part, i) =>
     i % 2 ? `<span class="w">${esc(part)}</span>` : esc(part)).join('');
 }
 export function paragraphs(text, withWords = true){

@@ -1,16 +1,206 @@
 {
-  "title": "Tiere & Natur",
-  "grade": 6,
-  "words": [
-    {"en": "lion", "de": "Löwe", "example": "The [lion] is called the king of the animals."},
-    {"en": "elephant", "de": "Elefant", "example": "An [elephant] can weigh more than five tonnes."},
-    {"en": "bird", "de": "Vogel", "example": "A small [bird] was singing in the tree."},
-    {"en": "insect", "de": "Insekt", "example": "A bee is an [insect]."},
-    {"en": "nature", "de": "Natur", "example": "I love walking in [nature]."},
-    {"en": "river", "de": "Fluss", "example": "The Thames is the longest [river] in England."},
-    {"en": "mountain", "de": "Berg", "example": "Ben Nevis is the highest [mountain] in Britain."},
-    {"en": "lake", "de": "See", "example": "We went swimming in the [lake]."},
-    {"en": "wild", "de": "wild", "example": "Some [wild] animals live in our forest."},
-    {"en": "to protect", "de": "schützen", "example": "We must [protect] the rainforest."}
-  ]
+ "title": "Tiere & Natur",
+ "grade": 6,
+ "words": [
+  {
+   "en": "lion",
+   "de": "Löwe",
+   "example": "The [lion] is called the king of the animals."
+  },
+  {
+   "en": "elephant",
+   "de": "Elefant",
+   "example": "An [elephant] can weigh more than five tonnes."
+  },
+  {
+   "en": "bird",
+   "de": "Vogel",
+   "example": "A small [bird] was singing in the tree."
+  },
+  {
+   "en": "insect",
+   "de": "Insekt",
+   "example": "A bee is an [insect]."
+  },
+  {
+   "en": "nature",
+   "de": "Natur",
+   "example": "I love walking in [nature]."
+  },
+  {
+   "en": "river",
+   "de": "Fluss",
+   "example": "The Thames is the longest [river] in England."
+  },
+  {
+   "en": "mountain",
+   "de": "Berg",
+   "example": "Ben Nevis is the highest [mountain] in Britain."
+  },
+  {
+   "en": "lake",
+   "de": "See",
+   "example": "We went swimming in the [lake]."
+  },
+  {
+   "en": "wild",
+   "de": "wild",
+   "example": "Some [wild] animals live in our forest."
+  },
+  {
+   "en": "to protect",
+   "de": "schützen",
+   "example": "We must [protect] the rainforest."
+  },
+  {
+   "en": "dog",
+   "de": "Hund",
+   "example": "Our [dog] is called Max."
+  },
+  {
+   "en": "cat",
+   "de": "Katze",
+   "example": "The [cat] is sleeping on the sofa."
+  },
+  {
+   "en": "horse",
+   "de": "Pferd",
+   "example": "Can you ride a [horse]?"
+  },
+  {
+   "en": "rabbit",
+   "de": "Kaninchen",
+   "example": "My [rabbit] eats carrots."
+  },
+  {
+   "en": "guinea pig",
+   "de": "Meerschweinchen",
+   "example": "We have two [guinea pigs]."
+  },
+  {
+   "en": "mouse",
+   "de": "Maus",
+   "example": "The cat caught a [mouse]."
+  },
+  {
+   "en": "cow",
+   "de": "Kuh",
+   "example": "[Cows] give milk."
+  },
+  {
+   "en": "pig",
+   "de": "Schwein",
+   "example": "The [pig] is very dirty."
+  },
+  {
+   "en": "sheep",
+   "de": "Schaf(e)",
+   "example": "There are many [sheep] in Wales."
+  },
+  {
+   "en": "duck",
+   "de": "Ente",
+   "example": "We fed the [ducks] in the park."
+  },
+  {
+   "en": "monkey",
+   "de": "Affe",
+   "example": "The [monkeys] are climbing."
+  },
+  {
+   "en": "giraffe",
+   "de": "Giraffe",
+   "example": "A [giraffe] has a long neck."
+  },
+  {
+   "en": "bear",
+   "de": "Bär",
+   "example": "Polar [bears] live in the Arctic."
+  },
+  {
+   "en": "wolf",
+   "de": "Wolf",
+   "example": "[Wolves] live in groups."
+  },
+  {
+   "en": "fox",
+   "de": "Fuchs",
+   "example": "A [fox] ran across the road."
+  },
+  {
+   "en": "snake",
+   "de": "Schlange",
+   "example": "Some [snakes] are dangerous."
+  },
+  {
+   "en": "spider",
+   "de": "Spinne",
+   "example": "I'm afraid of [spiders]."
+  },
+  {
+   "en": "bee",
+   "de": "Biene",
+   "example": "[Bees] make honey."
+  },
+  {
+   "en": "butterfly",
+   "de": "Schmetterling",
+   "example": "A [butterfly] landed on the flower."
+  },
+  {
+   "en": "tree",
+   "de": "Baum",
+   "example": "There's a big [tree] in our garden."
+  },
+  {
+   "en": "flower",
+   "de": "Blume",
+   "example": "She picked some [flowers]."
+  },
+  {
+   "en": "forest",
+   "de": "Wald",
+   "example": "We went for a walk in the [forest]."
+  },
+  {
+   "en": "field",
+   "de": "Feld",
+   "example": "The cows are in the [field]."
+  },
+  {
+   "en": "grass",
+   "de": "Gras",
+   "example": "Don't walk on the [grass]."
+  },
+  {
+   "en": "to feed",
+   "de": "füttern",
+   "example": "It's my job to [feed] the cat."
+  },
+  {
+   "en": "farm",
+   "de": "Bauernhof",
+   "example": "My uncle lives on a [farm]."
+  },
+  {
+   "en": "zoo",
+   "de": "Zoo",
+   "example": "We saw lions at the [zoo]."
+  },
+  {
+   "en": "tail",
+   "de": "Schwanz",
+   "example": "The dog is wagging its [tail]."
+  },
+  {
+   "en": "wing",
+   "de": "Flügel",
+   "example": "The bird hurt its [wing]."
+  },
+  {
+   "en": "to hunt",
+   "de": "jagen",
+   "example": "Cats [hunt] mice."
+  }
+ ]
 }

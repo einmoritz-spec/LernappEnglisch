@@ -1,16 +1,206 @@
 {
-  "title": "Freizeit & Hobbys",
-  "grade": 5,
-  "words": [
-    {"en": "hobby", "de": "Hobby", "example": "Reading is my favourite [hobby]."},
-    {"en": "to swim", "de": "schwimmen", "example": "Can you [swim] across the lake?"},
-    {"en": "to paint", "de": "malen", "example": "My grandma likes to [paint] flowers."},
-    {"en": "team", "de": "Mannschaft", "example": "Our [team] won the match 3:1."},
-    {"en": "weekend", "de": "Wochenende", "example": "What are you doing at the [weekend]?"},
-    {"en": "to relax", "de": "sich entspannen", "example": "After school I like to [relax] on the sofa."},
-    {"en": "board game", "de": "Brettspiel", "example": "Monopoly is a long [board game]."},
-    {"en": "to collect", "de": "sammeln", "example": "My cousin likes to [collect] stamps."},
-    {"en": "member", "de": "Mitglied", "example": "I'm a [member] of the school choir."},
-    {"en": "free time", "de": "Freizeit", "example": "I don't have much [free time] this week."}
-  ]
+ "title": "Freizeit & Hobbys",
+ "grade": 5,
+ "words": [
+  {
+   "en": "hobby",
+   "de": "Hobby",
+   "example": "Reading is my favourite [hobby]."
+  },
+  {
+   "en": "to swim",
+   "de": "schwimmen",
+   "example": "Can you [swim] across the lake?"
+  },
+  {
+   "en": "to paint",
+   "de": "malen",
+   "example": "My grandma likes to [paint] flowers."
+  },
+  {
+   "en": "team",
+   "de": "Mannschaft",
+   "example": "Our [team] won the match 3:1."
+  },
+  {
+   "en": "weekend",
+   "de": "Wochenende",
+   "example": "What are you doing at the [weekend]?"
+  },
+  {
+   "en": "to relax",
+   "de": "sich entspannen",
+   "example": "After school I like to [relax] on the sofa."
+  },
+  {
+   "en": "board game",
+   "de": "Brettspiel",
+   "example": "Monopoly is a long [board game]."
+  },
+  {
+   "en": "to collect",
+   "de": "sammeln",
+   "example": "My cousin likes to [collect] stamps."
+  },
+  {
+   "en": "member",
+   "de": "Mitglied",
+   "example": "I'm a [member] of the school choir."
+  },
+  {
+   "en": "free time",
+   "de": "Freizeit",
+   "example": "I don't have much [free time] this week."
+  },
+  {
+   "en": "to play football",
+   "de": "Fußball spielen",
+   "example": "We [play football] in the park."
+  },
+  {
+   "en": "to ride a bike",
+   "de": "Fahrrad fahren",
+   "example": "I [ride my bike] to school."
+  },
+  {
+   "en": "to dance",
+   "de": "tanzen",
+   "example": "She loves to [dance]."
+  },
+  {
+   "en": "to sing",
+   "de": "singen",
+   "example": "He [sings] in a choir."
+  },
+  {
+   "en": "to read",
+   "de": "lesen",
+   "example": "I [read] a book every week."
+  },
+  {
+   "en": "to draw",
+   "de": "zeichnen",
+   "example": "Can you [draw] a horse?"
+  },
+  {
+   "en": "to play the guitar",
+   "de": "Gitarre spielen",
+   "example": "My brother [plays the guitar]."
+  },
+  {
+   "en": "to watch TV",
+   "de": "fernsehen",
+   "example": "We [watch TV] in the evening."
+  },
+  {
+   "en": "to meet friends",
+   "de": "Freunde treffen",
+   "example": "At the weekend I [meet friends]."
+  },
+  {
+   "en": "to go shopping",
+   "de": "einkaufen gehen",
+   "example": "Let's [go shopping] on Saturday."
+  },
+  {
+   "en": "to go swimming",
+   "de": "schwimmen gehen",
+   "example": "We [go swimming] in the lake."
+  },
+  {
+   "en": "club",
+   "de": "Verein, AG",
+   "example": "I'm in the chess [club]."
+  },
+  {
+   "en": "match",
+   "de": "Spiel",
+   "example": "We won the [match] 3–1."
+  },
+  {
+   "en": "to win",
+   "de": "gewinnen",
+   "example": "I hope we [win]."
+  },
+  {
+   "en": "to lose",
+   "de": "verlieren",
+   "example": "Nobody likes to [lose]."
+  },
+  {
+   "en": "to train",
+   "de": "trainieren",
+   "example": "We [train] twice a week."
+  },
+  {
+   "en": "cinema",
+   "de": "Kino",
+   "example": "Let's go to the [cinema]."
+  },
+  {
+   "en": "film",
+   "de": "Film",
+   "example": "The [film] was really exciting."
+  },
+  {
+   "en": "music",
+   "de": "Musik",
+   "example": "What kind of [music] do you like?"
+  },
+  {
+   "en": "concert",
+   "de": "Konzert",
+   "example": "I went to my first [concert]."
+  },
+  {
+   "en": "instrument",
+   "de": "Instrument",
+   "example": "Do you play an [instrument]?"
+  },
+  {
+   "en": "video game",
+   "de": "Videospiel",
+   "example": "He plays [video games] every day."
+  },
+  {
+   "en": "park",
+   "de": "Park",
+   "example": "We walk the dog in the [park]."
+  },
+  {
+   "en": "to be interested in",
+   "de": "sich interessieren für",
+   "example": "I'm [interested in] history."
+  },
+  {
+   "en": "to be good at",
+   "de": "gut sein in",
+   "example": "She [is good at] drawing."
+  },
+  {
+   "en": "favourite",
+   "de": "Lieblings-",
+   "example": "My [favourite] sport is tennis."
+  },
+  {
+   "en": "boring",
+   "de": "langweilig",
+   "example": "The film was [boring]."
+  },
+  {
+   "en": "exciting",
+   "de": "aufregend",
+   "example": "Skiing is really [exciting]."
+  },
+  {
+   "en": "to enjoy",
+   "de": "genießen, Spaß haben an",
+   "example": "I [enjoy] cooking."
+  },
+  {
+   "en": "to go for a walk",
+   "de": "spazieren gehen",
+   "example": "We [go for a walk] after lunch."
+  }
+ ]
 }

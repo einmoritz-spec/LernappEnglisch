@@ -1,0 +1,131 @@
+{
+ "title": "Technik im Alltag",
+ "grade": 7,
+ "words": [
+  {
+   "en": "to charge",
+   "de": "aufladen",
+   "example": "I need to [charge] my phone."
+  },
+  {
+   "en": "charger",
+   "de": "Ladegerät",
+   "example": "Have you got a [charger]?"
+  },
+  {
+   "en": "battery",
+   "de": "Akku, Batterie",
+   "example": "My [battery] is almost empty."
+  },
+  {
+   "en": "screen",
+   "de": "Bildschirm",
+   "example": "The [screen] is broken."
+  },
+  {
+   "en": "keyboard",
+   "de": "Tastatur",
+   "example": "The [keyboard] is in German."
+  },
+  {
+   "en": "to type",
+   "de": "tippen",
+   "example": "He [types] very fast."
+  },
+  {
+   "en": "to click",
+   "de": "klicken",
+   "example": "[Click] on the link."
+  },
+  {
+   "en": "to log in",
+   "de": "sich anmelden",
+   "example": "You need a password to [log in]."
+  },
+  {
+   "en": "to save",
+   "de": "speichern",
+   "example": "Don't forget to [save] your work."
+  },
+  {
+   "en": "to delete",
+   "de": "löschen",
+   "example": "I [deleted] the photo by mistake."
+  },
+  {
+   "en": "to install",
+   "de": "installieren",
+   "example": "[Install] the latest update."
+  },
+  {
+   "en": "to update",
+   "de": "aktualisieren",
+   "example": "Your phone needs to [update]."
+  },
+  {
+   "en": "Wi-Fi",
+   "de": "WLAN",
+   "example": "What's the [Wi-Fi] password?"
+  },
+  {
+   "en": "to text",
+   "de": "eine Nachricht schicken",
+   "example": "I'll [text] you when I'm there."
+  },
+  {
+   "en": "to video call",
+   "de": "per Video telefonieren",
+   "example": "I [video call] my grandparents every week."
+  },
+  {
+   "en": "headphones",
+   "de": "Kopfhörer",
+   "example": "Use [headphones] on the bus, please."
+  },
+  {
+   "en": "printer",
+   "de": "Drucker",
+   "example": "The [printer] is out of paper."
+  },
+  {
+   "en": "to switch on",
+   "de": "einschalten",
+   "example": "[Switch on] the computer."
+  },
+  {
+   "en": "to plug in",
+   "de": "einstecken",
+   "example": "[Plug in] the charger."
+  },
+  {
+   "en": "broken",
+   "de": "kaputt",
+   "example": "My tablet is [broken]."
+  },
+  {
+   "en": "to fix",
+   "de": "reparieren",
+   "example": "Can you [fix] my bike?"
+  },
+  {
+   "en": "user",
+   "de": "Nutzer(in)",
+   "example": "The app has a million [users]."
+  },
+  {
+   "en": "online",
+   "de": "online",
+   "example": "I bought it [online]."
+  },
+  {
+   "en": "to scroll",
+   "de": "scrollen",
+   "example": "He [scrolls] through his feed for hours."
+  },
+  {
+   "en": "notification",
+   "de": "Benachrichtigung",
+   "example": "Turn off [notifications] when you study."
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "title": "Abenteuer & Überleben",
+ "grade": 8,
+ "words": [
+  {
+   "en": "adventure",
+   "de": "Abenteuer",
+   "example": "Our trip was a real [adventure]."
+  },
+  {
+   "en": "to survive",
+   "de": "überleben",
+   "example": "They [survived] three days in the jungle."
+  },
+  {
+   "en": "survivor",
+   "de": "Überlebende(r)",
+   "example": "There was only one [survivor]."
+  },
+  {
+   "en": "to rescue",
+   "de": "retten",
+   "example": "The helicopter [rescued] the climbers."
+  },
+  {
+   "en": "dangerous",
+   "de": "gefährlich",
+   "example": "The path along the cliff is [dangerous]."
+  },
+  {
+   "en": "to get lost",
+   "de": "sich verlaufen",
+   "example": "We [got lost] in the forest."
+  },
+  {
+   "en": "map",
+   "de": "Karte",
+   "example": "Can you read a [map]?"
+  },
+  {
+   "en": "compass",
+   "de": "Kompass",
+   "example": "Use the [compass] to find north."
+  },
+  {
+   "en": "shelter",
+   "de": "Unterschlupf",
+   "example": "We built a [shelter] from branches."
+  },
+  {
+   "en": "to set off",
+   "de": "aufbrechen",
+   "example": "We [set off] at dawn."
+  },
+  {
+   "en": "to climb",
+   "de": "klettern, besteigen",
+   "example": "They [climbed] Ben Nevis."
+  },
+  {
+   "en": "cliff",
+   "de": "Klippe",
+   "example": "Don't go too close to the [cliff]."
+  },
+  {
+   "en": "cave",
+   "de": "Höhle",
+   "example": "We explored a dark [cave]."
+  },
+  {
+   "en": "jungle",
+   "de": "Dschungel",
+   "example": "Jaguars live in the [jungle]."
+  },
+  {
+   "en": "storm",
+   "de": "Sturm",
+   "example": "The [storm] destroyed the tent."
+  },
+  {
+   "en": "to be scared",
+   "de": "Angst haben",
+   "example": "I [was scared] of the dark."
+  },
+  {
+   "en": "brave",
+   "de": "mutig",
+   "example": "That was very [brave] of you."
+  },
+  {
+   "en": "torch",
+   "de": "Taschenlampe",
+   "example": "Take a [torch] with you."
+  },
+  {
+   "en": "first aid kit",
+   "de": "Verbandskasten",
+   "example": "Always carry a [first aid kit]."
+  },
+  {
+   "en": "to find your way",
+   "de": "den Weg finden",
+   "example": "It was hard to [find our way] in the fog."
+  },
+  {
+   "en": "exhausted",
+   "de": "erschöpft",
+   "example": "After the climb we were [exhausted]."
+  },
+  {
+   "en": "to make a fire",
+   "de": "ein Feuer machen",
+   "example": "We [made a fire] to keep warm."
+  },
+  {
+   "en": "to explore",
+   "de": "erkunden",
+   "example": "Let's [explore] the island."
+  },
+  {
+   "en": "island",
+   "de": "Insel",
+   "example": "They were stranded on an [island]."
+  },
+  {
+   "en": "risk",
+   "de": "Risiko",
+   "example": "Climbing without a rope is a big [risk]."
+  }
+ ]
+}

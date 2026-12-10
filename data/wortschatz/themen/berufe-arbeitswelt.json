@@ -1,26 +1,141 @@
 {
-  "title": "Berufe & Arbeitswelt",
-  "grade": 9,
-  "words": [
-    {"en": "job", "de": "Job, Arbeitsstelle", "example": "My brother found a summer [job] at a café."},
-    {"en": "career", "de": "Karriere, Laufbahn", "example": "She wants a [career] in medicine."},
-    {"en": "salary", "de": "Gehalt", "example": "Nurses should get a higher [salary]."},
-    {"en": "to apply for", "de": "sich bewerben um", "example": "I'm going to [apply for] a place at the art school."},
-    {"en": "application", "de": "Bewerbung", "example": "I sent my [application] last week."},
-    {"en": "interview", "de": "Vorstellungsgespräch", "example": "I'm nervous about the job [interview] tomorrow."},
-    {"en": "employer", "de": "Arbeitgeber(in)", "example": "My [employer] gives us a free lunch."},
-    {"en": "employee", "de": "Angestellte(r)", "example": "The company has over 500 [employees]."},
-    {"en": "to earn money", "de": "Geld verdienen", "example": "Teenagers can [earn money] by babysitting."},
-    {"en": "skill", "de": "Fähigkeit", "example": "Teamwork is an important [skill]."},
-    {"en": "experience", "de": "Erfahrung", "example": "Do you have any [experience] with children?"},
-    {"en": "internship", "de": "Praktikum", "example": "I did a two-week [internship] at a newspaper."},
-    {"en": "self-employed", "de": "selbstständig", "example": "My mum is [self-employed] — she runs her own shop."},
-    {"en": "colleague", "de": "Kollege/Kollegin", "example": "My dad gets on well with his [colleagues]."},
-    {"en": "to be responsible for", "de": "verantwortlich sein für", "example": "She [is responsible for] the new project."},
-    {"en": "workplace", "de": "Arbeitsplatz", "example": "A friendly [workplace] makes people happier."},
-    {"en": "to retire", "de": "in Rente gehen", "example": "My grandpa wants to [retire] next year."},
-    {"en": "part-time job", "de": "Teilzeitjob/Nebenjob", "example": "Many students have a [part-time job]."},
-    {"en": "qualification", "de": "Qualifikation", "example": "You need a [qualification] to work as an electrician."},
-    {"en": "opportunity", "de": "Gelegenheit, Chance", "example": "This trip is a great [opportunity] to practise English."}
-  ]
+ "title": "Berufe & Arbeitswelt",
+ "grade": 9,
+ "words": [
+  {
+   "en": "job",
+   "de": "Job, Arbeitsstelle",
+   "example": "My brother found a summer [job] at a café."
+  },
+  {
+   "en": "career",
+   "de": "Karriere, Laufbahn",
+   "example": "She wants a [career] in medicine."
+  },
+  {
+   "en": "salary",
+   "de": "Gehalt",
+   "example": "Nurses should get a higher [salary]."
+  },
+  {
+   "en": "to apply for",
+   "de": "sich bewerben um",
+   "example": "I'm going to [apply for] a place at the art school."
+  },
+  {
+   "en": "application",
+   "de": "Bewerbung",
+   "example": "I sent my [application] last week."
+  },
+  {
+   "en": "interview",
+   "de": "Vorstellungsgespräch",
+   "example": "I'm nervous about the job [interview] tomorrow."
+  },
+  {
+   "en": "employer",
+   "de": "Arbeitgeber(in)",
+   "example": "My [employer] gives us a free lunch."
+  },
+  {
+   "en": "employee",
+   "de": "Angestellte(r)",
+   "example": "The company has over 500 [employees]."
+  },
+  {
+   "en": "to earn money",
+   "de": "Geld verdienen",
+   "example": "Teenagers can [earn money] by babysitting."
+  },
+  {
+   "en": "skill",
+   "de": "Fähigkeit",
+   "example": "Teamwork is an important [skill]."
+  },
+  {
+   "en": "experience",
+   "de": "Erfahrung",
+   "example": "Do you have any [experience] with children?"
+  },
+  {
+   "en": "internship",
+   "de": "Praktikum",
+   "example": "I did a two-week [internship] at a newspaper."
+  },
+  {
+   "en": "self-employed",
+   "de": "selbstständig",
+   "example": "My mum is [self-employed] — she runs her own shop."
+  },
+  {
+   "en": "colleague",
+   "de": "Kollege/Kollegin",
+   "example": "My dad gets on well with his [colleagues]."
+  },
+  {
+   "en": "to be responsible for",
+   "de": "verantwortlich sein für",
+   "example": "She [is responsible for] the new project."
+  },
+  {
+   "en": "workplace",
+   "de": "Arbeitsplatz",
+   "example": "A friendly [workplace] makes people happier."
+  },
+  {
+   "en": "to retire",
+   "de": "in Rente gehen",
+   "example": "My grandpa wants to [retire] next year."
+  },
+  {
+   "en": "part-time job",
+   "de": "Teilzeitjob/Nebenjob",
+   "example": "Many students have a [part-time job]."
+  },
+  {
+   "en": "qualification",
+   "de": "Qualifikation",
+   "example": "You need a [qualification] to work as an electrician."
+  },
+  {
+   "en": "opportunity",
+   "de": "Gelegenheit, Chance",
+   "example": "This trip is a great [opportunity] to practise English."
+  },
+  {
+   "en": "CV",
+   "de": "Lebenslauf",
+   "example": "Attach your [CV] to the email."
+  },
+  {
+   "en": "job interview",
+   "de": "Vorstellungsgespräch",
+   "example": "I'm nervous about my [job interview]."
+  },
+  {
+   "en": "skills",
+   "de": "Fähigkeiten",
+   "example": "You need good computer [skills]."
+  },
+  {
+   "en": "work experience",
+   "de": "Praktikum, Berufserfahrung",
+   "example": "I did my [work experience] at a vet's."
+  },
+  {
+   "en": "to be self-employed",
+   "de": "selbstständig sein",
+   "example": "My mum [is self-employed]."
+  },
+  {
+   "en": "unemployed",
+   "de": "arbeitslos",
+   "example": "He has been [unemployed] for a year."
+  },
+  {
+   "en": "shift",
+   "de": "Schicht",
+   "example": "Nurses often work night [shifts]."
+  }
+ ]
 }

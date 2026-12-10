@@ -9,6 +9,14 @@
      "title": "Zeiten",
      "entries": [
       {
+       "id": "zeiten-generator",
+       "title": "Zeiten-Generator – unendlich üben",
+       "type": "exercise",
+       "format": "generator",
+       "file": "grammatik/zeiten/zeiten-generator.json",
+       "n": 1
+      },
+      {
        "id": "simple-present",
        "title": "Simple Present",
        "grade": 5,
@@ -452,6 +460,14 @@
      "title": "Verben & Strukturen",
      "entries": [
       {
+       "id": "if-generator",
+       "title": "if-Sätze-Generator – unendlich üben",
+       "type": "exercise",
+       "format": "generator",
+       "file": "grammatik/strukturen/if-generator.json",
+       "n": 1
+      },
+      {
        "id": "imperativ",
        "title": "Imperativ – Aufforderungen",
        "grade": 5,
@@ -713,6 +729,54 @@
        "n": 2
       },
       {
+       "id": "zahlen-zeit",
+       "title": "Zahlen, Uhrzeit & Datum",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/zahlen-zeit.json",
+       "n": 2
+      },
+      {
+       "id": "koerper-aussehen",
+       "title": "Körper & Aussehen",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/koerper-aussehen.json",
+       "n": 2
+      },
+      {
+       "id": "haus-wohnen",
+       "title": "Haus & Wohnen",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/haus-wohnen.json",
+       "n": 2
+      },
+      {
+       "id": "farben-formen-adjektive",
+       "title": "Farben & wichtige Adjektive",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/farben-formen-adjektive.json",
+       "n": 2
+      },
+      {
+       "id": "verben-grundwortschatz",
+       "title": "Wichtige Verben",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/verben-grundwortschatz.json",
+       "n": 2
+      },
+      {
+       "id": "classroom-english",
+       "title": "Classroom English",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/classroom-english.json",
+       "n": 2
+      },
+      {
        "id": "reisen-orte",
        "title": "Reisen & Orte",
        "grade": 6,
@@ -737,6 +801,46 @@
        "n": 2
       },
       {
+       "id": "sport",
+       "title": "Sport",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/sport.json",
+       "n": 2
+      },
+      {
+       "id": "feste-feiertage",
+       "title": "Feste & Feiertage",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/feste-feiertage.json",
+       "n": 2
+      },
+      {
+       "id": "beim-arzt",
+       "title": "Beim Arzt & Krankheit",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/beim-arzt.json",
+       "n": 2
+      },
+      {
+       "id": "lebensmittel-mengen",
+       "title": "Einkaufen & Mengenangaben",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/lebensmittel-mengen.json",
+       "n": 2
+      },
+      {
+       "id": "berufe-einfach",
+       "title": "Berufe",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/berufe-einfach.json",
+       "n": 2
+      },
+      {
        "id": "landeskunde-grossbritannien",
        "title": "Landeskunde Großbritannien",
        "grade": 7,
@@ -750,6 +854,38 @@
        "grade": 7,
        "type": "vocab",
        "file": "wortschatz/themen/stadt-verkehr.json",
+       "n": 2
+      },
+      {
+       "id": "usa",
+       "title": "Landeskunde USA",
+       "grade": 7,
+       "type": "vocab",
+       "file": "wortschatz/themen/usa.json",
+       "n": 2
+      },
+      {
+       "id": "musik-film-medien",
+       "title": "Musik, Film & Fernsehen",
+       "grade": 7,
+       "type": "vocab",
+       "file": "wortschatz/themen/musik-film-medien.json",
+       "n": 2
+      },
+      {
+       "id": "geschichte-grundlagen",
+       "title": "Geschichte – Grundwörter",
+       "grade": 7,
+       "type": "vocab",
+       "file": "wortschatz/themen/geschichte-grundlagen.json",
+       "n": 2
+      },
+      {
+       "id": "technik-alltag",
+       "title": "Technik im Alltag",
+       "grade": 7,
+       "type": "vocab",
+       "file": "wortschatz/themen/technik-alltag.json",
        "n": 2
       },
       {
@@ -777,6 +913,38 @@
        "n": 2
       },
       {
+       "id": "freundschaft-beziehungen",
+       "title": "Freundschaft & Beziehungen",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/freundschaft-beziehungen.json",
+       "n": 2
+      },
+      {
+       "id": "schule-bildung",
+       "title": "Schule & Bildung",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/schule-bildung.json",
+       "n": 2
+      },
+      {
+       "id": "kriminalitaet-detektiv",
+       "title": "Krimi & Kriminalität",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/kriminalitaet-detektiv.json",
+       "n": 2
+      },
+      {
+       "id": "abenteuer-ueberleben",
+       "title": "Abenteuer & Überleben",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/abenteuer-ueberleben.json",
+       "n": 2
+      },
+      {
        "id": "umwelt-klimawandel",
        "title": "Umwelt & Klimawandel",
        "grade": 9,
@@ -790,6 +958,54 @@
        "grade": 9,
        "type": "vocab",
        "file": "wortschatz/themen/berufe-arbeitswelt.json",
+       "n": 2
+      },
+      {
+       "id": "wirtschaft-konsum",
+       "title": "Wirtschaft & Konsum",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/wirtschaft-konsum.json",
+       "n": 2
+      },
+      {
+       "id": "englisch-weltsprache",
+       "title": "Englisch als Weltsprache",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/englisch-weltsprache.json",
+       "n": 2
+      },
+      {
+       "id": "phrasal-verbs",
+       "title": "Phrasal Verbs",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/phrasal-verbs.json",
+       "n": 2
+      },
+      {
+       "id": "kollokationen",
+       "title": "Feste Wortverbindungen",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/kollokationen.json",
+       "n": 2
+      },
+      {
+       "id": "nachrichten-presse",
+       "title": "Nachrichten & Presse",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/nachrichten-presse.json",
+       "n": 2
+      },
+      {
+       "id": "ehrenamt-engagement",
+       "title": "Engagement & Ehrenamt",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/ehrenamt-engagement.json",
        "n": 2
       },
       {
@@ -825,6 +1041,54 @@
        "n": 2
       },
       {
+       "id": "meinung-argumentieren",
+       "title": "Meinung äußern & argumentieren",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/meinung-argumentieren.json",
+       "n": 2
+      },
+      {
+       "id": "kunst-kultur",
+       "title": "Kunst & Kultur",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/kunst-kultur.json",
+       "n": 2
+      },
+      {
+       "id": "recht-gerechtigkeit",
+       "title": "Recht & Gerechtigkeit",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/recht-gerechtigkeit.json",
+       "n": 2
+      },
+      {
+       "id": "wohlbefinden-stress",
+       "title": "Wohlbefinden & Stress",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/wohlbefinden-stress.json",
+       "n": 2
+      },
+      {
+       "id": "formell-informell",
+       "title": "Formelles & informelles Englisch",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/formell-informell.json",
+       "n": 2
+      },
+      {
+       "id": "reisen-interkulturell",
+       "title": "Reisen & interkulturelle Begegnungen",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/reisen-interkulturell.json",
+       "n": 2
+      },
+      {
        "id": "great-britain",
        "title": "Great Britain – Gesellschaft & Geschichte",
        "grade": 11,
@@ -857,11 +1121,51 @@
        "n": 2
       },
       {
+       "id": "medien-manipulation",
+       "title": "Media & Manipulation",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/medien-manipulation.json",
+       "n": 2
+      },
+      {
+       "id": "politik-vertieft",
+       "title": "Politics & Democracy",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/politik-vertieft.json",
+       "n": 2
+      },
+      {
        "id": "challenges-of-our-time",
        "title": "Challenges of Our Time",
        "grade": 12,
        "type": "vocab",
        "file": "wortschatz/themen/challenges-of-our-time.json",
+       "n": 2
+      },
+      {
+       "id": "globalisierung-wirtschaft",
+       "title": "Globalisation & World Economy",
+       "grade": 12,
+       "type": "vocab",
+       "file": "wortschatz/themen/globalisierung-wirtschaft.json",
+       "n": 2
+      },
+      {
+       "id": "wissenschaft-ethik",
+       "title": "Science & Ethics",
+       "grade": 12,
+       "type": "vocab",
+       "file": "wortschatz/themen/wissenschaft-ethik.json",
+       "n": 2
+      },
+      {
+       "id": "stadt-land",
+       "title": "The City and the Country",
+       "grade": 12,
+       "type": "vocab",
+       "file": "wortschatz/themen/stadt-land.json",
        "n": 2
       }
      ]

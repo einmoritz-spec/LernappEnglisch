@@ -1,16 +1,236 @@
 {
-  "title": "Essen & Trinken",
-  "grade": 5,
-  "words": [
-    {"en": "meal", "de": "Mahlzeit", "example": "Breakfast is the most important [meal] of the day."},
-    {"en": "snack", "de": "Snack / Imbiss", "example": "An apple is a healthy [snack]."},
-    {"en": "vegetable", "de": "Gemüse", "example": "Carrots are my favourite [vegetable]."},
-    {"en": "meat", "de": "Fleisch", "example": "My sister doesn't eat [meat]."},
-    {"en": "juice", "de": "Saft", "example": "Would you like some orange [juice]?"},
-    {"en": "recipe", "de": "Rezept", "example": "Can you give me the [recipe] for this cake?"},
-    {"en": "to taste", "de": "schmecken", "example": "This soup [tastes] wonderful!"},
-    {"en": "hungry", "de": "hungrig", "example": "I'm really [hungry] — when is dinner?"},
-    {"en": "thirsty", "de": "durstig", "example": "After the match we were very [thirsty]."},
-    {"en": "restaurant", "de": "Restaurant", "example": "Let's go to an Italian [restaurant] tonight."}
-  ]
+ "title": "Essen & Trinken",
+ "grade": 5,
+ "words": [
+  {
+   "en": "meal",
+   "de": "Mahlzeit",
+   "example": "Breakfast is the most important [meal] of the day."
+  },
+  {
+   "en": "snack",
+   "de": "Snack / Imbiss",
+   "example": "An apple is a healthy [snack]."
+  },
+  {
+   "en": "vegetable",
+   "de": "Gemüse",
+   "example": "Carrots are my favourite [vegetable]."
+  },
+  {
+   "en": "meat",
+   "de": "Fleisch",
+   "example": "My sister doesn't eat [meat]."
+  },
+  {
+   "en": "juice",
+   "de": "Saft",
+   "example": "Would you like some orange [juice]?"
+  },
+  {
+   "en": "recipe",
+   "de": "Rezept",
+   "example": "Can you give me the [recipe] for this cake?"
+  },
+  {
+   "en": "to taste",
+   "de": "schmecken",
+   "example": "This soup [tastes] wonderful!"
+  },
+  {
+   "en": "hungry",
+   "de": "hungrig",
+   "example": "I'm really [hungry] — when is dinner?"
+  },
+  {
+   "en": "thirsty",
+   "de": "durstig",
+   "example": "After the match we were very [thirsty]."
+  },
+  {
+   "en": "restaurant",
+   "de": "Restaurant",
+   "example": "Let's go to an Italian [restaurant] tonight."
+  },
+  {
+   "en": "breakfast",
+   "de": "Frühstück",
+   "example": "I have cereal for [breakfast]."
+  },
+  {
+   "en": "lunch",
+   "de": "Mittagessen",
+   "example": "We have [lunch] at school."
+  },
+  {
+   "en": "dinner",
+   "de": "Abendessen",
+   "example": "What's for [dinner] tonight?"
+  },
+  {
+   "en": "bread",
+   "de": "Brot",
+   "example": "Can you buy some [bread], please?"
+  },
+  {
+   "en": "butter",
+   "de": "Butter",
+   "example": "I like [butter] on my toast."
+  },
+  {
+   "en": "cheese",
+   "de": "Käse",
+   "example": "I'd like a [cheese] sandwich."
+  },
+  {
+   "en": "egg",
+   "de": "Ei",
+   "example": "He has a boiled [egg] every morning."
+  },
+  {
+   "en": "milk",
+   "de": "Milch",
+   "example": "Would you like some [milk] in your tea?"
+  },
+  {
+   "en": "water",
+   "de": "Wasser",
+   "example": "Can I have a glass of [water]?"
+  },
+  {
+   "en": "apple",
+   "de": "Apfel",
+   "example": "An [apple] a day keeps the doctor away."
+  },
+  {
+   "en": "banana",
+   "de": "Banane",
+   "example": "Monkeys love [bananas]."
+  },
+  {
+   "en": "orange",
+   "de": "Orange",
+   "example": "I squeeze an [orange] for fresh juice."
+  },
+  {
+   "en": "potato",
+   "de": "Kartoffel",
+   "example": "We need five [potatoes] for the soup."
+  },
+  {
+   "en": "carrot",
+   "de": "Karotte",
+   "example": "Rabbits eat [carrots]."
+  },
+  {
+   "en": "tomato",
+   "de": "Tomate",
+   "example": "There are [tomatoes] in the salad."
+  },
+  {
+   "en": "chicken",
+   "de": "Hähnchen; Huhn",
+   "example": "We had roast [chicken] on Sunday."
+  },
+  {
+   "en": "fish",
+   "de": "Fisch",
+   "example": "Fish and chips is a typical British dish – the [fish] is fried."
+  },
+  {
+   "en": "rice",
+   "de": "Reis",
+   "example": "Curry is often served with [rice]."
+  },
+  {
+   "en": "noodles",
+   "de": "Nudeln",
+   "example": "I love Chinese [noodles]."
+  },
+  {
+   "en": "soup",
+   "de": "Suppe",
+   "example": "This [soup] is too hot."
+  },
+  {
+   "en": "salad",
+   "de": "Salat",
+   "example": "I'll have a green [salad], please."
+  },
+  {
+   "en": "sugar",
+   "de": "Zucker",
+   "example": "Do you take [sugar] in your coffee?"
+  },
+  {
+   "en": "salt",
+   "de": "Salz",
+   "example": "Could you pass me the [salt], please?"
+  },
+  {
+   "en": "chocolate",
+   "de": "Schokolade",
+   "example": "She loves dark [chocolate]."
+  },
+  {
+   "en": "ice cream",
+   "de": "Eis",
+   "example": "Let's get an [ice cream] at the beach."
+  },
+  {
+   "en": "cake",
+   "de": "Kuchen",
+   "example": "Mum baked a chocolate [cake]."
+  },
+  {
+   "en": "sweets",
+   "de": "Süßigkeiten",
+   "example": "Don't eat too many [sweets]."
+  },
+  {
+   "en": "fork",
+   "de": "Gabel",
+   "example": "You eat spaghetti with a [fork]."
+  },
+  {
+   "en": "knife",
+   "de": "Messer",
+   "example": "Be careful with that [knife]."
+  },
+  {
+   "en": "spoon",
+   "de": "Löffel",
+   "example": "I need a [spoon] for my soup."
+  },
+  {
+   "en": "plate",
+   "de": "Teller",
+   "example": "Put the cake on a [plate]."
+  },
+  {
+   "en": "to cook",
+   "de": "kochen",
+   "example": "My dad likes to [cook] Italian food."
+  },
+  {
+   "en": "to bake",
+   "de": "backen",
+   "example": "Let's [bake] some cookies."
+  },
+  {
+   "en": "delicious",
+   "de": "köstlich",
+   "example": "The pizza was [delicious]."
+  },
+  {
+   "en": "to order",
+   "de": "bestellen",
+   "example": "Are you ready to [order]?"
+  },
+  {
+   "en": "bill",
+   "de": "Rechnung",
+   "example": "Can we have the [bill], please?"
+  }
+ ]
 }

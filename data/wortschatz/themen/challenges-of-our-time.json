@@ -101,6 +101,31 @@
    "en": "to be at stake",
    "de": "auf dem Spiel stehen",
    "example": "The future of our planet [is at stake]."
+  },
+  {
+   "en": "fair trade",
+   "de": "fairer Handel",
+   "example": "[Fair trade] guarantees farmers a minimum price."
+  },
+  {
+   "en": "exploitation",
+   "de": "Ausbeutung",
+   "example": "Child labour is a form of [exploitation]."
+  },
+  {
+   "en": "affordable housing",
+   "de": "bezahlbarer Wohnraum",
+   "example": "Cities need more [affordable housing]."
+  },
+  {
+   "en": "life expectancy",
+   "de": "Lebenserwartung",
+   "example": "[Life expectancy] is lower in poor areas."
+  },
+  {
+   "en": "sustainable development",
+   "de": "nachhaltige Entwicklung",
+   "example": "The UN promotes [sustainable development]."
   }
  ]
 }

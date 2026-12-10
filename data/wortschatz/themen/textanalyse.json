@@ -101,6 +101,21 @@
    "en": "open ending",
    "de": "offenes Ende",
    "example": "The story has an [open ending]."
+  },
+  {
+   "en": "to analyse",
+   "de": "analysieren",
+   "example": "[Analyse] the way the author presents the character."
+  },
+  {
+   "en": "to interpret",
+   "de": "deuten",
+   "example": "How would you [interpret] the ending?"
+  },
+  {
+   "en": "evidence",
+   "de": "Beleg",
+   "example": "Give [evidence] from the text."
   }
  ]
 }

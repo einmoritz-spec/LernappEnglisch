@@ -1,0 +1,131 @@
+{
+ "title": "Kunst & Kultur",
+ "grade": 10,
+ "words": [
+  {
+   "en": "art",
+   "de": "Kunst",
+   "example": "She studies [art] in London."
+  },
+  {
+   "en": "artist",
+   "de": "Künstler(in)",
+   "example": "Banksy is a famous street [artist]."
+  },
+  {
+   "en": "painting",
+   "de": "Gemälde",
+   "example": "The [painting] is worth millions."
+  },
+  {
+   "en": "sculpture",
+   "de": "Skulptur",
+   "example": "There is a huge [sculpture] in the park."
+  },
+  {
+   "en": "exhibition",
+   "de": "Ausstellung",
+   "example": "We visited an [exhibition] on photography."
+  },
+  {
+   "en": "gallery",
+   "de": "Galerie",
+   "example": "The Tate Modern is a famous [gallery]."
+  },
+  {
+   "en": "to be inspired by",
+   "de": "inspiriert sein von",
+   "example": "The song [was inspired by] a true story."
+  },
+  {
+   "en": "masterpiece",
+   "de": "Meisterwerk",
+   "example": "The Mona Lisa is a [masterpiece]."
+  },
+  {
+   "en": "performance",
+   "de": "Aufführung",
+   "example": "The [performance] was sold out."
+  },
+  {
+   "en": "play",
+   "de": "Theaterstück",
+   "example": "We saw a [play] by Shakespeare."
+  },
+  {
+   "en": "playwright",
+   "de": "Dramatiker(in)",
+   "example": "Shakespeare was a [playwright] and poet."
+  },
+  {
+   "en": "novelist",
+   "de": "Romanautor(in)",
+   "example": "Charles Dickens was a famous [novelist]."
+  },
+  {
+   "en": "poet",
+   "de": "Dichter(in)",
+   "example": "The [poet] read her poems aloud."
+  },
+  {
+   "en": "genre",
+   "de": "Gattung, Genre",
+   "example": "Science fiction is my favourite [genre]."
+  },
+  {
+   "en": "to portray",
+   "de": "darstellen",
+   "example": "The film [portrays] life in the 1960s."
+  },
+  {
+   "en": "audience",
+   "de": "Publikum",
+   "example": "The [audience] gave a standing ovation."
+  },
+  {
+   "en": "critic",
+   "de": "Kritiker(in)",
+   "example": "The [critics] loved the film."
+  },
+  {
+   "en": "street art",
+   "de": "Straßenkunst",
+   "example": "Is [street art] vandalism or art?"
+  },
+  {
+   "en": "cultural heritage",
+   "de": "kulturelles Erbe",
+   "example": "Old buildings are part of our [cultural heritage]."
+  },
+  {
+   "en": "to express",
+   "de": "ausdrücken",
+   "example": "Art helps people [express] their feelings."
+  },
+  {
+   "en": "creativity",
+   "de": "Kreativität",
+   "example": "Music encourages [creativity]."
+  },
+  {
+   "en": "abstract",
+   "de": "abstrakt",
+   "example": "I don't understand [abstract] art."
+  },
+  {
+   "en": "to exhibit",
+   "de": "ausstellen",
+   "example": "Her photos are [exhibited] in Berlin."
+  },
+  {
+   "en": "self-portrait",
+   "de": "Selbstporträt",
+   "example": "Van Gogh painted many [self-portraits]."
+  },
+  {
+   "en": "controversial",
+   "de": "umstritten",
+   "example": "The artwork was [controversial]."
+  }
+ ]
+}

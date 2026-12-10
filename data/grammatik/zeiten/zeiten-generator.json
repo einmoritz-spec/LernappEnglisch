@@ -1,0 +1,11 @@
+{
+ "title": "Zeiten-Generator",
+ "type": "generator",
+ "instruction": "Immer neue Sätze: Achte auf die Signalwörter und setze die richtige Zeitform ein.",
+ "sets": [
+  {
+   "title": "Zeitformen",
+   "mode": "tenses"
+  }
+ ]
+}

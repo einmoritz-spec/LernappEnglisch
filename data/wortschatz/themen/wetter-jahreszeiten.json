@@ -1,16 +1,186 @@
 {
-  "title": "Wetter & Jahreszeiten",
-  "grade": 5,
-  "words": [
-    {"en": "weather", "de": "Wetter", "example": "What's the [weather] like today?"},
-    {"en": "rain", "de": "Regen", "example": "Take an umbrella — there will be [rain] later."},
-    {"en": "snow", "de": "Schnee", "example": "The children built a snowman in the [snow]."},
-    {"en": "wind", "de": "Wind", "example": "The [wind] blew my hat away."},
-    {"en": "cloud", "de": "Wolke", "example": "Look, that [cloud] looks like a horse!"},
-    {"en": "storm", "de": "Sturm", "example": "The [storm] knocked down several trees."},
-    {"en": "temperature", "de": "Temperatur", "example": "The [temperature] dropped below zero last night."},
-    {"en": "season", "de": "Jahreszeit", "example": "Summer is my favourite [season]."},
-    {"en": "spring", "de": "Frühling", "example": "In [spring], the flowers start to grow."},
-    {"en": "autumn", "de": "Herbst", "example": "The leaves turn red and yellow in [autumn]."}
-  ]
+ "title": "Wetter & Jahreszeiten",
+ "grade": 5,
+ "words": [
+  {
+   "en": "weather",
+   "de": "Wetter",
+   "example": "What's the [weather] like today?"
+  },
+  {
+   "en": "rain",
+   "de": "Regen",
+   "example": "Take an umbrella — there will be [rain] later."
+  },
+  {
+   "en": "snow",
+   "de": "Schnee",
+   "example": "The children built a snowman in the [snow]."
+  },
+  {
+   "en": "wind",
+   "de": "Wind",
+   "example": "The [wind] blew my hat away."
+  },
+  {
+   "en": "cloud",
+   "de": "Wolke",
+   "example": "Look, that [cloud] looks like a horse!"
+  },
+  {
+   "en": "storm",
+   "de": "Sturm",
+   "example": "The [storm] knocked down several trees."
+  },
+  {
+   "en": "temperature",
+   "de": "Temperatur",
+   "example": "The [temperature] dropped below zero last night."
+  },
+  {
+   "en": "season",
+   "de": "Jahreszeit",
+   "example": "Summer is my favourite [season]."
+  },
+  {
+   "en": "spring",
+   "de": "Frühling",
+   "example": "In [spring], the flowers start to grow."
+  },
+  {
+   "en": "autumn",
+   "de": "Herbst",
+   "example": "The leaves turn red and yellow in [autumn]."
+  },
+  {
+   "en": "sun",
+   "de": "Sonne",
+   "example": "The [sun] is shining."
+  },
+  {
+   "en": "sunny",
+   "de": "sonnig",
+   "example": "It's a [sunny] day."
+  },
+  {
+   "en": "rainy",
+   "de": "regnerisch",
+   "example": "It's [rainy] today, take an umbrella."
+  },
+  {
+   "en": "cloudy",
+   "de": "bewölkt",
+   "example": "It's [cloudy] but dry."
+  },
+  {
+   "en": "windy",
+   "de": "windig",
+   "example": "It's too [windy] to go sailing."
+  },
+  {
+   "en": "foggy",
+   "de": "neblig",
+   "example": "Drive slowly, it's [foggy]."
+  },
+  {
+   "en": "hot",
+   "de": "heiß",
+   "example": "It's very [hot] in summer."
+  },
+  {
+   "en": "warm",
+   "de": "warm",
+   "example": "It's [warm] enough for a T-shirt."
+  },
+  {
+   "en": "cold",
+   "de": "kalt",
+   "example": "Put on a jacket, it's [cold]."
+  },
+  {
+   "en": "ice",
+   "de": "Eis (gefroren)",
+   "example": "Be careful, there's [ice] on the road."
+  },
+  {
+   "en": "thunderstorm",
+   "de": "Gewitter",
+   "example": "There was a big [thunderstorm] last night."
+  },
+  {
+   "en": "lightning",
+   "de": "Blitz",
+   "example": "The tree was hit by [lightning]."
+  },
+  {
+   "en": "rainbow",
+   "de": "Regenbogen",
+   "example": "Look, a [rainbow]!"
+  },
+  {
+   "en": "summer",
+   "de": "Sommer",
+   "example": "We go to the sea in [summer]."
+  },
+  {
+   "en": "winter",
+   "de": "Winter",
+   "example": "In [winter] it often snows."
+  },
+  {
+   "en": "weather forecast",
+   "de": "Wettervorhersage",
+   "example": "The [weather forecast] says it will rain."
+  },
+  {
+   "en": "degrees",
+   "de": "Grad",
+   "example": "It's 25 [degrees] today."
+  },
+  {
+   "en": "to shine",
+   "de": "scheinen",
+   "example": "The sun is [shining]."
+  },
+  {
+   "en": "to rain",
+   "de": "regnen",
+   "example": "It's [raining] again!"
+  },
+  {
+   "en": "to snow",
+   "de": "schneien",
+   "example": "It [snowed] all night."
+  },
+  {
+   "en": "umbrella",
+   "de": "Regenschirm",
+   "example": "Don't forget your [umbrella]."
+  },
+  {
+   "en": "wet",
+   "de": "nass",
+   "example": "My shoes are [wet]."
+  },
+  {
+   "en": "dry",
+   "de": "trocken",
+   "example": "The weather will stay [dry]."
+  },
+  {
+   "en": "January",
+   "de": "Januar",
+   "example": "My birthday is in [January]."
+  },
+  {
+   "en": "month",
+   "de": "Monat",
+   "example": "December is my favourite [month]."
+  },
+  {
+   "en": "year",
+   "de": "Jahr",
+   "example": "There are twelve months in a [year]."
+  }
+ ]
 }

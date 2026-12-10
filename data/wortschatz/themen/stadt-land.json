@@ -1,0 +1,131 @@
+{
+ "title": "The City and the Country",
+ "grade": 12,
+ "words": [
+  {
+   "en": "urban",
+   "de": "städtisch",
+   "example": "Most people live in [urban] areas."
+  },
+  {
+   "en": "rural",
+   "de": "ländlich",
+   "example": "Life in [rural] areas can be lonely."
+  },
+  {
+   "en": "countryside",
+   "de": "Land, ländliche Gegend",
+   "example": "They moved to the [countryside]."
+  },
+  {
+   "en": "suburbs",
+   "de": "Vororte",
+   "example": "Many families live in the [suburbs]."
+  },
+  {
+   "en": "commuter",
+   "de": "Pendler(in)",
+   "example": "[Commuters] travel two hours a day."
+  },
+  {
+   "en": "to commute",
+   "de": "pendeln",
+   "example": "She [commutes] to London by train."
+  },
+  {
+   "en": "rent",
+   "de": "Miete",
+   "example": "The [rent] in Munich is very high."
+  },
+  {
+   "en": "gentrification",
+   "de": "Gentrifizierung",
+   "example": "[Gentrification] forces poorer people out."
+  },
+  {
+   "en": "affordable housing",
+   "de": "bezahlbarer Wohnraum",
+   "example": "There is a lack of [affordable housing]."
+  },
+  {
+   "en": "infrastructure",
+   "de": "Infrastruktur",
+   "example": "Villages need better [infrastructure]."
+  },
+  {
+   "en": "public transport",
+   "de": "öffentlicher Nahverkehr",
+   "example": "[Public transport] in rural areas is poor."
+  },
+  {
+   "en": "broadband",
+   "de": "Breitband-Internet",
+   "example": "Fast [broadband] makes remote work possible."
+  },
+  {
+   "en": "remote work",
+   "de": "Fernarbeit",
+   "example": "[Remote work] allows people to live in the country."
+  },
+  {
+   "en": "to depopulate",
+   "de": "entvölkern",
+   "example": "Many villages are [depopulating]."
+  },
+  {
+   "en": "urban sprawl",
+   "de": "Zersiedelung",
+   "example": "[Urban sprawl] destroys farmland."
+  },
+  {
+   "en": "megacity",
+   "de": "Megastadt",
+   "example": "Lagos is a [megacity]."
+  },
+  {
+   "en": "slum",
+   "de": "Elendsviertel",
+   "example": "Millions live in [slums]."
+  },
+  {
+   "en": "anonymity",
+   "de": "Anonymität",
+   "example": "Some people enjoy the [anonymity] of the city."
+  },
+  {
+   "en": "sense of community",
+   "de": "Gemeinschaftsgefühl",
+   "example": "Villages often have a strong [sense of community]."
+  },
+  {
+   "en": "quality of life",
+   "de": "Lebensqualität",
+   "example": "The [quality of life] is high in Vienna."
+  },
+  {
+   "en": "traffic congestion",
+   "de": "Verkehrsüberlastung",
+   "example": "[Traffic congestion] costs time and money."
+  },
+  {
+   "en": "green spaces",
+   "de": "Grünflächen",
+   "example": "Cities need more [green spaces]."
+  },
+  {
+   "en": "to relocate",
+   "de": "umziehen, verlegen",
+   "example": "The company [relocated] to the city."
+  },
+  {
+   "en": "amenities",
+   "de": "Einrichtungen (Geschäfte, Ärzte …)",
+   "example": "The village has few [amenities]."
+  },
+  {
+   "en": "brain drain",
+   "de": "Abwanderung junger Fachkräfte",
+   "example": "Rural regions suffer from a [brain drain]."
+  }
+ ]
+}

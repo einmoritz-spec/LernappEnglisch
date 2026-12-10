@@ -101,6 +101,41 @@
    "en": "to be divided",
    "de": "gespalten sein",
    "example": "The country was deeply [divided] over Brexit."
+  },
+  {
+   "en": "House of Commons",
+   "de": "Unterhaus",
+   "example": "MPs sit in the [House of Commons]."
+  },
+  {
+   "en": "House of Lords",
+   "de": "Oberhaus",
+   "example": "Members of the [House of Lords] are not elected."
+  },
+  {
+   "en": "MP (Member of Parliament)",
+   "de": "Abgeordnete(r)",
+   "example": "Our [MP] held a meeting at school."
+  },
+  {
+   "en": "constituency",
+   "de": "Wahlkreis",
+   "example": "Each [constituency] elects one MP."
+  },
+  {
+   "en": "independence",
+   "de": "Unabhängigkeit",
+   "example": "Scotland voted against [independence] in 2014."
+  },
+  {
+   "en": "Commonwealth",
+   "de": "Commonwealth",
+   "example": "Canada and India are members of the [Commonwealth]."
+  },
+  {
+   "en": "NHS",
+   "de": "staatlicher Gesundheitsdienst (GB)",
+   "example": "The [NHS] was founded in 1948."
   }
  ]
 }

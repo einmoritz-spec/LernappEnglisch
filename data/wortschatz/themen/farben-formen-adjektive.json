@@ -1,0 +1,181 @@
+{
+ "title": "Farben & wichtige Adjektive",
+ "grade": 5,
+ "words": [
+  {
+   "en": "red",
+   "de": "rot",
+   "example": "Her favourite colour is [red]."
+  },
+  {
+   "en": "blue",
+   "de": "blau",
+   "example": "The sky is [blue]."
+  },
+  {
+   "en": "green",
+   "de": "grün",
+   "example": "Frogs are [green]."
+  },
+  {
+   "en": "yellow",
+   "de": "gelb",
+   "example": "Bananas are [yellow]."
+  },
+  {
+   "en": "black",
+   "de": "schwarz",
+   "example": "He wears a [black] jacket."
+  },
+  {
+   "en": "white",
+   "de": "weiß",
+   "example": "Snow is [white]."
+  },
+  {
+   "en": "brown",
+   "de": "braun",
+   "example": "The dog has [brown] fur."
+  },
+  {
+   "en": "grey",
+   "de": "grau",
+   "example": "The clouds are [grey]."
+  },
+  {
+   "en": "purple",
+   "de": "lila",
+   "example": "She painted her room [purple]."
+  },
+  {
+   "en": "pink",
+   "de": "rosa",
+   "example": "The baby wears a [pink] hat."
+  },
+  {
+   "en": "big",
+   "de": "groß",
+   "example": "They live in a [big] house."
+  },
+  {
+   "en": "small",
+   "de": "klein",
+   "example": "My room is [small]."
+  },
+  {
+   "en": "long",
+   "de": "lang",
+   "example": "It was a [long] journey."
+  },
+  {
+   "en": "new",
+   "de": "neu",
+   "example": "I got a [new] bike."
+  },
+  {
+   "en": "good",
+   "de": "gut",
+   "example": "That's a [good] idea."
+  },
+  {
+   "en": "bad",
+   "de": "schlecht",
+   "example": "The weather is [bad] today."
+  },
+  {
+   "en": "easy",
+   "de": "leicht, einfach",
+   "example": "The test was [easy]."
+  },
+  {
+   "en": "difficult",
+   "de": "schwierig",
+   "example": "Maths is [difficult] for me."
+  },
+  {
+   "en": "fast",
+   "de": "schnell",
+   "example": "Cheetahs are very [fast]."
+  },
+  {
+   "en": "slow",
+   "de": "langsam",
+   "example": "Snails are [slow]."
+  },
+  {
+   "en": "happy",
+   "de": "glücklich",
+   "example": "I'm [happy] to see you."
+  },
+  {
+   "en": "sad",
+   "de": "traurig",
+   "example": "Why are you [sad]?"
+  },
+  {
+   "en": "tired",
+   "de": "müde",
+   "example": "I'm [tired] after the long day."
+  },
+  {
+   "en": "hungry",
+   "de": "hungrig",
+   "example": "I'm really [hungry]."
+  },
+  {
+   "en": "beautiful",
+   "de": "schön",
+   "example": "What a [beautiful] garden!"
+  },
+  {
+   "en": "ugly",
+   "de": "hässlich",
+   "example": "That jumper is [ugly]."
+  },
+  {
+   "en": "cheap",
+   "de": "billig",
+   "example": "These shoes were [cheap]."
+  },
+  {
+   "en": "clean",
+   "de": "sauber",
+   "example": "Your room is [clean] now."
+  },
+  {
+   "en": "dirty",
+   "de": "schmutzig",
+   "example": "My shoes are [dirty]."
+  },
+  {
+   "en": "loud",
+   "de": "laut",
+   "example": "The music is too [loud]."
+  },
+  {
+   "en": "quiet",
+   "de": "leise, ruhig",
+   "example": "Please be [quiet]."
+  },
+  {
+   "en": "full",
+   "de": "voll",
+   "example": "The bus was [full]."
+  },
+  {
+   "en": "empty",
+   "de": "leer",
+   "example": "The fridge is [empty]."
+  },
+  {
+   "en": "right",
+   "de": "richtig",
+   "example": "That's the [right] answer."
+  },
+  {
+   "en": "wrong",
+   "de": "falsch",
+   "example": "Sorry, that's [wrong]."
+  }
+ ]
+}

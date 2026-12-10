@@ -1,26 +1,161 @@
 {
-  "title": "Landeskunde Großbritannien",
-  "grade": 7,
-  "words": [
-    {"en": "the United Kingdom", "de": "das Vereinigte Königreich", "example": "[The United Kingdom] consists of four countries."},
-    {"en": "parliament", "de": "Parlament", "example": "[Parliament] meets in Westminster."},
-    {"en": "prime minister", "de": "Premierminister(in)", "example": "The [prime minister] lives at 10 Downing Street."},
-    {"en": "monarchy", "de": "Monarchie", "example": "Britain is a [monarchy] with a king."},
-    {"en": "the countryside", "de": "das Land, die ländliche Gegend", "example": "We love walking in [the countryside]."},
-    {"en": "population", "de": "Bevölkerung", "example": "London has a [population] of about nine million."},
-    {"en": "capital city", "de": "Hauptstadt", "example": "Cardiff is the [capital city] of Wales."},
-    {"en": "currency", "de": "Währung", "example": "The British [currency] is the pound."},
-    {"en": "tradition", "de": "Tradition", "example": "Drinking tea is an old British [tradition]."},
-    {"en": "to queue", "de": "anstehen, Schlange stehen", "example": "The British [queue] patiently at the bus stop."},
-    {"en": "pub", "de": "Kneipe/Wirtshaus", "example": "We had fish and chips in a traditional [pub]."},
-    {"en": "landmark", "de": "Wahrzeichen", "example": "Big Ben is a famous London [landmark]."},
-    {"en": "underground/tube", "de": "U-Bahn (London)", "example": "We took the [tube] to Oxford Circus."},
-    {"en": "afternoon tea", "de": "Nachmittagstee", "example": "We had scones and sandwiches for [afternoon tea]."},
-    {"en": "public holiday", "de": "gesetzlicher Feiertag", "example": "Christmas Day is a [public holiday]."},
-    {"en": "citizen", "de": "Bürger(in)", "example": "Every [citizen] has the right to vote."},
-    {"en": "nationwide", "de": "landesweit", "example": "The strike affected trains [nationwide]."},
-    {"en": "double-decker bus", "de": "Doppeldeckerbus", "example": "We sat on the top deck of a red [double-decker bus]."},
-    {"en": "accent", "de": "Akzent, Aussprache", "example": "She has a strong Scottish [accent]."},
-    {"en": "neighbouring country", "de": "Nachbarland", "example": "Ireland is Britain's [neighbouring country]."}
-  ]
+ "title": "Landeskunde Großbritannien",
+ "grade": 7,
+ "words": [
+  {
+   "en": "the United Kingdom",
+   "de": "das Vereinigte Königreich",
+   "example": "[The United Kingdom] consists of four countries."
+  },
+  {
+   "en": "parliament",
+   "de": "Parlament",
+   "example": "[Parliament] meets in Westminster."
+  },
+  {
+   "en": "prime minister",
+   "de": "Premierminister(in)",
+   "example": "The [prime minister] lives at 10 Downing Street."
+  },
+  {
+   "en": "monarchy",
+   "de": "Monarchie",
+   "example": "Britain is a [monarchy] with a king."
+  },
+  {
+   "en": "the countryside",
+   "de": "das Land, die ländliche Gegend",
+   "example": "We love walking in [the countryside]."
+  },
+  {
+   "en": "population",
+   "de": "Bevölkerung",
+   "example": "London has a [population] of about nine million."
+  },
+  {
+   "en": "capital city",
+   "de": "Hauptstadt",
+   "example": "Cardiff is the [capital city] of Wales."
+  },
+  {
+   "en": "currency",
+   "de": "Währung",
+   "example": "The British [currency] is the pound."
+  },
+  {
+   "en": "tradition",
+   "de": "Tradition",
+   "example": "Drinking tea is an old British [tradition]."
+  },
+  {
+   "en": "to queue",
+   "de": "anstehen, Schlange stehen",
+   "example": "The British [queue] patiently at the bus stop."
+  },
+  {
+   "en": "pub",
+   "de": "Kneipe/Wirtshaus",
+   "example": "We had fish and chips in a traditional [pub]."
+  },
+  {
+   "en": "landmark",
+   "de": "Wahrzeichen",
+   "example": "Big Ben is a famous London [landmark]."
+  },
+  {
+   "en": "underground/tube",
+   "de": "U-Bahn (London)",
+   "example": "We took the [tube] to Oxford Circus."
+  },
+  {
+   "en": "afternoon tea",
+   "de": "Nachmittagstee",
+   "example": "We had scones and sandwiches for [afternoon tea]."
+  },
+  {
+   "en": "public holiday",
+   "de": "gesetzlicher Feiertag",
+   "example": "Christmas Day is a [public holiday]."
+  },
+  {
+   "en": "citizen",
+   "de": "Bürger(in)",
+   "example": "Every [citizen] has the right to vote."
+  },
+  {
+   "en": "nationwide",
+   "de": "landesweit",
+   "example": "The strike affected trains [nationwide]."
+  },
+  {
+   "en": "double-decker bus",
+   "de": "Doppeldeckerbus",
+   "example": "We sat on the top deck of a red [double-decker bus]."
+  },
+  {
+   "en": "accent",
+   "de": "Akzent, Aussprache",
+   "example": "She has a strong Scottish [accent]."
+  },
+  {
+   "en": "neighbouring country",
+   "de": "Nachbarland",
+   "example": "Ireland is Britain's [neighbouring country]."
+  },
+  {
+   "en": "Northern Ireland",
+   "de": "Nordirland",
+   "example": "Belfast is the capital of [Northern Ireland]."
+  },
+  {
+   "en": "the Queen / the King",
+   "de": "die Königin / der König",
+   "example": "[The King] lives in Buckingham Palace."
+  },
+  {
+   "en": "royal family",
+   "de": "Königsfamilie",
+   "example": "Many tourists are interested in the [royal family]."
+  },
+  {
+   "en": "double-decker",
+   "de": "Doppeldeckerbus",
+   "example": "London is famous for its red [double-deckers]."
+  },
+  {
+   "en": "the Underground / the Tube",
+   "de": "Londoner U-Bahn",
+   "example": "We took [the Tube] to Oxford Circus."
+  },
+  {
+   "en": "pound",
+   "de": "Pfund",
+   "example": "It costs five [pounds]."
+  },
+  {
+   "en": "to drive on the left",
+   "de": "links fahren",
+   "example": "In Britain, people [drive on the left]."
+  },
+  {
+   "en": "fish and chips",
+   "de": "Fisch mit Pommes",
+   "example": "[Fish and chips] is a typical British meal."
+  },
+  {
+   "en": "Bonfire Night",
+   "de": "Guy-Fawkes-Nacht (5. Nov.)",
+   "example": "On [Bonfire Night] there are fireworks."
+  },
+  {
+   "en": "Highlands",
+   "de": "Highlands (schottisches Hochland)",
+   "example": "The Scottish [Highlands] are beautiful."
+  },
+  {
+   "en": "multicultural",
+   "de": "multikulturell",
+   "example": "London is a very [multicultural] city."
+  }
+ ]
 }

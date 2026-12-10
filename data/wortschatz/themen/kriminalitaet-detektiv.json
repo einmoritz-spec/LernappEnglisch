@@ -1,0 +1,131 @@
+{
+ "title": "Krimi & Kriminalität",
+ "grade": 8,
+ "words": [
+  {
+   "en": "crime",
+   "de": "Verbrechen",
+   "example": "[Crime] has fallen in our town."
+  },
+  {
+   "en": "criminal",
+   "de": "Verbrecher(in)",
+   "example": "The [criminal] was caught."
+  },
+  {
+   "en": "thief",
+   "de": "Dieb(in)",
+   "example": "The [thief] stole a bike."
+  },
+  {
+   "en": "to steal",
+   "de": "stehlen",
+   "example": "Someone [stole] my wallet."
+  },
+  {
+   "en": "to rob",
+   "de": "ausrauben",
+   "example": "Two men [robbed] the bank."
+  },
+  {
+   "en": "burglar",
+   "de": "Einbrecher(in)",
+   "example": "A [burglar] broke into our house."
+  },
+  {
+   "en": "to break into",
+   "de": "einbrechen in",
+   "example": "Someone [broke into] the school."
+  },
+  {
+   "en": "witness",
+   "de": "Zeuge, Zeugin",
+   "example": "The [witness] saw everything."
+  },
+  {
+   "en": "suspect",
+   "de": "Verdächtige(r)",
+   "example": "The police arrested a [suspect]."
+  },
+  {
+   "en": "evidence",
+   "de": "Beweise",
+   "example": "There isn't enough [evidence]."
+  },
+  {
+   "en": "clue",
+   "de": "Hinweis, Spur",
+   "example": "The detective found an important [clue]."
+  },
+  {
+   "en": "to investigate",
+   "de": "ermitteln",
+   "example": "The police are [investigating] the case."
+  },
+  {
+   "en": "to arrest",
+   "de": "verhaften",
+   "example": "He was [arrested] at the airport."
+  },
+  {
+   "en": "guilty",
+   "de": "schuldig",
+   "example": "The court found him [guilty]."
+  },
+  {
+   "en": "innocent",
+   "de": "unschuldig",
+   "example": "She says she is [innocent]."
+  },
+  {
+   "en": "court",
+   "de": "Gericht",
+   "example": "The case went to [court]."
+  },
+  {
+   "en": "judge",
+   "de": "Richter(in)",
+   "example": "The [judge] sent him to prison."
+  },
+  {
+   "en": "prison",
+   "de": "Gefängnis",
+   "example": "He spent three years in [prison]."
+  },
+  {
+   "en": "fingerprint",
+   "de": "Fingerabdruck",
+   "example": "They found his [fingerprints] on the glass."
+  },
+  {
+   "en": "alibi",
+   "de": "Alibi",
+   "example": "Do you have an [alibi]?"
+  },
+  {
+   "en": "to lie",
+   "de": "lügen",
+   "example": "I think he is [lying]."
+  },
+  {
+   "en": "victim",
+   "de": "Opfer",
+   "example": "The [victim] was taken to hospital."
+  },
+  {
+   "en": "detective",
+   "de": "Detektiv(in), Kommissar(in)",
+   "example": "Sherlock Holmes is a famous [detective]."
+  },
+  {
+   "en": "mystery",
+   "de": "Rätsel, Krimi",
+   "example": "The disappearance remains a [mystery]."
+  },
+  {
+   "en": "to solve",
+   "de": "lösen",
+   "example": "She [solved] the case."
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "title": "Politics & Democracy",
+ "grade": 11,
+ "words": [
+  {
+   "en": "parliamentary democracy",
+   "de": "parlamentarische Demokratie",
+   "example": "Britain is a [parliamentary democracy]."
+  },
+  {
+   "en": "constitutional monarchy",
+   "de": "konstitutionelle Monarchie",
+   "example": "The UK is a [constitutional monarchy]."
+  },
+  {
+   "en": "general election",
+   "de": "Parlamentswahl",
+   "example": "A [general election] is held at least every five years."
+  },
+  {
+   "en": "first-past-the-post",
+   "de": "Mehrheitswahlrecht",
+   "example": "Britain uses the [first-past-the-post] system."
+  },
+  {
+   "en": "proportional representation",
+   "de": "Verhältniswahlrecht",
+   "example": "Germany uses [proportional representation]."
+  },
+  {
+   "en": "opposition",
+   "de": "Opposition",
+   "example": "The [opposition] criticised the plan."
+  },
+  {
+   "en": "cabinet",
+   "de": "Kabinett",
+   "example": "The [cabinet] meets every Tuesday."
+  },
+  {
+   "en": "legislation",
+   "de": "Gesetzgebung",
+   "example": "New [legislation] protects workers."
+  },
+  {
+   "en": "to pass a law",
+   "de": "ein Gesetz verabschieden",
+   "example": "Parliament [passed a law] against plastic bags."
+  },
+  {
+   "en": "checks and balances",
+   "de": "Gewaltenteilung, gegenseitige Kontrolle",
+   "example": "The US system is based on [checks and balances]."
+  },
+  {
+   "en": "Supreme Court",
+   "de": "Oberster Gerichtshof",
+   "example": "The [Supreme Court] ruled on abortion."
+  },
+  {
+   "en": "senator",
+   "de": "Senator(in)",
+   "example": "Each state has two [senators]."
+  },
+  {
+   "en": "to veto",
+   "de": "ein Veto einlegen",
+   "example": "The president can [veto] a law."
+  },
+  {
+   "en": "campaign",
+   "de": "Wahlkampf, Kampagne",
+   "example": "The [campaign] cost billions."
+  },
+  {
+   "en": "swing state",
+   "de": "umkämpfter Bundesstaat",
+   "example": "Pennsylvania is a [swing state]."
+  },
+  {
+   "en": "turnout",
+   "de": "Wahlbeteiligung",
+   "example": "[Turnout] among young voters was low."
+  },
+  {
+   "en": "populism",
+   "de": "Populismus",
+   "example": "[Populism] is on the rise in many countries."
+  },
+  {
+   "en": "polarisation",
+   "de": "Polarisierung",
+   "example": "Political [polarisation] divides families."
+  },
+  {
+   "en": "to lobby",
+   "de": "Lobbyarbeit machen",
+   "example": "Companies [lobby] politicians."
+  },
+  {
+   "en": "grassroots movement",
+   "de": "Basisbewegung",
+   "example": "Fridays for Future began as a [grassroots movement]."
+  },
+  {
+   "en": "referendum",
+   "de": "Volksabstimmung",
+   "example": "The Brexit [referendum] took place in 2016."
+  },
+  {
+   "en": "sovereignty",
+   "de": "Souveränität",
+   "example": "Brexit supporters wanted to regain [sovereignty]."
+  },
+  {
+   "en": "to resign",
+   "de": "zurücktreten",
+   "example": "The minister [resigned] after the scandal."
+  },
+  {
+   "en": "coalition",
+   "de": "Koalition",
+   "example": "Germany is often governed by a [coalition]."
+  },
+  {
+   "en": "manifesto",
+   "de": "Wahlprogramm",
+   "example": "The party published its [manifesto]."
+  }
+ ]
+}

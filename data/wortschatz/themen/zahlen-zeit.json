@@ -1,0 +1,181 @@
+{
+ "title": "Zahlen, Uhrzeit & Datum",
+ "grade": 5,
+ "words": [
+  {
+   "en": "one – ten",
+   "de": "eins bis zehn",
+   "example": "Can you count from [one to ten] in English?"
+  },
+  {
+   "en": "eleven",
+   "de": "elf",
+   "example": "There are [eleven] players in a football team."
+  },
+  {
+   "en": "twelve",
+   "de": "zwölf",
+   "example": "A year has [twelve] months."
+  },
+  {
+   "en": "thirteen",
+   "de": "dreizehn",
+   "example": "My sister is [thirteen]."
+  },
+  {
+   "en": "twenty",
+   "de": "zwanzig",
+   "example": "The bus costs [twenty] pence more now."
+  },
+  {
+   "en": "thirty",
+   "de": "dreißig",
+   "example": "September has [thirty] days."
+  },
+  {
+   "en": "hundred",
+   "de": "hundert",
+   "example": "There are a [hundred] pupils in Year 5."
+  },
+  {
+   "en": "thousand",
+   "de": "tausend",
+   "example": "The concert hall has a [thousand] seats."
+  },
+  {
+   "en": "first",
+   "de": "erste(r, s)",
+   "example": "January is the [first] month of the year."
+  },
+  {
+   "en": "second",
+   "de": "zweite(r, s); Sekunde",
+   "example": "I came [second] in the race."
+  },
+  {
+   "en": "third",
+   "de": "dritte(r, s)",
+   "example": "We live on the [third] floor."
+  },
+  {
+   "en": "o'clock",
+   "de": "Uhr (volle Stunde)",
+   "example": "School starts at eight [o'clock]."
+  },
+  {
+   "en": "half past",
+   "de": "halb (nach)",
+   "example": "It's [half past] seven (7.30)."
+  },
+  {
+   "en": "quarter past",
+   "de": "Viertel nach",
+   "example": "The film starts at [quarter past] six."
+  },
+  {
+   "en": "quarter to",
+   "de": "Viertel vor",
+   "example": "It's [quarter to] nine (8.45)."
+  },
+  {
+   "en": "minute",
+   "de": "Minute",
+   "example": "Wait a [minute], please."
+  },
+  {
+   "en": "hour",
+   "de": "Stunde",
+   "example": "The journey takes an [hour]."
+  },
+  {
+   "en": "day",
+   "de": "Tag",
+   "example": "Have a nice [day]!"
+  },
+  {
+   "en": "week",
+   "de": "Woche",
+   "example": "I see her once a [week]."
+  },
+  {
+   "en": "Monday",
+   "de": "Montag",
+   "example": "On [Monday] we have PE."
+  },
+  {
+   "en": "Wednesday",
+   "de": "Mittwoch",
+   "example": "The club meets on [Wednesday]."
+  },
+  {
+   "en": "Saturday",
+   "de": "Samstag",
+   "example": "On [Saturday] I sleep late."
+  },
+  {
+   "en": "weekend",
+   "de": "Wochenende",
+   "example": "What did you do at the [weekend]?"
+  },
+  {
+   "en": "today",
+   "de": "heute",
+   "example": "What day is it [today]?"
+  },
+  {
+   "en": "tomorrow",
+   "de": "morgen",
+   "example": "See you [tomorrow]!"
+  },
+  {
+   "en": "yesterday",
+   "de": "gestern",
+   "example": "I was ill [yesterday]."
+  },
+  {
+   "en": "morning",
+   "de": "Morgen, Vormittag",
+   "example": "I go jogging in the [morning]."
+  },
+  {
+   "en": "afternoon",
+   "de": "Nachmittag",
+   "example": "We have football in the [afternoon]."
+  },
+  {
+   "en": "evening",
+   "de": "Abend",
+   "example": "I read in the [evening]."
+  },
+  {
+   "en": "night",
+   "de": "Nacht",
+   "example": "Good [night]!"
+  },
+  {
+   "en": "date",
+   "de": "Datum",
+   "example": "What's the [date] today? – It's the 3rd of May."
+  },
+  {
+   "en": "calendar",
+   "de": "Kalender",
+   "example": "Write it in your [calendar]."
+  },
+  {
+   "en": "early",
+   "de": "früh",
+   "example": "I get up [early] on school days."
+  },
+  {
+   "en": "late",
+   "de": "spät",
+   "example": "Sorry I'm [late]!"
+  },
+  {
+   "en": "What time is it?",
+   "de": "Wie spät ist es?",
+   "example": "[What time is it]? – It's ten past four."
+  }
+ ]
+}

@@ -101,6 +101,26 @@
    "en": "superpower",
    "de": "Supermacht",
    "example": "After 1945, the USA became a [superpower]."
+  },
+  {
+   "en": "civil rights movement",
+   "de": "Bürgerrechtsbewegung",
+   "example": "Rosa Parks became a symbol of the [civil rights movement]."
+  },
+  {
+   "en": "Democrat",
+   "de": "Demokrat(in)",
+   "example": "She has always voted for the [Democrats]."
+  },
+  {
+   "en": "Republican",
+   "de": "Republikaner(in)",
+   "example": "He is a [Republican] senator."
+  },
+  {
+   "en": "gun control",
+   "de": "Waffenkontrolle",
+   "example": "[Gun control] is a controversial topic."
   }
  ]
 }

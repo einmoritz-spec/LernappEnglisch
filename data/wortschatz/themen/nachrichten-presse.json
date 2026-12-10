@@ -1,0 +1,106 @@
+{
+ "title": "Nachrichten & Presse",
+ "grade": 9,
+ "words": [
+  {
+   "en": "news",
+   "de": "Nachrichten",
+   "example": "Did you watch the [news]?"
+  },
+  {
+   "en": "headline",
+   "de": "Schlagzeile",
+   "example": "The [headline] was shocking."
+  },
+  {
+   "en": "article",
+   "de": "Artikel",
+   "example": "I read an interesting [article]."
+  },
+  {
+   "en": "newspaper",
+   "de": "Zeitung",
+   "example": "My grandpa reads the [newspaper] every day."
+  },
+  {
+   "en": "tabloid",
+   "de": "Boulevardzeitung",
+   "example": "The [tabloids] love celebrity gossip."
+  },
+  {
+   "en": "quality paper",
+   "de": "seriöse Zeitung",
+   "example": "The Guardian is a [quality paper]."
+  },
+  {
+   "en": "journalist",
+   "de": "Journalist(in)",
+   "example": "The [journalist] interviewed the minister."
+  },
+  {
+   "en": "reporter",
+   "de": "Reporter(in)",
+   "example": "A [reporter] was at the scene."
+  },
+  {
+   "en": "editor",
+   "de": "Redakteur(in), Chefredakteur(in)",
+   "example": "The [editor] decides what is printed."
+  },
+  {
+   "en": "to report",
+   "de": "berichten",
+   "example": "The BBC [reported] on the floods."
+  },
+  {
+   "en": "source",
+   "de": "Quelle",
+   "example": "Always check your [sources]."
+  },
+  {
+   "en": "biased",
+   "de": "voreingenommen",
+   "example": "The article is very [biased]."
+  },
+  {
+   "en": "objective",
+   "de": "objektiv",
+   "example": "News should be [objective]."
+  },
+  {
+   "en": "breaking news",
+   "de": "Eilmeldung",
+   "example": "[Breaking news]: the president has resigned."
+  },
+  {
+   "en": "press freedom",
+   "de": "Pressefreiheit",
+   "example": "[Press freedom] is essential in a democracy."
+  },
+  {
+   "en": "to publish",
+   "de": "veröffentlichen",
+   "example": "The story was [published] on Monday."
+  },
+  {
+   "en": "readers",
+   "de": "Leserschaft",
+   "example": "The magazine has a million [readers]."
+  },
+  {
+   "en": "comment / opinion piece",
+   "de": "Kommentar",
+   "example": "In his [opinion piece], he criticises the plan."
+  },
+  {
+   "en": "to fact-check",
+   "de": "Fakten prüfen",
+   "example": "Journalists must [fact-check] their stories."
+  },
+  {
+   "en": "clickbait",
+   "de": "Klickköder",
+   "example": "That headline is just [clickbait]."
+  }
+ ]
+}

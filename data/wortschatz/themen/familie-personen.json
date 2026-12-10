@@ -1,16 +1,206 @@
 {
-  "title": "Familie & Personen",
-  "grade": 5,
-  "words": [
-    {"en": "cousin", "de": "Cousin / Cousine", "example": "My [cousin] Lea is the daughter of my uncle."},
-    {"en": "aunt", "de": "Tante", "example": "My [aunt] is my mum's sister."},
-    {"en": "uncle", "de": "Onkel", "example": "My [uncle] lives in Australia."},
-    {"en": "neighbour", "de": "Nachbar / Nachbarin", "example": "Our [neighbour] looks after our cat."},
-    {"en": "adult", "de": "Erwachsener / Erwachsene", "example": "Children under 12 must come with an [adult]."},
-    {"en": "childhood", "de": "Kindheit", "example": "She spent her [childhood] in a small village."},
-    {"en": "relative", "de": "Verwandter / Verwandte", "example": "All our [relatives] came to the wedding."},
-    {"en": "twin", "de": "Zwilling", "example": "My brother and I are [twins] — we were born on the same day."},
-    {"en": "pet", "de": "Haustier", "example": "A rabbit is a nice [pet]."},
-    {"en": "neighbourhood", "de": "Nachbarschaft", "example": "It's a quiet [neighbourhood] with lots of trees."}
-  ]
+ "title": "Familie & Personen",
+ "grade": 5,
+ "words": [
+  {
+   "en": "cousin",
+   "de": "Cousin / Cousine",
+   "example": "My [cousin] Lea is the daughter of my uncle."
+  },
+  {
+   "en": "aunt",
+   "de": "Tante",
+   "example": "My [aunt] is my mum's sister."
+  },
+  {
+   "en": "uncle",
+   "de": "Onkel",
+   "example": "My [uncle] lives in Australia."
+  },
+  {
+   "en": "neighbour",
+   "de": "Nachbar / Nachbarin",
+   "example": "Our [neighbour] looks after our cat."
+  },
+  {
+   "en": "adult",
+   "de": "Erwachsener / Erwachsene",
+   "example": "Children under 12 must come with an [adult]."
+  },
+  {
+   "en": "childhood",
+   "de": "Kindheit",
+   "example": "She spent her [childhood] in a small village."
+  },
+  {
+   "en": "relative",
+   "de": "Verwandter / Verwandte",
+   "example": "All our [relatives] came to the wedding."
+  },
+  {
+   "en": "twin",
+   "de": "Zwilling",
+   "example": "My brother and I are [twins] — we were born on the same day."
+  },
+  {
+   "en": "pet",
+   "de": "Haustier",
+   "example": "A rabbit is a nice [pet]."
+  },
+  {
+   "en": "neighbourhood",
+   "de": "Nachbarschaft",
+   "example": "It's a quiet [neighbourhood] with lots of trees."
+  },
+  {
+   "en": "mother",
+   "de": "Mutter",
+   "example": "My [mother] works in a hospital."
+  },
+  {
+   "en": "father",
+   "de": "Vater",
+   "example": "My [father] is a bus driver."
+  },
+  {
+   "en": "parents",
+   "de": "Eltern",
+   "example": "My [parents] are from Turkey."
+  },
+  {
+   "en": "brother",
+   "de": "Bruder",
+   "example": "I have an older [brother]."
+  },
+  {
+   "en": "sister",
+   "de": "Schwester",
+   "example": "My little [sister] is five."
+  },
+  {
+   "en": "grandmother",
+   "de": "Großmutter",
+   "example": "My [grandmother] tells great stories."
+  },
+  {
+   "en": "grandfather",
+   "de": "Großvater",
+   "example": "My [grandfather] is eighty."
+  },
+  {
+   "en": "grandparents",
+   "de": "Großeltern",
+   "example": "We visit our [grandparents] every Sunday."
+  },
+  {
+   "en": "son",
+   "de": "Sohn",
+   "example": "They have a [son] and a daughter."
+  },
+  {
+   "en": "daughter",
+   "de": "Tochter",
+   "example": "Their [daughter] is a doctor."
+  },
+  {
+   "en": "husband",
+   "de": "Ehemann",
+   "example": "Her [husband] is Italian."
+  },
+  {
+   "en": "wife",
+   "de": "Ehefrau",
+   "example": "He lives with his [wife] in Leeds."
+  },
+  {
+   "en": "baby",
+   "de": "Baby",
+   "example": "The [baby] is sleeping."
+  },
+  {
+   "en": "child",
+   "de": "Kind",
+   "example": "Every [child] needs love."
+  },
+  {
+   "en": "children",
+   "de": "Kinder",
+   "example": "They have three [children]."
+  },
+  {
+   "en": "friend",
+   "de": "Freund(in)",
+   "example": "Lea is my best [friend]."
+  },
+  {
+   "en": "old",
+   "de": "alt",
+   "example": "How [old] are you?"
+  },
+  {
+   "en": "young",
+   "de": "jung",
+   "example": "My mum looks very [young]."
+  },
+  {
+   "en": "tall",
+   "de": "groß (Person)",
+   "example": "My brother is very [tall]."
+  },
+  {
+   "en": "short",
+   "de": "klein, kurz",
+   "example": "She has [short] hair."
+  },
+  {
+   "en": "hair",
+   "de": "Haare",
+   "example": "He has curly brown [hair]."
+  },
+  {
+   "en": "eyes",
+   "de": "Augen",
+   "example": "She has blue [eyes]."
+  },
+  {
+   "en": "glasses",
+   "de": "Brille",
+   "example": "My dad wears [glasses]."
+  },
+  {
+   "en": "friendly",
+   "de": "freundlich",
+   "example": "Our neighbours are very [friendly]."
+  },
+  {
+   "en": "funny",
+   "de": "lustig",
+   "example": "My uncle is really [funny]."
+  },
+  {
+   "en": "to live",
+   "de": "leben, wohnen",
+   "example": "We [live] in a small flat."
+  },
+  {
+   "en": "birthday",
+   "de": "Geburtstag",
+   "example": "When is your [birthday]?"
+  },
+  {
+   "en": "to be born",
+   "de": "geboren werden",
+   "example": "I [was born] in 2014."
+  },
+  {
+   "en": "to get married",
+   "de": "heiraten",
+   "example": "My aunt is going to [get married] in May."
+  },
+  {
+   "en": "only child",
+   "de": "Einzelkind",
+   "example": "I'm an [only child], so I have no brothers or sisters."
+  }
+ ]
 }

@@ -1,26 +1,146 @@
 {
-  "title": "Gesundheit & Ernährung",
-  "grade": 8,
-  "words": [
-    {"en": "health", "de": "Gesundheit", "example": "Smoking is bad for your [health]."},
-    {"en": "healthy", "de": "gesund", "example": "Vegetables are [healthy]."},
-    {"en": "illness", "de": "Krankheit", "example": "He missed school because of a long [illness]."},
-    {"en": "to feel sick", "de": "sich krank fühlen", "example": "I [feel sick] after that roller coaster."},
-    {"en": "symptom", "de": "Symptom", "example": "A high temperature is a typical [symptom] of the flu."},
-    {"en": "to recover", "de": "sich erholen", "example": "She needed two weeks to [recover] from the operation."},
-    {"en": "diet", "de": "Ernährung", "example": "A good [diet] includes fruit and vegetables."},
-    {"en": "balanced", "de": "ausgewogen", "example": "Try to eat a [balanced] breakfast."},
-    {"en": "vitamin", "de": "Vitamin", "example": "Oranges contain a lot of [vitamin] C."},
-    {"en": "to exercise", "de": "sich sportlich betätigen", "example": "You should [exercise] at least three times a week."},
-    {"en": "stress", "de": "Stress", "example": "Exams can cause a lot of [stress]."},
-    {"en": "to relax", "de": "sich entspannen", "example": "Yoga helps me [relax]."},
-    {"en": "habit", "de": "Gewohnheit", "example": "Biting your nails is a bad [habit]."},
-    {"en": "to avoid", "de": "vermeiden", "example": "Try to [avoid] sugary drinks."},
-    {"en": "junk food", "de": "ungesundes Essen", "example": "Burgers and chips are [junk food]."},
-    {"en": "appointment (with a doctor)", "de": "Termin (beim Arzt)", "example": "I've got an [appointment] with the dentist at three."},
-    {"en": "to prevent", "de": "vorbeugen, verhindern", "example": "Washing your hands can [prevent] many illnesses."},
-    {"en": "mental health", "de": "psychische Gesundheit", "example": "Talking about your feelings is good for your [mental health]."},
-    {"en": "sleep", "de": "Schlaf", "example": "Teenagers need about nine hours of [sleep]."},
-    {"en": "treatment", "de": "Behandlung", "example": "The [treatment] for her knee will take six weeks."}
-  ]
+ "title": "Gesundheit & Ernährung",
+ "grade": 8,
+ "words": [
+  {
+   "en": "health",
+   "de": "Gesundheit",
+   "example": "Smoking is bad for your [health]."
+  },
+  {
+   "en": "healthy",
+   "de": "gesund",
+   "example": "Vegetables are [healthy]."
+  },
+  {
+   "en": "illness",
+   "de": "Krankheit",
+   "example": "He missed school because of a long [illness]."
+  },
+  {
+   "en": "to feel sick",
+   "de": "sich krank fühlen",
+   "example": "I [feel sick] after that roller coaster."
+  },
+  {
+   "en": "symptom",
+   "de": "Symptom",
+   "example": "A high temperature is a typical [symptom] of the flu."
+  },
+  {
+   "en": "to recover",
+   "de": "sich erholen",
+   "example": "She needed two weeks to [recover] from the operation."
+  },
+  {
+   "en": "diet",
+   "de": "Ernährung",
+   "example": "A good [diet] includes fruit and vegetables."
+  },
+  {
+   "en": "balanced",
+   "de": "ausgewogen",
+   "example": "Try to eat a [balanced] breakfast."
+  },
+  {
+   "en": "vitamin",
+   "de": "Vitamin",
+   "example": "Oranges contain a lot of [vitamin] C."
+  },
+  {
+   "en": "to exercise",
+   "de": "sich sportlich betätigen",
+   "example": "You should [exercise] at least three times a week."
+  },
+  {
+   "en": "stress",
+   "de": "Stress",
+   "example": "Exams can cause a lot of [stress]."
+  },
+  {
+   "en": "to relax",
+   "de": "sich entspannen",
+   "example": "Yoga helps me [relax]."
+  },
+  {
+   "en": "habit",
+   "de": "Gewohnheit",
+   "example": "Biting your nails is a bad [habit]."
+  },
+  {
+   "en": "to avoid",
+   "de": "vermeiden",
+   "example": "Try to [avoid] sugary drinks."
+  },
+  {
+   "en": "junk food",
+   "de": "ungesundes Essen",
+   "example": "Burgers and chips are [junk food]."
+  },
+  {
+   "en": "appointment (with a doctor)",
+   "de": "Termin (beim Arzt)",
+   "example": "I've got an [appointment] with the dentist at three."
+  },
+  {
+   "en": "to prevent",
+   "de": "vorbeugen, verhindern",
+   "example": "Washing your hands can [prevent] many illnesses."
+  },
+  {
+   "en": "mental health",
+   "de": "psychische Gesundheit",
+   "example": "Talking about your feelings is good for your [mental health]."
+  },
+  {
+   "en": "sleep",
+   "de": "Schlaf",
+   "example": "Teenagers need about nine hours of [sleep]."
+  },
+  {
+   "en": "treatment",
+   "de": "Behandlung",
+   "example": "The [treatment] for her knee will take six weeks."
+  },
+  {
+   "en": "unhealthy",
+   "de": "ungesund",
+   "example": "Fast food is often [unhealthy]."
+  },
+  {
+   "en": "vitamins",
+   "de": "Vitamine",
+   "example": "Oranges contain lots of [vitamins]."
+  },
+  {
+   "en": "overweight",
+   "de": "übergewichtig",
+   "example": "More and more children are [overweight]."
+  },
+  {
+   "en": "injury",
+   "de": "Verletzung",
+   "example": "He missed the match because of an [injury]."
+  },
+  {
+   "en": "medicine",
+   "de": "Medikament",
+   "example": "Take this [medicine] twice a day."
+  },
+  {
+   "en": "appointment",
+   "de": "Termin",
+   "example": "I have a doctor's [appointment] at three."
+  },
+  {
+   "en": "addicted",
+   "de": "süchtig",
+   "example": "Some people are [addicted] to their phones."
+  },
+  {
+   "en": "to give up",
+   "de": "aufgeben, aufhören mit",
+   "example": "My dad [gave up] smoking last year."
+  }
+ ]
 }

@@ -1,26 +1,136 @@
 {
-  "title": "Medien, Internet & Handy",
-  "grade": 8,
-  "words": [
-    {"en": "screen", "de": "Bildschirm", "example": "Don't sit too close to the [screen]."},
-    {"en": "to download", "de": "herunterladen", "example": "I want to [download] this song."},
-    {"en": "to upload", "de": "hochladen", "example": "Can you [upload] the photos from the trip?"},
-    {"en": "password", "de": "Passwort", "example": "Never tell anyone your [password]."},
-    {"en": "device", "de": "Gerät", "example": "A phone is a useful [device]."},
-    {"en": "social media", "de": "soziale Medien", "example": "Many teenagers use [social media] every day."},
-    {"en": "to post", "de": "posten/veröffentlichen", "example": "She wants to [post] a picture of her dog."},
-    {"en": "comment", "de": "Kommentar", "example": "Thanks for the nice [comment] on my video!"},
-    {"en": "advertisement", "de": "Werbung", "example": "I hate the [advertisements] before videos."},
-    {"en": "to search for", "de": "suchen nach", "example": "I have to [search for] information about volcanoes."},
-    {"en": "app", "de": "App/Anwendung", "example": "This [app] helps you learn vocabulary."},
-    {"en": "to charge (a phone)", "de": "aufladen (Handy)", "example": "I need to [charge] my phone — it's almost dead."},
-    {"en": "battery", "de": "Akku", "example": "My [battery] only lasts half a day."},
-    {"en": "to text (someone)", "de": "eine SMS/Nachricht schicken", "example": "I'll [text] you when I'm home."},
-    {"en": "to go viral", "de": "sich rasant verbreiten", "example": "The funny video started to [go viral] overnight."},
-    {"en": "screen time", "de": "Bildschirmzeit", "example": "My parents want to limit my [screen time]."},
-    {"en": "influencer", "de": "Influencer(in)", "example": "That [influencer] has two million followers."},
-    {"en": "to scroll", "de": "scrollen/wischen", "example": "I [scroll] through my feed every morning."},
-    {"en": "privacy", "de": "Privatsphäre", "example": "Apps should respect our [privacy]."},
-    {"en": "fake news", "de": "Falschmeldungen", "example": "Always check the source — it might be [fake news]."}
-  ]
+ "title": "Medien, Internet & Handy",
+ "grade": 8,
+ "words": [
+  {
+   "en": "screen",
+   "de": "Bildschirm",
+   "example": "Don't sit too close to the [screen]."
+  },
+  {
+   "en": "to download",
+   "de": "herunterladen",
+   "example": "I want to [download] this song."
+  },
+  {
+   "en": "to upload",
+   "de": "hochladen",
+   "example": "Can you [upload] the photos from the trip?"
+  },
+  {
+   "en": "password",
+   "de": "Passwort",
+   "example": "Never tell anyone your [password]."
+  },
+  {
+   "en": "device",
+   "de": "Gerät",
+   "example": "A phone is a useful [device]."
+  },
+  {
+   "en": "social media",
+   "de": "soziale Medien",
+   "example": "Many teenagers use [social media] every day."
+  },
+  {
+   "en": "to post",
+   "de": "posten/veröffentlichen",
+   "example": "She wants to [post] a picture of her dog."
+  },
+  {
+   "en": "comment",
+   "de": "Kommentar",
+   "example": "Thanks for the nice [comment] on my video!"
+  },
+  {
+   "en": "advertisement",
+   "de": "Werbung",
+   "example": "I hate the [advertisements] before videos."
+  },
+  {
+   "en": "to search for",
+   "de": "suchen nach",
+   "example": "I have to [search for] information about volcanoes."
+  },
+  {
+   "en": "app",
+   "de": "App/Anwendung",
+   "example": "This [app] helps you learn vocabulary."
+  },
+  {
+   "en": "to charge (a phone)",
+   "de": "aufladen (Handy)",
+   "example": "I need to [charge] my phone — it's almost dead."
+  },
+  {
+   "en": "battery",
+   "de": "Akku",
+   "example": "My [battery] only lasts half a day."
+  },
+  {
+   "en": "to text (someone)",
+   "de": "eine SMS/Nachricht schicken",
+   "example": "I'll [text] you when I'm home."
+  },
+  {
+   "en": "to go viral",
+   "de": "sich rasant verbreiten",
+   "example": "The funny video started to [go viral] overnight."
+  },
+  {
+   "en": "screen time",
+   "de": "Bildschirmzeit",
+   "example": "My parents want to limit my [screen time]."
+  },
+  {
+   "en": "influencer",
+   "de": "Influencer(in)",
+   "example": "That [influencer] has two million followers."
+  },
+  {
+   "en": "to scroll",
+   "de": "scrollen/wischen",
+   "example": "I [scroll] through my feed every morning."
+  },
+  {
+   "en": "privacy",
+   "de": "Privatsphäre",
+   "example": "Apps should respect our [privacy]."
+  },
+  {
+   "en": "fake news",
+   "de": "Falschmeldungen",
+   "example": "Always check the source — it might be [fake news]."
+  },
+  {
+   "en": "to share",
+   "de": "teilen",
+   "example": "Don't [share] your password."
+  },
+  {
+   "en": "to search",
+   "de": "suchen",
+   "example": "[Search] the internet for information."
+  },
+  {
+   "en": "reliable source",
+   "de": "verlässliche Quelle",
+   "example": "Wikipedia is not always a [reliable source]."
+  },
+  {
+   "en": "to block",
+   "de": "blockieren",
+   "example": "You can [block] people who bother you."
+  },
+  {
+   "en": "digital native",
+   "de": "mit digitalen Medien Aufgewachsene(r)",
+   "example": "Young people are often called [digital natives]."
+  },
+  {
+   "en": "addiction",
+   "de": "Sucht",
+   "example": "Phone [addiction] is a growing problem."
+  }
+ ]
 }

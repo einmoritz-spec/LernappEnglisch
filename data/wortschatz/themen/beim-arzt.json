@@ -1,0 +1,131 @@
+{
+ "title": "Beim Arzt & Krankheit",
+ "grade": 6,
+ "words": [
+  {
+   "en": "doctor",
+   "de": "Arzt, Ärztin",
+   "example": "I have to see the [doctor]."
+  },
+  {
+   "en": "to feel ill",
+   "de": "sich krank fühlen",
+   "example": "I [feel ill] today."
+  },
+  {
+   "en": "cold",
+   "de": "Erkältung",
+   "example": "I've got a [cold]."
+  },
+  {
+   "en": "cough",
+   "de": "Husten",
+   "example": "He has a bad [cough]."
+  },
+  {
+   "en": "sore throat",
+   "de": "Halsschmerzen",
+   "example": "I have a [sore throat]."
+  },
+  {
+   "en": "temperature / fever",
+   "de": "Fieber",
+   "example": "She has a high [temperature]."
+  },
+  {
+   "en": "earache",
+   "de": "Ohrenschmerzen",
+   "example": "The baby has [earache]."
+  },
+  {
+   "en": "stomach ache",
+   "de": "Bauchschmerzen",
+   "example": "I ate too much – now I have [stomach ache]."
+  },
+  {
+   "en": "toothache",
+   "de": "Zahnschmerzen",
+   "example": "Go to the dentist if you have [toothache]."
+  },
+  {
+   "en": "to break",
+   "de": "brechen",
+   "example": "He [broke] his leg."
+  },
+  {
+   "en": "to cut",
+   "de": "schneiden",
+   "example": "I [cut] my finger."
+  },
+  {
+   "en": "plaster",
+   "de": "Pflaster",
+   "example": "Put a [plaster] on it."
+  },
+  {
+   "en": "tablet",
+   "de": "Tablette",
+   "example": "Take one [tablet] after each meal."
+  },
+  {
+   "en": "prescription",
+   "de": "Rezept (vom Arzt)",
+   "example": "The doctor gave me a [prescription]."
+  },
+  {
+   "en": "chemist's",
+   "de": "Apotheke, Drogerie",
+   "example": "You can get it at the [chemist's]."
+  },
+  {
+   "en": "hospital",
+   "de": "Krankenhaus",
+   "example": "She is in [hospital]."
+  },
+  {
+   "en": "ambulance",
+   "de": "Krankenwagen",
+   "example": "Call an [ambulance]!"
+  },
+  {
+   "en": "nurse",
+   "de": "Krankenpfleger(in)",
+   "example": "The [nurse] took my temperature."
+  },
+  {
+   "en": "to stay in bed",
+   "de": "im Bett bleiben",
+   "example": "You should [stay in bed]."
+  },
+  {
+   "en": "to get better",
+   "de": "gesund werden",
+   "example": "I hope you [get better] soon."
+  },
+  {
+   "en": "What's the matter?",
+   "de": "Was ist los?",
+   "example": "[What's the matter]? – My head hurts."
+  },
+  {
+   "en": "to bleed",
+   "de": "bluten",
+   "example": "His nose is [bleeding]."
+  },
+  {
+   "en": "allergic",
+   "de": "allergisch",
+   "example": "I'm [allergic] to nuts."
+  },
+  {
+   "en": "dentist",
+   "de": "Zahnarzt, Zahnärztin",
+   "example": "I go to the [dentist] twice a year."
+  },
+  {
+   "en": "healthy",
+   "de": "gesund",
+   "example": "Eat [healthy] food."
+  }
+ ]
+}

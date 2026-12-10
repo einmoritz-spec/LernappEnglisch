@@ -1,0 +1,131 @@
+{
+ "title": "Schule & Bildung",
+ "grade": 8,
+ "words": [
+  {
+   "en": "subject",
+   "de": "Schulfach",
+   "example": "My favourite [subject] is biology."
+  },
+  {
+   "en": "compulsory",
+   "de": "Pflicht-",
+   "example": "English is a [compulsory] subject."
+  },
+  {
+   "en": "optional",
+   "de": "freiwillig, Wahl-",
+   "example": "Spanish is [optional]."
+  },
+  {
+   "en": "term",
+   "de": "Halbjahr, Trimester",
+   "example": "The summer [term] ends in July."
+  },
+  {
+   "en": "report",
+   "de": "Zeugnis",
+   "example": "I got a good school [report]."
+  },
+  {
+   "en": "to revise",
+   "de": "wiederholen, lernen (für Prüfungen)",
+   "example": "I need to [revise] for my exams."
+  },
+  {
+   "en": "to pass an exam",
+   "de": "eine Prüfung bestehen",
+   "example": "I hope I [pass the exam]."
+  },
+  {
+   "en": "to fail",
+   "de": "durchfallen",
+   "example": "He [failed] his driving test."
+  },
+  {
+   "en": "to cheat",
+   "de": "schummeln",
+   "example": "Don't [cheat] in the test."
+  },
+  {
+   "en": "detention",
+   "de": "Nachsitzen",
+   "example": "He got a [detention] for being late."
+  },
+  {
+   "en": "state school",
+   "de": "staatliche Schule",
+   "example": "Most British children go to a [state school]."
+  },
+  {
+   "en": "primary school",
+   "de": "Grundschule",
+   "example": "I loved my [primary school]."
+  },
+  {
+   "en": "secondary school",
+   "de": "weiterführende Schule",
+   "example": "In Britain, [secondary school] starts at eleven."
+  },
+  {
+   "en": "GCSEs",
+   "de": "Abschlussprüfungen mit 16 (GB)",
+   "example": "She is taking ten [GCSEs]."
+  },
+  {
+   "en": "A levels",
+   "de": "Abitur (GB)",
+   "example": "You need good [A levels] for university."
+  },
+  {
+   "en": "university",
+   "de": "Universität",
+   "example": "She wants to study law at [university]."
+  },
+  {
+   "en": "degree",
+   "de": "Studienabschluss",
+   "example": "He has a [degree] in physics."
+  },
+  {
+   "en": "tuition fees",
+   "de": "Studiengebühren",
+   "example": "In England, [tuition fees] are very high."
+  },
+  {
+   "en": "to graduate",
+   "de": "den Abschluss machen",
+   "example": "She [graduated] last summer."
+  },
+  {
+   "en": "exchange student",
+   "de": "Austauschschüler(in)",
+   "example": "We have an [exchange student] from Ohio."
+  },
+  {
+   "en": "extracurricular activities",
+   "de": "außerschulische Aktivitäten",
+   "example": "Universities like [extracurricular activities]."
+  },
+  {
+   "en": "to concentrate",
+   "de": "sich konzentrieren",
+   "example": "I can't [concentrate] with music on."
+  },
+  {
+   "en": "to make progress",
+   "de": "Fortschritte machen",
+   "example": "You have [made great progress]."
+  },
+  {
+   "en": "knowledge",
+   "de": "Wissen",
+   "example": "Exams test your [knowledge]."
+  },
+  {
+   "en": "to attend",
+   "de": "besuchen (Schule, Kurs)",
+   "example": "Over 1,000 students [attend] this school."
+  }
+ ]
+}

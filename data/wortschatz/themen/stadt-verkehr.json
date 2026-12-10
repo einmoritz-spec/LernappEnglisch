@@ -101,6 +101,46 @@
    "en": "cycle path",
    "de": "Radweg",
    "example": "There's a new [cycle path] along the river."
+  },
+  {
+   "en": "roundabout",
+   "de": "Kreisverkehr",
+   "example": "Take the second exit at the [roundabout]."
+  },
+  {
+   "en": "zebra crossing",
+   "de": "Zebrastreifen",
+   "example": "Cross the road at the [zebra crossing]."
+  },
+  {
+   "en": "bus stop",
+   "de": "Bushaltestelle",
+   "example": "Wait at the [bus stop]."
+  },
+  {
+   "en": "to get on",
+   "de": "einsteigen",
+   "example": "[Get on] the bus at the station."
+  },
+  {
+   "en": "to get off",
+   "de": "aussteigen",
+   "example": "[Get off] at the third stop."
+  },
+  {
+   "en": "traffic jam",
+   "de": "Stau",
+   "example": "We were stuck in a [traffic jam]."
+  },
+  {
+   "en": "between",
+   "de": "zwischen",
+   "example": "The shop is [between] the bank and the bakery."
+  },
+  {
+   "en": "corner",
+   "de": "Ecke",
+   "example": "There's a shop on the [corner]."
   }
  ]
 }

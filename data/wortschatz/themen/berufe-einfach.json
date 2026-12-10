@@ -1,0 +1,131 @@
+{
+ "title": "Berufe",
+ "grade": 6,
+ "words": [
+  {
+   "en": "teacher",
+   "de": "Lehrer(in)",
+   "example": "My aunt is a [teacher]."
+  },
+  {
+   "en": "police officer",
+   "de": "Polizist(in)",
+   "example": "The [police officer] helped us."
+  },
+  {
+   "en": "firefighter",
+   "de": "Feuerwehrmann, -frau",
+   "example": "The [firefighters] put out the fire."
+  },
+  {
+   "en": "farmer",
+   "de": "Bauer, Bäuerin",
+   "example": "The [farmer] milks the cows."
+  },
+  {
+   "en": "baker",
+   "de": "Bäcker(in)",
+   "example": "The [baker] gets up at three."
+  },
+  {
+   "en": "mechanic",
+   "de": "Mechaniker(in)",
+   "example": "The [mechanic] repaired our car."
+  },
+  {
+   "en": "hairdresser",
+   "de": "Friseur(in)",
+   "example": "I'm going to the [hairdresser's]."
+  },
+  {
+   "en": "shop assistant",
+   "de": "Verkäufer(in)",
+   "example": "The [shop assistant] was very friendly."
+  },
+  {
+   "en": "waiter / waitress",
+   "de": "Kellner(in)",
+   "example": "The [waiter] brought the menu."
+  },
+  {
+   "en": "cook / chef",
+   "de": "Koch, Köchin",
+   "example": "He is a [chef] in a hotel."
+  },
+  {
+   "en": "pilot",
+   "de": "Pilot(in)",
+   "example": "The [pilot] landed the plane safely."
+  },
+  {
+   "en": "engineer",
+   "de": "Ingenieur(in)",
+   "example": "She is an [engineer] at Siemens."
+  },
+  {
+   "en": "scientist",
+   "de": "Wissenschaftler(in)",
+   "example": "I want to be a [scientist]."
+  },
+  {
+   "en": "vet",
+   "de": "Tierarzt, Tierärztin",
+   "example": "We took the cat to the [vet]."
+  },
+  {
+   "en": "journalist",
+   "de": "Journalist(in)",
+   "example": "The [journalist] wrote an article."
+  },
+  {
+   "en": "architect",
+   "de": "Architekt(in)",
+   "example": "An [architect] designs buildings."
+  },
+  {
+   "en": "lawyer",
+   "de": "Rechtsanwalt, -anwältin",
+   "example": "He needs a good [lawyer]."
+  },
+  {
+   "en": "programmer",
+   "de": "Programmierer(in)",
+   "example": "She works as a [programmer]."
+  },
+  {
+   "en": "bus driver",
+   "de": "Busfahrer(in)",
+   "example": "The [bus driver] waited for us."
+  },
+  {
+   "en": "postman / postwoman",
+   "de": "Briefträger(in)",
+   "example": "The [postman] comes at ten."
+  },
+  {
+   "en": "nurse",
+   "de": "Krankenpfleger(in)",
+   "example": "My mum is a [nurse]."
+  },
+  {
+   "en": "to work as",
+   "de": "arbeiten als",
+   "example": "He [works as] a gardener."
+  },
+  {
+   "en": "to earn",
+   "de": "verdienen",
+   "example": "How much does a pilot [earn]?"
+  },
+  {
+   "en": "dream job",
+   "de": "Traumberuf",
+   "example": "Being a vet is my [dream job]."
+  },
+  {
+   "en": "uniform",
+   "de": "Uniform",
+   "example": "Pilots wear a [uniform]."
+  }
+ ]
+}

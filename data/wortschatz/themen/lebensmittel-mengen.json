@@ -1,0 +1,131 @@
+{
+ "title": "Einkaufen & Mengenangaben",
+ "grade": 6,
+ "words": [
+  {
+   "en": "a bottle of",
+   "de": "eine Flasche",
+   "example": "I'd like [a bottle of] water."
+  },
+  {
+   "en": "a can of",
+   "de": "eine Dose",
+   "example": "He bought [a can of] cola."
+  },
+  {
+   "en": "a packet of",
+   "de": "eine Packung",
+   "example": "Can I have [a packet of] crisps?"
+  },
+  {
+   "en": "a bar of",
+   "de": "eine Tafel/ein Riegel",
+   "example": "She ate [a bar of] chocolate."
+  },
+  {
+   "en": "a loaf of",
+   "de": "ein Laib",
+   "example": "We need [a loaf of] bread."
+  },
+  {
+   "en": "a piece of",
+   "de": "ein Stück",
+   "example": "Would you like [a piece of] cake?"
+  },
+  {
+   "en": "a slice of",
+   "de": "eine Scheibe",
+   "example": "I'll have [a slice of] pizza."
+  },
+  {
+   "en": "a cup of",
+   "de": "eine Tasse",
+   "example": "Would you like [a cup of] tea?"
+  },
+  {
+   "en": "a glass of",
+   "de": "ein Glas",
+   "example": "Can I have [a glass of] milk?"
+  },
+  {
+   "en": "a kilo of",
+   "de": "ein Kilo",
+   "example": "Two pounds for [a kilo of] apples."
+  },
+  {
+   "en": "a jar of",
+   "de": "ein Glas (Behälter)",
+   "example": "Buy [a jar of] jam."
+  },
+  {
+   "en": "a box of",
+   "de": "eine Schachtel",
+   "example": "He gave her [a box of] chocolates."
+  },
+  {
+   "en": "a dozen",
+   "de": "ein Dutzend",
+   "example": "I bought [a dozen] eggs."
+  },
+  {
+   "en": "shopping list",
+   "de": "Einkaufszettel",
+   "example": "Don't forget the [shopping list]."
+  },
+  {
+   "en": "trolley",
+   "de": "Einkaufswagen",
+   "example": "Push the [trolley], please."
+  },
+  {
+   "en": "basket",
+   "de": "Korb",
+   "example": "I only need a [basket]."
+  },
+  {
+   "en": "checkout",
+   "de": "Kasse",
+   "example": "Pay at the [checkout]."
+  },
+  {
+   "en": "change",
+   "de": "Wechselgeld",
+   "example": "Here's your [change]."
+  },
+  {
+   "en": "How much is it?",
+   "de": "Wie viel kostet das?",
+   "example": "[How much is it]? – It's £3.50."
+  },
+  {
+   "en": "Can I help you?",
+   "de": "Kann ich Ihnen helfen?",
+   "example": "[Can I help you]? – Yes, I'm looking for a T-shirt."
+  },
+  {
+   "en": "I'm just looking.",
+   "de": "Ich schaue nur.",
+   "example": "No thanks, [I'm just looking]."
+  },
+  {
+   "en": "special offer",
+   "de": "Sonderangebot",
+   "example": "Strawberries are on [special offer]."
+  },
+  {
+   "en": "greengrocer's",
+   "de": "Obst- und Gemüseladen",
+   "example": "Buy the apples at the [greengrocer's]."
+  },
+  {
+   "en": "butcher's",
+   "de": "Metzgerei",
+   "example": "You can get sausages at the [butcher's]."
+  },
+  {
+   "en": "fresh",
+   "de": "frisch",
+   "example": "The bread is very [fresh]."
+  }
+ ]
+}

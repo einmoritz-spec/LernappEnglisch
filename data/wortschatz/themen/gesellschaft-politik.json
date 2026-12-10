@@ -101,6 +101,31 @@
    "en": "to make a difference",
    "de": "etwas bewirken",
    "example": "Even small actions can [make a difference]."
+  },
+  {
+   "en": "human rights",
+   "de": "Menschenrechte",
+   "example": "[Human rights] must be protected."
+  },
+  {
+   "en": "refugee",
+   "de": "Flüchtling",
+   "example": "Many [refugees] fled the war."
+  },
+  {
+   "en": "protest",
+   "de": "Protest",
+   "example": "Thousands joined the [protest]."
+  },
+  {
+   "en": "party",
+   "de": "Partei",
+   "example": "Which [party] will win?"
+  },
+  {
+   "en": "to campaign",
+   "de": "sich einsetzen, Wahlkampf machen",
+   "example": "She [campaigns] for animal rights."
   }
  ]
 }
