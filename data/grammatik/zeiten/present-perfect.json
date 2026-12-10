@@ -1,134 +1,633 @@
 {
-  "id": "present-perfect",
-  "title": "Present Perfect",
-  "grade": 6,
-  "explanation": "present-perfect.html",
-  "gapTexts": {
-    "leicht": [
-      {
-        "title": "New in Town",
-        "text": "My family ___ (just / move) to this town. I ___ (not / make) many friends yet, but I ___ (already / join) the football club. My sister ___ (never / be) to a bigger school before.",
-        "blanks": [["has just moved"], ["haven't made"], ["have already joined"], ["has never been"]]
-      }
-    ],
-    "mittel": [
-      {
-        "title": "A Busy Traveller",
-        "text": "My uncle ___ (travel) to more than twenty countries. He ___ (not / visit) Japan yet, but he ___ (already / see) most of Europe.",
-        "blanks": [["has travelled"], ["hasn't visited"], ["has already seen"]]
-      }
-    ],
-    "schwer": [
-      {
-        "title": "Changes in Our Street",
-        "text": "A lot ___ (change) in our street since we moved here. Someone ___ (build) a new supermarket, and two of our neighbours ___ (move) away. ___ you ___ (notice) the new bus stop yet?",
-        "blanks": [["has changed"], ["has built"], ["have moved"], ["Have"], ["noticed"]]
-      }
+ "id": "present-perfect",
+ "title": "Present Perfect",
+ "grade": 6,
+ "explanation": "present-perfect.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "New in Town",
+    "text": "My family ___ (just / move) to this town. I ___ (not / make) many friends yet, but I ___ (already / join) the football club. My sister ___ (never / be) to a bigger school before.",
+    "blanks": [
+     [
+      "has just moved"
+     ],
+     [
+      "haven't made"
+     ],
+     [
+      "have already joined"
+     ],
+     [
+      "has never been"
+     ]
     ]
-  },
-  "exercises": {
-    "leicht": [
-      [
-        {"sentence": "I ___ (already / finish) my homework.", "answers": ["have already finished", "already have finished"]},
-        {"sentence": "She ___ (lose) her keys.", "answers": ["has lost"]},
-        {"sentence": "We ___ (visit) Paris twice.", "answers": ["have visited"]},
-        {"sentence": "He ___ (break) his arm.", "answers": ["has broken"]},
-        {"sentence": "I ___ (never / see) a real elephant.", "answers": ["have never seen"]},
-        {"sentence": "She ___ (write) three letters this week.", "answers": ["has written"]},
-        {"sentence": "We ___ (clean) the whole house today.", "answers": ["have cleaned"]}
-      ],
-      [
-        {"sentence": "He ___ (forget) his keys again.", "answers": ["has forgotten"]},
-        {"sentence": "I ___ (finish) my project already.", "answers": ["have finished"]},
-        {"sentence": "They ___ (win) the tournament twice.", "answers": ["have won"]},
-        {"sentence": "I ___ (never / eat) sushi.", "answers": ["have never eaten"]},
-        {"sentence": "She ___ (just / arrive) home.", "answers": ["has just arrived"]},
-        {"sentence": "We ___ (already / clean) the car.", "answers": ["have already cleaned"]},
-        {"sentence": "They ___ (move) to a new house.", "answers": ["have moved"]}
-      ]
-    ],
-    "mittel": [
-      [
-        {"sentence": "She ___ (never / be) to London.", "answers": ["has never been"]},
-        {"sentence": "___ you ever tried sushi?", "answers": ["have"]},
-        {"sentence": "They ___ (not / finish) the project yet.", "answers": ["haven't finished", "have not finished"]},
-        {"sentence": "He ___ (just / arrive) at the airport.", "answers": ["has just arrived"]},
-        {"sentence": "We ___ (already / see) this film twice.", "answers": ["have already seen"]},
-        {"sentence": "___ (she / call) you back yet?", "answers": ["has she called"]},
-        {"sentence": "He ___ (not / call) me back yet.", "answers": ["hasn't called", "has not called"]}
-      ],
-      [
-        {"sentence": "___ (you / ever / climb) a mountain?", "answers": ["have you ever climbed"]},
-        {"sentence": "We ___ (already / see) that exhibition.", "answers": ["have already seen"]},
-        {"sentence": "___ (they / arrive) yet?", "answers": ["have they arrived"]},
-        {"sentence": "I ___ (not / read) the last chapter yet.", "answers": ["haven't read", "have not read"]},
-        {"sentence": "___ (she / ever / visit) Egypt?", "answers": ["has she ever visited"]},
-        {"sentence": "___ (you / pack) your bags yet?", "answers": ["have you packed"]}
-      ]
-    ],
-    "schwer": [
-      [
-        {"sentence": "We ___ (live) here since 2018.", "answers": ["have lived"]},
-        {"sentence": "I ___ (know) her for ten years.", "answers": ["have known"]},
-        {"sentence": "How many countries ___ (you / visit) so far?", "answers": ["have you visited"]},
-        {"sentence": "They ___ (not / speak) to each other since the argument.", "answers": ["haven't spoken", "have not spoken"]},
-        {"sentence": "We ___ (be) friends since primary school.", "answers": ["have been"]},
-        {"sentence": "She ___ (work) at this company for five years.", "answers": ["has worked"]},
-        {"sentence": "___ (you / finish) the report yet?", "answers": ["have you finished"]}
-      ],
-      [
-        {"sentence": "How many books ___ (you / read) this year?", "answers": ["have you read"]},
-        {"sentence": "They ___ (not / speak) to each other for months.", "answers": ["haven't spoken", "have not spoken"]},
-        {"sentence": "I ___ (know) my best friend since we were five.", "answers": ["have known"]},
-        {"sentence": "He ___ (play) the piano for ten years.", "answers": ["has played"]},
-        {"sentence": "___ (she / finish) university yet?", "answers": ["has she finished"]},
-        {"sentence": "How many times ___ (you / be) abroad?", "answers": ["have you been"]},
-        {"sentence": "We ___ (not / see) each other since the wedding.", "answers": ["haven't seen", "have not seen"]}
-      ]
-    ],
-    "profi": [
-      [
-        {
-          "sentence": "I ___ (not / hear) from Tom since he ___ (move) to Leeds.",
-          "blanks": [["haven't heard", "have not heard"], ["moved"]]
-        },
-        {"sentence": "This is the first time I ___ (ever / eat) sushi.", "answers": ["have ever eaten", "'ve ever eaten"]},
-        {"sentence": "How long ___ (you and Ben / know) each other?", "answers": ["have you and ben known"]},
-        {
-          "sentence": "Somebody ___ (steal) my bike! It ___ (be) here five minutes ago.",
-          "blanks": [["has stolen", "'s stolen"], ["was"]]
-        },
-        {
-          "sentence": "She ___ (be) to Paris three times, but she ___ (never / see) the Eiffel Tower at night.",
-          "blanks": [["has been", "'s been"], ["has never seen", "'s never seen"]]
-        },
-        {"sentence": "Prices ___ (rise) a lot over the last few years.", "answers": ["have risen"]}
-      ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "A Busy Traveller",
+    "text": "My uncle ___ (travel) to more than twenty countries. He ___ (not / visit) Japan yet, but he ___ (already / see) most of Europe.",
+    "blanks": [
+     [
+      "has travelled"
+     ],
+     [
+      "hasn't visited"
+     ],
+     [
+      "has already seen"
+     ]
     ]
-  },
-  "multipleChoice": [
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Changes in Our Street",
+    "text": "A lot ___ (change) in our street since we moved here. Someone ___ (build) a new supermarket, and two of our neighbours ___ (move) away. ___ you ___ (notice) the new bus stop yet?",
+    "blanks": [
+     [
+      "has changed"
+     ],
+     [
+      "has built"
+     ],
+     [
+      "have moved"
+     ],
+     [
+      "Have"
+     ],
+     [
+      "noticed"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
     {
-      "title": "Runde 1",
-      "items": [
-        {"question": "I have ___ been to Japan.", "options": ["never", "ever", "already"], "correctIndex": 0},
-        {"question": "She ___ already finished.", "options": ["has", "have", "is"], "correctIndex": 0},
-        {"question": "___ you seen this film?", "options": ["Do", "Have", "Are"], "correctIndex": 1},
-        {"question": "We ___ lived here since 2015.", "options": ["have", "has", "had"], "correctIndex": 0},
-        {"question": "He ___ just arrived.", "options": ["has", "have", "is"], "correctIndex": 0},
-        {"question": "I have ___ finished my homework.", "options": ["already", "ever", "yet"], "correctIndex": 0},
-        {"question": "She ___ never eaten sushi.", "options": ["has", "have", "is"], "correctIndex": 0}
-      ]
+     "sentence": "I ___ (already / finish) my homework.",
+     "answers": [
+      "have already finished",
+      "already have finished"
+     ]
     },
     {
-      "title": "Runde 2",
-      "items": [
-        {"question": "We ___ lived here for ten years.", "options": ["have", "has", "had"], "correctIndex": 0},
-        {"question": "I haven't finished my homework ___.", "options": ["yet", "already", "ago"], "correctIndex": 0},
-        {"question": "She ___ broken her arm.", "options": ["has", "have", "is"], "correctIndex": 0},
-        {"question": "___ they arrived yet?", "options": ["Do", "Have", "Are"], "correctIndex": 1},
-        {"question": "We ___ known each other since school.", "options": ["have", "has", "had"], "correctIndex": 0},
-        {"question": "He ___ already left.", "options": ["has", "have", "is"], "correctIndex": 0}
-      ]
+     "sentence": "She ___ (lose) her keys.",
+     "answers": [
+      "has lost"
+     ]
+    },
+    {
+     "sentence": "We ___ (visit) Paris twice.",
+     "answers": [
+      "have visited"
+     ]
+    },
+    {
+     "sentence": "He ___ (break) his arm.",
+     "answers": [
+      "has broken"
+     ]
+    },
+    {
+     "sentence": "I ___ (never / see) a real elephant.",
+     "answers": [
+      "have never seen"
+     ]
+    },
+    {
+     "sentence": "She ___ (write) three letters this week.",
+     "answers": [
+      "has written"
+     ]
+    },
+    {
+     "sentence": "We ___ (clean) the whole house today.",
+     "answers": [
+      "have cleaned"
+     ]
     }
+   ],
+   [
+    {
+     "sentence": "He ___ (forget) his keys again.",
+     "answers": [
+      "has forgotten"
+     ]
+    },
+    {
+     "sentence": "I ___ (finish) my project already.",
+     "answers": [
+      "have finished"
+     ]
+    },
+    {
+     "sentence": "They ___ (win) the tournament twice.",
+     "answers": [
+      "have won"
+     ]
+    },
+    {
+     "sentence": "I ___ (never / eat) sushi.",
+     "answers": [
+      "have never eaten"
+     ]
+    },
+    {
+     "sentence": "She ___ (just / arrive) home.",
+     "answers": [
+      "has just arrived"
+     ]
+    },
+    {
+     "sentence": "We ___ (already / clean) the car.",
+     "answers": [
+      "have already cleaned"
+     ]
+    },
+    {
+     "sentence": "They ___ (move) to a new house.",
+     "answers": [
+      "have moved"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "She ___ (never / be) to London.",
+     "answers": [
+      "has never been"
+     ]
+    },
+    {
+     "sentence": "___ you ever tried sushi?",
+     "answers": [
+      "have"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / finish) the project yet.",
+     "answers": [
+      "haven't finished",
+      "have not finished"
+     ]
+    },
+    {
+     "sentence": "He ___ (just / arrive) at the airport.",
+     "answers": [
+      "has just arrived"
+     ]
+    },
+    {
+     "sentence": "We ___ (already / see) this film twice.",
+     "answers": [
+      "have already seen"
+     ]
+    },
+    {
+     "sentence": "___ (she / call) you back yet?",
+     "answers": [
+      "has she called"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / call) me back yet.",
+     "answers": [
+      "hasn't called",
+      "has not called"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (you / ever / climb) a mountain?",
+     "answers": [
+      "have you ever climbed"
+     ]
+    },
+    {
+     "sentence": "We ___ (already / see) that exhibition.",
+     "answers": [
+      "have already seen"
+     ]
+    },
+    {
+     "sentence": "___ (they / arrive) yet?",
+     "answers": [
+      "have they arrived"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / read) the last chapter yet.",
+     "answers": [
+      "haven't read",
+      "have not read"
+     ]
+    },
+    {
+     "sentence": "___ (she / ever / visit) Egypt?",
+     "answers": [
+      "has she ever visited"
+     ]
+    },
+    {
+     "sentence": "___ (you / pack) your bags yet?",
+     "answers": [
+      "have you packed"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "We ___ (live) here since 2018.",
+     "answers": [
+      "have lived"
+     ]
+    },
+    {
+     "sentence": "I ___ (know) her for ten years.",
+     "answers": [
+      "have known"
+     ]
+    },
+    {
+     "sentence": "How many countries ___ (you / visit) so far?",
+     "answers": [
+      "have you visited"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / speak) to each other since the argument.",
+     "answers": [
+      "haven't spoken",
+      "have not spoken"
+     ]
+    },
+    {
+     "sentence": "We ___ (be) friends since primary school.",
+     "answers": [
+      "have been"
+     ]
+    },
+    {
+     "sentence": "She ___ (work) at this company for five years.",
+     "answers": [
+      "has worked"
+     ]
+    },
+    {
+     "sentence": "___ (you / finish) the report yet?",
+     "answers": [
+      "have you finished"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "How many books ___ (you / read) this year?",
+     "answers": [
+      "have you read"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / speak) to each other for months.",
+     "answers": [
+      "haven't spoken",
+      "have not spoken"
+     ]
+    },
+    {
+     "sentence": "I ___ (know) my best friend since we were five.",
+     "answers": [
+      "have known"
+     ]
+    },
+    {
+     "sentence": "He ___ (play) the piano for ten years.",
+     "answers": [
+      "has played"
+     ]
+    },
+    {
+     "sentence": "___ (she / finish) university yet?",
+     "answers": [
+      "has she finished"
+     ]
+    },
+    {
+     "sentence": "How many times ___ (you / be) abroad?",
+     "answers": [
+      "have you been"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / see) each other since the wedding.",
+     "answers": [
+      "haven't seen",
+      "have not seen"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "I ___ (not / hear) from Tom since he ___ (move) to Leeds.",
+     "blanks": [
+      [
+       "haven't heard",
+       "have not heard"
+      ],
+      [
+       "moved"
+      ]
+     ]
+    },
+    {
+     "sentence": "This is the first time I ___ (ever / eat) sushi.",
+     "answers": [
+      "have ever eaten",
+      "'ve ever eaten"
+     ]
+    },
+    {
+     "sentence": "How long ___ (you and Ben / know) each other?",
+     "answers": [
+      "have you and ben known"
+     ]
+    },
+    {
+     "sentence": "Somebody ___ (steal) my bike! It ___ (be) here five minutes ago.",
+     "blanks": [
+      [
+       "has stolen",
+       "'s stolen"
+      ],
+      [
+       "was"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (be) to Paris three times, but she ___ (never / see) the Eiffel Tower at night.",
+     "blanks": [
+      [
+       "has been",
+       "'s been"
+      ],
+      [
+       "has never seen",
+       "'s never seen"
+      ]
+     ]
+    },
+    {
+     "sentence": "Prices ___ (rise) a lot over the last few years.",
+     "answers": [
+      "have risen"
+     ]
+    }
+   ]
   ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "I have ___ been to Japan.",
+     "options": [
+      "never",
+      "ever",
+      "already"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She ___ already finished.",
+     "options": [
+      "has",
+      "have",
+      "is"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ you seen this film?",
+     "options": [
+      "Do",
+      "Have",
+      "Are"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ lived here since 2015.",
+     "options": [
+      "have",
+      "has",
+      "had"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "He ___ just arrived.",
+     "options": [
+      "has",
+      "have",
+      "is"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I have ___ finished my homework.",
+     "options": [
+      "already",
+      "ever",
+      "yet"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She ___ never eaten sushi.",
+     "options": [
+      "has",
+      "have",
+      "is"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "We ___ lived here for ten years.",
+     "options": [
+      "have",
+      "has",
+      "had"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I haven't finished my homework ___.",
+     "options": [
+      "yet",
+      "already",
+      "ago"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She ___ broken her arm.",
+     "options": [
+      "has",
+      "have",
+      "is"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ they arrived yet?",
+     "options": [
+      "Do",
+      "Have",
+      "Are"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ known each other since school.",
+     "options": [
+      "have",
+      "has",
+      "had"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "He ___ already left.",
+     "options": [
+      "has",
+      "have",
+      "is"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Have you ever been to London?",
+    "I have just finished my homework.",
+    "She hasn't seen the new film yet.",
+    "We have known each other for years.",
+    "They have already eaten."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Present Perfect: I lose my key.",
+     "answers": [
+      "I have lost my key.",
+      "I've lost my key."
+     ]
+    },
+    {
+     "task": "Verneine mit yet: She has finished.",
+     "answers": [
+      "She hasn't finished yet."
+     ]
+    },
+    {
+     "task": "Frage mit ever: You have been to Italy.",
+     "answers": [
+      "Have you ever been to Italy?"
+     ]
+    },
+    {
+     "task": "Mit already: We have seen this film.",
+     "answers": [
+      "We have already seen this film.",
+      "We've already seen this film."
+     ]
+    },
+    {
+     "task": "Frage mit How long: They have lived here.",
+     "answers": [
+      "How long have they lived here?"
+     ]
+    },
+    {
+     "task": "Mit just: He has arrived.",
+     "answers": [
+      "He has just arrived.",
+      "He's just arrived."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I have saw this film.",
+     "answers": [
+      "I have seen this film."
+     ]
+    },
+    {
+     "task": "She has went home.",
+     "answers": [
+      "She has gone home."
+     ]
+    },
+    {
+     "task": "Have you ever eat sushi?",
+     "answers": [
+      "Have you ever eaten sushi?"
+     ]
+    },
+    {
+     "task": "He has finished already his work.",
+     "answers": [
+      "He has already finished his work."
+     ]
+    },
+    {
+     "task": "I live here since 2018.",
+     "answers": [
+      "I have lived here since 2018."
+     ]
+    },
+    {
+     "task": "They haven't arrive yet.",
+     "answers": [
+      "They haven't arrived yet."
+     ]
+    }
+   ]
+  }
+ ]
 }

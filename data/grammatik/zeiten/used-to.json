@@ -535,5 +535,108 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I used to play the piano when I was young.",
+    "Did you use to live in Berlin?",
+    "She didn't use to like vegetables.",
+    "There used to be a cinema in our town.",
+    "We would go to the beach every summer."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "früher: I have long hair.",
+     "answers": [
+      "I used to have long hair."
+     ]
+    },
+    {
+     "task": "Verneine: He used to smoke.",
+     "answers": [
+      "He didn't use to smoke."
+     ]
+    },
+    {
+     "task": "Frage: You used to play football.",
+     "answers": [
+      "Did you use to play football?"
+     ]
+    },
+    {
+     "task": "gewohnt sein: I / get up early (be used to)",
+     "answers": [
+      "I am used to getting up early.",
+      "I'm used to getting up early."
+     ]
+    },
+    {
+     "task": "früher: There is a shop here.",
+     "answers": [
+      "There used to be a shop here."
+     ]
+    },
+    {
+     "task": "sich gewöhnen: She / live in the city (get used to, Present Perfect)",
+     "answers": [
+      "She has got used to living in the city.",
+      "She has gotten used to living in the city.",
+      "She's got used to living in the city."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I use to play tennis when I was young.",
+     "answers": [
+      "I used to play tennis when I was young."
+     ]
+    },
+    {
+     "task": "Did you used to live here?",
+     "answers": [
+      "Did you use to live here?"
+     ]
+    },
+    {
+     "task": "I would have a dog when I was little.",
+     "answers": [
+      "I used to have a dog when I was little."
+     ]
+    },
+    {
+     "task": "She is used to get up early.",
+     "answers": [
+      "She is used to getting up early."
+     ]
+    },
+    {
+     "task": "He used to went to my school.",
+     "answers": [
+      "He used to go to my school."
+     ]
+    },
+    {
+     "task": "I used to visit Paris three times last year.",
+     "answers": [
+      "I visited Paris three times last year."
+     ]
+    }
+   ]
+  }
  ]
 }

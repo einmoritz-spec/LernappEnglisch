@@ -7,7 +7,7 @@ const isGerman = s => /[äöüßÄÖÜ]|\b(ich|du|wir|sie|der|die|das|ist|nicht|
 
 // {title, items:[{task, sentence?, answers}]}
 export function free(set, ctx){
-  const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
+  const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
       let c = 0;
       card.body.querySelectorAll('.free').forEach((row, i) => {
@@ -27,6 +27,10 @@ export function free(set, ctx){
     if(it.sentence){
       // Wortfamilien: Stammwort + Satz mit Lücke
       task = `<span class="src">${esc(it.task)}</span>${words(it.sentence)}`;
+    } else if(/^[^:.?!]{2,45}: \S/.test(it.task)){
+      // „Verneine: She likes cats.“ → Arbeitsanweisung als kleines Etikett, Satz kursiv
+      const k = it.task.indexOf(': ');
+      task = `<span class="src">${esc(it.task.slice(0, k))}</span><em>${words(it.task.slice(k + 2))}</em>`;
     } else if(isGerman(it.task)){
       task = esc(it.task);
     } else {
@@ -43,7 +47,7 @@ export function free(set, ctx){
 
 // Sprachvergleich: {title, items:[{german, wrong, correctAnswers, explanation}]}
 export function deen(set, ctx){
-  const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
+  const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
       let c = 0;
       card.body.querySelectorAll('.free').forEach((row, i) => {

@@ -1,36 +1,115 @@
 {
-  "title": "The Lost Backpack",
-  "grade": 6,
-  "listening": true,
-  "text": "This morning, something strange happened at school. When Ben arrived in the classroom, he could not find his backpack anywhere. He always puts it under his chair, but this time it was gone.\n\nBen asked his classmates if they had seen it, but nobody knew where it was. He started to feel really worried because his homework and his lunch were inside the bag. The teacher helped him look around the classroom and the corridor.\n\nAfter ten minutes, they found the backpack in the school library. Ben remembered that he had gone there yesterday afternoon to return a book, and he had forgotten his bag on a chair. He was very relieved and promised to be more careful next time.",
-  "questions": [
-    {"question": "Where did Ben usually keep his backpack?", "options": ["In his locker", "Under his chair", "In the corridor", "At the library"], "correctIndex": 1},
-    {"question": "What was inside the backpack?", "options": ["His phone and keys", "His homework and lunch", "Sports clothes", "Nothing important"], "correctIndex": 1},
-    {
-      "question": "Who helped Ben look for the backpack?",
-      "options": ["His classmates only", "The teacher", "The school principal", "Nobody helped him"],
-      "correctIndex": 1
-    },
-    {"question": "Where was the backpack found?", "options": ["In the classroom", "In the corridor", "In the library", "At home"], "correctIndex": 2},
-    {
-      "question": "What can you conclude about Ben's character from this story?",
-      "options": [
-        "He is careless and never learns from his mistakes",
-        "He was momentarily forgetful but responsible enough to learn from it",
-        "He never returns library books on time",
-        "He doesn't care about his belongings at all"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "Have you ever lost something important? What happened?",
-      "sample": "Once I lost my house key and was worried for a while, but I later found it in my coat pocket, similar to how Ben eventually found his backpack in a place he had simply forgotten."
-    },
-    {
-      "question": "What advice would you give Ben to avoid losing his backpack again?",
-      "sample": "I would suggest that Ben always check he has his backpack before leaving any room, or maybe use a specific hook or spot for it, so he builds a habit of putting it in the same place every time."
-    }
-  ]
+ "title": "The Lost Backpack",
+ "grade": 6,
+ "listening": true,
+ "text": "This morning, something strange happened at school. When Ben arrived in the classroom, he could not find his backpack anywhere. He always puts it under his chair, but this time it was gone.\n\nBen asked his classmates if they had seen it, but nobody knew where it was. He started to feel really worried because his homework and his lunch were inside the bag. The teacher helped him look around the classroom and the corridor.\n\nAfter ten minutes, they found the backpack in the school library. Ben remembered that he had gone there yesterday afternoon to return a book, and he had forgotten his bag on a chair. He was very relieved and promised to be more careful next time.",
+ "questions": [
+  {
+   "question": "Where did Ben usually keep his backpack?",
+   "options": [
+    "In his locker",
+    "Under his chair",
+    "In the corridor",
+    "At the library"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What was inside the backpack?",
+   "options": [
+    "His phone and keys",
+    "His homework and lunch",
+    "Sports clothes",
+    "Nothing important"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Who helped Ben look for the backpack?",
+   "options": [
+    "His classmates only",
+    "The teacher",
+    "The school principal",
+    "Nobody helped him"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Where was the backpack found?",
+   "options": [
+    "In the classroom",
+    "In the corridor",
+    "In the library",
+    "At home"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What can you conclude about Ben's character from this story?",
+   "options": [
+    "He is careless and never learns from his mistakes",
+    "He was momentarily forgetful but responsible enough to learn from it",
+    "He never returns library books on time",
+    "He doesn't care about his belongings at all"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Ben usually puts his backpack under his chair.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Ben's money was in the bag.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "They found the backpack after ten minutes.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The backpack was in the canteen.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Ben had been to the library the day before.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Have you ever lost something important? What happened?",
+   "sample": "Once I lost my house key and was worried for a while, but I later found it in my coat pocket, similar to how Ben eventually found his backpack in a place he had simply forgotten."
+  },
+  {
+   "question": "What advice would you give Ben to avoid losing his backpack again?",
+   "sample": "I would suggest that Ben always check he has his backpack before leaving any room, or maybe use a specific hook or spot for it, so he builds a habit of putting it in the same place every time."
+  }
+ ]
 }

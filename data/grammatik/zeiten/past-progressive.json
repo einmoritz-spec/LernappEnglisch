@@ -1,140 +1,642 @@
 {
-  "id": "past-progressive",
-  "title": "Past Progressive",
-  "grade": 6,
-  "explanation": "past-progressive.html",
-  "gapTexts": {
-    "leicht": [
-      {
-        "title": "An Interrupted Evening",
-        "text": "Yesterday evening, I ___ (watch) a film when my phone rang. While I ___ (talk) to my friend, my little brother ___ (make) a huge mess in the kitchen. My parents ___ (not / listen) to us at all — they were reading.",
-        "blanks": [["was watching"], ["was talking"], ["was making"], ["weren't listening"]]
-      }
-    ],
-    "mittel": [
-      {
-        "title": "A Quiet Morning",
-        "text": "At seven o'clock, the sun ___ (already / shine). Birds ___ (sing) outside my window, and my neighbour ___ (water) his garden.",
-        "blanks": [["was already shining"], ["were singing"], ["was watering"]]
-      }
-    ],
-    "schwer": [
-      {
-        "title": "An Unexpected Visit",
-        "text": "We ___ (have) breakfast when the doorbell rang. My brother ___ (still / sleep), so I had to open the door myself. Outside, our neighbours ___ (wait) with a huge cake, because they ___ (not / know) it wasn't actually my birthday yet!",
-        "blanks": [["were having"], ["was still sleeping"], ["were waiting"], ["didn't know"]]
-      }
+ "id": "past-progressive",
+ "title": "Past Progressive",
+ "grade": 6,
+ "explanation": "past-progressive.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "An Interrupted Evening",
+    "text": "Yesterday evening, I ___ (watch) a film when my phone rang. While I ___ (talk) to my friend, my little brother ___ (make) a huge mess in the kitchen. My parents ___ (not / listen) to us at all — they were reading.",
+    "blanks": [
+     [
+      "was watching"
+     ],
+     [
+      "was talking"
+     ],
+     [
+      "was making"
+     ],
+     [
+      "weren't listening"
+     ]
     ]
-  },
-  "exercises": {
-    "leicht": [
-      [
-        {"sentence": "At 8 pm, I ___ (watch) TV.", "answers": ["was watching"]},
-        {"sentence": "At noon, they ___ (have) lunch.", "answers": ["were having"]},
-        {"sentence": "She ___ (sleep) when I called.", "answers": ["was sleeping"]},
-        {"sentence": "We ___ (walk) home when it started to snow.", "answers": ["were walking"]},
-        {"sentence": "He ___ (read) a book at nine o'clock last night.", "answers": ["was reading"]}
-      ],
-      [
-        {"sentence": "At 7 pm, we ___ (eat) dinner.", "answers": ["were eating"]},
-        {"sentence": "She ___ (talk) on the phone when I arrived.", "answers": ["was talking"]},
-        {"sentence": "They ___ (dance) at the party.", "answers": ["were dancing"]},
-        {"sentence": "He ___ (study) when his friend called.", "answers": ["was studying"]},
-        {"sentence": "I ___ (cook) when the fire alarm went off.", "answers": ["was cooking"]}
-      ],
-      [
-        {"sentence": "At midnight, they ___ (still / work).", "answers": ["were still working"]},
-        {"sentence": "She ___ (drive) to work when it started to snow.", "answers": ["was driving"]},
-        {"sentence": "We ___ (watch) TV when the lights went out.", "answers": ["were watching"]},
-        {"sentence": "He ___ (jog) in the park this morning at seven.", "answers": ["was jogging"]},
-        {"sentence": "I ___ (wait) for the bus when it began to rain.", "answers": ["was waiting"]}
-      ]
-    ],
-    "mittel": [
-      [
-        {"sentence": "While she ___ (cook) dinner, the phone rang.", "answers": ["was cooking"]},
-        {"sentence": "They ___ (play) football when it started to rain.", "answers": ["were playing"]},
-        {"sentence": "We ___ (not / listen) when the teacher explained it.", "answers": ["weren't listening", "were not listening"]},
-        {"sentence": "___ (it / rain) when you left home?", "answers": ["was it raining"]},
-        {"sentence": "I ___ (not / pay) attention when he told us the homework.", "answers": ["wasn't paying", "was not paying"]},
-        {"sentence": "What ___ (you / do) at midnight last night?", "answers": ["were you doing"]},
-        {"sentence": "While we ___ (shop), it started to rain.", "answers": ["were shopping"]}
-      ],
-      [
-        {"sentence": "They ___ (not / pay) attention during the lesson.", "answers": ["weren't paying", "were not paying"]},
-        {"sentence": "___ (she / read) when you called?", "answers": ["was she reading"]},
-        {"sentence": "What ___ (you / do) at 6 pm yesterday?", "answers": ["were you doing"]},
-        {"sentence": "He ___ (not / listen) to the radio at that moment.", "answers": ["wasn't listening", "was not listening"]},
-        {"sentence": "While I ___ (clean) the kitchen, the phone rang.", "answers": ["was cleaning"]},
-        {"sentence": "They ___ (not / expect) visitors that evening.", "answers": ["weren't expecting", "were not expecting"]},
-        {"sentence": "We ___ (not / talk) about you, don't worry.", "answers": ["weren't talking", "were not talking"]}
-      ]
-    ],
-    "schwer": [
-      [
-        {"sentence": "What were you doing at 6 o'clock yesterday? Answer: I ___ (do) my homework.", "answers": ["was doing"]},
-        {"sentence": "While I ___ (walk) to school, I met an old friend.", "answers": ["was walking"]},
-        {"sentence": "The lights ___ (still / burn) when we got home at midnight.", "answers": ["were still burning"]},
-        {"sentence": "She ___ (not / expect) the news, so she was very surprised.", "answers": ["wasn't expecting", "was not expecting"]},
-        {"sentence": "They ___ (not / talk) to each other when I walked in.", "answers": ["weren't talking", "were not talking"]}
-      ],
-      [
-        {"sentence": "While the teacher ___ (mark) our tests, we were doing another task.", "answers": ["was marking"]},
-        {"sentence": "The children ___ (still / play) outside when it got dark.", "answers": ["were still playing"]},
-        {"sentence": "She ___ (not / feel) well, so she went home early.", "answers": ["wasn't feeling", "was not feeling"]},
-        {"sentence": "What ___ (you / think) when you made that decision?", "answers": ["were you thinking"]},
-        {"sentence": "They ___ (argue) loudly when I walked in.", "answers": ["were arguing"]}
-      ],
-      [
-        {"sentence": "While he ___ (fix) the car, it started to rain heavily.", "answers": ["was fixing"]},
-        {"sentence": "The audience ___ (still / clap) when the band left the stage.", "answers": ["were still clapping"]},
-        {"sentence": "She ___ (not / pay) attention, so she missed the announcement.", "answers": ["wasn't paying", "was not paying"]},
-        {"sentence": "What ___ (they / plan) before everything changed?", "answers": ["were they planning"]},
-        {"sentence": "We ___ (celebrate) when the news arrived.", "answers": ["were celebrating"]}
-      ]
-    ],
-    "profi": [
-      [
-        {"sentence": "What ___ (you / do) when the police arrived?", "answers": ["were you doing"]},
-        {
-          "sentence": "While my parents ___ (argue) in the kitchen, I ___ (try) to concentrate on my homework.",
-          "blanks": [["were arguing"], ["was trying"]]
-        },
-        {
-          "sentence": "The sun ___ (shine) and the birds ___ (sing) — it was a perfect morning.",
-          "blanks": [["was shining"], ["were singing"]]
-        },
-        {
-          "sentence": "I ___ (not / look) when the accident ___ (happen).",
-          "blanks": [["wasn't looking", "was not looking"], ["happened"]]
-        },
-        {"sentence": "___ (it / snow) when you left the house?", "answers": ["was it snowing"]},
-        {"sentence": "At this time yesterday, we ___ (sit) on a plane to Dublin.", "answers": ["were sitting"]}
-      ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "A Quiet Morning",
+    "text": "At seven o'clock, the sun ___ (already / shine). Birds ___ (sing) outside my window, and my neighbour ___ (water) his garden.",
+    "blanks": [
+     [
+      "was already shining"
+     ],
+     [
+      "were singing"
+     ],
+     [
+      "was watering"
+     ]
     ]
-  },
-  "multipleChoice": [
+   }
+  ],
+  "schwer": [
+   {
+    "title": "An Unexpected Visit",
+    "text": "We ___ (have) breakfast when the doorbell rang. My brother ___ (still / sleep), so I had to open the door myself. Outside, our neighbours ___ (wait) with a huge cake, because they ___ (not / know) it wasn't actually my birthday yet!",
+    "blanks": [
+     [
+      "were having"
+     ],
+     [
+      "was still sleeping"
+     ],
+     [
+      "were waiting"
+     ],
+     [
+      "didn't know"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
     {
-      "title": "Runde 1",
-      "items": [
-        {"question": "I ___ TV when the phone rang.", "options": ["watch", "was watching", "watched"], "correctIndex": 1},
-        {"question": "___ it raining when you left?", "options": ["Was", "Did", "Were"], "correctIndex": 0},
-        {"question": "They ___ football at 5 pm yesterday.", "options": ["play", "were playing", "played"], "correctIndex": 1},
-        {"question": "While she ___ dinner, the lights went out.", "options": ["cooked", "was cooking", "cooks"], "correctIndex": 1},
-        {"question": "We ___ when the accident happened.", "options": ["drive", "were driving", "drove"], "correctIndex": 1},
-        {"question": "She ___ dinner when I called.", "options": ["cooks", "was cooking", "cooked"], "correctIndex": 1}
-      ]
+     "sentence": "At 8 pm, I ___ (watch) TV.",
+     "answers": [
+      "was watching"
+     ]
     },
     {
-      "title": "Runde 2",
-      "items": [
-        {"question": "___ they playing when it started to rain?", "options": ["Did", "Were", "Was"], "correctIndex": 1},
-        {"question": "While we ___, the phone rang.", "options": ["ate", "were eating", "eat"], "correctIndex": 1},
-        {"question": "They ___ when the lights went out.", "options": ["study", "were studying", "studied"], "correctIndex": 1},
-        {"question": "___ it snowing this morning?", "options": ["Did", "Was", "Were"], "correctIndex": 1},
-        {"question": "I ___ a book at 9 pm last night.", "options": ["read", "was reading", "reads"], "correctIndex": 1},
-        {"question": "We ___ when the fire alarm rang.", "options": ["sleep", "were sleeping", "slept"], "correctIndex": 1}
-      ]
+     "sentence": "At noon, they ___ (have) lunch.",
+     "answers": [
+      "were having"
+     ]
+    },
+    {
+     "sentence": "She ___ (sleep) when I called.",
+     "answers": [
+      "was sleeping"
+     ]
+    },
+    {
+     "sentence": "We ___ (walk) home when it started to snow.",
+     "answers": [
+      "were walking"
+     ]
+    },
+    {
+     "sentence": "He ___ (read) a book at nine o'clock last night.",
+     "answers": [
+      "was reading"
+     ]
     }
+   ],
+   [
+    {
+     "sentence": "At 7 pm, we ___ (eat) dinner.",
+     "answers": [
+      "were eating"
+     ]
+    },
+    {
+     "sentence": "She ___ (talk) on the phone when I arrived.",
+     "answers": [
+      "was talking"
+     ]
+    },
+    {
+     "sentence": "They ___ (dance) at the party.",
+     "answers": [
+      "were dancing"
+     ]
+    },
+    {
+     "sentence": "He ___ (study) when his friend called.",
+     "answers": [
+      "was studying"
+     ]
+    },
+    {
+     "sentence": "I ___ (cook) when the fire alarm went off.",
+     "answers": [
+      "was cooking"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "At midnight, they ___ (still / work).",
+     "answers": [
+      "were still working"
+     ]
+    },
+    {
+     "sentence": "She ___ (drive) to work when it started to snow.",
+     "answers": [
+      "was driving"
+     ]
+    },
+    {
+     "sentence": "We ___ (watch) TV when the lights went out.",
+     "answers": [
+      "were watching"
+     ]
+    },
+    {
+     "sentence": "He ___ (jog) in the park this morning at seven.",
+     "answers": [
+      "was jogging"
+     ]
+    },
+    {
+     "sentence": "I ___ (wait) for the bus when it began to rain.",
+     "answers": [
+      "was waiting"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "While she ___ (cook) dinner, the phone rang.",
+     "answers": [
+      "was cooking"
+     ]
+    },
+    {
+     "sentence": "They ___ (play) football when it started to rain.",
+     "answers": [
+      "were playing"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / listen) when the teacher explained it.",
+     "answers": [
+      "weren't listening",
+      "were not listening"
+     ]
+    },
+    {
+     "sentence": "___ (it / rain) when you left home?",
+     "answers": [
+      "was it raining"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / pay) attention when he told us the homework.",
+     "answers": [
+      "wasn't paying",
+      "was not paying"
+     ]
+    },
+    {
+     "sentence": "What ___ (you / do) at midnight last night?",
+     "answers": [
+      "were you doing"
+     ]
+    },
+    {
+     "sentence": "While we ___ (shop), it started to rain.",
+     "answers": [
+      "were shopping"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "They ___ (not / pay) attention during the lesson.",
+     "answers": [
+      "weren't paying",
+      "were not paying"
+     ]
+    },
+    {
+     "sentence": "___ (she / read) when you called?",
+     "answers": [
+      "was she reading"
+     ]
+    },
+    {
+     "sentence": "What ___ (you / do) at 6 pm yesterday?",
+     "answers": [
+      "were you doing"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / listen) to the radio at that moment.",
+     "answers": [
+      "wasn't listening",
+      "was not listening"
+     ]
+    },
+    {
+     "sentence": "While I ___ (clean) the kitchen, the phone rang.",
+     "answers": [
+      "was cleaning"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / expect) visitors that evening.",
+     "answers": [
+      "weren't expecting",
+      "were not expecting"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / talk) about you, don't worry.",
+     "answers": [
+      "weren't talking",
+      "were not talking"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "What were you doing at 6 o'clock yesterday? Answer: I ___ (do) my homework.",
+     "answers": [
+      "was doing"
+     ]
+    },
+    {
+     "sentence": "While I ___ (walk) to school, I met an old friend.",
+     "answers": [
+      "was walking"
+     ]
+    },
+    {
+     "sentence": "The lights ___ (still / burn) when we got home at midnight.",
+     "answers": [
+      "were still burning"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / expect) the news, so she was very surprised.",
+     "answers": [
+      "wasn't expecting",
+      "was not expecting"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / talk) to each other when I walked in.",
+     "answers": [
+      "weren't talking",
+      "were not talking"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "While the teacher ___ (mark) our tests, we were doing another task.",
+     "answers": [
+      "was marking"
+     ]
+    },
+    {
+     "sentence": "The children ___ (still / play) outside when it got dark.",
+     "answers": [
+      "were still playing"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / feel) well, so she went home early.",
+     "answers": [
+      "wasn't feeling",
+      "was not feeling"
+     ]
+    },
+    {
+     "sentence": "What ___ (you / think) when you made that decision?",
+     "answers": [
+      "were you thinking"
+     ]
+    },
+    {
+     "sentence": "They ___ (argue) loudly when I walked in.",
+     "answers": [
+      "were arguing"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "While he ___ (fix) the car, it started to rain heavily.",
+     "answers": [
+      "was fixing"
+     ]
+    },
+    {
+     "sentence": "The audience ___ (still / clap) when the band left the stage.",
+     "answers": [
+      "were still clapping"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / pay) attention, so she missed the announcement.",
+     "answers": [
+      "wasn't paying",
+      "was not paying"
+     ]
+    },
+    {
+     "sentence": "What ___ (they / plan) before everything changed?",
+     "answers": [
+      "were they planning"
+     ]
+    },
+    {
+     "sentence": "We ___ (celebrate) when the news arrived.",
+     "answers": [
+      "were celebrating"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "What ___ (you / do) when the police arrived?",
+     "answers": [
+      "were you doing"
+     ]
+    },
+    {
+     "sentence": "While my parents ___ (argue) in the kitchen, I ___ (try) to concentrate on my homework.",
+     "blanks": [
+      [
+       "were arguing"
+      ],
+      [
+       "was trying"
+      ]
+     ]
+    },
+    {
+     "sentence": "The sun ___ (shine) and the birds ___ (sing) — it was a perfect morning.",
+     "blanks": [
+      [
+       "was shining"
+      ],
+      [
+       "were singing"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (not / look) when the accident ___ (happen).",
+     "blanks": [
+      [
+       "wasn't looking",
+       "was not looking"
+      ],
+      [
+       "happened"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (it / snow) when you left the house?",
+     "answers": [
+      "was it snowing"
+     ]
+    },
+    {
+     "sentence": "At this time yesterday, we ___ (sit) on a plane to Dublin.",
+     "answers": [
+      "were sitting"
+     ]
+    }
+   ]
   ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "I ___ TV when the phone rang.",
+     "options": [
+      "watch",
+      "was watching",
+      "watched"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ it raining when you left?",
+     "options": [
+      "Was",
+      "Did",
+      "Were"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "They ___ football at 5 pm yesterday.",
+     "options": [
+      "play",
+      "were playing",
+      "played"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "While she ___ dinner, the lights went out.",
+     "options": [
+      "cooked",
+      "was cooking",
+      "cooks"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ when the accident happened.",
+     "options": [
+      "drive",
+      "were driving",
+      "drove"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ dinner when I called.",
+     "options": [
+      "cooks",
+      "was cooking",
+      "cooked"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "___ they playing when it started to rain?",
+     "options": [
+      "Did",
+      "Were",
+      "Was"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "While we ___, the phone rang.",
+     "options": [
+      "ate",
+      "were eating",
+      "eat"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ when the lights went out.",
+     "options": [
+      "study",
+      "were studying",
+      "studied"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ it snowing this morning?",
+     "options": [
+      "Did",
+      "Was",
+      "Were"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ a book at 9 pm last night.",
+     "options": [
+      "read",
+      "was reading",
+      "reads"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ when the fire alarm rang.",
+     "options": [
+      "sleep",
+      "were sleeping",
+      "slept"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I was reading when the phone rang.",
+    "What were you doing at eight o'clock?",
+    "They were playing cards all evening.",
+    "While she was cooking, he set the table.",
+    "The sun wasn't shining that morning."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Past Progressive: I read a book. (at 9 pm yesterday)",
+     "answers": [
+      "I was reading a book at 9 pm yesterday.",
+      "At 9 pm yesterday I was reading a book."
+     ]
+    },
+    {
+     "task": "Verneine: They were sleeping.",
+     "answers": [
+      "They weren't sleeping."
+     ]
+    },
+    {
+     "task": "Frage: You were working. (What …?)",
+     "answers": [
+      "What were you doing?"
+     ]
+    },
+    {
+     "task": "Verbinde mit while: I was cooking. He was reading.",
+     "answers": [
+      "While I was cooking, he was reading.",
+      "I was cooking while he was reading."
+     ]
+    },
+    {
+     "task": "Verbinde mit when: We were walking home. It started to rain.",
+     "answers": [
+      "We were walking home when it started to rain.",
+      "When it started to rain, we were walking home."
+     ]
+    },
+    {
+     "task": "Frage: She was talking to someone. (Who …?)",
+     "answers": [
+      "Who was she talking to?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I was watch TV when you called.",
+     "answers": [
+      "I was watching TV when you called."
+     ]
+    },
+    {
+     "task": "They was playing football.",
+     "answers": [
+      "They were playing football."
+     ]
+    },
+    {
+     "task": "While I cooked, the phone was ringing.",
+     "answers": [
+      "While I was cooking, the phone rang."
+     ]
+    },
+    {
+     "task": "What did you doing at 8?",
+     "answers": [
+      "What were you doing at 8?"
+     ]
+    },
+    {
+     "task": "She was knowing the answer.",
+     "answers": [
+      "She knew the answer."
+     ]
+    },
+    {
+     "task": "We were siting in the garden.",
+     "answers": [
+      "We were sitting in the garden."
+     ]
+    }
+   ]
+  }
+ ]
 }

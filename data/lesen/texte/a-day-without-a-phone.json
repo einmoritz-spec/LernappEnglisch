@@ -1,39 +1,114 @@
 {
-  "title": "A Day Without a Phone",
-  "grade": 7,
-  "text": "Last Sunday, my parents suggested that our whole family should spend one day without phones or the internet. At first, I thought it would be extremely boring, and I almost said no.\n\nIn the morning, we went for a long bike ride in the countryside instead of watching videos. Later, we played board games together, something we hadn't done in a long time. My little brother and I even built a tower out of old wooden blocks from the attic.\n\nIn the evening, we cooked dinner together as a family and talked for hours without anyone checking a screen. To my surprise, I didn't miss my phone as much as I expected. My parents want to repeat this \"no-phone day\" once a month, and honestly, I think that's a great idea.",
-  "questions": [
-    {"question": "Who suggested the day without phones?", "options": ["The narrator", "The parents", "The little brother", "A teacher"], "correctIndex": 1},
-    {"question": "What did the family do in the morning?", "options": ["Watched a film", "Went for a bike ride", "Went shopping", "Stayed in bed"], "correctIndex": 1},
-    {
-      "question": "What did the narrator build with the little brother?",
-      "options": ["A treehouse", "A tower out of blocks", "A sandcastle", "A robot"],
-      "correctIndex": 1
-    },
-    {
-      "question": "How does the narrator feel about repeating the no-phone day?",
-      "options": ["Against the idea", "Doesn't care", "Thinks it's a great idea", "Wants it every day"],
-      "correctIndex": 2
-    },
-    {
-      "question": "What does the family's wish to repeat the 'no-phone day' suggest about their experience?",
-      "options": [
-        "They found the day disappointing overall",
-        "They genuinely enjoyed spending quality time together",
-        "They don't own smartphones anymore",
-        "They were forced to repeat it by their parents"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "Do you think you could spend a whole day without your phone? Why or why not?",
-      "sample": "I think it would be difficult at first, especially because I use my phone to talk to friends, but I think after a while I would probably enjoy having more time for other activities, like the family in the text did."
-    },
-    {
-      "question": "What are some advantages and disadvantages of taking breaks from technology?",
-      "sample": "An advantage is that you can focus more on people around you and feel less stressed. A disadvantage is that you might miss messages from friends or feel disconnected from what's happening online."
-    }
-  ]
+ "title": "A Day Without a Phone",
+ "grade": 7,
+ "text": "Last Sunday, my parents suggested that our whole family should spend one day without phones or the internet. At first, I thought it would be extremely boring, and I almost said no.\n\nIn the morning, we went for a long bike ride in the countryside instead of watching videos. Later, we played board games together, something we hadn't done in a long time. My little brother and I even built a tower out of old wooden blocks from the attic.\n\nIn the evening, we cooked dinner together as a family and talked for hours without anyone checking a screen. To my surprise, I didn't miss my phone as much as I expected. My parents want to repeat this \"no-phone day\" once a month, and honestly, I think that's a great idea.",
+ "questions": [
+  {
+   "question": "Who suggested the day without phones?",
+   "options": [
+    "The narrator",
+    "The parents",
+    "The little brother",
+    "A teacher"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did the family do in the morning?",
+   "options": [
+    "Watched a film",
+    "Went for a bike ride",
+    "Went shopping",
+    "Stayed in bed"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did the narrator build with the little brother?",
+   "options": [
+    "A treehouse",
+    "A tower out of blocks",
+    "A sandcastle",
+    "A robot"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does the narrator feel about repeating the no-phone day?",
+   "options": [
+    "Against the idea",
+    "Doesn't care",
+    "Thinks it's a great idea",
+    "Wants it every day"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does the family's wish to repeat the 'no-phone day' suggest about their experience?",
+   "options": [
+    "They found the day disappointing overall",
+    "They genuinely enjoyed spending quality time together",
+    "They don't own smartphones anymore",
+    "They were forced to repeat it by their parents"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The idea came from the narrator's parents.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "In the morning the family watched videos.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "They found the wooden blocks in the attic.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The narrator missed the phone a lot.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The family wants to have a no-phone day every week.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Do you think you could spend a whole day without your phone? Why or why not?",
+   "sample": "I think it would be difficult at first, especially because I use my phone to talk to friends, but I think after a while I would probably enjoy having more time for other activities, like the family in the text did."
+  },
+  {
+   "question": "What are some advantages and disadvantages of taking breaks from technology?",
+   "sample": "An advantage is that you can focus more on people around you and feel less stressed. A disadvantage is that you might miss messages from friends or feel disconnected from what's happening online."
+  }
+ ]
 }

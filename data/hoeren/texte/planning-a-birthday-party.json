@@ -1,36 +1,115 @@
 {
-  "title": "Planning a Birthday Party",
-  "grade": 6,
-  "listening": true,
-  "text": "Hi, it's me again! I just wanted to tell you about my birthday party next Saturday. My mum and I are planning everything together. First, we are going to decorate the garden with balloons and colourful lights.\n\nI invited about twelve friends from school, and most of them can come. For food, we are going to make pizza and a big fruit salad. My dad is going to bake a chocolate birthday cake with candles on top.\n\nIn the afternoon, we are going to play games in the garden, like football and a treasure hunt. If it rains, we will move everything inside the house. I can't wait for Saturday — it's going to be an amazing day!",
-  "questions": [
-    {"question": "When is the birthday party?", "options": ["This Saturday", "Next Saturday", "On Sunday", "Next month"], "correctIndex": 1},
-    {"question": "Who is baking the cake?", "options": ["The speaker", "Their mum", "Their dad", "A friend"], "correctIndex": 2},
-    {
-      "question": "What will they do if it rains?",
-      "options": ["Cancel the party", "Move everything inside", "Go to a restaurant", "Play in the garden anyway"],
-      "correctIndex": 1
-    },
-    {"question": "How many friends were invited?", "options": ["About five", "About eight", "About twelve", "About twenty"], "correctIndex": 2},
-    {
-      "question": "What does the backup plan for rain show about how the family is organising the party?",
-      "options": [
-        "They didn't think about the weather at all",
-        "They have prepared carefully for different situations",
-        "They don't want to have the party outside",
-        "They will cancel the party if it rains"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "How would you plan your own birthday party? Describe your ideas.",
-      "sample": "I would want to have my party outside if the weather is nice, with games and music, and I would ask my friends to help decorate, similar to how the speaker and their mum are planning together."
-    },
-    {
-      "question": "Why do you think games like a treasure hunt are popular at birthday parties?",
-      "sample": "Treasure hunts get everyone involved and add excitement, since guests have to work together or compete to find something, which can be more fun than just standing around talking."
-    }
-  ]
+ "title": "Planning a Birthday Party",
+ "grade": 6,
+ "listening": true,
+ "text": "Hi, it's me again! I just wanted to tell you about my birthday party next Saturday. My mum and I are planning everything together. First, we are going to decorate the garden with balloons and colourful lights.\n\nI invited about twelve friends from school, and most of them can come. For food, we are going to make pizza and a big fruit salad. My dad is going to bake a chocolate birthday cake with candles on top.\n\nIn the afternoon, we are going to play games in the garden, like football and a treasure hunt. If it rains, we will move everything inside the house. I can't wait for Saturday — it's going to be an amazing day!",
+ "questions": [
+  {
+   "question": "When is the birthday party?",
+   "options": [
+    "This Saturday",
+    "Next Saturday",
+    "On Sunday",
+    "Next month"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Who is baking the cake?",
+   "options": [
+    "The speaker",
+    "Their mum",
+    "Their dad",
+    "A friend"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What will they do if it rains?",
+   "options": [
+    "Cancel the party",
+    "Move everything inside",
+    "Go to a restaurant",
+    "Play in the garden anyway"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How many friends were invited?",
+   "options": [
+    "About five",
+    "About eight",
+    "About twelve",
+    "About twenty"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does the backup plan for rain show about how the family is organising the party?",
+   "options": [
+    "They didn't think about the weather at all",
+    "They have prepared carefully for different situations",
+    "They don't want to have the party outside",
+    "They will cancel the party if it rains"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The party is next Saturday.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "About twenty friends are invited.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Dad is going to bake the cake.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "If it rains, the party will be cancelled.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "There will be a treasure hunt.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "How would you plan your own birthday party? Describe your ideas.",
+   "sample": "I would want to have my party outside if the weather is nice, with games and music, and I would ask my friends to help decorate, similar to how the speaker and their mum are planning together."
+  },
+  {
+   "question": "Why do you think games like a treasure hunt are popular at birthday parties?",
+   "sample": "Treasure hunts get everyone involved and add excitement, since guests have to work together or compete to find something, which can be more fun than just standing around talking."
+  }
+ ]
 }

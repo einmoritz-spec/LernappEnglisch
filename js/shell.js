@@ -179,7 +179,7 @@ function openSettings(){
       <div class="setting"><label>Fortschritt zurücksetzen<small>Wortliste und Karteikarten bleiben erhalten</small></label>
         <button class="btn ghost small" data-reset>${icon('trash')} Zurücksetzen</button></div>
       <div class="setting"><label>Tastenkürzel</label>
-        <small style="text-align:right;color:var(--muted);line-height:1.7">←/→ Unterbereich · ↑/↓ Seitenleiste · Strg+←/→ Bereich<br>F Suche · H Kopfzeile aus/ein · Esc zurück · Rechtsklick auf Wort = Übersetzung</small></div>
+        <small style="text-align:right;color:var(--muted);line-height:1.7">←/→ Unterbereich · ↑/↓ Seitenleiste · Strg+←/→ Bereich<br>F Suche · H Kopfzeile aus/ein · Esc zurück · Rechtsklick oder langes Drücken auf ein Wort = Übersetzung + Wortliste</small></div>
     </div></div>`);
   box.addEventListener('click', e => {
     if(e.target.closest('[data-close]')) closeOverlay();
@@ -203,33 +203,79 @@ function openSettings(){
 }
 
 // ------------------------------------------------------------------ Übersetzung per Rechtsklick
-function showPopover(target){
-  const word = target.textContent.replace(/[’]/g, "'");
+// Wort an einer Bildschirmposition finden – funktioniert in jedem Text der Seite (Übungen, Knöpfe, Tabellen …)
+const WORD = /[A-Za-z’'\-]/;
+const GERMAN = /[äöüßÄÖÜ]|\b(der|das|und|ist|nicht|mit|ein|eine|zu|den|dem|für|im|auf|oder|wenn|sich|auch|noch|wird|werden|sind|bei|nach|vom|zum|zur|Satz|Wörter|Lösung|Runde|Neu)\b/;
+function wordAt(x, y){
+  let node, off;
+  if(document.caretPositionFromPoint){ const p = document.caretPositionFromPoint(x, y); if(!p) return null; node = p.offsetNode; off = p.offset; }
+  else if(document.caretRangeFromPoint){ const r = document.caretRangeFromPoint(x, y); if(!r) return null; node = r.startContainer; off = r.startOffset; }
+  if(!node || node.nodeType !== 3) return null;
+  const el = node.parentElement;
+  if(!el || el.closest('input, textarea, select, #popover, .dialog-head')) return null;
+  const t = node.textContent;
+  let i = off, j = off;
+  while(i > 0 && WORD.test(t[i - 1])) i--;
+  while(j < t.length && WORD.test(t[j])) j++;
+  let word = t.slice(i, j).replace(/^['’\-]+|['’\-]+$/g, '');
+  if(word.length < 2 || !/[a-z]/i.test(word)) return null;
+  // Ist die Stelle wirklich getroffen? (sonst liefert der Browser das nächstgelegene Wort)
+  const range = document.createRange(); range.setStart(node, i); range.setEnd(node, j);
+  const rect = range.getBoundingClientRect();
+  if(x < rect.left - 4 || x > rect.right + 4 || y < rect.top - 4 || y > rect.bottom + 4) return null;
+  return { word: word.replace(/’/g, "'"), rect, german: GERMAN.test(t) };
+}
+
+function placePopover(pop, rect){
+  pop.hidden = false;
+  const x = Math.min(window.scrollX + rect.left, window.scrollX + document.documentElement.clientWidth - pop.offsetWidth - 12);
+  pop.style.left = Math.max(8, x) + 'px';
+  pop.style.top = (window.scrollY + rect.bottom + 6) + 'px';
+}
+
+// Übersetzung zeigen und das Wort gleich in die Wortliste übernehmen
+function showPopover(hit){
+  const { word, rect } = hit;
   const pop = $('#popover');
   const t = translate(word);
-  const r = target.getBoundingClientRect();
-  pop.innerHTML = t
-    ? `<div class="en">${esc(t.lemma)}</div><div class="de">${esc(t.de)}</div>
-       <div class="row"><button class="btn small" data-add>${icon('plus')} Wortliste</button><button class="btn ghost small" data-say>${icon('speaker')}</button></div>`
-    : `<div class="en">${esc(word.toLowerCase())}</div><div style="font-size:13px;color:#c9ccd3">Noch keine Übersetzung – selbst eintragen:</div>
-       <input data-de placeholder="Deutsche Bedeutung"><div class="row"><button class="btn small" data-save>${icon('plus')} Speichern</button><button class="btn ghost small" data-say>${icon('speaker')}</button></div>`;
-  pop.hidden = false;
-  const x = Math.min(window.scrollX + r.left, window.scrollX + document.documentElement.clientWidth - pop.offsetWidth - 12);
-  pop.style.left = x + 'px';
-  pop.style.top = (window.scrollY + r.bottom + 6) + 'px';
-  pop.onclick = e => {
-    const source = document.querySelector('.page-head h1')?.textContent || '';
-    if(e.target.closest('[data-say]')) tts.speak(t ? t.lemma : word);
-    if(e.target.closest('[data-add]')){ toast(store.addWord(t.lemma, t.de, source) ? `„${t.lemma}“ in der Wortliste` : 'Steht schon in der Wortliste'); pop.hidden = true; }
-    if(e.target.closest('[data-save]')){
-      const de = pop.querySelector('[data-de]').value.trim();
-      if(!de) return;
-      const en = word.toLowerCase();
-      store.addDict(en, de); store.addWord(en, de, source); toast(`„${en}“ gespeichert`); pop.hidden = true;
-    }
-  };
-  pop.querySelector('[data-de]')?.focus();
-  pop.querySelector('[data-de]')?.addEventListener('keydown', e => { if(e.key === 'Enter') pop.querySelector('[data-save]').click(); });
+  const source = document.querySelector('.page-head h1')?.textContent || document.title.replace(/ · Englisch$/, '');
+  if(t){
+    const added = store.addWord(t.lemma, t.de, source);
+    pop.innerHTML = `<div class="en">${esc(t.lemma)}</div><div class="de">${esc(t.de)}</div>
+      <div class="row"><span class="pop-note">${icon('check')} ${added ? 'in der Wortliste' : 'steht schon in der Wortliste'}</span>
+      ${added ? `<button class="btn ghost small" data-undo>Rückgängig</button>` : ''}<button class="btn ghost small" data-say title="Vorlesen">${icon('speaker')}</button></div>`;
+    pop.onclick = e => {
+      if(e.target.closest('[data-say]')) tts.speak(t.lemma);
+      if(e.target.closest('[data-undo]')){ store.removeWord(t.lemma); pop.hidden = true; toast(`„${t.lemma}“ entfernt`); }
+    };
+  } else {
+    pop.innerHTML = `<div class="en">${esc(word.toLowerCase())}</div><div style="font-size:13px;color:#c9ccd3">Noch keine Übersetzung – selbst eintragen:</div>
+      <input data-de placeholder="Deutsche Bedeutung"><div class="row"><button class="btn small" data-save>${icon('plus')} Speichern</button><button class="btn ghost small" data-say>${icon('speaker')}</button></div>`;
+    pop.onclick = e => {
+      if(e.target.closest('[data-say]')) tts.speak(word);
+      if(e.target.closest('[data-save]')){
+        const de = pop.querySelector('[data-de]').value.trim();
+        if(!de) return;
+        const en = word.toLowerCase();
+        store.addDict(en, de); store.addWord(en, de, source); toast(`„${en}“ in der Wortliste`); pop.hidden = true;
+      }
+    };
+  }
+  placePopover(pop, rect);
+  const inp = pop.querySelector('[data-de]');
+  if(inp){ inp.focus({ preventScroll: true }); inp.addEventListener('keydown', e => { if(e.key === 'Enter') pop.querySelector('[data-save]').click(); }); }
+}
+// Rechtsklick / langes Drücken: nur englische Wörter; deutsche Texte behalten das normale Menü
+function lookupAt(x, y){
+  const hit = wordAt(x, y);
+  if(!hit) return false;
+  // In deutschem Text (Erklärungen, Bedienung) nur die englischen Beispiele – die stehen kursiv oder markiert
+  if(hit.german){
+    const el = document.elementFromPoint(x, y);
+    if(!el || !el.closest('em, mark, i, .w, code, .opt, .tok, .chip, .sig span')) return false;
+  }
+  showPopover(hit);
+  return true;
 }
 
 // ------------------------------------------------------------------ Start
@@ -248,8 +294,18 @@ export function initShell(){
   });
   $('#overlay').addEventListener('mousedown', e => { if(e.target.id === 'overlay') closeOverlay(); });
   document.addEventListener('contextmenu', e => {
-    const w = e.target.closest('.w');
-    if(!w) return;
-    e.preventDefault(); showPopover(w);
+    if(Date.now() - lastPress < 800){ e.preventDefault(); return; }
+    if(lookupAt(e.clientX, e.clientY)) e.preventDefault();
   });
+  // langes Drücken auf Touch-Geräten (iOS kennt kein contextmenu-Ereignis)
+  let timer = null, start = null;
+  document.addEventListener('touchstart', e => {
+    if(e.touches.length !== 1) return;
+    const t = e.touches[0]; start = { x: t.clientX, y: t.clientY };
+    clearTimeout(timer);
+    timer = setTimeout(() => { if(lookupAt(start.x, start.y)){ lastPress = Date.now(); window.getSelection()?.removeAllRanges(); } }, 550);
+  }, { passive: true });
+  document.addEventListener('touchmove', e => { const t = e.touches[0]; if(start && Math.hypot(t.clientX - start.x, t.clientY - start.y) > 10) clearTimeout(timer); }, { passive: true });
+  document.addEventListener('touchend', e => { clearTimeout(timer); if(Date.now() - lastPress < 800) e.preventDefault(); });
 }
+let lastPress = 0;

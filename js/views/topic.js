@@ -5,7 +5,7 @@ import { store } from '../store.js';
 import { renderSet } from '../ex/index.js';
 import { pageHead, levelSwitch, metaLine, sidebarFor, setTotals, LEVELS } from './common.js';
 
-const MODES = [['erklaerung', 'Erklärung'], ['lueckentexte', 'Lückentexte'], ['uebungen', 'Übungen'], ['multiple-choice', 'Multiple Choice']];
+const MODES = [['erklaerung', 'Erklärung'], ['lueckentexte', 'Lückentexte'], ['uebungen', 'Übungen'], ['multiple-choice', 'Multiple Choice'], ['mehr', 'Mehr Übungen']];
 
 export async function topicView(entry, mode, level, main){
   const data = await load(entry.file);
@@ -13,7 +13,8 @@ export async function topicView(entry, mode, level, main){
     erklaerung: true,
     lueckentexte: !!data.gapTexts && Object.keys(data.gapTexts).length > 0,
     uebungen: !!data.exercises,
-    'multiple-choice': !!(data.multipleChoice && data.multipleChoice.length)
+    'multiple-choice': !!(data.multipleChoice && data.multipleChoice.length),
+    mehr: !!(data.more && data.more.length)
   };
   if(!mode || !has[mode]) mode = 'erklaerung';
 
@@ -22,6 +23,7 @@ export async function topicView(entry, mode, level, main){
   Object.entries(data.exercises || {}).forEach(([lv, sets]) => sets.forEach((_, i) => ids.push(`${entry.key}/uebungen/${lv}/${i}`)));
   Object.entries(data.gapTexts || {}).forEach(([lv, sets]) => sets.forEach((_, i) => ids.push(`${entry.key}/lueckentexte/${lv}/${i}`)));
   (data.multipleChoice || []).forEach((_, i) => ids.push(`${entry.key}/multiple-choice/${i}`));
+  (data.more || []).forEach((_, i) => ids.push(`${entry.key}/mehr/${i}`));
   setTotals(entry.key, ids);
 
   const subs = MODES.filter(([m]) => has[m]).map(([m, t]) => ({
@@ -59,6 +61,13 @@ export async function topicView(entry, mode, level, main){
   }
   if(mode === 'lueckentexte'){
     data.gapTexts[level].forEach((gt, i) => main.append(renderSet('gaptext', gt, { id: `${entry.key}/lueckentexte/${level}/${i}`, rule: entry.key, src: entry.key })));
+  }
+  if(mode === 'mehr'){
+    data.more.forEach((set, i) => {
+      const card = renderSet(set.format, set, { id: `${entry.key}/mehr/${i}`, anchor: `mehr-${i}`, title: set.title, rule: entry.key, src: entry.key });
+      if(set.instruction) card.querySelector('.ex-body').insertAdjacentHTML('beforebegin', `<p class="instruction" style="margin:-4px 0 12px">${esc(set.instruction)}</p>`);
+      main.append(card);
+    });
   }
   if(mode === 'multiple-choice'){
     data.multipleChoice.forEach((set, i) => main.append(renderSet('mc', set, { id: `${entry.key}/multiple-choice/${i}`, rule: entry.key, src: entry.key, title: `Runde ${i + 1}` })));

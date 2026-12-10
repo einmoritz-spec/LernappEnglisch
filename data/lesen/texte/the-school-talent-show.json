@@ -1,35 +1,114 @@
 {
-  "title": "The School Talent Show",
-  "grade": 6,
-  "text": "Every year, our school organises a talent show, and this year I finally decided to take part. I practised singing my favourite song every day after school for three weeks. My best friend helped me choose a nice dress to wear.\n\nOn the day of the show, I felt very nervous backstage. Before my turn, I watched other students dance, play instruments, and even do magic tricks. When my name was called, I walked onto the stage and started to sing.\n\nAt first, my voice was shaking, but the audience smiled and clapped along, which made me feel much braver. After the show, my teacher told me I had a beautiful voice. I didn't win a prize, but I was really proud that I had the courage to try.",
-  "questions": [
-    {"question": "How long did the narrator practise singing?", "options": ["One week", "Two weeks", "Three weeks", "A whole month"], "correctIndex": 2},
-    {"question": "Who helped choose a dress?", "options": ["The teacher", "The best friend", "The mother", "Nobody"], "correctIndex": 1},
-    {"question": "How did the narrator feel backstage?", "options": ["Bored", "Nervous", "Angry", "Sleepy"], "correctIndex": 1},
-    {
-      "question": "What happened at the end of the story?",
-      "options": ["The narrator won first prize", "The narrator felt proud despite not winning", "The narrator forgot the song", "The show was cancelled"],
-      "correctIndex": 1
-    },
-    {
-      "question": "What most likely helped the narrator become 'much braver' during the performance?",
-      "options": [
-        "The teacher's advice given before the show started",
-        "The audience's warm and encouraging reaction",
-        "Winning first prize during the show",
-        "Having practised for a whole month"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "Why do you think the narrator felt proud even though she didn't win a prize?",
-      "sample": "I think she felt proud because she overcame her nervousness and performed in front of an audience anyway, which took courage. The text says her teacher even complimented her voice, so trying was the real achievement."
-    },
-    {
-      "question": "Have you ever had to do something that made you nervous? What happened?",
-      "sample": "Once I had to give a presentation in front of my whole class. I was very nervous at the beginning, but once I started talking, I calmed down and it went better than I expected."
-    }
-  ]
+ "title": "The School Talent Show",
+ "grade": 6,
+ "text": "Every year, our school organises a talent show, and this year I finally decided to take part. I practised singing my favourite song every day after school for three weeks. My best friend helped me choose a nice dress to wear.\n\nOn the day of the show, I felt very nervous backstage. Before my turn, I watched other students dance, play instruments, and even do magic tricks. When my name was called, I walked onto the stage and started to sing.\n\nAt first, my voice was shaking, but the audience smiled and clapped along, which made me feel much braver. After the show, my teacher told me I had a beautiful voice. I didn't win a prize, but I was really proud that I had the courage to try.",
+ "questions": [
+  {
+   "question": "How long did the narrator practise singing?",
+   "options": [
+    "One week",
+    "Two weeks",
+    "Three weeks",
+    "A whole month"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Who helped choose a dress?",
+   "options": [
+    "The teacher",
+    "The best friend",
+    "The mother",
+    "Nobody"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How did the narrator feel backstage?",
+   "options": [
+    "Bored",
+    "Nervous",
+    "Angry",
+    "Sleepy"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What happened at the end of the story?",
+   "options": [
+    "The narrator won first prize",
+    "The narrator felt proud despite not winning",
+    "The narrator forgot the song",
+    "The show was cancelled"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What most likely helped the narrator become 'much braver' during the performance?",
+   "options": [
+    "The teacher's advice given before the show started",
+    "The audience's warm and encouraging reaction",
+    "Winning first prize during the show",
+    "Having practised for a whole month"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The narrator practised for three weeks.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The narrator played the guitar.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The audience clapped along.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The narrator won first prize.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The narrator's parents were in the audience.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Why do you think the narrator felt proud even though she didn't win a prize?",
+   "sample": "I think she felt proud because she overcame her nervousness and performed in front of an audience anyway, which took courage. The text says her teacher even complimented her voice, so trying was the real achievement."
+  },
+  {
+   "question": "Have you ever had to do something that made you nervous? What happened?",
+   "sample": "Once I had to give a presentation in front of my whole class. I was very nervous at the beginning, but once I started talking, I calmed down and it went better than I expected."
+  }
+ ]
 }

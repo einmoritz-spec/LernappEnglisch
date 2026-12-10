@@ -1,0 +1,123 @@
+{
+ "title": "The New Neighbours",
+ "grade": 6,
+ "text": "Last summer, a new family moved into the empty house next to ours. On the first day, a big lorry stopped in front of the house, and four men carried boxes, beds and a piano inside. I watched everything from my bedroom window.\n\nIn the evening, a girl about my age came out into the garden with a small brown dog. The dog ran straight to our fence and started to bark at our cat, Pepper. Pepper wasn't impressed – she just sat on the wall and looked down at him.\n\nThe next morning, my mum baked a cake and said, \"Let's say hello to our new neighbours.\" I was a bit nervous, but the girl opened the door with a big smile. Her name was Amira, and her family had come from Manchester because her dad had found a new job in our town.\n\nAmira told me that she was going to start at my school in September. She didn't know anybody yet, so I showed her the way to school, the park and the best ice-cream shop in town. By the end of the holidays, we had become best friends. Even the dog and Pepper get on well now – most of the time.",
+ "questions": [
+  {
+   "question": "Why did Amira's family move?",
+   "options": [
+    "Because they wanted a bigger house",
+    "Because her dad had a new job",
+    "Because they wanted to live near the sea",
+    "Because Amira changed schools"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did the dog do on the first evening?",
+   "options": [
+    "It ran away",
+    "It slept in the garden",
+    "It barked at the cat",
+    "It jumped over the fence"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How did the narrator feel before visiting the neighbours?",
+   "options": [
+    "Angry",
+    "Bored",
+    "A bit nervous",
+    "Very tired"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What did the narrator show Amira?",
+   "options": [
+    "The town hall and the museum",
+    "The way to school, the park and an ice-cream shop",
+    "The sports club",
+    "The train station"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is true at the end of the story?",
+   "options": [
+    "The animals never get on",
+    "Amira moved away again",
+    "The two girls are best friends",
+    "Amira goes to another school"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The new family arrived in a lorry.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Amira has two brothers.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Pepper was afraid of the dog.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The narrator's mum baked a cake.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Amira's family came from London.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The dog and the cat always get on well.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Describe how the narrator helped Amira.",
+   "sample": "The narrator showed Amira the way to school, the park and the best ice-cream shop, so Amira felt at home before school started."
+  },
+  {
+   "question": "Imagine you have new neighbours. What would you do to welcome them?",
+   "sample": "I would bring them some biscuits and offer to show them around the area, for example the supermarket and the bus stop."
+  }
+ ]
+}

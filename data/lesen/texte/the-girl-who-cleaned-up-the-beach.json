@@ -1,0 +1,123 @@
+{
+ "title": "The Girl Who Cleaned Up the Beach",
+ "grade": 8,
+ "text": "When fourteen-year-old Chloe Evans walked along her local beach in Cornwall one winter morning, she couldn't believe what she saw. Plastic bottles, fishing nets, crisp packets and even an old shoe lay between the rocks. \"I had walked there hundreds of times before,\" she says, \"but I had never really looked.\"\n\nThat afternoon, Chloe returned with a bin bag and a pair of gloves. In just one hour she collected over five kilos of rubbish. She posted a photo of the full bag online with the question: \"Who wants to help next Saturday?\"\n\nShe expected two or three friends to come. Instead, more than forty people turned up – classmates, parents, surfers and even a local councillor. Since then, the \"Saturday Sweep\" has taken place every month. So far, volunteers have collected more than two tonnes of waste.\n\nThe project has also changed people's habits. Two cafés near the beach have stopped selling drinks in plastic bottles, and the local school has introduced a \"plastic-free Friday\". Chloe also visits primary schools to explain how plastic harms sea animals. \"A turtle can't tell the difference between a plastic bag and a jellyfish,\" she tells the children.\n\nChloe knows that her beach clean-ups won't solve the problem of ocean plastic on their own. \"The real change has to happen before the plastic reaches the sea,\" she says. \"But if every town cleaned its own beach, it would make a huge difference.\"",
+ "questions": [
+  {
+   "question": "What made Chloe start the project?",
+   "options": [
+    "A school project",
+    "Seeing the rubbish on the beach",
+    "A TV documentary",
+    "Her parents' advice"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How many people came to the first clean-up?",
+   "options": [
+    "Two or three",
+    "About ten",
+    "More than forty",
+    "Over a hundred"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Which change is mentioned in the text?",
+   "options": [
+    "The beach was closed",
+    "Two cafés stopped selling plastic bottles",
+    "Surfing was banned",
+    "The school built a new canteen"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does Chloe mention turtles and jellyfish?",
+   "options": [
+    "To show that turtles are dangerous",
+    "To explain how plastic harms sea animals",
+    "To talk about her favourite animals",
+    "To describe a trip to the aquarium"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Chloe think about her own project?",
+   "options": [
+    "It has solved the problem",
+    "It is useless",
+    "It helps, but the real change must happen earlier",
+    "It should stop now"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Chloe found an old shoe on the beach.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The first clean-up took place in summer.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The clean-ups now take place every week.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Volunteers have collected more than two tonnes of waste.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Chloe wants to study marine biology.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Chloe visits primary schools.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain what Chloe means by \"The real change has to happen before the plastic reaches the sea\".",
+   "sample": "She means that people and companies should use less plastic and recycle it properly, so that it never ends up in the ocean in the first place."
+  },
+  {
+   "question": "Suggest a project that young people could start in your town.",
+   "sample": "Young people could organise a clothes swap, so that people exchange clothes instead of buying new ones, which saves resources and money."
+  }
+ ]
+}

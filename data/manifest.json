@@ -17,9 +17,10 @@
        "parts": {
         "uebungen": 10,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 15
+       "n": 18
       },
       {
        "id": "present-progressive",
@@ -30,9 +31,10 @@
        "parts": {
         "uebungen": 9,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 14
+       "n": 17
       },
       {
        "id": "present-contrast",
@@ -42,10 +44,11 @@
        "file": "grammatik/zeiten/present-contrast.json",
        "parts": {
         "uebungen": 8,
-        "lueckentexte": 0,
-        "multiple-choice": 2
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 10
+       "n": 16
       },
       {
        "id": "simple-past",
@@ -56,9 +59,10 @@
        "parts": {
         "uebungen": 10,
         "lueckentexte": 3,
-        "multiple-choice": 3
+        "multiple-choice": 3,
+        "mehr": 3
        },
-       "n": 16
+       "n": 19
       },
       {
        "id": "past-progressive",
@@ -69,9 +73,10 @@
        "parts": {
         "uebungen": 9,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 14
+       "n": 17
       },
       {
        "id": "past-contrast",
@@ -81,10 +86,11 @@
        "file": "grammatik/zeiten/past-contrast.json",
        "parts": {
         "uebungen": 7,
-        "lueckentexte": 0,
-        "multiple-choice": 1
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 8
+       "n": 15
       },
       {
        "id": "present-perfect",
@@ -95,9 +101,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 12
+       "n": 15
       },
       {
        "id": "going-to-future",
@@ -108,9 +115,10 @@
        "parts": {
         "uebungen": 8,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 13
+       "n": 16
       },
       {
        "id": "will-future",
@@ -121,9 +129,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 12
+       "n": 15
       },
       {
        "id": "perfect-past-contrast",
@@ -133,10 +142,11 @@
        "file": "grammatik/zeiten/perfect-past-contrast.json",
        "parts": {
         "uebungen": 7,
-        "lueckentexte": 0,
-        "multiple-choice": 2
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 9
+       "n": 15
       },
       {
        "id": "zeiten-mix",
@@ -147,9 +157,10 @@
        "parts": {
         "uebungen": 10,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 15
+       "n": 18
       },
       {
        "id": "present-perfect-progressive",
@@ -159,10 +170,11 @@
        "file": "grammatik/zeiten/present-perfect-progressive.json",
        "parts": {
         "uebungen": 7,
-        "lueckentexte": 0,
-        "multiple-choice": 1
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 8
+       "n": 15
       },
       {
        "id": "past-perfect",
@@ -172,10 +184,11 @@
        "file": "grammatik/zeiten/past-perfect.json",
        "parts": {
         "uebungen": 7,
-        "lueckentexte": 0,
-        "multiple-choice": 2
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 9
+       "n": 15
       },
       {
        "id": "used-to",
@@ -186,9 +199,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 12
+       "n": 15
       },
       {
        "id": "future-advanced",
@@ -198,10 +212,11 @@
        "file": "grammatik/zeiten/future-advanced.json",
        "parts": {
         "uebungen": 8,
-        "lueckentexte": 0,
-        "multiple-choice": 2
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 3
        },
-       "n": 10
+       "n": 16
       }
      ]
     },
@@ -309,9 +324,9 @@
        "parts": {
         "uebungen": 8,
         "lueckentexte": 3,
-        "multiple-choice": 1
+        "multiple-choice": 2
        },
-       "n": 12
+       "n": 13
       },
       {
        "id": "question-tags",
@@ -490,7 +505,7 @@
       },
       {
        "id": "partizipien",
-       "title": "Partizipialkonstruktionen",
+       "title": "Partizipial­konstruktionen",
        "grade": 10,
        "type": "topic",
        "file": "grammatik/strukturen/partizipien.json",
@@ -881,7 +896,7 @@
        "grade": 5,
        "type": "text",
        "file": "lesen/texte/my-new-pet.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "the-big-football-match",
@@ -889,7 +904,7 @@
        "grade": 5,
        "type": "text",
        "file": "lesen/texte/the-big-football-match.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "a-rainy-day-at-home",
@@ -897,7 +912,7 @@
        "grade": 5,
        "type": "text",
        "file": "lesen/texte/a-rainy-day-at-home.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "a-day-on-the-farm",
@@ -905,7 +920,7 @@
        "grade": 5,
        "type": "text",
        "file": "lesen/texte/a-day-on-the-farm.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "the-school-camping-trip",
@@ -913,7 +928,7 @@
        "grade": 6,
        "type": "text",
        "file": "lesen/texte/the-school-camping-trip.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "the-class-trip-to-the-museum",
@@ -921,7 +936,7 @@
        "grade": 6,
        "type": "text",
        "file": "lesen/texte/the-class-trip-to-the-museum.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "the-school-talent-show",
@@ -929,7 +944,15 @@
        "grade": 6,
        "type": "text",
        "file": "lesen/texte/the-school-talent-show.json",
-       "n": 1
+       "n": 2
+      },
+      {
+       "id": "the-new-neighbours",
+       "title": "The New Neighbours",
+       "grade": 6,
+       "type": "text",
+       "file": "lesen/texte/the-new-neighbours.json",
+       "n": 2
       },
       {
        "id": "my-favourite-book",
@@ -937,7 +960,7 @@
        "grade": 7,
        "type": "text",
        "file": "lesen/texte/my-favourite-book.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "a-day-without-a-phone",
@@ -945,7 +968,23 @@
        "grade": 7,
        "type": "text",
        "file": "lesen/texte/a-day-without-a-phone.json",
-       "n": 1
+       "n": 2
+      },
+      {
+       "id": "a-day-in-the-life-of-a-zookeeper",
+       "title": "A Day in the Life of a Zookeeper",
+       "grade": 7,
+       "type": "text",
+       "file": "lesen/texte/a-day-in-the-life-of-a-zookeeper.json",
+       "n": 2
+      },
+      {
+       "id": "the-mystery-of-the-missing-bike",
+       "title": "The Mystery of the Missing Bike",
+       "grade": 7,
+       "type": "text",
+       "file": "lesen/texte/the-mystery-of-the-missing-bike.json",
+       "n": 2
       },
       {
        "id": "a-year-in-canada",
@@ -961,6 +1000,14 @@
        "grade": 8,
        "type": "text",
        "file": "lesen/texte/where-have-all-the-bees-gone.json",
+       "n": 2
+      },
+      {
+       "id": "the-girl-who-cleaned-up-the-beach",
+       "title": "The Girl Who Cleaned Up the Beach",
+       "grade": 8,
+       "type": "text",
+       "file": "lesen/texte/the-girl-who-cleaned-up-the-beach.json",
        "n": 2
       },
       {
@@ -980,6 +1027,14 @@
        "n": 2
       },
       {
+       "id": "australia-more-than-kangaroos",
+       "title": "Australia – More Than Kangaroos",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/australia-more-than-kangaroos.json",
+       "n": 2
+      },
+      {
        "id": "the-rise-of-social-media",
        "title": "The Rise of Social Media",
        "grade": 10,
@@ -993,6 +1048,14 @@
        "grade": 10,
        "type": "text",
        "file": "lesen/texte/can-ai-do-my-homework.json",
+       "n": 2
+      },
+      {
+       "id": "is-space-tourism-worth-it",
+       "title": "Is Space Tourism Worth It?",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/is-space-tourism-worth-it.json",
        "n": 2
       }
      ]
@@ -1035,7 +1098,7 @@
        "grade": 5,
        "type": "text",
        "file": "hoeren/texte/a-letter-from-london.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "max-s-weekend",
@@ -1043,7 +1106,7 @@
        "grade": 5,
        "type": "text",
        "file": "hoeren/texte/max-s-weekend.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "a-day-at-the-zoo",
@@ -1051,7 +1114,15 @@
        "grade": 5,
        "type": "text",
        "file": "hoeren/texte/a-day-at-the-zoo.json",
-       "n": 1
+       "n": 2
+      },
+      {
+       "id": "at-the-caf",
+       "title": "At the Café",
+       "grade": 5,
+       "type": "text",
+       "file": "hoeren/texte/at-the-caf.json",
+       "n": 2
       },
       {
        "id": "planning-a-birthday-party",
@@ -1059,7 +1130,7 @@
        "grade": 6,
        "type": "text",
        "file": "hoeren/texte/planning-a-birthday-party.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "the-lost-backpack",
@@ -1067,7 +1138,7 @@
        "grade": 6,
        "type": "text",
        "file": "hoeren/texte/the-lost-backpack.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "my-first-day-at-a-new-school",
@@ -1075,7 +1146,15 @@
        "grade": 6,
        "type": "text",
        "file": "hoeren/texte/my-first-day-at-a-new-school.json",
-       "n": 1
+       "n": 2
+      },
+      {
+       "id": "asking-the-way",
+       "title": "Asking the Way",
+       "grade": 6,
+       "type": "text",
+       "file": "hoeren/texte/asking-the-way.json",
+       "n": 2
       },
       {
        "id": "cooking-with-grandpa",
@@ -1083,7 +1162,7 @@
        "grade": 7,
        "type": "text",
        "file": "hoeren/texte/cooking-with-grandpa.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "losing-a-football-match",
@@ -1091,7 +1170,7 @@
        "grade": 7,
        "type": "text",
        "file": "hoeren/texte/losing-a-football-match.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "volunteering-at-the-animal-shelter",
@@ -1099,7 +1178,15 @@
        "grade": 7,
        "type": "text",
        "file": "hoeren/texte/volunteering-at-the-animal-shelter.json",
-       "n": 1
+       "n": 2
+      },
+      {
+       "id": "school-radio-sports-day",
+       "title": "School Radio: Sports Day",
+       "grade": 7,
+       "type": "text",
+       "file": "hoeren/texte/school-radio-sports-day.json",
+       "n": 2
       },
       {
        "id": "radio-report-the-school-garden",
@@ -1115,6 +1202,14 @@
        "grade": 8,
        "type": "text",
        "file": "hoeren/texte/phone-call-booking-a-trip.json",
+       "n": 2
+      },
+      {
+       "id": "interview-a-junior-firefighter",
+       "title": "Interview: A Junior Firefighter",
+       "grade": 8,
+       "type": "text",
+       "file": "hoeren/texte/interview-a-junior-firefighter.json",
        "n": 2
       },
       {
@@ -1134,6 +1229,14 @@
        "n": 2
       },
       {
+       "id": "podcast-living-without-plastic",
+       "title": "Podcast: Living Without Plastic",
+       "grade": 9,
+       "type": "text",
+       "file": "hoeren/texte/podcast-living-without-plastic.json",
+       "n": 2
+      },
+      {
        "id": "debate-votes-at-sixteen",
        "title": "Debate: Votes at Sixteen?",
        "grade": 10,
@@ -1147,6 +1250,14 @@
        "grade": 10,
        "type": "text",
        "file": "hoeren/texte/podcast-how-your-memory-works.json",
+       "n": 2
+      },
+      {
+       "id": "radio-feature-a-four-day-school-week",
+       "title": "Radio Feature: A Four-Day School Week?",
+       "grade": 10,
+       "type": "text",
+       "file": "hoeren/texte/radio-feature-a-four-day-school-week.json",
        "n": 2
       }
      ]

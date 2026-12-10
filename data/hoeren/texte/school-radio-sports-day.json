@@ -1,0 +1,124 @@
+{
+ "title": "School Radio: Sports Day",
+ "grade": 7,
+ "listening": true,
+ "text": "Good morning, everyone, and welcome to School Radio! I'm Daniel, and here is the news about next week's Sports Day.\n\nSports Day will take place next Thursday on the school field. It starts at half past nine and should finish at about three o'clock. All students should come to school in their PE kit, and please don't forget to bring sun cream, a hat and a big bottle of water – the weather forecast says it's going to be very hot.\n\nThis year there are some new events. As well as the usual running races, the long jump and the egg-and-spoon race, there will be a tug-of-war competition between the year groups, and the teachers will take part in a relay race against the Year 10 students. Mr Patel told me yesterday that the teachers have been training for weeks. We'll see!\n\nAt lunchtime, the Parents' Association is running a barbecue. Burgers and veggie burgers cost two pounds each, and all the money will go to the new library.\n\nIf it rains, Sports Day will be moved to the following Monday. Check the school website on Wednesday evening for the final decision.\n\nFinally, we still need volunteers to help with the results table. If you're interested, please see Mrs Green in the sports office before Friday. That's all for today – have a great week!",
+ "questions": [
+  {
+   "question": "When is Sports Day?",
+   "options": [
+    "Next Monday",
+    "Next Thursday",
+    "This Friday",
+    "Next Wednesday"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What should students bring?",
+   "options": [
+    "Their own lunch",
+    "Sun cream, a hat and water",
+    "An umbrella",
+    "Money for the bus"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which event is new this year?",
+   "options": [
+    "The long jump",
+    "The egg-and-spoon race",
+    "Tug-of-war between year groups",
+    "The running races"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What will the barbecue money be used for?",
+   "options": [
+    "A new sports hall",
+    "The new library",
+    "A school trip",
+    "New PE kits"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Where can students find out if Sports Day is moved?",
+   "options": [
+    "On School Radio on Thursday",
+    "On the school website on Wednesday evening",
+    "From Mrs Green on Friday",
+    "In a letter to parents"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Sports Day finishes at about three o'clock.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "It is going to be cold and rainy.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The teachers will race against Year 10.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Burgers cost three pounds.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Mr Patel is the head teacher.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Volunteers should see Mrs Green before Friday.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Write a short announcement for your school radio about an event at your school.",
+   "sample": "Good morning, everyone! Next Friday there will be a book sale in the library from 12 to 2 o'clock. All the money goes to our partner school in Kenya. Don't forget to bring some coins!"
+  },
+  {
+   "question": "Which Sports Day event would you take part in? Why?",
+   "sample": "I would take part in the tug-of-war because it is a team event and it is a lot of fun to win together with my class."
+  }
+ ]
+}

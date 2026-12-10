@@ -1,0 +1,124 @@
+{
+ "title": "Podcast: Living Without Plastic",
+ "grade": 9,
+ "listening": true,
+ "text": "Host: Welcome back to \"Green Steps\", the podcast about small changes with a big impact. My guest today is Hannah, a student from Bristol who tried to live without plastic for a whole month. Hannah, why did you start this experiment?\n\nHannah: I'd seen a documentary about plastic in the ocean, and I was shocked. Then I looked into our bin at home and realised how much plastic we throw away – almost all of it packaging. So I thought: let's see if I can avoid it completely for thirty days.\n\nHost: And could you?\n\nHannah: Honestly, no – not completely. But I reduced it by about eighty per cent. The first week was the hardest. I went to the supermarket and found that almost everything was wrapped in plastic: fruit, cheese, even cucumbers!\n\nHost: So what did you do?\n\nHannah: I started going to the local market with my own bags and containers. I bought bread from a bakery, and I found a shop where you can refill things like pasta, rice and shampoo. I also made my own toothpaste, which tasted … well, interesting.\n\nHost: What was the most difficult thing?\n\nHannah: Probably eating out with friends. Takeaway food almost always comes in plastic, so I had to bring my own box, and some people thought that was strange.\n\nHost: Has the experiment changed your life in the long term?\n\nHannah: Definitely. I don't follow the rules as strictly as during that month, but I still use my own bottle and bags, and I shop at the market every Saturday. And my family has joined in, too. I think the most important lesson is that you don't have to be perfect. If everyone made a few small changes, it would make a big difference.",
+ "questions": [
+  {
+   "question": "What made Hannah start the experiment?",
+   "options": [
+    "A school project",
+    "A documentary and her bin at home",
+    "Her parents' idea",
+    "A competition"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How successful was Hannah?",
+   "options": [
+    "She avoided plastic completely",
+    "She reduced it by about 80 %",
+    "She gave up after a week",
+    "She used more plastic than before"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Where did Hannah buy pasta and rice?",
+   "options": [
+    "At the supermarket",
+    "At a refill shop",
+    "Online",
+    "At the bakery"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What was the most difficult thing for her?",
+   "options": [
+    "Making toothpaste",
+    "Eating out with friends",
+    "Shopping at the market",
+    "Carrying bags"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is Hannah's most important lesson?",
+   "options": [
+    "Plastic is not a problem",
+    "You have to be perfect",
+    "Small changes from everyone make a big difference",
+    "Markets are too expensive"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Hannah comes from Bristol.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The experiment lasted two weeks.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Most plastic in Hannah's bin was packaging.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Hannah liked the taste of her homemade toothpaste a lot.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Hannah's family has joined in.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Hannah has started her own podcast.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Name three ways to reduce plastic that are mentioned in the podcast.",
+   "sample": "You can take your own bags and containers to the market, buy bread at a bakery, and refill pasta, rice and shampoo in special shops."
+  },
+  {
+   "question": "Which of Hannah's ideas could you put into practice? Explain.",
+   "sample": "I could use my own water bottle instead of buying drinks in plastic bottles, because it is easy and also saves money."
+  }
+ ]
+}

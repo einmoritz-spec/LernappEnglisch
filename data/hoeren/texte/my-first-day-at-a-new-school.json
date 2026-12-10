@@ -1,40 +1,115 @@
 {
-  "title": "My First Day at a New School",
-  "grade": 6,
-  "listening": true,
-  "text": "Hi! I wanted to tell you about my first day at my new school. I was really nervous in the morning because I didn't know anyone. My mum walked me to the gate, and then I had to go in alone.\n\nIn my first class, a girl called Emma smiled at me and asked if I wanted to sit next to her. We talked during the break, and I found out she also likes drawing and video games. At lunchtime, she introduced me to her other friends.\n\nBy the end of the day, I already felt much more comfortable. Emma even invited me to her house on Saturday. I think making a new friend on the very first day was the best thing that could have happened.",
-  "questions": [
-    {"question": "How did the narrator feel in the morning?", "options": ["Excited", "Nervous", "Angry", "Tired"], "correctIndex": 1},
-    {"question": "Who invited the narrator to sit together?", "options": ["A teacher", "A boy called Sam", "A girl called Emma", "Nobody"], "correctIndex": 2},
-    {
-      "question": "What do the narrator and Emma both like?",
-      "options": ["Football and music", "Drawing and video games", "Reading and cooking", "Swimming and dancing"],
-      "correctIndex": 1
-    },
-    {
-      "question": "What happened at the end of the day?",
-      "options": ["The narrator went home crying", "Emma invited the narrator to her house", "The narrator changed schools again", "Nothing special happened"],
-      "correctIndex": 1
-    },
-    {
-      "question": "What does Emma's behaviour suggest about her personality?",
-      "options": [
-        "She is shy and avoids talking to new students",
-        "She is kind and welcoming towards new students",
-        "She doesn't enjoy making new friends",
-        "She is only interested in video games"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "What would you do to make a new student feel welcome on their first day?",
-      "sample": "I would try to talk to them during a break, like Emma did, and maybe introduce them to my other friends so they don't feel alone during lunch."
-    },
-    {
-      "question": "Describe a time when you felt nervous about something new. What happened?",
-      "sample": "I felt nervous on my first day at a new sports club because I didn't know anyone. But after talking to one person, I quickly felt more comfortable, similar to how the narrator felt after meeting Emma."
-    }
-  ]
+ "title": "My First Day at a New School",
+ "grade": 6,
+ "listening": true,
+ "text": "Hi! I wanted to tell you about my first day at my new school. I was really nervous in the morning because I didn't know anyone. My mum walked me to the gate, and then I had to go in alone.\n\nIn my first class, a girl called Emma smiled at me and asked if I wanted to sit next to her. We talked during the break, and I found out she also likes drawing and video games. At lunchtime, she introduced me to her other friends.\n\nBy the end of the day, I already felt much more comfortable. Emma even invited me to her house on Saturday. I think making a new friend on the very first day was the best thing that could have happened.",
+ "questions": [
+  {
+   "question": "How did the narrator feel in the morning?",
+   "options": [
+    "Excited",
+    "Nervous",
+    "Angry",
+    "Tired"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Who invited the narrator to sit together?",
+   "options": [
+    "A teacher",
+    "A boy called Sam",
+    "A girl called Emma",
+    "Nobody"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What do the narrator and Emma both like?",
+   "options": [
+    "Football and music",
+    "Drawing and video games",
+    "Reading and cooking",
+    "Swimming and dancing"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What happened at the end of the day?",
+   "options": [
+    "The narrator went home crying",
+    "Emma invited the narrator to her house",
+    "The narrator changed schools again",
+    "Nothing special happened"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Emma's behaviour suggest about her personality?",
+   "options": [
+    "She is shy and avoids talking to new students",
+    "She is kind and welcoming towards new students",
+    "She doesn't enjoy making new friends",
+    "She is only interested in video games"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The narrator's dad walked him/her to school.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Emma likes drawing and video games.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Emma sits next to the narrator.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The narrator's new school is in another city.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Emma invited the narrator to her house on Saturday.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "What would you do to make a new student feel welcome on their first day?",
+   "sample": "I would try to talk to them during a break, like Emma did, and maybe introduce them to my other friends so they don't feel alone during lunch."
+  },
+  {
+   "question": "Describe a time when you felt nervous about something new. What happened?",
+   "sample": "I felt nervous on my first day at a new sports club because I didn't know anyone. But after talking to one person, I quickly felt more comfortable, similar to how the narrator felt after meeting Emma."
+  }
+ ]
 }

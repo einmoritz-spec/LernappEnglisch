@@ -112,6 +112,8 @@ Dann im Browser `http://localhost:8000` öffnen.
 
 ### Weitere Felder
 
+- Grammatikthemen: optional `more` – weitere Übungen in beliebigen Formaten (`order`, `free`, `sort` …), jeweils mit `format`, `title`, `instruction`. Sie erscheinen unter „Mehr Übungen“.
+
 - Vokabeln: jedes Wort kann ein `example` haben; das Wort im Satz steht in eckigen Klammern (`"I'm going to [apply for] a place."`). Daraus entstehen die Lückensätze.
 - Lese- und Hörtexte: optional `trueFalse` – Aussagen mit den Antworten `richtig` / `falsch` / `nicht im Text` (`correctIndex` 0–2).
 - Lückentexte und Lückensätze: mehrere richtige Lösungen als Liste (`["didn't go", "did not go"]`). Verschobene Zeitangaben („Yesterday I …“ / „I … yesterday“) und ein fehlendes „that“ nach *said/told* werden automatisch akzeptiert.
@@ -138,7 +140,7 @@ Im Repository unter **Settings → Pages** bei „Source“ *Deploy from a branc
 | F | Suche über alle Inhalte |
 | H | Kopfzeile aus- und einblenden |
 | Esc | zurück |
-| Rechtsklick auf ein englisches Wort | Übersetzung anzeigen, in die Wortliste übernehmen |
+| Rechtsklick oder langes Drücken auf ein englisches Wort (überall) | Übersetzung anzeigen und automatisch in die Wortliste übernehmen |
 | Enter in einer Lücke | zur nächsten Lücke, in der letzten: prüfen |
 
 ## Lizenzen

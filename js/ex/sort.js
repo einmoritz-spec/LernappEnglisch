@@ -5,7 +5,7 @@ import { makeCard } from './card.js';
 // {title, categories:[…], items:[{text, cat}], reflection?:{prompt, sample}}
 export function sort(set, ctx){
   let assign, order, sel = null;
-  const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
+  const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
       let c = 0;
       card.body.querySelectorAll('.sort-cat .tok').forEach(t => {

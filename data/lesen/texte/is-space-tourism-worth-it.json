@@ -1,0 +1,123 @@
+{
+ "title": "Is Space Tourism Worth It?",
+ "grade": 10,
+ "text": "A few years ago, travelling into space was only possible for highly trained astronauts. Today, private companies sell tickets to anyone who can afford them. A short flight to the edge of space, lasting about ten minutes, can cost several hundred thousand dollars. Supporters call it the beginning of a new age of exploration. Critics call it an expensive hobby for billionaires.\n\nThose in favour argue that space tourism drives innovation. Reusable rockets, developed partly for tourist flights, have already made launching satellites much cheaper. In addition, they believe that seeing Earth from space – the so-called \"overview effect\" – changes people's attitudes: many astronauts report that they came back with a stronger sense of responsibility for the planet.\n\nOpponents, however, point to the environmental cost. Rocket launches release soot and other particles high into the atmosphere, where they may stay for years and contribute to warming. While there are still relatively few launches, scientists warn that a fast-growing tourism industry could cause real damage. Moreover, critics ask whether it is fair that a handful of very rich people spend fortunes on a few minutes of weightlessness while many problems on Earth remain unsolved.\n\nThere is no simple answer. Perhaps the question is not whether space tourism should exist, but under which conditions. Stricter environmental rules, cleaner fuels and a tax on flights that funds climate projects are some of the ideas currently being discussed. What is clear is that the decisions taken now will shape how humans use space in the decades to come.",
+ "questions": [
+  {
+   "question": "What is the \"overview effect\"?",
+   "options": [
+    "A special camera used in space",
+    "A change in attitude after seeing Earth from space",
+    "The cost of a ticket",
+    "A new type of rocket fuel"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "According to supporters, what is one benefit of space tourism?",
+   "options": [
+    "It is good for the climate",
+    "It has helped make satellite launches cheaper",
+    "It creates millions of jobs",
+    "It is cheap for everyone"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What environmental problem is mentioned?",
+   "options": [
+    "Noise pollution",
+    "Soot released high in the atmosphere",
+    "Plastic waste in the sea",
+    "Water shortages"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which argument about fairness do critics use?",
+   "options": [
+    "Tickets are too cheap",
+    "Rich people spend fortunes while problems on Earth remain",
+    "Only scientists should fly",
+    "Astronauts earn too much"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is the author's conclusion?",
+   "options": [
+    "Space tourism must be banned",
+    "There is no problem at all",
+    "The important question is under which conditions it should happen",
+    "Everybody should fly into space"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "A short tourist flight lasts about ten minutes.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Reusable rockets were developed only for tourists.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Particles from rockets may stay in the atmosphere for years.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Most tourists who fly into space are scientists.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "The author is completely against space tourism.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "A tax on flights is one of the ideas being discussed.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Outline the arguments for and against space tourism mentioned in the text.",
+   "sample": "Supporters say it drives innovation, for example cheaper reusable rockets, and that the overview effect makes people care more about Earth. Critics point to the soot released into the atmosphere and argue that it is unfair to spend so much money on short flights while problems on Earth remain unsolved."
+  },
+  {
+   "question": "Should governments limit space tourism? Write a short comment.",
+   "sample": "In my view, governments should not ban space tourism, but they should set strict environmental rules and tax the flights. The money could be used for climate projects, so that the industry pays for the damage it causes."
+  }
+ ]
+}

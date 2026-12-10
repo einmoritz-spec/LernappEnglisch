@@ -1,126 +1,624 @@
 {
-  "id": "will-future",
-  "title": "will-Future",
-  "grade": 6,
-  "explanation": "will-future.html",
-  "gapTexts": {
-    "leicht": [
-      {
-        "title": "Predictions for the Future",
-        "text": "In fifty years, people ___ (travel) to the moon for holidays. Robots ___ (do) most of the housework. I don't think paper books ___ (disappear) completely. Maybe cars ___ (not / need) drivers anymore.",
-        "blanks": [["will travel"], ["will do"], ["will disappear"], ["won't need"]]
-      }
-    ],
-    "mittel": [
-      {
-        "title": "Future Technology",
-        "text": "In the future, many jobs ___ (change) completely. Some experts think computers ___ (do) most of the boring tasks. I'm sure people ___ (still / need) creative skills, though.",
-        "blanks": [["will change"], ["will do"], ["will still need"]]
-      }
-    ],
-    "schwer": [
-      {
-        "title": "A Class Prediction",
-        "text": "Our teacher thinks our class ___ (get) better results this year. She ___ (not / be) surprised if some students ___ (improve) a lot. ___ everyone ___ (pass) the final test? Nobody knows yet.",
-        "blanks": [["will get"], ["won't be"], ["will improve"], ["Will"], ["pass"]]
-      }
+ "id": "will-future",
+ "title": "will-Future",
+ "grade": 6,
+ "explanation": "will-future.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "Predictions for the Future",
+    "text": "In fifty years, people ___ (travel) to the moon for holidays. Robots ___ (do) most of the housework. I don't think paper books ___ (disappear) completely. Maybe cars ___ (not / need) drivers anymore.",
+    "blanks": [
+     [
+      "will travel"
+     ],
+     [
+      "will do"
+     ],
+     [
+      "will disappear"
+     ],
+     [
+      "won't need"
+     ]
     ]
-  },
-  "exercises": {
-    "leicht": [
-      [
-        {"sentence": "I think it ___ (rain) tomorrow.", "answers": ["will rain"]},
-        {"sentence": "She ___ (be) a great teacher one day.", "answers": ["will be"]},
-        {"sentence": "We ___ (win) the match, I'm sure.", "answers": ["will win"]},
-        {"sentence": "I'm hungry — I ___ (make) a sandwich.", "answers": ["will make", "'ll make"]},
-        {"sentence": "I'm sure they ___ (like) the surprise.", "answers": ["will like"]},
-        {"sentence": "I think she ___ (arrive) soon.", "answers": ["will arrive"]}
-      ],
-      [
-        {"sentence": "It ___ (be) sunny tomorrow, I hope.", "answers": ["will be"]},
-        {"sentence": "I'm tired — I ___ (go) to bed early.", "answers": ["will go", "'ll go"]},
-        {"sentence": "I'm sure he ___ (call) you back.", "answers": ["will call"]},
-        {"sentence": "I think it ___ (be) cold tonight.", "answers": ["will be"]},
-        {"sentence": "We ___ (arrive) late, I'm afraid.", "answers": ["will arrive"]},
-        {"sentence": "I'm thirsty — I ___ (get) some water.", "answers": ["will get", "'ll get"]}
-      ]
-    ],
-    "mittel": [
-      [
-        {"sentence": "Don't worry, I ___ (help) you with your bags.", "answers": ["will help", "'ll help"]},
-        {"sentence": "They ___ (not / be) at home tonight.", "answers": ["won't be", "will not be"]},
-        {"sentence": "___ (you / open) the window, please? (Bitte)", "answers": ["will you open"]},
-        {"sentence": "I'm sure she ___ (understand) if you explain it to her.", "answers": ["will understand"]},
-        {"sentence": "___ (you / be) at the meeting tomorrow?", "answers": ["will you be"]},
-        {"sentence": "Don't worry, I ___ (carry) your bag.", "answers": ["will carry", "'ll carry"]}
-      ],
-      [
-        {"sentence": "They ___ (not / arrive) before six.", "answers": ["won't arrive", "will not arrive"]},
-        {"sentence": "___ (she / be) at school tomorrow?", "answers": ["will she be"]},
-        {"sentence": "Don't worry, I ___ (fix) it for you.", "answers": ["will fix", "'ll fix"]},
-        {"sentence": "She ___ (not / mind) if you're late.", "answers": ["won't mind", "will not mind"]},
-        {"sentence": "___ (you / turn) off the light, please? (Bitte)", "answers": ["will you turn"]},
-        {"sentence": "___ (he / be) home tonight?", "answers": ["will he be"]}
-      ]
-    ],
-    "schwer": [
-      [
-        {"sentence": "I promise I ___ always love you.", "answers": ["will"]},
-        {"sentence": "Experts believe robots ___ (change) our lives completely.", "answers": ["will change"]},
-        {"sentence": "He ___ (not / pass) the exam if he doesn't study.", "answers": ["won't pass", "will not pass"]},
-        {"sentence": "I'm afraid the weather ___ (not / be) good for the picnic.", "answers": ["won't be", "will not be"]},
-        {"sentence": "By this time next week, I ___ (know) my exam results.", "answers": ["will know"]},
-        {"sentence": "I promise I ___ never forget this day.", "answers": ["will"]},
-        {"sentence": "Scientists believe the climate ___ (change) dramatically.", "answers": ["will change"]}
-      ],
-      [
-        {"sentence": "She ___ (not / agree) unless you explain everything.", "answers": ["won't agree", "will not agree"]},
-        {"sentence": "I'm afraid the traffic ___ (not / improve) soon.", "answers": ["won't improve", "will not improve"]},
-        {"sentence": "By tomorrow, I ___ (know) the results.", "answers": ["will know"]},
-        {"sentence": "I promise I ___ always be there for you.", "answers": ["will"]},
-        {"sentence": "Experts predict technology ___ (transform) education.", "answers": ["will transform"]},
-        {"sentence": "I'm afraid the concert ___ (not / take place) as planned.", "answers": ["won't take place", "will not take place"]},
-        {"sentence": "By the end of the week, I ___ (know) my results.", "answers": ["will know"]}
-      ]
-    ],
-    "profi": [
-      [
-        {"sentence": "A: I've forgotten my wallet. — B: Don't worry, I ___ (lend) you some money.", "answers": ["will lend", "'ll lend"]},
-        {
-          "sentence": "I don't think it ___ (rain) tomorrow, so we ___ (probably / go) hiking.",
-          "blanks": [["will rain"], ["will probably go", "'ll probably go"]]
-        },
-        {"sentence": "___ (you / help) me with these bags, please?", "answers": ["will you help"]},
-        {"sentence": "I promise I ___ (not / tell) anyone your secret.", "answers": ["won't tell", "will not tell"]},
-        {"sentence": "In 2050, most cars ___ (not / need) a driver any more.", "answers": ["won't need", "will not need"]},
-        {"sentence": "The phone is ringing. — OK, I ___ (get) it!", "answers": ["will get", "'ll get"]}
-      ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Future Technology",
+    "text": "In the future, many jobs ___ (change) completely. Some experts think computers ___ (do) most of the boring tasks. I'm sure people ___ (still / need) creative skills, though.",
+    "blanks": [
+     [
+      "will change"
+     ],
+     [
+      "will do"
+     ],
+     [
+      "will still need"
+     ]
     ]
-  },
-  "multipleChoice": [
+   }
+  ],
+  "schwer": [
+   {
+    "title": "A Class Prediction",
+    "text": "Our teacher thinks our class ___ (get) better results this year. She ___ (not / be) surprised if some students ___ (improve) a lot. ___ everyone ___ (pass) the final test? Nobody knows yet.",
+    "blanks": [
+     [
+      "will get"
+     ],
+     [
+      "won't be"
+     ],
+     [
+      "will improve"
+     ],
+     [
+      "Will"
+     ],
+     [
+      "pass"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
     {
-      "title": "Runde 1",
-      "items": [
-        {"question": "I think it ___ rain later.", "options": ["will", "is going to", "going"], "correctIndex": 0},
-        {"question": "___ you help me, please?", "options": ["Do", "Will", "Are"], "correctIndex": 1},
-        {"question": "They ___ not be at home tonight.", "options": ["will", "won't", "don't"], "correctIndex": 1},
-        {"question": "I'm sure she ___ pass the exam.", "options": ["will", "is going to", "going"], "correctIndex": 0},
-        {"question": "We ___ see you tomorrow.", "options": ["will", "is", "are"], "correctIndex": 0},
-        {"question": "I'm sure it ___ get better soon.", "options": ["will", "is going to", "going"], "correctIndex": 0},
-        {"question": "___ you close the window, please?", "options": ["Do", "Will", "Are"], "correctIndex": 1}
-      ]
+     "sentence": "I think it ___ (rain) tomorrow.",
+     "answers": [
+      "will rain"
+     ]
     },
     {
-      "title": "Runde 2",
-      "items": [
-        {"question": "She ___ not be late, I'm sure.", "options": ["will", "won't", "don't"], "correctIndex": 1},
-        {"question": "I think they ___ enjoy the film.", "options": ["will", "is going to", "going"], "correctIndex": 0},
-        {"question": "I'm sure he ___ arrive on time.", "options": ["will", "is going to", "going"], "correctIndex": 0},
-        {"question": "___ you help me carry this, please?", "options": ["Do", "Will", "Are"], "correctIndex": 1},
-        {"question": "They ___ not mind if we're late.", "options": ["will", "won't", "don't"], "correctIndex": 1},
-        {"question": "I think she ___ like the gift.", "options": ["will", "is going to", "going"], "correctIndex": 0},
-        {"question": "We ___ visit you next month.", "options": ["will", "is", "are"], "correctIndex": 0}
-      ]
+     "sentence": "She ___ (be) a great teacher one day.",
+     "answers": [
+      "will be"
+     ]
+    },
+    {
+     "sentence": "We ___ (win) the match, I'm sure.",
+     "answers": [
+      "will win"
+     ]
+    },
+    {
+     "sentence": "I'm hungry — I ___ (make) a sandwich.",
+     "answers": [
+      "will make",
+      "'ll make"
+     ]
+    },
+    {
+     "sentence": "I'm sure they ___ (like) the surprise.",
+     "answers": [
+      "will like"
+     ]
+    },
+    {
+     "sentence": "I think she ___ (arrive) soon.",
+     "answers": [
+      "will arrive"
+     ]
     }
+   ],
+   [
+    {
+     "sentence": "It ___ (be) sunny tomorrow, I hope.",
+     "answers": [
+      "will be"
+     ]
+    },
+    {
+     "sentence": "I'm tired — I ___ (go) to bed early.",
+     "answers": [
+      "will go",
+      "'ll go"
+     ]
+    },
+    {
+     "sentence": "I'm sure he ___ (call) you back.",
+     "answers": [
+      "will call"
+     ]
+    },
+    {
+     "sentence": "I think it ___ (be) cold tonight.",
+     "answers": [
+      "will be"
+     ]
+    },
+    {
+     "sentence": "We ___ (arrive) late, I'm afraid.",
+     "answers": [
+      "will arrive"
+     ]
+    },
+    {
+     "sentence": "I'm thirsty — I ___ (get) some water.",
+     "answers": [
+      "will get",
+      "'ll get"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "Don't worry, I ___ (help) you with your bags.",
+     "answers": [
+      "will help",
+      "'ll help"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / be) at home tonight.",
+     "answers": [
+      "won't be",
+      "will not be"
+     ]
+    },
+    {
+     "sentence": "___ (you / open) the window, please? (Bitte)",
+     "answers": [
+      "will you open"
+     ]
+    },
+    {
+     "sentence": "I'm sure she ___ (understand) if you explain it to her.",
+     "answers": [
+      "will understand"
+     ]
+    },
+    {
+     "sentence": "___ (you / be) at the meeting tomorrow?",
+     "answers": [
+      "will you be"
+     ]
+    },
+    {
+     "sentence": "Don't worry, I ___ (carry) your bag.",
+     "answers": [
+      "will carry",
+      "'ll carry"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "They ___ (not / arrive) before six.",
+     "answers": [
+      "won't arrive",
+      "will not arrive"
+     ]
+    },
+    {
+     "sentence": "___ (she / be) at school tomorrow?",
+     "answers": [
+      "will she be"
+     ]
+    },
+    {
+     "sentence": "Don't worry, I ___ (fix) it for you.",
+     "answers": [
+      "will fix",
+      "'ll fix"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / mind) if you're late.",
+     "answers": [
+      "won't mind",
+      "will not mind"
+     ]
+    },
+    {
+     "sentence": "___ (you / turn) off the light, please? (Bitte)",
+     "answers": [
+      "will you turn"
+     ]
+    },
+    {
+     "sentence": "___ (he / be) home tonight?",
+     "answers": [
+      "will he be"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "I promise I ___ always love you.",
+     "answers": [
+      "will"
+     ]
+    },
+    {
+     "sentence": "Experts believe robots ___ (change) our lives completely.",
+     "answers": [
+      "will change"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / pass) the exam if he doesn't study.",
+     "answers": [
+      "won't pass",
+      "will not pass"
+     ]
+    },
+    {
+     "sentence": "I'm afraid the weather ___ (not / be) good for the picnic.",
+     "answers": [
+      "won't be",
+      "will not be"
+     ]
+    },
+    {
+     "sentence": "By this time next week, I ___ (know) my exam results.",
+     "answers": [
+      "will know"
+     ]
+    },
+    {
+     "sentence": "I promise I ___ never forget this day.",
+     "answers": [
+      "will"
+     ]
+    },
+    {
+     "sentence": "Scientists believe the climate ___ (change) dramatically.",
+     "answers": [
+      "will change"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She ___ (not / agree) unless you explain everything.",
+     "answers": [
+      "won't agree",
+      "will not agree"
+     ]
+    },
+    {
+     "sentence": "I'm afraid the traffic ___ (not / improve) soon.",
+     "answers": [
+      "won't improve",
+      "will not improve"
+     ]
+    },
+    {
+     "sentence": "By tomorrow, I ___ (know) the results.",
+     "answers": [
+      "will know"
+     ]
+    },
+    {
+     "sentence": "I promise I ___ always be there for you.",
+     "answers": [
+      "will"
+     ]
+    },
+    {
+     "sentence": "Experts predict technology ___ (transform) education.",
+     "answers": [
+      "will transform"
+     ]
+    },
+    {
+     "sentence": "I'm afraid the concert ___ (not / take place) as planned.",
+     "answers": [
+      "won't take place",
+      "will not take place"
+     ]
+    },
+    {
+     "sentence": "By the end of the week, I ___ (know) my results.",
+     "answers": [
+      "will know"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "A: I've forgotten my wallet. — B: Don't worry, I ___ (lend) you some money.",
+     "answers": [
+      "will lend",
+      "'ll lend"
+     ]
+    },
+    {
+     "sentence": "I don't think it ___ (rain) tomorrow, so we ___ (probably / go) hiking.",
+     "blanks": [
+      [
+       "will rain"
+      ],
+      [
+       "will probably go",
+       "'ll probably go"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (you / help) me with these bags, please?",
+     "answers": [
+      "will you help"
+     ]
+    },
+    {
+     "sentence": "I promise I ___ (not / tell) anyone your secret.",
+     "answers": [
+      "won't tell",
+      "will not tell"
+     ]
+    },
+    {
+     "sentence": "In 2050, most cars ___ (not / need) a driver any more.",
+     "answers": [
+      "won't need",
+      "will not need"
+     ]
+    },
+    {
+     "sentence": "The phone is ringing. — OK, I ___ (get) it!",
+     "answers": [
+      "will get",
+      "'ll get"
+     ]
+    }
+   ]
   ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "I think it ___ rain later.",
+     "options": [
+      "will",
+      "is going to",
+      "going"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ you help me, please?",
+     "options": [
+      "Do",
+      "Will",
+      "Are"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ not be at home tonight.",
+     "options": [
+      "will",
+      "won't",
+      "don't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I'm sure she ___ pass the exam.",
+     "options": [
+      "will",
+      "is going to",
+      "going"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "We ___ see you tomorrow.",
+     "options": [
+      "will",
+      "is",
+      "are"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I'm sure it ___ get better soon.",
+     "options": [
+      "will",
+      "is going to",
+      "going"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ you close the window, please?",
+     "options": [
+      "Do",
+      "Will",
+      "Are"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "She ___ not be late, I'm sure.",
+     "options": [
+      "will",
+      "won't",
+      "don't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I think they ___ enjoy the film.",
+     "options": [
+      "will",
+      "is going to",
+      "going"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I'm sure he ___ arrive on time.",
+     "options": [
+      "will",
+      "is going to",
+      "going"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ you help me carry this, please?",
+     "options": [
+      "Do",
+      "Will",
+      "Are"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ not mind if we're late.",
+     "options": [
+      "will",
+      "won't",
+      "don't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I think she ___ like the gift.",
+     "options": [
+      "will",
+      "is going to",
+      "going"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "We ___ visit you next month.",
+     "options": [
+      "will",
+      "is",
+      "are"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I think it will be sunny tomorrow.",
+    "Will you help me with my homework?",
+    "She won't be at home tonight.",
+    "I'll carry your bag for you.",
+    "People will live on Mars one day."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Vorhersage: robots / do / our homework (in 2050)",
+     "answers": [
+      "In 2050 robots will do our homework.",
+      "Robots will do our homework in 2050."
+     ]
+    },
+    {
+     "task": "Verneine: It will rain tomorrow.",
+     "answers": [
+      "It won't rain tomorrow.",
+      "It will not rain tomorrow."
+     ]
+    },
+    {
+     "task": "Frage: You will be there.",
+     "answers": [
+      "Will you be there?"
+     ]
+    },
+    {
+     "task": "Spontan anbieten: The phone is ringing. (I / answer)",
+     "answers": [
+      "I'll answer it.",
+      "I will answer it."
+     ]
+    },
+    {
+     "task": "Versprechen: I / not / tell / anybody",
+     "answers": [
+      "I won't tell anybody.",
+      "I will not tell anybody.",
+      "I won't tell anyone."
+     ]
+    },
+    {
+     "task": "Frage mit When: She will be back.",
+     "answers": [
+      "When will she be back?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I will to call you later.",
+     "answers": [
+      "I will call you later."
+     ]
+    },
+    {
+     "task": "She wills come tomorrow.",
+     "answers": [
+      "She will come tomorrow."
+     ]
+    },
+    {
+     "task": "It will rains tomorrow.",
+     "answers": [
+      "It will rain tomorrow."
+     ]
+    },
+    {
+     "task": "Will you to help me?",
+     "answers": [
+      "Will you help me?"
+     ]
+    },
+    {
+     "task": "I think he willn't come.",
+     "answers": [
+      "I don't think he will come.",
+      "I think he won't come."
+     ]
+    },
+    {
+     "task": "If it will rain, we will stay home.",
+     "answers": [
+      "If it rains, we will stay home."
+     ]
+    }
+   ]
+  }
+ ]
 }

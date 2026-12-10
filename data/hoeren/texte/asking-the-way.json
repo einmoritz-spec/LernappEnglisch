@@ -1,0 +1,124 @@
+{
+ "title": "Asking the Way",
+ "grade": 6,
+ "listening": true,
+ "text": "Ben: Excuse me, can you help me? I'm looking for the train station.\n\nWoman: The train station? Sure. Are you walking?\n\nBen: Yes, I am.\n\nWoman: OK. Go straight on along this street until you get to the traffic lights. At the traffic lights, turn left into Park Road.\n\nBen: Turn left at the traffic lights … OK.\n\nWoman: Then walk past the big supermarket on your right. After the supermarket, take the second street on the right – that's Queen Street.\n\nBen: The second street on the right. Got it.\n\nWoman: Walk down Queen Street. The station is at the end of the street, opposite the post office. You can't miss it – there's a big clock on the front.\n\nBen: How long does it take?\n\nWoman: About ten minutes. But if you're in a hurry, you can take the number 12 bus. The bus stop is just over there, next to the bank.\n\nBen: I think I'll walk – my train leaves in twenty-five minutes. Thank you very much!\n\nWoman: You're welcome. Have a good trip!",
+ "questions": [
+  {
+   "question": "Where does Ben want to go?",
+   "options": [
+    "To the post office",
+    "To the train station",
+    "To the supermarket",
+    "To the bus stop"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What should Ben do at the traffic lights?",
+   "options": [
+    "Turn right",
+    "Go straight on",
+    "Turn left",
+    "Cross the road and stop"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Which street is the station in?",
+   "options": [
+    "Park Road",
+    "Queen Street",
+    "King Street",
+    "Station Road"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is opposite the station?",
+   "options": [
+    "The bank",
+    "The supermarket",
+    "The post office",
+    "A café"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why does Ben decide to walk?",
+   "options": [
+    "The bus is too expensive",
+    "He has enough time",
+    "He doesn't like buses",
+    "The bus doesn't go there"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The station has a big clock on the front.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The walk takes about twenty minutes.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The supermarket is on the left.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The number 12 bus goes to the station.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Ben is travelling to London.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "The bus stop is next to the bank.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Describe the way from your school to the nearest bus stop or station in English.",
+   "sample": "Leave the school and turn right. Go straight on until you reach the crossroads, then turn left. The bus stop is opposite the bakery."
+  },
+  {
+   "question": "Write down three phrases you can use to ask for directions politely.",
+   "sample": "Excuse me, can you tell me the way to …? / Excuse me, where is the nearest …? / Could you help me, please? I'm looking for …"
+  }
+ ]
+}

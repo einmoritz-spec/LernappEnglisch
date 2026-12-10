@@ -1,0 +1,123 @@
+{
+ "title": "Australia – More Than Kangaroos",
+ "grade": 9,
+ "text": "When people think of Australia, they often imagine kangaroos, sunny beaches and the Sydney Opera House. But the world's smallest continent – and sixth-largest country – has much more to offer.\n\nAustralia is about 21 times bigger than Germany, yet only around 27 million people live there. Most of them live in cities along the coast, such as Sydney, Melbourne and Brisbane. The huge dry centre of the country, called the Outback, is almost empty. Some children there live so far from the nearest school that they have lessons over the internet – a system that started as \"School of the Air\" using radio in the 1950s.\n\nLong before Europeans arrived, Aboriginal and Torres Strait Islander peoples had lived in Australia for more than 60,000 years, making their cultures among the oldest in the world. When British settlers came in 1788, they took the land without any agreement, and Indigenous people suffered greatly. In 2008, the Australian government officially apologised for the injustice done to Indigenous families. Today, many places have both an English and an Aboriginal name – Ayers Rock, for example, is now mostly called Uluru.\n\nAustralia is also famous for its unique wildlife: around 80 % of its mammals and plants exist nowhere else on Earth. However, climate change is a growing threat. Long droughts and extreme bushfires, like those in 2019 and 2020, destroyed millions of hectares of forest and killed or displaced around three billion animals.",
+ "questions": [
+  {
+   "question": "Where do most Australians live?",
+   "options": [
+    "In the Outback",
+    "In cities on the coast",
+    "On farms in the centre",
+    "On small islands"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is said about children in the Outback?",
+   "options": [
+    "They don't go to school",
+    "Some have lessons over the internet",
+    "They all go to boarding schools in Sydney",
+    "They learn only Aboriginal languages"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What happened in 2008?",
+   "options": [
+    "Uluru got its English name",
+    "The government apologised to Indigenous families",
+    "The first bushfires happened",
+    "The Opera House was built"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which statement about wildlife is correct?",
+   "options": [
+    "Most animals were brought from Europe",
+    "About 80 % of the mammals and plants are only found in Australia",
+    "Kangaroos are endangered",
+    "There are no dangerous animals"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is the main purpose of the text?",
+   "options": [
+    "To advertise holidays in Australia",
+    "To show that Australia is more than its famous symbols",
+    "To criticise British history only",
+    "To explain how kangaroos live"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Australia is smaller than Germany.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The Outback has very few inhabitants.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Aboriginal cultures are more than 60,000 years old.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "British settlers signed agreements with Indigenous peoples.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Uluru is the highest mountain in Australia.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "The bushfires of 2019 and 2020 affected billions of animals.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Summarise what the text says about the history of Indigenous Australians.",
+   "sample": "Indigenous people have lived in Australia for more than 60,000 years. British settlers took their land without agreement in 1788, and they suffered greatly. In 2008 the government officially apologised."
+  },
+  {
+   "question": "Would you like to live in Australia? Give reasons for and against.",
+   "sample": "On the one hand, the nature and the weather are fascinating. On the other hand, it is very far from my family and the risk of bushfires is worrying."
+  }
+ ]
+}

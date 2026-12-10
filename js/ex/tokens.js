@@ -7,7 +7,7 @@ const KEEP_CAPITAL = /^(I|I'm|Berlin|London|Munich|English|Tom|Monday|Sunday)$/;
 
 function tokenGame({ set, ctx, units, renderContext, solutionText }){
   let rows;
-  const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
+  const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
       let c = 0;
       rows.forEach((r, i) => {

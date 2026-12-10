@@ -1,32 +1,115 @@
 {
-  "title": "Cooking with Grandpa",
-  "grade": 7,
-  "listening": true,
-  "text": "Every Sunday, I visit my grandpa, and we usually cook lunch together. Yesterday, we decided to make a traditional pasta dish that used to be his mother's recipe. First, we chopped tomatoes, onions, and garlic for the sauce.\n\nWhile the sauce was cooking slowly on the stove, grandpa told me funny stories about when he was young and learned to cook from his own mother. I love listening to his stories almost as much as I love the food.\n\nAfter about an hour, the kitchen smelled amazing, and we finally sat down to eat together. Grandpa said that cooking is a wonderful way to remember people we love. I promised him that one day, I will teach this recipe to my own children.",
-  "questions": [
-    {"question": "What did they cook?", "options": ["Pizza", "A pasta dish", "Soup", "A cake"], "correctIndex": 1},
-    {"question": "Who originally created the recipe?", "options": ["Grandpa", "Grandpa's mother", "The narrator", "A famous chef"], "correctIndex": 1},
-    {"question": "What did grandpa talk about while cooking?", "options": ["The news", "Funny stories from his youth", "School", "Sports"], "correctIndex": 1},
-    {"question": "What does grandpa say cooking helps us do?", "options": ["Save money", "Remember people we love", "Stay healthy", "Learn maths"], "correctIndex": 1},
-    {
-      "question": "What does grandpa most likely mean when he says cooking helps us 'remember people we love'?",
-      "options": [
-        "Cooking is only about following instructions exactly",
-        "Family recipes can connect generations and keep memories alive",
-        "He doesn't actually enjoy cooking very much",
-        "Cooking is simply faster than other hobbies"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "Is there a recipe or dish that is special to your family? Describe it.",
-      "sample": "My grandmother makes a special soup that has been in our family for generations. Whenever I eat it, it reminds me of visiting her house as a child, similar to how the pasta dish connects the narrator to family memories."
-    },
-    {
-      "question": "Why do you think spending time with grandparents, like the narrator does, is valuable?",
-      "sample": "Grandparents often share stories and traditions from the past that you can't learn any other way, and spending time with them, like cooking together, helps keep family history and memories alive."
-    }
-  ]
+ "title": "Cooking with Grandpa",
+ "grade": 7,
+ "listening": true,
+ "text": "Every Sunday, I visit my grandpa, and we usually cook lunch together. Yesterday, we decided to make a traditional pasta dish that used to be his mother's recipe. First, we chopped tomatoes, onions, and garlic for the sauce.\n\nWhile the sauce was cooking slowly on the stove, grandpa told me funny stories about when he was young and learned to cook from his own mother. I love listening to his stories almost as much as I love the food.\n\nAfter about an hour, the kitchen smelled amazing, and we finally sat down to eat together. Grandpa said that cooking is a wonderful way to remember people we love. I promised him that one day, I will teach this recipe to my own children.",
+ "questions": [
+  {
+   "question": "What did they cook?",
+   "options": [
+    "Pizza",
+    "A pasta dish",
+    "Soup",
+    "A cake"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Who originally created the recipe?",
+   "options": [
+    "Grandpa",
+    "Grandpa's mother",
+    "The narrator",
+    "A famous chef"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did grandpa talk about while cooking?",
+   "options": [
+    "The news",
+    "Funny stories from his youth",
+    "School",
+    "Sports"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does grandpa say cooking helps us do?",
+   "options": [
+    "Save money",
+    "Remember people we love",
+    "Stay healthy",
+    "Learn maths"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does grandpa most likely mean when he says cooking helps us 'remember people we love'?",
+   "options": [
+    "Cooking is only about following instructions exactly",
+    "Family recipes can connect generations and keep memories alive",
+    "He doesn't actually enjoy cooking very much",
+    "Cooking is simply faster than other hobbies"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The narrator visits grandpa every Sunday.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The recipe was grandpa's mother's.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "They made a pizza.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The sauce cooked for about an hour.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Grandpa used to work as a chef.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Is there a recipe or dish that is special to your family? Describe it.",
+   "sample": "My grandmother makes a special soup that has been in our family for generations. Whenever I eat it, it reminds me of visiting her house as a child, similar to how the pasta dish connects the narrator to family memories."
+  },
+  {
+   "question": "Why do you think spending time with grandparents, like the narrator does, is valuable?",
+   "sample": "Grandparents often share stories and traditions from the past that you can't learn any other way, and spending time with them, like cooking together, helps keep family history and memories alive."
+  }
+ ]
 }

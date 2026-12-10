@@ -1,0 +1,124 @@
+{
+ "title": "At the Café",
+ "grade": 5,
+ "listening": true,
+ "text": "Waiter: Hello! What can I get you?\n\nLucy: Hi! Can I have a hot chocolate, please?\n\nWaiter: Of course. Small or large?\n\nLucy: Large, please. With cream.\n\nWaiter: Anything to eat?\n\nLucy: Hmm … how much is the chocolate cake?\n\nWaiter: It's two pounds fifty.\n\nLucy: And the apple pie?\n\nWaiter: The apple pie is two pounds.\n\nLucy: OK, I'll have the apple pie, please. And my brother would like an orange juice and a cheese sandwich.\n\nWaiter: No problem. Is that to eat in or take away?\n\nLucy: To eat in. We're sitting at the table by the window.\n\nWaiter: Great. That's nine pounds altogether.\n\nLucy: Here you are – a ten-pound note.\n\nWaiter: Thank you. Here's your change – one pound. I'll bring everything to your table.\n\nLucy: Thank you very much!",
+ "questions": [
+  {
+   "question": "What does Lucy drink?",
+   "options": [
+    "An orange juice",
+    "A large hot chocolate",
+    "A small hot chocolate",
+    "A cup of tea"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How much is the chocolate cake?",
+   "options": [
+    "£2.00",
+    "£2.50",
+    "£3.00",
+    "£1.50"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Lucy eat?",
+   "options": [
+    "Chocolate cake",
+    "A cheese sandwich",
+    "Apple pie",
+    "Nothing"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Where are they sitting?",
+   "options": [
+    "Outside",
+    "At the table by the window",
+    "At the bar",
+    "They take the food away"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How much change does Lucy get?",
+   "options": [
+    "50p",
+    "£1",
+    "£2",
+    "Nothing"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Lucy wants her hot chocolate with cream.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Lucy's brother orders a hot chocolate too.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The food is to take away.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Lucy pays with a ten-pound note.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Lucy's brother is eight years old.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Everything costs nine pounds.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Write down what you would order at this café.",
+   "sample": "I would like a glass of apple juice and a piece of chocolate cake, please."
+  },
+  {
+   "question": "Write a short dialogue: you order something for yourself and a friend.",
+   "sample": "Waiter: What can I get you? – Me: Can I have a lemonade and a muffin, please? And my friend would like a cup of tea."
+  }
+ ]
+}

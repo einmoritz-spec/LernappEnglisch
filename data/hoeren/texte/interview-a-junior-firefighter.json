@@ -1,0 +1,124 @@
+{
+ "title": "Interview: A Junior Firefighter",
+ "grade": 8,
+ "listening": true,
+ "text": "Reporter: Today I'm talking to Jonas, who is fifteen and a member of the youth fire brigade in his village. Jonas, how did you become interested in firefighting?\n\nJonas: My dad has been a volunteer firefighter for twenty years, so I grew up with it. When I was twelve, I joined the youth group. I've been going there every Wednesday evening since then.\n\nReporter: What do you actually do there? You don't fight real fires, do you?\n\nJonas: No, that's only allowed from eighteen. But we learn almost everything else: how to use the hoses and pumps, how to tie special knots, and of course first aid. We also practise with the adults sometimes, for example when they simulate an accident.\n\nReporter: Isn't that dangerous?\n\nJonas: Not really. Safety is the most important thing. We always wear helmets and protective clothing, and the trainers watch us very carefully.\n\nReporter: What do you like most about it?\n\nJonas: The team spirit. Everyone helps each other, no matter how old you are. And it's a good feeling to know that you can do something useful in an emergency. Last year I helped a woman who had fallen off her bike – I knew exactly what to do because of my first-aid training.\n\nReporter: Many fire brigades say they can't find enough volunteers. Why do you think that is?\n\nJonas: I think a lot of people don't know about it, or they think it takes too much time. But it's only a few hours a week, and you learn so much. I'd tell everyone: just come and try it!",
+ "questions": [
+  {
+   "question": "Why did Jonas become interested in firefighting?",
+   "options": [
+    "He saw a big fire",
+    "His dad is a volunteer firefighter",
+    "His teacher told him about it",
+    "He watched a TV series"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "When does the youth group meet?",
+   "options": [
+    "Every Monday",
+    "Every Wednesday evening",
+    "At weekends",
+    "Once a month"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What are young members NOT allowed to do?",
+   "options": [
+    "Learn first aid",
+    "Use hoses",
+    "Fight real fires",
+    "Tie knots"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does Jonas like most?",
+   "options": [
+    "The uniform",
+    "The team spirit",
+    "The fire engines",
+    "The trips"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why, according to Jonas, are there not enough volunteers?",
+   "options": [
+    "It is too dangerous",
+    "People don't know about it or think it takes too much time",
+    "It costs too much money",
+    "You have to be very fit"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Jonas joined the youth group at the age of twelve.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Young members can fight fires from sixteen.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "They always wear helmets.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Jonas wants to become a professional firefighter.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Jonas helped a woman who had fallen off her bike.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Volunteering takes about twenty hours a week.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain why first-aid training can be useful for everyone.",
+   "sample": "First-aid training is useful because accidents can happen anywhere, and if you know what to do, you can help someone until the ambulance arrives."
+  },
+  {
+   "question": "Would you join a youth fire brigade or a similar group? Why (not)?",
+   "sample": "I would join because I like working in a team and learning practical skills. Also, it feels good to be able to help other people in an emergency."
+  }
+ ]
+}

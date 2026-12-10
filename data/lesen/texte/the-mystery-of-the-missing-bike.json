@@ -1,0 +1,123 @@
+{
+ "title": "The Mystery of the Missing Bike",
+ "grade": 7,
+ "text": "When Jamie came out of the library on Tuesday afternoon, his bike was gone. He had locked it to the railing just an hour before – he was sure of it. Now there was only the broken lock lying on the ground.\n\nJamie's first thought was to call the police, but his friend Priya had a better idea. \"Let's ask around first,\" she said. \"Somebody must have seen something.\"\n\nThe woman in the bakery opposite remembered a teenager in a red hoodie. \"He was pushing a blue bike towards the park,\" she said. \"I thought it was strange, because he wasn't riding it.\" Jamie's bike was blue.\n\nIn the park, Priya noticed fresh tyre tracks in the mud. They followed the tracks to the skate park, where a group of older boys were sitting on a bench. One of them was wearing a red hoodie – and next to him stood a blue bike with a yellow bell. Jamie's bell!\n\nJamie wanted to run over and shout at him, but Priya stopped him. \"Don't. We'll call the police now. We know where the bike is.\" Twenty minutes later, two police officers arrived. The boy in the red hoodie said he had \"found\" the bike, but the officers didn't believe him.\n\nThat evening, Jamie had his bike back. \"I'm buying a stronger lock tomorrow,\" he said. \"And I'm hiring you as my detective, Priya.\"",
+ "questions": [
+  {
+   "question": "Where was Jamie before he noticed his bike was missing?",
+   "options": [
+    "At school",
+    "In the library",
+    "In the bakery",
+    "At the skate park"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why did the woman in the bakery think something was strange?",
+   "options": [
+    "The boy was very young",
+    "The boy was pushing the bike instead of riding it",
+    "The bike was red",
+    "The boy was running"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How did Jamie recognise his bike?",
+   "options": [
+    "By its colour only",
+    "By the yellow bell",
+    "By its number",
+    "By the broken lock"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why did Priya stop Jamie from running to the boys?",
+   "options": [
+    "She wanted to call the police instead",
+    "She was afraid of the dog",
+    "She wanted to take a photo",
+    "She didn't believe it was his bike"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What does Jamie plan to do the next day?",
+   "options": [
+    "Sell his bike",
+    "Walk to school",
+    "Buy a stronger lock",
+    "Go back to the library"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Jamie had forgotten to lock his bike.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Priya wanted to call the police immediately.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The boy in the red hoodie said he had found the bike.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The police officers took the boy to the station.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "They found the bike at the skate park.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The tyre tracks were in the sand.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Which clues helped Jamie and Priya find the bike?",
+   "sample": "The woman in the bakery had seen a boy in a red hoodie pushing a blue bike, and Priya found fresh tyre tracks in the park that led to the skate park."
+  },
+  {
+   "question": "Was it a good idea not to confront the boys? Explain your opinion.",
+   "sample": "Yes, because the boys were older and it could have been dangerous. It was better to let the police deal with the situation."
+  }
+ ]
+}

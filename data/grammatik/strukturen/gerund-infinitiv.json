@@ -1,119 +1,482 @@
 {
-  "id": "gerund-infinitiv",
-  "title": "Gerund und Infinitiv",
-  "grade": 9,
-  "explanation": "gerund-infinitiv.html",
-  "gapTexts": {
-    "leicht": [
-      {
-        "title": "My Free Time",
-        "text": "I enjoy ___ (read) comics. I want ___ (learn) the guitar, and I hope ___ (join) a band one day. I hate ___ (get) up early on Saturdays.",
-        "blanks": [["reading"], ["to learn"], ["to join"], ["getting"]]
-      }
-    ],
-    "mittel": [
-      {
-        "title": "A Healthier Life",
-        "text": "Last month I decided ___ (change) my habits. I gave up ___ (eat) sweets every day, and I started ___ (go) to bed earlier. I managed ___ (run) five kilometres yesterday! I'm looking forward to ___ (feel) fitter.",
-        "blanks": [["to change"], ["eating"], ["going"], ["to run"], ["feeling"]]
-      }
-    ],
-    "schwer": [
-      {
-        "title": "On the Way to Work",
-        "text": "On my way to work, I stopped ___ (buy) a coffee. I remember ___ (pay), but I forgot ___ (take) the cup. I tried ___ (call) the café, but nobody answered. I'd rather not ___ (go) back. I'm used to ___ (start) the day without coffee anyway.",
-        "blanks": [["to buy"], ["paying"], ["to take"], ["calling"], ["go"], ["starting"]]
-      }
+ "id": "gerund-infinitiv",
+ "title": "Gerund und Infinitiv",
+ "grade": 9,
+ "explanation": "gerund-infinitiv.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "My Free Time",
+    "text": "I enjoy ___ (read) comics. I want ___ (learn) the guitar, and I hope ___ (join) a band one day. I hate ___ (get) up early on Saturdays.",
+    "blanks": [
+     [
+      "reading"
+     ],
+     [
+      "to learn"
+     ],
+     [
+      "to join"
+     ],
+     [
+      "getting"
+     ]
     ]
-  },
-  "exercises": {
-    "leicht": [
-      [
-        {"sentence": "I enjoy ___ (read) books.", "answers": ["reading"]},
-        {"sentence": "She wants ___ (be) a doctor.", "answers": ["to be"]},
-        {"sentence": "We decided ___ (stay) at home.", "answers": ["to stay"]},
-        {"sentence": "He avoids ___ (eat) fast food.", "answers": ["eating"]},
-        {"sentence": "She loves ___ (dance).", "answers": ["dancing"]},
-        {"sentence": "I enjoy ___ (swim) in the sea.", "answers": ["swimming"]},
-        {"sentence": "We decided ___ (travel) by train.", "answers": ["to travel"]}
-      ],
-      [
-        {"sentence": "He avoids ___ (drink) coffee at night.", "answers": ["drinking"]},
-        {"sentence": "She loves ___ (paint).", "answers": ["painting"]},
-        {"sentence": "I enjoy ___ (cook) for my family.", "answers": ["cooking"]},
-        {"sentence": "She wants ___ (learn) Japanese.", "answers": ["to learn"]},
-        {"sentence": "We decided ___ (wait) until Monday.", "answers": ["to wait"]},
-        {"sentence": "He avoids ___ (eat) sugar.", "answers": ["eating"]},
-        {"sentence": "She loves ___ (sing).", "answers": ["singing"]}
-      ]
-    ],
-    "mittel": [
-      [
-        {"sentence": "They suggested ___ (go) to the cinema.", "answers": ["going"]},
-        {"sentence": "She promised ___ (call) me later.", "answers": ["to call"]},
-        {"sentence": "I can't help ___ (laugh) at that.", "answers": ["laughing"]},
-        {"sentence": "We managed ___ (finish) the project on time.", "answers": ["to finish"]},
-        {"sentence": "He offered ___ (help) us.", "answers": ["to help"]},
-        {"sentence": "They suggested ___ (walk) instead of driving.", "answers": ["walking"]}
-      ],
-      [
-        {"sentence": "She promised ___ (write) every week.", "answers": ["to write"]},
-        {"sentence": "I can't help ___ (smile) when I see him.", "answers": ["smiling"]},
-        {"sentence": "We managed ___ (solve) the puzzle.", "answers": ["to solve"]},
-        {"sentence": "She promised ___ (help) with the project.", "answers": ["to help"]},
-        {"sentence": "We managed ___ (finish) on time.", "answers": ["to finish"]},
-        {"sentence": "He offered ___ (carry) my bags.", "answers": ["to carry"]}
-      ]
-    ],
-    "schwer": [
-      [
-        {"sentence": "He stopped ___ (smoke) two years ago.", "answers": ["smoking"]},
-        {"sentence": "I'm looking forward ___ (see) you next week.", "answers": ["to seeing"]},
-        {"sentence": "She refused ___ (answer) the question.", "answers": ["to answer"]},
-        {"sentence": "Remember ___ (lock) the door before you leave!", "answers": ["to lock"]},
-        {"sentence": "I regret ___ (not / study) harder at school.", "answers": ["not studying"]},
-        {"sentence": "I'm looking forward ___ (meet) you.", "answers": ["to meeting"]},
-        {"sentence": "She refused ___ (apologise).", "answers": ["to apologise"]}
-      ],
-      [
-        {"sentence": "Remember ___ (turn off) the lights!", "answers": ["to turn off"]},
-        {"sentence": "I regret ___ (not / listen) to my parents.", "answers": ["not listening"]},
-        {"sentence": "He stopped ___ (drink) soda last year.", "answers": ["drinking"]},
-        {"sentence": "I'm looking forward ___ (start) my new job.", "answers": ["to starting"]},
-        {"sentence": "Remember ___ (bring) your ID!", "answers": ["to bring"]},
-        {"sentence": "I regret ___ (not / save) more money.", "answers": ["not saving"]}
-      ]
-    ],
-    "profi": [
-      [
-        {"sentence": "I stopped ___ (buy) some bread on my way home.", "answers": ["to buy"]},
-        {"sentence": "Do you remember ___ (meet) her at the party last year?", "answers": ["meeting"]},
-        {"sentence": "He's not used to ___ (work) at night.", "answers": ["working"]},
-        {"sentence": "Would you mind ___ (open) the window?", "answers": ["opening"]},
-        {"sentence": "They can't afford ___ (go) on holiday this year.", "answers": ["to go"]},
-        {"sentence": "I'll never forget ___ (see) the sea for the first time.", "answers": ["seeing"]}
-      ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "A Healthier Life",
+    "text": "Last month I decided ___ (change) my habits. I gave up ___ (eat) sweets every day, and I started ___ (go) to bed earlier. I managed ___ (run) five kilometres yesterday! I'm looking forward to ___ (feel) fitter.",
+    "blanks": [
+     [
+      "to change"
+     ],
+     [
+      "eating"
+     ],
+     [
+      "going"
+     ],
+     [
+      "to run"
+     ],
+     [
+      "feeling"
+     ]
     ]
-  },
-  "multipleChoice": [
+   }
+  ],
+  "schwer": [
+   {
+    "title": "On the Way to Work",
+    "text": "On my way to work, I stopped ___ (buy) a coffee. I remember ___ (pay), but I forgot ___ (take) the cup. I tried ___ (call) the café, but nobody answered. I'd rather not ___ (go) back. I'm used to ___ (start) the day without coffee anyway.",
+    "blanks": [
+     [
+      "to buy"
+     ],
+     [
+      "paying"
+     ],
+     [
+      "to take"
+     ],
+     [
+      "calling"
+     ],
+     [
+      "go"
+     ],
+     [
+      "starting"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
     {
-      "title": "Runde 1",
-      "items": [
-        {"question": "I enjoy ___ books.", "options": ["read", "reading", "to read"], "correctIndex": 1},
-        {"question": "She wants ___ a doctor.", "options": ["be", "being", "to be"], "correctIndex": 2},
-        {"question": "They suggested ___ to the cinema.", "options": ["go", "going", "to go"], "correctIndex": 1},
-        {"question": "He promised ___ me later.", "options": ["call", "calling", "to call"], "correctIndex": 2},
-        {"question": "I can't help ___ at that joke.", "options": ["laugh", "laughing", "to laugh"], "correctIndex": 1}
-      ]
+     "sentence": "I enjoy ___ (read) books.",
+     "answers": [
+      "reading"
+     ]
     },
     {
-      "title": "Runde 2",
-      "items": [
-        {"question": "They suggested ___ early.", "options": ["leave", "leaving", "to leave"], "correctIndex": 1},
-        {"question": "They suggested ___ a game.", "options": ["play", "playing", "to play"], "correctIndex": 1},
-        {"question": "He promised ___ soon.", "options": ["visit", "visiting", "to visit"], "correctIndex": 2},
-        {"question": "I can't help ___ about it.", "options": ["worry", "worrying", "to worry"], "correctIndex": 1}
-      ]
+     "sentence": "She wants ___ (be) a doctor.",
+     "answers": [
+      "to be"
+     ]
+    },
+    {
+     "sentence": "We decided ___ (stay) at home.",
+     "answers": [
+      "to stay"
+     ]
+    },
+    {
+     "sentence": "He avoids ___ (eat) fast food.",
+     "answers": [
+      "eating"
+     ]
+    },
+    {
+     "sentence": "She loves ___ (dance).",
+     "answers": [
+      "dancing"
+     ]
+    },
+    {
+     "sentence": "I enjoy ___ (swim) in the sea.",
+     "answers": [
+      "swimming"
+     ]
+    },
+    {
+     "sentence": "We decided ___ (travel) by train.",
+     "answers": [
+      "to travel"
+     ]
     }
+   ],
+   [
+    {
+     "sentence": "He avoids ___ (drink) coffee at night.",
+     "answers": [
+      "drinking"
+     ]
+    },
+    {
+     "sentence": "She loves ___ (paint).",
+     "answers": [
+      "painting"
+     ]
+    },
+    {
+     "sentence": "I enjoy ___ (cook) for my family.",
+     "answers": [
+      "cooking"
+     ]
+    },
+    {
+     "sentence": "She wants ___ (learn) Japanese.",
+     "answers": [
+      "to learn"
+     ]
+    },
+    {
+     "sentence": "We decided ___ (wait) until Monday.",
+     "answers": [
+      "to wait"
+     ]
+    },
+    {
+     "sentence": "He avoids ___ (eat) sugar.",
+     "answers": [
+      "eating"
+     ]
+    },
+    {
+     "sentence": "She loves ___ (sing).",
+     "answers": [
+      "singing"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "They suggested ___ (go) to the cinema.",
+     "answers": [
+      "going"
+     ]
+    },
+    {
+     "sentence": "She promised ___ (call) me later.",
+     "answers": [
+      "to call"
+     ]
+    },
+    {
+     "sentence": "I can't help ___ (laugh) at that.",
+     "answers": [
+      "laughing"
+     ]
+    },
+    {
+     "sentence": "We managed ___ (finish) the project on time.",
+     "answers": [
+      "to finish"
+     ]
+    },
+    {
+     "sentence": "He offered ___ (help) us.",
+     "answers": [
+      "to help"
+     ]
+    },
+    {
+     "sentence": "They suggested ___ (walk) instead of driving.",
+     "answers": [
+      "walking"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She promised ___ (write) every week.",
+     "answers": [
+      "to write"
+     ]
+    },
+    {
+     "sentence": "I can't help ___ (smile) when I see him.",
+     "answers": [
+      "smiling"
+     ]
+    },
+    {
+     "sentence": "We managed ___ (solve) the puzzle.",
+     "answers": [
+      "to solve"
+     ]
+    },
+    {
+     "sentence": "She promised ___ (help) with the project.",
+     "answers": [
+      "to help"
+     ]
+    },
+    {
+     "sentence": "We managed ___ (finish) on time.",
+     "answers": [
+      "to finish"
+     ]
+    },
+    {
+     "sentence": "He offered ___ (carry) my bags.",
+     "answers": [
+      "to carry"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "He stopped ___ (smoke) two years ago.",
+     "answers": [
+      "smoking"
+     ]
+    },
+    {
+     "sentence": "I'm looking forward ___ (see) you next week.",
+     "answers": [
+      "to seeing"
+     ]
+    },
+    {
+     "sentence": "She refused ___ (answer) the question.",
+     "answers": [
+      "to answer"
+     ]
+    },
+    {
+     "sentence": "Remember ___ (lock) the door before you leave!",
+     "answers": [
+      "to lock"
+     ]
+    },
+    {
+     "sentence": "I regret ___ (not / study) harder at school.",
+     "answers": [
+      "not studying"
+     ]
+    },
+    {
+     "sentence": "I'm looking forward ___ (meet) you.",
+     "answers": [
+      "to meeting"
+     ]
+    },
+    {
+     "sentence": "She refused ___ (apologise).",
+     "answers": [
+      "to apologise"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Remember ___ (turn off) the lights!",
+     "answers": [
+      "to turn off"
+     ]
+    },
+    {
+     "sentence": "I regret ___ (not / listen) to my parents.",
+     "answers": [
+      "not listening"
+     ]
+    },
+    {
+     "sentence": "He stopped ___ (drink) soda last year.",
+     "answers": [
+      "drinking"
+     ]
+    },
+    {
+     "sentence": "I'm looking forward ___ (start) my new job.",
+     "answers": [
+      "to starting"
+     ]
+    },
+    {
+     "sentence": "Remember ___ (bring) your ID!",
+     "answers": [
+      "to bring"
+     ]
+    },
+    {
+     "sentence": "I regret ___ (not / save) more money.",
+     "answers": [
+      "not saving"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "I stopped ___ (buy) some bread on my way home.",
+     "answers": [
+      "to buy"
+     ]
+    },
+    {
+     "sentence": "Do you remember ___ (meet) her at the party last year?",
+     "answers": [
+      "meeting"
+     ]
+    },
+    {
+     "sentence": "He's not used to ___ (work) at night.",
+     "answers": [
+      "working"
+     ]
+    },
+    {
+     "sentence": "Would you mind ___ (open) the window?",
+     "answers": [
+      "opening"
+     ]
+    },
+    {
+     "sentence": "They can't afford ___ (go) on holiday this year.",
+     "answers": [
+      "to go"
+     ]
+    },
+    {
+     "sentence": "I'll never forget ___ (see) the sea for the first time.",
+     "answers": [
+      "seeing"
+     ]
+    }
+   ]
   ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "I enjoy ___ books.",
+     "options": [
+      "read",
+      "reading",
+      "to read"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She wants ___ a doctor.",
+     "options": [
+      "be",
+      "being",
+      "to be"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "They suggested ___ to the cinema.",
+     "options": [
+      "go",
+      "going",
+      "to go"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He promised ___ me later.",
+     "options": [
+      "call",
+      "calling",
+      "to call"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "I can't help ___ at that joke.",
+     "options": [
+      "laugh",
+      "laughing",
+      "to laugh"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They suggested ___ early.",
+     "options": [
+      "leave",
+      "leaving",
+      "to leave"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "They suggested ___ a game.",
+     "options": [
+      "play",
+      "playing",
+      "to play"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He promised ___ soon.",
+     "options": [
+      "visit",
+      "visiting",
+      "to visit"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "I can't help ___ about it.",
+     "options": [
+      "worry",
+      "worrying",
+      "to worry"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She decided ___ a new job.",
+     "options": [
+      "finding",
+      "to find",
+      "find"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Stop ___! I can't concentrate.",
+     "options": [
+      "to talk",
+      "talking",
+      "talk"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
 }

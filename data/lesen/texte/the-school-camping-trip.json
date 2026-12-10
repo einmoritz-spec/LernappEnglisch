@@ -1,35 +1,114 @@
 {
-  "title": "The School Camping Trip",
-  "grade": 6,
-  "text": "In September, our class went on a three-day camping trip in the forest. We travelled there by bus, and the journey took about two hours. When we arrived, we built our tents together in small groups. It was harder than we expected, but our teacher helped us.\n\nIn the evening, everybody sat around a big campfire. We sang songs, told funny stories, and ate sausages and bread. Later, when it got dark, we heard strange noises in the forest. Some students were a little scared, but our teacher explained that it was probably just an owl.\n\nThe next morning, we went on a long hike through the forest and learned about different trees and animals. On the last day, everyone was tired but happy. Most students agreed that it was one of the best school trips ever.",
-  "questions": [
-    {"question": "How long did the class stay in the forest?", "options": ["One day", "Two days", "Three days", "A whole week"], "correctIndex": 2},
-    {"question": "How did the students travel to the forest?", "options": ["By train", "By bus", "By bike", "On foot"], "correctIndex": 1},
-    {
-      "question": "What did they do in the evening?",
-      "options": ["They went swimming", "They sat around a campfire", "They watched a film", "They did homework"],
-      "correctIndex": 1
-    },
-    {"question": "What probably made the strange noise at night?", "options": ["A dog", "A car", "An owl", "The wind only"], "correctIndex": 2},
-    {
-      "question": "Why did the teacher's explanation about the owl probably help the students?",
-      "options": [
-        "It gave a calm, logical reason for the noise instead of leaving it a mystery",
-        "It proved there were no animals in the forest at all",
-        "It made the students more frightened",
-        "It was meant as a joke, not a real answer"
-      ],
-      "correctIndex": 0
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "Would you like to go on a camping trip like this? Why or why not?",
-      "sample": "Yes, I would like to go camping because I enjoy being outside and doing things with my classmates that we don't usually do at school, like building tents and sitting around a campfire."
-    },
-    {
-      "question": "What do you think is the most important thing students can learn from a trip like this?",
-      "sample": "I think students can learn teamwork, because building tents and dealing with the dark forest together requires everyone to help and support each other."
-    }
-  ]
+ "title": "The School Camping Trip",
+ "grade": 6,
+ "text": "In September, our class went on a three-day camping trip in the forest. We travelled there by bus, and the journey took about two hours. When we arrived, we built our tents together in small groups. It was harder than we expected, but our teacher helped us.\n\nIn the evening, everybody sat around a big campfire. We sang songs, told funny stories, and ate sausages and bread. Later, when it got dark, we heard strange noises in the forest. Some students were a little scared, but our teacher explained that it was probably just an owl.\n\nThe next morning, we went on a long hike through the forest and learned about different trees and animals. On the last day, everyone was tired but happy. Most students agreed that it was one of the best school trips ever.",
+ "questions": [
+  {
+   "question": "How long did the class stay in the forest?",
+   "options": [
+    "One day",
+    "Two days",
+    "Three days",
+    "A whole week"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How did the students travel to the forest?",
+   "options": [
+    "By train",
+    "By bus",
+    "By bike",
+    "On foot"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did they do in the evening?",
+   "options": [
+    "They went swimming",
+    "They sat around a campfire",
+    "They watched a film",
+    "They did homework"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What probably made the strange noise at night?",
+   "options": [
+    "A dog",
+    "A car",
+    "An owl",
+    "The wind only"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why did the teacher's explanation about the owl probably help the students?",
+   "options": [
+    "It gave a calm, logical reason for the noise instead of leaving it a mystery",
+    "It proved there were no animals in the forest at all",
+    "It made the students more frightened",
+    "It was meant as a joke, not a real answer"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The camping trip lasted three days.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Building the tents was easy.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The strange noise was probably an owl.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "It rained on the second day.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "On the last day, everyone was tired but happy.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Would you like to go on a camping trip like this? Why or why not?",
+   "sample": "Yes, I would like to go camping because I enjoy being outside and doing things with my classmates that we don't usually do at school, like building tents and sitting around a campfire."
+  },
+  {
+   "question": "What do you think is the most important thing students can learn from a trip like this?",
+   "sample": "I think students can learn teamwork, because building tents and dealing with the dark forest together requires everyone to help and support each other."
+  }
+ ]
 }

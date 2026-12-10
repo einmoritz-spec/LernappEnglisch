@@ -1,0 +1,123 @@
+{
+ "title": "A Day in the Life of a Zookeeper",
+ "grade": 7,
+ "text": "Tom Harris is 26 and works as a zookeeper at a wildlife park in the south of England. His day starts at seven o'clock, long before the first visitors arrive. \"The first thing I do is check that all the animals are healthy,\" he explains. \"I look at how they move, whether they have eaten their food and if anything seems different.\"\n\nTom is responsible for the giraffes and the red pandas. Preparing food takes a lot of time: the giraffes eat leaves, hay and special pellets, while the red pandas mostly eat fresh bamboo. \"Red pandas are very fussy,\" Tom laughs. \"If the bamboo isn't fresh, they simply won't touch it.\"\n\nCleaning is another big part of the job. Every day Tom cleans the enclosures, removes old food and fills the water containers. It is hard physical work, and he does it in every kind of weather – rain, snow or heat.\n\nIn the afternoon he often gives talks to visitors. \"Lots of people think zoos are only about entertainment,\" he says, \"but we also protect animals that are endangered in the wild. Our park is part of a breeding programme for red pandas.\"\n\nWhat does Tom like most about his job? \"Every day is different. Animals don't read the timetable!\" And the worst part? \"Working on Christmas Day. The animals need us every single day of the year.\"",
+ "questions": [
+  {
+   "question": "When does Tom start work?",
+   "options": [
+    "At six o'clock",
+    "At seven o'clock",
+    "When the visitors arrive",
+    "At nine o'clock"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is special about the red pandas?",
+   "options": [
+    "They eat meat",
+    "They only eat fresh bamboo",
+    "They are very large",
+    "They sleep all day"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does the park take part in a breeding programme?",
+   "options": [
+    "To earn more money",
+    "To sell animals to other zoos",
+    "To protect endangered animals",
+    "To attract more visitors"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does Tom like most about his job?",
+   "options": [
+    "The good pay",
+    "That every day is different",
+    "The short working hours",
+    "Giving talks"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Tom like least?",
+   "options": [
+    "Cleaning in the rain",
+    "Feeding giraffes",
+    "Working on Christmas Day",
+    "Talking to visitors"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Tom is responsible for the lions.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Giraffes eat hay and leaves.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Tom studied biology at university.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Tom only works when the weather is good.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Tom gives talks to visitors.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The park has twenty red pandas.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Would you like to work as a zookeeper? Give reasons.",
+   "sample": "I would like to work as a zookeeper because I love animals and I like working outside. However, I would not like to work on Christmas Day."
+  },
+  {
+   "question": "Tom says zoos are not only about entertainment. Explain what he means.",
+   "sample": "He means that zoos also protect endangered animals, for example by breeding them, so that they do not die out."
+  }
+ ]
+}

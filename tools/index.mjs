@@ -19,10 +19,10 @@ const sum = o => Object.values(o || {}).reduce((a, sets) => a + sets.length, 0);
 manifest.tabs.forEach(tab => tab.areas.forEach(area => area.entries.forEach(e => {
   const key = `${tab.id}/${area.id}/${e.id}`, where = `${tab.title} · ${area.title}`;
   delete e.n; delete e.parts;
-  if(!e.file){ if(e.type === 'exam') e.n = 1; docs.push({ k: key, t: e.title, w: where, x: '' }); return; }
+  if(!e.file){ if(e.type === 'exam') e.n = 1; docs.push({ k: key, t: e.title.replace(/\u00ad/g, ''), w: where, x: '' }); return; }
   const d = read(e.file);
   if(e.type === 'topic'){
-    e.parts = { uebungen: sum(d.exercises), lueckentexte: sum(d.gapTexts), 'multiple-choice': (d.multipleChoice || []).length };
+    e.parts = { uebungen: sum(d.exercises), lueckentexte: sum(d.gapTexts), 'multiple-choice': (d.multipleChoice || []).length, ...(d.more ? { mehr: d.more.length } : {}) };
     e.n = Object.values(e.parts).reduce((a, b) => a + b, 0);
   }
   else if(e.type === 'exercise') e.n = d.sets.length;
@@ -34,7 +34,7 @@ manifest.tabs.forEach(tab => tab.areas.forEach(area => area.entries.forEach(e =>
     else if(v && typeof v === 'object') Object.entries(v).forEach(([k, x]) => { if(!/^(file|id|type|mode|correctIndex|cat|grade|explanation)$/.test(k)) walk(x); }); };
   walk(d);
   if(e.type === 'topic') texts.push(read(e.file.replace(/[^/]+$/, d.explanation)).replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' '));
-  docs.push({ k: key, t: e.title, w: where, x: [...new Set(texts)].join(' ').replace(/\s+/g, ' ').trim() });
+  docs.push({ k: key, t: e.title.replace(/\u00ad/g, ''), w: where, x: [...new Set(texts)].join(' ').replace(/\s+/g, ' ').trim() });
 })));
 write('manifest.json', manifest);
 write('suche.json', docs);

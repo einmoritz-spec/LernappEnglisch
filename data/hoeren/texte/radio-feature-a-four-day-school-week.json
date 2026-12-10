@@ -1,0 +1,124 @@
+{
+ "title": "Radio Feature: A Four-Day School Week?",
+ "grade": 10,
+ "listening": true,
+ "text": "Presenter: In some countries, schools are experimenting with a four-day week. Pupils spend longer days at school from Monday to Thursday and have Fridays off. Supporters say it improves well-being; critics fear it harms learning. Our reporter Mia has been to a school in Colorado in the United States, where the four-day week was introduced five years ago.\n\nMia: The school I visited introduced the four-day week mainly to save money. Fewer school days mean lower costs for buses, heating and cleaning – an important factor for schools in rural areas with small budgets. The principal told me they also hoped it would help them find teachers. \"Many teachers find a three-day weekend very attractive,\" she said. \"Since we changed, we've had far more applications.\"\n\nPresenter: And the students?\n\nMia: Most of the students I spoke to love it. They use Fridays for part-time jobs, sports or just to rest. One girl told me she now has time for doctor's appointments without missing lessons. But others admitted that the longer days are exhausting, especially in the last lesson, which ends at a quarter to five.\n\nPresenter: What about results?\n\nMia: That's where it gets complicated. Some studies show no big difference in test scores. Others suggest that, over several years, students in four-day schools learn slightly less, particularly in maths. Parents are divided, too. Families with younger children often have to pay for childcare on Fridays, which can be a real problem for those on low incomes.\n\nPresenter: So, would it work in Germany?\n\nMia: Experts I talked to are cautious. They say a four-day week only works if the time is used well and if there are good offers for children on the free day. In other words: it's not just about the number of days, but about what happens in them.",
+ "questions": [
+  {
+   "question": "Why did the school in Colorado introduce the four-day week?",
+   "options": [
+    "To improve test results",
+    "Mainly to save money",
+    "Because parents asked for it",
+    "Because of a law"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What effect did the change have on teacher recruitment?",
+   "options": [
+    "Fewer teachers applied",
+    "More teachers applied",
+    "Teachers left the school",
+    "Nothing changed"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do some students find difficult?",
+   "options": [
+    "The long school days",
+    "Having Fridays off",
+    "Finding part-time jobs",
+    "Getting to school"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What do studies say about results?",
+   "options": [
+    "Results are much better",
+    "Results are clearly worse in all subjects",
+    "The findings are mixed, with slightly lower maths results over time",
+    "There are no studies yet"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What is the experts' main point?",
+   "options": [
+    "A four-day week is always a bad idea",
+    "Germany should introduce it immediately",
+    "It depends on how the time is used and on offers for the free day",
+    "Only rural schools should try it"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The school introduced the four-day week five years ago.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The last lesson ends at half past three.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "All students love the four-day week.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Families with young children may have to pay for childcare on Fridays.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The school has more than 1,000 students.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Experts in Germany are very enthusiastic about the idea.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Summarise the advantages and disadvantages of a four-day school week mentioned in the feature.",
+   "sample": "Advantages are lower costs, more teacher applications and free Fridays for jobs, sports or appointments. Disadvantages are long, tiring school days, possibly slightly worse results in maths and childcare problems for families with younger children."
+  },
+  {
+   "question": "Would you like a four-day school week? Write a short comment.",
+   "sample": "I would like a four-day week because I could use Fridays for sports and to relax. However, I think the long days would make it hard to concentrate in the afternoon, so the timetable would need longer breaks."
+  }
+ ]
+}
