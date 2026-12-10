@@ -1,0 +1,123 @@
+{
+ "title": "Sugar Tax – Sweet Success or Nanny State?",
+ "grade": 10,
+ "text": "In April 2018, the UK introduced a special tax on soft drinks with a high sugar content. Drinks with more than five grams of sugar per 100 millilitres were taxed, and those with more than eight grams were taxed even more. The aim was simple: to reduce the amount of sugar people – especially children – consume, and to fight obesity.\n\nThe idea behind the tax was not to make people pay more, but to make companies change their recipes. And many did. Before the tax even started, several big brands reduced the sugar in their drinks to avoid paying it. According to studies, the amount of sugar sold in soft drinks in the UK fell by more than a third in the following years, while sales of drinks did not fall. The money raised by the tax was used for school sports and healthy breakfast clubs.\n\nSupporters see the sugar tax as a great success. Obesity is one of the biggest health problems in Britain: around one in five children is obese by the time they leave primary school. Overweight children are more likely to develop diabetes, heart disease and other illnesses later in life, which costs the health service billions of pounds every year. Doctors say that sugary drinks are one of the main sources of \"hidden\" sugar in children's diets.\n\nCritics, however, call the tax an example of the \"nanny state\" – a government that tells adults what they should eat and drink. They argue that people should be free to make their own choices and that education works better than taxes. Others point out that such taxes hit poorer families hardest, because they spend a larger part of their income on food. And obesity, they say, has many causes – lack of exercise, cheap fast food, stress – that a tax on drinks cannot solve.\n\nSeveral other countries, including Mexico, South Africa and Portugal, have introduced similar taxes. In Germany, the debate continues. Should the state protect people from unhealthy choices – or leave the decision to them?",
+ "questions": [
+  {
+   "question": "When did the UK introduce the sugar tax?",
+   "options": [
+    "In 2008",
+    "In 2018",
+    "In 2020",
+    "It hasn't yet"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What was the main idea behind the tax?",
+   "options": [
+    "To earn as much money as possible",
+    "To make companies reduce sugar in their drinks",
+    "To ban soft drinks",
+    "To make drinks more popular"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What happened after the tax was introduced?",
+   "options": [
+    "People stopped buying drinks",
+    "The sugar sold in soft drinks fell by more than a third",
+    "Prices doubled",
+    "Nothing changed"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does \"nanny state\" mean in the text?",
+   "options": [
+    "A government that pays for childcare",
+    "A government that tells adults what to eat and drink",
+    "A state with many nurses",
+    "A rich country"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which argument against the tax is mentioned?",
+   "options": [
+    "It helps poor families",
+    "It hits poorer families hardest",
+    "It is too low",
+    "It only affects adults"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Drinks with more than 8 g of sugar per 100 ml were taxed more.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Some companies changed their recipes before the tax started.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The money was used for new hospitals.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "About one in five children is obese when they leave primary school.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Germany introduced a sugar tax in 2020.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Most British adults support the tax.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain why supporters think the sugar tax was a success.",
+   "sample": "Supporters think it was a success because many companies reduced the sugar in their drinks, the amount of sugar sold in soft drinks fell by more than a third and drink sales did not fall. In addition, the money was used for school sports and healthy breakfast clubs, and less sugar may help to reduce obesity and related illnesses."
+  },
+  {
+   "question": "Should Germany introduce a sugar tax? Write a short comment.",
+   "sample": "I think Germany should introduce a sugar tax, because the British example shows that it makes companies reduce sugar without banning anything. Children in particular need protection, as they do not always know how much sugar is in their drinks. However, the tax should be combined with education about healthy eating and with money for sport, so that it does not only hit poorer families."
+  }
+ ]
+}

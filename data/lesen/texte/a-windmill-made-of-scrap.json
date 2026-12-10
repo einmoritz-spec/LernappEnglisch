@@ -1,0 +1,123 @@
+{
+ "title": "A Windmill Made of Scrap",
+ "grade": 8,
+ "text": "In 2001, a terrible drought hit Malawi, a small country in south-east Africa. The harvest failed, food became expensive, and many families had only one meal a day. Fourteen-year-old William Kamkwamba had to leave school because his parents could no longer pay the fees.\n\nBut William did not stop learning. Every day he walked to a small village library that had been set up with donated books. There he found an old American physics book with a picture of a windmill on the cover. William's English was not very good, but he studied the diagrams carefully. He understood that wind could turn blades, and that the blades could produce electricity.\n\nHe decided to build his own windmill. People in his village laughed at him. They called him crazy when they saw him searching the rubbish dump for old pipes, bicycle parts and plastic. His mother was worried. But William kept going. He used a broken bicycle wheel, the fan of an old tractor and blades made from plastic pipes, which he heated over a fire and flattened.\n\nIn 2002, after months of work, the windmill stood on a tower of wooden poles, five metres high. When the wind blew, a small light bulb in his family's house began to glow. Soon the windmill powered four light bulbs and two radios, and neighbours came to charge their mobile phones. Later, William built a second windmill that pumped water for his family's fields.\n\nHis story spread. Journalists and scientists came to see the \"boy who harnessed the wind\". William was able to go back to school, and later he studied in the United States. Today he works on projects that help young people in Africa to find creative solutions to everyday problems. \"Trust yourself and believe,\" he says. \"Whatever happens, don't give up.\"",
+ "questions": [
+  {
+   "question": "Why did William have to leave school?",
+   "options": [
+    "He was ill",
+    "His parents could not pay the fees",
+    "The school closed",
+    "He wanted to work"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Where did William learn how windmills work?",
+   "options": [
+    "At university",
+    "From a physics book in a library",
+    "From his father",
+    "On the internet"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How did people in his village react at first?",
+   "options": [
+    "They helped him",
+    "They laughed at him",
+    "They gave him money",
+    "They called the police"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did William use to build the windmill?",
+   "options": [
+    "New parts from a shop",
+    "Old parts from a rubbish dump",
+    "Wood only",
+    "A kit from America"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is William's message?",
+   "options": [
+    "Science is boring",
+    "Trust yourself and don't give up",
+    "Move to America",
+    "Only adults can invent things"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The drought happened in 2001.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "William's English was perfect.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The windmill was five metres high.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "William's mother helped him build the windmill.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "The second windmill pumped water.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "William never went back to school.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain how William's windmill changed life for his family and village.",
+   "sample": "The windmill produced electricity, so his family had light in their house and could use radios. Neighbours could charge their mobile phones. A second windmill pumped water for the fields, which helped them grow food."
+  },
+  {
+   "question": "What can we learn from William's story? Give your opinion.",
+   "sample": "William's story shows that you can achieve great things even without money or a school, if you are curious and do not give up. It also shows how important libraries and books are. I think it is inspiring because he ignored people who laughed at him and believed in himself."
+  }
+ ]
+}

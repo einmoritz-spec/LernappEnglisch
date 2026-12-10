@@ -1,0 +1,503 @@
+{
+ "id": "reflexivpronomen",
+ "title": "myself, yourself … und each other",
+ "grade": 6,
+ "explanation": "reflexivpronomen.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "The Party",
+    "text": "Last Saturday we had a party. I made the cake ___. My sister painted the decorations ___. Everyone enjoyed ___. My parents said, \"Help ___ to drinks!\" Tom and Mia danced with ___ all night. The twins took photos of ___.",
+    "blanks": [
+     [
+      "myself"
+     ],
+     [
+      "herself"
+     ],
+     [
+      "ourselves"
+     ],
+     [
+      "yourselves"
+     ],
+     [
+      "each other"
+     ],
+     [
+      "themselves"
+     ]
+    ],
+    "words": [
+     "myself",
+     "herself",
+     "ourselves",
+     "yourselves",
+     "each other",
+     "themselves",
+     "himself",
+     "us",
+     "me"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "An Accident",
+    "text": "Ben fell off his bike and hurt ___. His friends looked at ___ in shock. \"Did you hurt ___?\" asked Lucy. \"I'm fine,\" said Ben, \"I can get up by ___.\" Later his mum said, \"You must look after ___ better!\" The two girls promised to help ___ on the way home.",
+    "blanks": [
+     [
+      "himself"
+     ],
+     [
+      "each other"
+     ],
+     [
+      "yourself"
+     ],
+     [
+      "myself"
+     ],
+     [
+      "yourself"
+     ],
+     [
+      "each other"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Self-Made Success",
+    "text": "Amira taught ___ to code when she was twelve. She and her best friend built an app ___. They often argued, but they always supported ___. \"We didn't have any help – we did everything ___,\" Amira says. Her advice: \"Believe in ___!\"",
+    "blanks": [
+     [
+      "herself"
+     ],
+     [
+      "themselves"
+     ],
+     [
+      "each other"
+     ],
+     [
+      "ourselves"
+     ],
+     [
+      "yourself"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "I taught ___ to swim.",
+     "answers": [
+      "myself"
+     ]
+    },
+    {
+     "sentence": "She looked at ___ in the mirror.",
+     "answers": [
+      "herself"
+     ]
+    },
+    {
+     "sentence": "He cut ___ with a knife.",
+     "answers": [
+      "himself"
+     ]
+    },
+    {
+     "sentence": "We enjoyed ___ at the beach.",
+     "answers": [
+      "ourselves"
+     ]
+    },
+    {
+     "sentence": "Did you make this cake ___ , Tom?",
+     "answers": [
+      "yourself"
+     ]
+    },
+    {
+     "sentence": "The children can dress ___ .",
+     "answers": [
+      "themselves"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Kids, help ___ to some pizza!",
+     "answers": [
+      "yourselves"
+     ]
+    },
+    {
+     "sentence": "The cat is washing ___ .",
+     "answers": [
+      "itself"
+     ]
+    },
+    {
+     "sentence": "Lisa and Tom often call ___ . (gegenseitig)",
+     "answers": [
+      "each other"
+     ]
+    },
+    {
+     "sentence": "I live by ___ .",
+     "answers": [
+      "myself"
+     ]
+    },
+    {
+     "sentence": "My grandpa built the shed ___ .",
+     "answers": [
+      "himself"
+     ]
+    },
+    {
+     "sentence": "The two teams respect ___ . (gegenseitig)",
+     "answers": [
+      "each other"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "Ich freue mich. → I ___ happy.",
+     "answers": [
+      "am"
+     ]
+    },
+    {
+     "sentence": "Wir treffen uns um sechs. → We ___ at six.",
+     "answers": [
+      "meet"
+     ]
+    },
+    {
+     "sentence": "Erinnerst du dich an ihn? → Do you ___ him?",
+     "answers": [
+      "remember"
+     ]
+    },
+    {
+     "sentence": "Beeil dich! → ___ up!",
+     "answers": [
+      "Hurry"
+     ]
+    },
+    {
+     "sentence": "Er fühlt sich krank. → He ___ ill.",
+     "answers": [
+      "feels"
+     ]
+    },
+    {
+     "sentence": "Sie hat sich verletzt. → She hurt ___ .",
+     "answers": [
+      "herself"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Entspann dich! → ___ !",
+     "answers": [
+      "Relax"
+     ]
+    },
+    {
+     "sentence": "Ich ziehe mich an. → I'm getting ___ .",
+     "answers": [
+      "dressed"
+     ]
+    },
+    {
+     "sentence": "Sie lieben sich. (gegenseitig) → They love ___ .",
+     "answers": [
+      "each other"
+     ]
+    },
+    {
+     "sentence": "Stellt euch vor! (mehrere) → Introduce ___ !",
+     "answers": [
+      "yourselves"
+     ]
+    },
+    {
+     "sentence": "Er hat sich in sie verliebt. → He ___ in love with her.",
+     "answers": [
+      "fell"
+     ]
+    },
+    {
+     "sentence": "Ich habe es selbst gemacht. → I did it ___ .",
+     "answers": [
+      "myself"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Korrigiere: I feel myself tired. → ___",
+     "answers": [
+      "I feel tired."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: We met us in the park. → ___",
+     "answers": [
+      "We met in the park."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: She hurt her when she fell. (sich selbst) → ___",
+     "answers": [
+      "She hurt herself when she fell."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: They helped themselves with the homework. (gegenseitig) → ___",
+     "answers": [
+      "They helped each other with the homework."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: Can you remember yourself? (an etwas erinnern) → ___",
+     "answers": [
+      "Can you remember?"
+     ]
+    },
+    {
+     "sentence": "Korrigiere: He lives by his own self. → ___",
+     "answers": [
+      "He lives by himself.",
+      "He lives on his own."
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Übersetze: Sie haben sich gestritten. → They ___ .",
+     "answers": [
+      "argued",
+      "had an argument",
+      "quarrelled"
+     ]
+    },
+    {
+     "sentence": "Übersetze: Ich habe mich gewaschen. → I ___ .",
+     "answers": [
+      "washed",
+      "had a wash"
+     ]
+    },
+    {
+     "sentence": "Übersetze: Wir haben uns gut amüsiert. → We ___ .",
+     "answers": [
+      "enjoyed ourselves",
+      "had a good time",
+      "had fun"
+     ]
+    },
+    {
+     "sentence": "Übersetze: Sie schreiben sich jeden Tag. (gegenseitig) → They write to ___ every day.",
+     "answers": [
+      "each other"
+     ]
+    },
+    {
+     "sentence": "Übersetze: Er hat sich selbst Gitarre beigebracht. → He taught ___ the guitar.",
+     "answers": [
+      "himself"
+     ]
+    },
+    {
+     "sentence": "Übersetze: Setzt euch! (mehrere) → Sit ___ !",
+     "answers": [
+      "down"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "Wir haben uns auf der Party kennengelernt. → ___",
+     "answers": [
+      "We met at the party.",
+      "We got to know each other at the party."
+     ]
+    },
+    {
+     "sentence": "Pass auf dich auf! → ___",
+     "answers": [
+      "Take care of yourself!",
+      "Look after yourself!",
+      "Take care!"
+     ]
+    },
+    {
+     "sentence": "Die beiden Schwestern helfen sich immer. → ___",
+     "answers": [
+      "The two sisters always help each other."
+     ]
+    },
+    {
+     "sentence": "Ich habe mich sehr über dein Geschenk gefreut. → ___",
+     "answers": [
+      "I was very happy about your present.",
+      "I was really pleased with your present.",
+      "I was very pleased with your present."
+     ]
+    },
+    {
+     "sentence": "Sie wohnt allein. → ___",
+     "answers": [
+      "She lives by herself.",
+      "She lives alone.",
+      "She lives on her own."
+     ]
+    },
+    {
+     "sentence": "Bedient euch! → ___",
+     "answers": [
+      "Help yourselves!"
+     ]
+    }
+   ]
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "She taught ___ to play chess.",
+     "options": [
+      "her",
+      "herself",
+      "itself"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We met ___ at the station.",
+     "options": [
+      "us",
+      "ourselves",
+      "(nothing)"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Tom and Anna text ___ every evening.",
+     "options": [
+      "themselves",
+      "each other",
+      "itself"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I hurt ___ playing football.",
+     "options": [
+      "me",
+      "myself",
+      "mine"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Children, can you do it by ___ ?",
+     "options": [
+      "yourself",
+      "yourselves",
+      "themselves"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He feels ___ today.",
+     "options": [
+      "himself ill",
+      "ill",
+      "ill himself"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I remember me well.",
+      "I remember it well.",
+      "I remember myself it."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The dog hurt ___ paw.",
+     "options": [
+      "itself",
+      "its",
+      "it's"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They looked at ___ and smiled. (gegenseitig)",
+     "options": [
+      "themselves",
+      "each other",
+      "them"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I made this cake ___ !",
+     "options": [
+      "me",
+      "myself",
+      "my"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Hurry ___ !",
+     "options": [
+      "yourself",
+      "up",
+      "you"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My grandparents built the house ___ .",
+     "options": [
+      "theirselves",
+      "themselves",
+      "himselves"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

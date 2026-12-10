@@ -1,0 +1,123 @@
+{
+ "title": "The Speech",
+ "grade": 10,
+ "text": "Daniel had been dreading this moment for three weeks. Every Year 10 student had to give a five-minute speech in front of the whole class – and Daniel stammered.\n\nIt had been like this since he was six. Some words simply would not come out. The harder he tried, the more his jaw locked, and the more people stared, the worse it got. \"D-d-d-Daniel,\" some boys had called him in primary school. In secondary school, people were more polite, but Daniel had learned to avoid speaking whenever he could. He never put up his hand. He ordered food by pointing at the menu.\n\nWhen Mrs Lewis announced the speeches, she had looked at him and said quietly after the lesson, \"You don't have to do it, Daniel. I can give you a written task instead.\" He had almost said yes. Instead, he heard himself say: \"N-no. I want to try.\"\n\nHe chose his topic: \"Why we should listen more slowly.\" He practised every evening in front of the mirror and then in front of his little sister, who was the most patient listener in the world. He learned breathing exercises from a video. He planned where to pause.\n\nWhen his name was called, his hands were shaking. He walked to the front and looked at the twenty-eight faces. For a long moment, nothing came out. Somebody coughed. Then Daniel took a deep breath, the way he had practised, and began.\n\n\"Th-th-this is what it sounds like,\" he said, \"when words get stuck.\"\n\nHe told them about the boys in primary school and about pointing at menus. He told them that people often finished his sentences for him, trying to help, and how that made him feel as if his own words did not matter. \"You don't have to be patient for me,\" he said at the end. \"But maybe you could be patient for the next person who n-needs a bit more time.\"\n\nThere was silence. Then someone in the back started to clap, and then everyone did. Daniel walked back to his seat. His face was burning, but for the first time in years, he did not want to disappear.",
+ "questions": [
+  {
+   "question": "Why was Daniel afraid of the speech?",
+   "options": [
+    "He hadn't prepared",
+    "He has a stammer",
+    "He didn't like his teacher",
+    "He was new at school"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How had Daniel dealt with his stammer at school?",
+   "options": [
+    "He spoke a lot",
+    "He avoided speaking",
+    "He changed schools",
+    "He wrote songs"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did Mrs Lewis offer him?",
+   "options": [
+    "To speak only to her",
+    "A written task instead",
+    "More time",
+    "A different topic"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How did Daniel prepare?",
+   "options": [
+    "He didn't prepare",
+    "He practised every evening and learned breathing exercises",
+    "He wrote the speech on cards only",
+    "He asked a friend to speak for him"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does Daniel feel at the end?",
+   "options": [
+    "Ashamed and angry",
+    "Proud and no longer wanting to hide",
+    "Bored",
+    "Disappointed"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Daniel has stammered since he was six.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Daniel often put up his hand in class.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "He practised in front of his little sister.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "His speech was about animals.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The class clapped after his speech.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Mrs Lewis was Daniel's favourite teacher.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Characterise Daniel.",
+   "sample": "Daniel is a Year 10 student who has stammered since he was six. Because people laughed at him, he has become withdrawn and avoids speaking. However, he is also brave and determined: instead of taking the easy way out, he decides to give the speech and prepares carefully. His speech shows that he is thoughtful and honest, and at the end he gains self-confidence."
+  },
+  {
+   "question": "Explain the message of Daniel's speech.",
+   "sample": "Daniel asks his classmates to listen more patiently to people who need more time to speak. He explains that finishing other people's sentences, even when it is meant kindly, can make them feel that their words are not important. The message is that everyone deserves to be heard in their own way."
+  }
+ ]
+}

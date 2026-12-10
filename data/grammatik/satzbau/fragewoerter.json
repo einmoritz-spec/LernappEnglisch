@@ -1,0 +1,505 @@
+{
+ "id": "fragewoerter",
+ "title": "Fragewörter und Fragen mit Präposition",
+ "grade": 6,
+ "explanation": "fragewoerter.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "Meeting a New Student",
+    "text": "\"Hi! ___'s your name?\" – \"Leo.\" – \"___ are you from?\" – \"From Leipzig.\" – \"___ old are you?\" – \"Twelve.\" – \"___ is your birthday?\" – \"In May.\" – \"___ is your best friend here?\" – \"I don't know yet!\"",
+    "blanks": [
+     [
+      "What"
+     ],
+     [
+      "Where"
+     ],
+     [
+      "How"
+     ],
+     [
+      "When"
+     ],
+     [
+      "Who"
+     ]
+    ],
+    "words": [
+     "What",
+     "Where",
+     "How",
+     "When",
+     "Who",
+     "Why",
+     "Whose",
+     "Which"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "An Interview",
+    "text": "___ brothers and sisters have you got? – Two. ___ do you play football? – Three times a week. ___ team do you support, Liverpool or Chelsea? – Liverpool! ___ are you interested ___? – Music and films. ___ do you live ___? – With my mum.",
+    "blanks": [
+     [
+      "How many",
+      "How much"
+     ],
+     [
+      "How often"
+     ],
+     [
+      "Which"
+     ],
+     [
+      "What"
+     ],
+     [
+      "in"
+     ],
+     [
+      "Who"
+     ],
+     [
+      "with"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Who Did It?",
+    "text": "___ broke the window? – Nobody knows. ___ did the police talk ___? – To the caretaker. ___ was the noise ___? – A football. ___ ball was it? – Jamie's. ___ did it come ___? – From the playground. ___ didn't anybody say anything? – They were scared!",
+    "blanks": [
+     [
+      "Who"
+     ],
+     [
+      "Who"
+     ],
+     [
+      "to"
+     ],
+     [
+      "What"
+     ],
+     [
+      "about"
+     ],
+     [
+      "Whose"
+     ],
+     [
+      "Where"
+     ],
+     [
+      "from"
+     ],
+     [
+      "Why"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "___ do you live? – In Halle.",
+     "answers": [
+      "Where"
+     ]
+    },
+    {
+     "sentence": "___ is your favourite colour? – Blue.",
+     "answers": [
+      "What"
+     ]
+    },
+    {
+     "sentence": "___ is that boy? – My cousin.",
+     "answers": [
+      "Who"
+     ]
+    },
+    {
+     "sentence": "___ old is your sister? – Ten.",
+     "answers": [
+      "How"
+     ]
+    },
+    {
+     "sentence": "___ are you sad? – Because I lost my phone.",
+     "answers": [
+      "Why"
+     ]
+    },
+    {
+     "sentence": "___ does school start? – At eight.",
+     "answers": [
+      "When",
+      "What time"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ bike is this? – It's mine.",
+     "answers": [
+      "Whose"
+     ]
+    },
+    {
+     "sentence": "___ pets have you got? – Two.",
+     "answers": [
+      "How many"
+     ]
+    },
+    {
+     "sentence": "___ money do you need? – Five euros.",
+     "answers": [
+      "How much"
+     ]
+    },
+    {
+     "sentence": "___ often do you go swimming? – Every Sunday.",
+     "answers": [
+      "How"
+     ]
+    },
+    {
+     "sentence": "___ one do you want – the red or the blue?",
+     "answers": [
+      "Which"
+     ]
+    },
+    {
+     "sentence": "___ are you? – I'm fine, thanks.",
+     "answers": [
+      "How"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "Mit wem sprichst du? → Who are you talking ___ ?",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "Wonach suchst du? → What are you looking ___ ?",
+     "answers": [
+      "for"
+     ]
+    },
+    {
+     "sentence": "Woher kommst du? → Where are you ___ ?",
+     "answers": [
+      "from"
+     ]
+    },
+    {
+     "sentence": "Worum geht es in dem Buch? → What is the book ___ ?",
+     "answers": [
+      "about"
+     ]
+    },
+    {
+     "sentence": "Auf wen wartest du? → Who are you waiting ___ ?",
+     "answers": [
+      "for"
+     ]
+    },
+    {
+     "sentence": "Woran denkst du? → What are you thinking ___ ?",
+     "answers": [
+      "about",
+      "of"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Mit wem gehst du? → Who are you going ___ ?",
+     "answers": [
+      "with"
+     ]
+    },
+    {
+     "sentence": "Wofür interessierst du dich? → What are you interested ___ ?",
+     "answers": [
+      "in"
+     ]
+    },
+    {
+     "sentence": "Wem gehört das? → Who does it belong ___ ?",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "Wovor hast du Angst? → What are you afraid ___ ?",
+     "answers": [
+      "of"
+     ]
+    },
+    {
+     "sentence": "Worüber lachst du? → What are you laughing ___ ?",
+     "answers": [
+      "at",
+      "about"
+     ]
+    },
+    {
+     "sentence": "Wofür ist das? → What is it ___ ?",
+     "answers": [
+      "for"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Frage nach dem Subjekt: Tom called me. → Who ___ ?",
+     "answers": [
+      "called you"
+     ]
+    },
+    {
+     "sentence": "Frage nach dem Objekt: Tom called me. → Who ___ ?",
+     "answers": [
+      "did Tom call"
+     ]
+    },
+    {
+     "sentence": "Frage nach dem Subjekt: Lisa won the race. → Who ___ ?",
+     "answers": [
+      "won the race"
+     ]
+    },
+    {
+     "sentence": "Frage nach dem Objekt: I met Sarah at the party. → Who ___ at the party?",
+     "answers": [
+      "did you meet"
+     ]
+    },
+    {
+     "sentence": "Frage nach dem Subjekt: The noise woke me up. → What ___ ?",
+     "answers": [
+      "woke you up"
+     ]
+    },
+    {
+     "sentence": "Frage nach dem Objekt: She bought a new phone. → What ___ ?",
+     "answers": [
+      "did she buy"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Frage: The film is about a dog. → What ___ ?",
+     "answers": [
+      "is the film about"
+     ]
+    },
+    {
+     "sentence": "Frage: I'm waiting for the bus. → What ___ ?",
+     "answers": [
+      "are you waiting for"
+     ]
+    },
+    {
+     "sentence": "Frage: He lives with his grandparents. → Who ___ ?",
+     "answers": [
+      "does he live with"
+     ]
+    },
+    {
+     "sentence": "Frage: Three people came. → How many people ___ ?",
+     "answers": [
+      "came"
+     ]
+    },
+    {
+     "sentence": "Frage: She left at nine. → What time ___ ?",
+     "answers": [
+      "did she leave"
+     ]
+    },
+    {
+     "sentence": "Frage: This is Anna's jacket. → Whose ___ ?",
+     "answers": [
+      "jacket is this"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "Korrigiere: Who did win the match? → ___",
+     "answers": [
+      "Who won the match?"
+     ]
+    },
+    {
+     "sentence": "Korrigiere: What you are doing? → ___",
+     "answers": [
+      "What are you doing?"
+     ]
+    },
+    {
+     "sentence": "Korrigiere: How much books have you got? → ___",
+     "answers": [
+      "How many books have you got?"
+     ]
+    },
+    {
+     "sentence": "Korrigiere: Where you live? → ___",
+     "answers": [
+      "Where do you live?"
+     ]
+    },
+    {
+     "sentence": "Korrigiere: Who are you talking? (mit wem) → ___",
+     "answers": [
+      "Who are you talking to?"
+     ]
+    },
+    {
+     "sentence": "Korrigiere: Whose is this bag? → ___",
+     "answers": [
+      "Whose bag is this?"
+     ]
+    }
+   ]
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "___ is your birthday? – In June.",
+     "options": [
+      "Where",
+      "When",
+      "Which"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ bag is this? – It's Tom's.",
+     "options": [
+      "Who",
+      "Whose",
+      "Who's"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Who ___ the window? – Ben did.",
+     "options": [
+      "did break",
+      "broke",
+      "breaked"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Who ___ you see at the party? – Mia.",
+     "options": [
+      "did",
+      "do",
+      "were"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "What are you looking ___ ?",
+     "options": [
+      "after of",
+      "for",
+      "to for"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ sugar do you take?",
+     "options": [
+      "How many",
+      "How much",
+      "How often"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "Where are you ___ ? – From Scotland.",
+     "options": [
+      "of",
+      "from",
+      "out"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ do you prefer – tea or coffee?",
+     "options": [
+      "What",
+      "Which",
+      "Who"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Who is she talking ___ ?",
+     "options": [
+      "with to",
+      "to",
+      "at to"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ does it take to get there? – Two hours.",
+     "options": [
+      "How much",
+      "How far",
+      "How long"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which question is correct?",
+     "options": [
+      "What you want?",
+      "What do you want?",
+      "What want you?"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ happened? – There was an accident.",
+     "options": [
+      "What did",
+      "What",
+      "What does"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

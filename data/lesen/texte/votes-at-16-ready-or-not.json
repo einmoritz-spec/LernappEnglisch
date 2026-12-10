@@ -1,0 +1,123 @@
+{
+ "title": "Votes at 16 – Ready or Not?",
+ "grade": 10,
+ "text": "In Scotland and Wales, sixteen-year-olds can vote in elections for their national parliaments. In Austria, they have been able to vote in all elections since 2007, and in Germany sixteen-year-olds voted for the European Parliament for the first time in 2024. In most other countries, however, you still have to wait until you are eighteen. Should the voting age be lowered everywhere?\n\nSupporters argue that sixteen-year-olds are already treated as adults in many ways. In Britain, they can leave school, work full-time, pay taxes and join the army. If they pay taxes, they should have a say in how the money is spent. Many of the decisions politicians make today – about climate change, education or pensions – will affect young people for much longer than older voters. \"We are the ones who will live with the consequences,\" says Ellie, 16, from Cardiff. \"Why shouldn't we decide?\"\n\nThere is also an argument about habits. Research from Scotland and Austria suggests that people who vote for the first time at sixteen, while they are still at school and living with their families, are more likely to keep voting later in life. Schools can prepare them with lessons about politics, and teachers report that pupils discuss current issues with real interest.\n\nCritics, however, are not convinced. They argue that many sixteen-year-olds are not mature enough and are too easily influenced by their parents, their friends or by social media. Some point out that young people cannot buy alcohol or, in most countries, drive a car until they are older – so why should they decide who governs the country? Others fear that politicians would start making short-term promises to win young voters.\n\nSurveys show that young people themselves are divided. Some feel ready and want their voices to be heard. Others admit that they do not know enough about politics yet. Perhaps the most convincing answer comes from the countries that have tried it: in Scotland, turnout among sixteen- and seventeen-year-olds in the 2014 independence referendum was higher than among young adults aged 18 to 24.",
+ "questions": [
+  {
+   "question": "Where can sixteen-year-olds vote in national parliament elections, according to the text?",
+   "options": [
+    "In England and France",
+    "In Scotland and Wales",
+    "In the USA",
+    "Nowhere"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is Ellie's main argument?",
+   "options": [
+    "Young people pay more taxes",
+    "Young people will live longest with the consequences",
+    "Politics is boring",
+    "Adults are not interested in voting"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does research suggest about voting at sixteen?",
+   "options": [
+    "People who start early tend to keep voting",
+    "Young voters never vote again",
+    "It has no effect",
+    "Only boys vote"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Which argument do critics use?",
+   "options": [
+    "Sixteen-year-olds pay too many taxes",
+    "Sixteen-year-olds are easily influenced",
+    "Elections are too expensive",
+    "Schools are against it"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What happened in the 2014 Scottish referendum?",
+   "options": [
+    "Sixteen-year-olds were not allowed to vote",
+    "Turnout of 16- and 17-year-olds was higher than of 18–24-year-olds",
+    "Nobody under 18 voted",
+    "The referendum was cancelled"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Austria lowered the voting age to 16 in 2007.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "In Britain, sixteen-year-olds can join the army.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Ellie comes from Glasgow.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "All young people want to vote at sixteen.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Critics fear politicians might make short-term promises.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The author is against votes at 16.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Outline the arguments for and against lowering the voting age to 16.",
+   "sample": "For: sixteen-year-olds can already work, pay taxes and join the army; political decisions affect them for a long time; and people who start voting early tend to keep voting. Against: some think sixteen-year-olds are not mature enough and are easily influenced; they cannot buy alcohol or drive; and politicians might make short-term promises."
+  },
+  {
+   "question": "Write a short comment: Should the voting age be 16 in all elections in Germany?",
+   "sample": "In my opinion, the voting age should be lowered to sixteen. Young people are affected by decisions on climate, education and pensions for the longest time, and many of them are well informed and interested. Voting at school age could also create the habit of voting. Of course, schools would need to offer good political education so that young voters can make informed choices."
+  }
+ ]
+}

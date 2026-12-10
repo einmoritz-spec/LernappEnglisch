@@ -1,0 +1,123 @@
+{
+ "title": "Malala – The Girl Who Spoke Up",
+ "grade": 9,
+ "text": "Malala Yousafzai was born in 1997 in the Swat Valley in northern Pakistan. Her father, Ziauddin, ran a school, and from an early age Malala loved learning. But when she was eleven, the Taliban took control of large parts of the valley. They banned television and music, and they announced that girls were no longer allowed to go to school. Many schools were destroyed.\n\nMalala did not stay silent. In 2009, she began to write a blog for the BBC's Urdu service under a false name, describing her life under the Taliban and her fear that she would never be able to study again. Later, she gave interviews on television and spoke openly about girls' right to education. She became well known in Pakistan – and a target.\n\nOn 9 October 2012, a gunman stopped the bus that was taking Malala home from school. \"Who is Malala?\" he asked, and then he shot her in the head. Two of her friends were also injured. Malala was flown to a hospital in Birmingham, England, where doctors saved her life. Against all expectations, she recovered.\n\nThe attack had the opposite effect of what the Taliban had wanted. People all over the world were shocked, and millions supported her cause. On her sixteenth birthday, Malala gave a speech at the United Nations in New York. \"One child, one teacher, one book and one pen can change the world,\" she said. In 2014, at the age of seventeen, she became the youngest person ever to receive the Nobel Peace Prize.\n\nMalala later studied at the University of Oxford. Through her foundation, she continues to fight for the millions of girls around the world who cannot go to school – because of poverty, war, early marriage or because people believe that education is not important for girls. \"I raise up my voice,\" she once said, \"not so that I can shout, but so that those without a voice can be heard.\"",
+ "questions": [
+  {
+   "question": "What did the Taliban decide about girls?",
+   "options": [
+    "They had to study more",
+    "They were not allowed to go to school",
+    "They had to wear uniforms",
+    "They had to learn English"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How did Malala first tell people about her life?",
+   "options": [
+    "In a newspaper article",
+    "In a blog under a false name",
+    "In a book",
+    "In a TV film"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What happened on 9 October 2012?",
+   "options": [
+    "She won a prize",
+    "She was shot on her way home from school",
+    "She moved to England",
+    "She gave a speech"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does the text say the attack had \"the opposite effect\"?",
+   "options": [
+    "Malala stopped speaking",
+    "The world supported her cause even more",
+    "The Taliban became more popular",
+    "Girls stopped going to school"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does her last quotation mean?",
+   "options": [
+    "She wants to be famous",
+    "She speaks for people who cannot speak for themselves",
+    "She likes shouting",
+    "She wants to be a singer"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Malala was born in 1997.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Her father was a doctor.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "She was treated in a hospital in Birmingham.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "She gave a speech at the UN on her eighteenth birthday.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "She was the youngest Nobel Peace Prize winner.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Malala now lives in Pakistan again.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain why Malala became a target of the Taliban.",
+   "sample": "Malala became a target because she spoke out publicly against the Taliban's ban on education for girls – first in a blog and later on television. She was well known and showed that girls would not accept the ban, which the Taliban saw as a threat."
+  },
+  {
+   "question": "\"One child, one teacher, one book and one pen can change the world.\" Do you agree? Give reasons.",
+   "sample": "I agree, because education gives people knowledge, the ability to think for themselves and better chances in life. Educated girls can earn money, make their own decisions and improve the lives of their families. However, education alone is not enough if there is war or poverty, so political change is needed too."
+  }
+ ]
+}

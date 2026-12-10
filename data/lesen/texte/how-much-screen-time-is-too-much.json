@@ -1,0 +1,123 @@
+{
+ "title": "How Much Screen Time Is Too Much?",
+ "grade": 8,
+ "text": "The average British teenager spends more than four hours a day looking at a screen – and that does not include time for homework. Phones, tablets, games consoles and laptops are part of everyday life. But is all this screen time bad for young people? Experts do not agree.\n\nSome doctors warn that too much screen time can lead to health problems. Teenagers who use their phones late at night often sleep badly, because the blue light from screens tells the brain that it is still daytime. Lack of sleep can make it harder to concentrate at school. Sitting for hours is also bad for the body, and some studies link heavy social media use with stress and low self-esteem, especially when young people compare themselves with perfect photos online.\n\nOther researchers say the picture is more complicated. They point out that it matters more what you do on a screen than how long you do it. Chatting with friends, learning a language with an app or making a video is very different from scrolling through an endless feed. Many teenagers say that online contact helps them to feel less lonely, and for young people with disabilities or those who live far from their friends, the internet can be very important.\n\nSo what can you do? Experts suggest a few simple rules. Switch off your phone at least an hour before you go to bed, and do not keep it in your bedroom at night. Turn off notifications when you are doing homework. Use the screen-time settings on your phone to see how much time you really spend on different apps – many people are shocked. And make sure that you still do things without a screen: sport, music, meeting friends in real life.\n\nAs one fifteen-year-old from Manchester put it: \"My phone isn't the problem. The problem is when I forget to put it down.\"",
+ "questions": [
+  {
+   "question": "How long does the average British teenager spend in front of a screen?",
+   "options": [
+    "Less than an hour",
+    "More than four hours a day",
+    "Ten hours a week",
+    "Only at weekends"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why can screens make it hard to sleep?",
+   "options": [
+    "They are too loud",
+    "Blue light tells the brain it is still day",
+    "They are too heavy",
+    "They are expensive"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do other researchers say?",
+   "options": [
+    "All screen time is bad",
+    "What you do on a screen matters more than how long",
+    "Teenagers should not have phones",
+    "Screens are always good"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which tip is NOT mentioned?",
+   "options": [
+    "Switch off your phone before bed",
+    "Turn off notifications during homework",
+    "Delete all social media apps",
+    "Check your screen-time settings"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does the quotation at the end mean?",
+   "options": [
+    "Phones are dangerous",
+    "The problem is using the phone without control",
+    "Phones should be banned",
+    "The teenager has lost her phone"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The four hours do not include homework.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "All experts agree that screens are harmful.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Online contact can help some teenagers feel less lonely.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Experts suggest keeping your phone in your bedroom at night.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The teenager in the quotation is from Manchester.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The article was written by a doctor.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Summarise the arguments for and against screen time mentioned in the text.",
+   "sample": "Against: screen time at night can cause sleep problems, sitting for long is unhealthy, and social media can cause stress and low self-esteem. For: what you do matters more than how long, apps can help you learn, and online contact can stop people feeling lonely, especially those who live far away or have disabilities."
+  },
+  {
+   "question": "Which of the tips would you like to try? Why?",
+   "sample": "I would like to turn off notifications during homework, because I often stop working when my phone buzzes. It would help me to concentrate and finish faster, so I would have more free time later."
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "title": "Panel Discussion: Is a Gap Year a Waste of Time?",
+ "grade": 10,
+ "listening": true,
+ "text": "Moderator: Good evening. After their final exams, more and more young people take a gap year before they start university or an apprenticeship. Tonight we're asking: is it a valuable experience – or just a long holiday? With me are Laura, who has just come back from a gap year, Mr Thomas, a university admissions officer, and Mrs Patel, a careers adviser. Laura, what did you do?\n\nLaura: I spent six months volunteering at a school in Ghana and then three months travelling in South America. Before that, I worked in a supermarket to save money. Honestly, I learned more in that year than in my last two years at school. I had to organise everything myself, deal with problems in a foreign language and live with very little money. And I finally found out what I want to study: education.\n\nModerator: Mr Thomas, do universities like students who take a gap year?\n\nMr Thomas: In general, yes – if the year is used well. Students who have taken a gap year are often more mature and more motivated. They know why they are at university. But \"used well\" is important. If someone spends the year sleeping late and playing video games, it doesn't help anyone.\n\nModerator: Mrs Patel, are there any risks?\n\nMrs Patel: There are a few. Some students find it hard to get back into studying after a year away. And a gap year abroad can be expensive – not every family can afford it, so it can become a privilege for richer students. I always say: a gap year doesn't have to mean travelling to the other side of the world. You can do an internship, a voluntary social year in Germany or work and save money.\n\nLaura: I agree. I paid for most of my trip myself, and the volunteering programme was partly funded. It's not only for rich kids.\n\nModerator: Final question to all of you: what makes a good gap year?\n\nMr Thomas: A plan. Know what you want to get out of it.\n\nMrs Patel: Something that challenges you – new skills, new people, new responsibilities.\n\nLaura: And openness. Say yes to things that scare you a little.\n\nModerator: Thank you all very much.",
+ "questions": [
+  {
+   "question": "What did Laura do during her gap year?",
+   "options": [
+    "She stayed at home",
+    "She volunteered in Ghana and travelled in South America",
+    "She studied in the USA",
+    "She worked in a bank"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did Laura find out during her year?",
+   "options": [
+    "That she wants to study education",
+    "That she hates travelling",
+    "That she wants to become a doctor",
+    "That she never wants to study"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "When do universities like gap years, according to Mr Thomas?",
+   "options": [
+    "Always",
+    "Never",
+    "If the year is used well",
+    "Only if students travel abroad"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Which risk does Mrs Patel mention?",
+   "options": [
+    "Students forget their language",
+    "A gap year abroad can be a privilege for richer students",
+    "Students become too mature",
+    "Universities refuse gap-year students"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Laura say makes a good gap year?",
+   "options": [
+    "Lots of money",
+    "Openness to new experiences",
+    "A good camera",
+    "Staying with friends"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Laura worked in a supermarket before her gap year.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Laura spent nine months in Ghana.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Mr Thomas works at a university.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Mrs Patel thinks a gap year must be spent abroad.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Laura paid for most of her trip herself.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Mr Thomas took a gap year himself.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Summarise the advantages and disadvantages of a gap year mentioned in the discussion.",
+   "sample": "Advantages: young people become more independent and mature, learn to solve problems, and often find out what they want to study, so they are more motivated. Disadvantages: some find it hard to start studying again, a gap year abroad can be expensive, and if it is not used well, it can be a waste of time."
+  },
+  {
+   "question": "Would you take a gap year? Explain your plans.",
+   "sample": "I would like to take a gap year because I am not sure yet what I want to study. I would work for a few months to save money and then do voluntary work abroad, for example in an environmental project. I think this would help me to become more independent and find out what really interests me."
+  }
+ ]
+}

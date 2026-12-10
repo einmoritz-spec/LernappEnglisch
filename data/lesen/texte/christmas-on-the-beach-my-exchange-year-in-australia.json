@@ -1,0 +1,123 @@
+{
+ "title": "Christmas on the Beach – My Exchange Year in Australia",
+ "grade": 9,
+ "text": "When I told my friends in Magdeburg that I was going to spend a year at a school in Brisbane, Australia, they were all jealous. \"Kangaroos, beaches, sunshine every day!\" they said. They were right about the beaches. But nobody had told me how hard the first weeks would be.\n\nMy host family, the Hendersons, were lovely. They had two kids, a dog called Bluey and a swimming pool in the garden. But on my first evening, I couldn't understand half of what they said. Australians speak fast and use lots of slang. When my host dad asked if I wanted to go to the \"servo\" to get some \"brekkie\", I just smiled and nodded. (A servo is a petrol station; brekkie is breakfast.)\n\nSchool was another shock. Everyone wore a uniform, including a hat for the sun, and lessons started at 8.30. But the subjects were more practical than at home: I took marine biology, cooking and drama. Teachers called us by our first names – and we were allowed to call some of them by theirs! At lunchtime, we ate outside, even in winter, because the temperature rarely went below twenty degrees.\n\nThe hardest part was feeling homesick. In October, my best friend sent me photos of the first snow in Magdeburg, and I cried for an hour. But slowly things changed. I joined the school surf club. I learned to say \"no worries\" instead of \"kein Problem\". I even started to like Vegemite, a dark salty spread that Australians love and most visitors hate.\n\nChristmas was the strangest day of the year. It was thirty-five degrees, we ate prawns on the beach, and Santa arrived on a surfboard. I missed my family, but I also realised how much I had grown up.\n\nMy advice to anyone thinking about an exchange year: go for it. It will be difficult, and you will feel lost sometimes. But you'll come back with a second family, a new language – and a much bigger view of the world.",
+ "questions": [
+  {
+   "question": "What did her friends in Magdeburg think about the exchange?",
+   "options": [
+    "They felt sorry for her",
+    "They were jealous",
+    "They were not interested",
+    "They wanted her to stay"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why couldn't she understand her host family at first?",
+   "options": [
+    "They spoke German",
+    "They spoke fast and used slang",
+    "They didn't talk to her",
+    "They had a strong Irish accent"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What was different about school?",
+   "options": [
+    "There were no uniforms",
+    "Subjects were more practical and teachers used first names",
+    "Lessons started at 7 am",
+    "Students ate inside"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What helped her to feel less homesick?",
+   "options": [
+    "Going home for a visit",
+    "Joining the surf club and getting used to life there",
+    "Calling her friends every day",
+    "Changing host families"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is her advice?",
+   "options": [
+    "Don't go abroad",
+    "Go for it, even if it is hard",
+    "Only go for two weeks",
+    "Go to Europe instead"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Her host family had a dog called Bluey.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "\"Servo\" means breakfast.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "She took marine biology at school.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "It often snowed in Brisbane in winter.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "She never liked Vegemite.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Her host mum was a teacher.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Describe three differences between school in Brisbane and in Germany mentioned in the text.",
+   "sample": "In Brisbane, all students wear a uniform including a sun hat. The subjects are more practical, for example marine biology, cooking and drama. Students call some teachers by their first names and eat lunch outside, even in winter."
+  },
+  {
+   "question": "Would you like to spend a year abroad? Explain why or why not.",
+   "sample": "I would like to spend a year abroad because I could improve my English, get to know a different culture and become more independent. On the other hand, I would miss my family and friends, and I might fall behind at school. But I think the experience would be worth it."
+  }
+ ]
+}

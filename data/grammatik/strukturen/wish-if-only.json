@@ -1,0 +1,518 @@
+{
+ "id": "wish-if-only",
+ "title": "wish und if only – Wünsche und Bedauern",
+ "grade": 10,
+ "explanation": "wish-if-only.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "Dreams",
+    "text": "I wish I ___ a dog, but my flat is too small. I also wish I ___ by the sea. Sometimes I wish I ___ older so that I could drive. And I wish I ___ play the guitar like my brother. Most of all, I wish my sister ___ stop taking my clothes!",
+    "blanks": [
+     [
+      "had"
+     ],
+     [
+      "lived"
+     ],
+     [
+      "were"
+     ],
+     [
+      "could"
+     ],
+     [
+      "would"
+     ]
+    ],
+    "words": [
+     "had",
+     "were",
+     "could",
+     "lived",
+     "would",
+     "have",
+     "can"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Regrets",
+    "text": "The exam was a disaster. I wish I ___ (study) more. If only I ___ (not stay) up so late! I wish I ___ (listen) to my teacher. Now I wish the holidays ___ (come) soon. And I wish I ___ (know) my results already.",
+    "blanks": [
+     [
+      "had studied",
+      "'d studied"
+     ],
+     [
+      "hadn't stayed",
+      "had not stayed"
+     ],
+     [
+      "had listened",
+      "'d listened"
+     ],
+     [
+      "would come"
+     ],
+     [
+      "knew"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "A Letter to My Younger Self",
+    "text": "Dear twelve-year-old me, I wish someone ___ (tell) me these things earlier. I wish I ___ (not worry) so much about what others thought. Right now I wish I ___ (be) braver. I wish people ___ (stop) judging each other online. And if only I ___ (can) give you a hug!",
+    "blanks": [
+     [
+      "had told",
+      "'d told"
+     ],
+     [
+      "hadn't worried",
+      "had not worried"
+     ],
+     [
+      "were",
+      "was"
+     ],
+     [
+      "would stop"
+     ],
+     [
+      "could"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "I wish I ___ (have) more free time.",
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "I wish I ___ (be) on holiday now.",
+     "answers": [
+      "were",
+      "was"
+     ]
+    },
+    {
+     "sentence": "I wish I ___ (can) fly.",
+     "answers": [
+      "could"
+     ]
+    },
+    {
+     "sentence": "I wish I ___ (not eat) so much cake yesterday.",
+     "answers": [
+      "hadn't eaten",
+      "had not eaten"
+     ]
+    },
+    {
+     "sentence": "I wish you ___ (stop) complaining!",
+     "answers": [
+      "would stop"
+     ]
+    },
+    {
+     "sentence": "If only I ___ (know) the answer!",
+     "answers": [
+      "knew"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I wish I ___ (live) in London.",
+     "answers": [
+      "lived"
+     ]
+    },
+    {
+     "sentence": "I wish I ___ (go) to the party last night.",
+     "answers": [
+      "had gone",
+      "'d gone"
+     ]
+    },
+    {
+     "sentence": "If only it ___ (stop) raining!",
+     "answers": [
+      "would stop"
+     ]
+    },
+    {
+     "sentence": "I wish I ___ (speak) French.",
+     "answers": [
+      "spoke",
+      "could speak"
+     ]
+    },
+    {
+     "sentence": "I wish I ___ (not say) that to her.",
+     "answers": [
+      "hadn't said",
+      "had not said"
+     ]
+    },
+    {
+     "sentence": "I wish my brother ___ (be) here.",
+     "answers": [
+      "were",
+      "was"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "Ich wünschte, ich hätte ein Fahrrad. → I wish I ___ a bike.",
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "Ich wünschte, ich wäre größer. → I wish I ___ taller.",
+     "answers": [
+      "were",
+      "was"
+     ]
+    },
+    {
+     "sentence": "Hätte ich doch nur zugehört! → If only I ___ !",
+     "answers": [
+      "had listened",
+      "'d listened"
+     ]
+    },
+    {
+     "sentence": "Ich wünschte, du würdest mich anrufen. → I wish you ___ me.",
+     "answers": [
+      "would call",
+      "would phone",
+      "would ring"
+     ]
+    },
+    {
+     "sentence": "Ich wünschte, ich könnte schwimmen. → I wish I ___ swim.",
+     "answers": [
+      "could"
+     ]
+    },
+    {
+     "sentence": "Ich wünschte, ich hätte den Bus nicht verpasst. → I wish I ___ the bus.",
+     "answers": [
+      "hadn't missed",
+      "had not missed"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Wenn ich doch nur mehr Geld hätte! → If only I ___ more money!",
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "Ich wünschte, es wäre Wochenende. → I wish it ___ the weekend.",
+     "answers": [
+      "were",
+      "was"
+     ]
+    },
+    {
+     "sentence": "Ich wünschte, die Nachbarn würden leiser sein. → I wish the neighbours ___ quieter.",
+     "answers": [
+      "would be"
+     ]
+    },
+    {
+     "sentence": "Ich wünschte, ich wäre gestern nicht so spät ins Bett gegangen. → I wish I ___ to bed so late yesterday.",
+     "answers": [
+      "hadn't gone",
+      "had not gone"
+     ]
+    },
+    {
+     "sentence": "Ich wünschte, ich wüsste, was ich tun soll. → I wish I ___ what to do.",
+     "answers": [
+      "knew"
+     ]
+    },
+    {
+     "sentence": "Ich hoffe, du hast Spaß. → I ___ you have fun.",
+     "answers": [
+      "hope"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Schreib einen Wunsch: I don't have a car. → I wish ___ .",
+     "answers": [
+      "I had a car"
+     ]
+    },
+    {
+     "sentence": "Schreib einen Wunsch: I can't play the piano. → I wish ___ .",
+     "answers": [
+      "I could play the piano"
+     ]
+    },
+    {
+     "sentence": "Schreib einen Wunsch: I didn't go to the concert. → I wish ___ .",
+     "answers": [
+      "I had gone to the concert",
+      "I'd gone to the concert"
+     ]
+    },
+    {
+     "sentence": "Schreib einen Wunsch: You always interrupt me. → I wish ___ .",
+     "answers": [
+      "you wouldn't interrupt me",
+      "you would stop interrupting me",
+      "you would not interrupt me"
+     ]
+    },
+    {
+     "sentence": "Schreib einen Wunsch: I am not good at maths. → I wish ___ .",
+     "answers": [
+      "I were good at maths",
+      "I was good at maths"
+     ]
+    },
+    {
+     "sentence": "Schreib einen Wunsch: I told him my secret. → I wish ___ .",
+     "answers": [
+      "I hadn't told him my secret",
+      "I had not told him my secret"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Schreib mit If only: I forgot her birthday. → ___ !",
+     "answers": [
+      "If only I hadn't forgotten her birthday",
+      "If only I had not forgotten her birthday",
+      "If only I had remembered her birthday"
+     ]
+    },
+    {
+     "sentence": "Schreib mit If only: It's raining. → ___ !",
+     "answers": [
+      "If only it would stop raining",
+      "If only it wasn't raining",
+      "If only it weren't raining"
+     ]
+    },
+    {
+     "sentence": "Korrigiere: I wish I have a sister. → ___",
+     "answers": [
+      "I wish I had a sister."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: I wish I would be famous. → ___",
+     "answers": [
+      "I wish I were famous.",
+      "I wish I was famous."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: I wish I didn't eat so much last night. → ___",
+     "answers": [
+      "I wish I hadn't eaten so much last night.",
+      "I wish I had not eaten so much last night."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: I wish you pass your exam. (realistisch) → ___",
+     "answers": [
+      "I hope you pass your exam."
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "Ich wünschte, ich hätte mehr Zeit für meine Hobbys. → ___",
+     "answers": [
+      "I wish I had more time for my hobbies."
+     ]
+    },
+    {
+     "sentence": "Hätte ich doch nur auf meine Eltern gehört! → ___",
+     "answers": [
+      "If only I had listened to my parents!",
+      "If only I'd listened to my parents!"
+     ]
+    },
+    {
+     "sentence": "Ich wünschte, du würdest aufhören, mich zu ärgern. → ___",
+     "answers": [
+      "I wish you would stop annoying me.",
+      "I wish you'd stop annoying me."
+     ]
+    },
+    {
+     "sentence": "Ich wünschte, ich könnte die Zeit zurückdrehen. → ___",
+     "answers": [
+      "I wish I could turn back time.",
+      "I wish I could turn back the clock."
+     ]
+    },
+    {
+     "sentence": "Ich wünschte, ich wäre nicht so schüchtern. → ___",
+     "answers": [
+      "I wish I weren't so shy.",
+      "I wish I wasn't so shy.",
+      "I wish I were not so shy."
+     ]
+    },
+    {
+     "sentence": "Ich wünschte, wir hätten den Zug nicht verpasst. → ___",
+     "answers": [
+      "I wish we hadn't missed the train.",
+      "I wish we had not missed the train."
+     ]
+    }
+   ]
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "I wish I ___ more money.",
+     "options": [
+      "have",
+      "had",
+      "would have"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I wish I ___ harder for the test last week.",
+     "options": [
+      "studied",
+      "had studied",
+      "would study"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I wish you ___ so loud!",
+     "options": [
+      "aren't",
+      "weren't being",
+      "wouldn't be"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "If only I ___ swim!",
+     "options": [
+      "can",
+      "could",
+      "would"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I wish I ___ a bit taller.",
+     "options": [
+      "would be",
+      "were",
+      "am"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ you have a nice holiday.",
+     "options": [
+      "wish",
+      "hope",
+      "would"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "She wishes she ___ that dress. It was a mistake.",
+     "options": [
+      "didn't buy",
+      "hadn't bought",
+      "wouldn't buy"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I wish it ___ stop raining.",
+     "options": [
+      "will",
+      "would",
+      "had"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "If only I ___ his phone number! I can't call him.",
+     "options": [
+      "have",
+      "had",
+      "would have"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He wishes he ___ to the party last night.",
+     "options": [
+      "went",
+      "had gone",
+      "would go"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence expresses regret about the past?",
+     "options": [
+      "I wish I knew.",
+      "I wish I had known.",
+      "I wish I would know."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I wish my neighbours ___ their music down.",
+     "options": [
+      "turn",
+      "would turn",
+      "had turned"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

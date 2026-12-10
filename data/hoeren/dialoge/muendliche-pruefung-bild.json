@@ -1,0 +1,82 @@
+{
+ "title": "Mündliche Prüfung: über ein Bild sprechen",
+ "type": "dialog",
+ "grade": 11,
+ "sets": [
+  {
+   "title": "Mündliche Prüfung: über ein Bild sprechen",
+   "situation": "In der mündlichen Prüfung sollst du ein Foto beschreiben und mit dem Prüfer darüber diskutieren. Das Foto zeigt Jugendliche, die bei einer Klimademo Plakate hochhalten.",
+   "lines": [
+    {
+     "who": "Examiner",
+     "text": "Could you describe the photo for us, please?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "The photo shows a group of young people at a climate protest. In the foreground, two girls are holding up a sign that says \"There is no Planet B\".",
+      "There are people. They have a sign. It is a demo.",
+      "On the photo I see that there are many young people who demonstrating."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Examiner",
+     "text": "What do you think the atmosphere is like?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "The atmosphere seems determined but positive – most of them are smiling and shouting.",
+      "Good.",
+      "I think the atmosphere is very loud and the people are angry about everything."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Examiner",
+     "text": "Do you think protests like this can change anything?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "To some extent, yes. They have raised awareness of climate change. On the other hand, real change depends on political decisions.",
+      "Yes, absolutely, always.",
+      "No. Protests are useless because nobody listens to children."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Examiner",
+     "text": "Some people say students should protest at weekends, not during school time. What's your view?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I can understand that argument. However, protesting during school time gets more attention, which is exactly the point.",
+      "I don't agree. Next question, please.",
+      "Students must protest when they want."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Examiner",
+     "text": "Have you ever taken part in a protest yourself?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, I went to one in Magdeburg last year. It was a great experience, although I'm not sure it changed much.",
+      "No.",
+      "Yes, I have been at one last year."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Examiner",
+     "text": "Thank you, that's all."
+    }
+   ]
+  }
+ ]
+}

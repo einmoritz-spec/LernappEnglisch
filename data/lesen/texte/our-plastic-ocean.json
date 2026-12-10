@@ -1,0 +1,123 @@
+{
+ "title": "Our Plastic Ocean",
+ "grade": 9,
+ "text": "Every year, millions of tonnes of plastic end up in the world's oceans – the equivalent of a rubbish truck full of plastic being emptied into the sea every minute. Plastic bags, bottles, fishing nets and tiny pieces of plastic float on the surface, sink to the bottom or wash up on beaches, even on remote islands where no humans live.\n\nPlastic is a problem because it does not disappear. A plastic bottle can take around 450 years to break down, and even then it does not really go away: it breaks into smaller and smaller pieces called microplastics. These pieces are eaten by fish, seabirds and turtles, which often mistake plastic bags for jellyfish. Many animals die because their stomachs are full of plastic that they cannot digest. Microplastics have even been found in tap water, sea salt and human blood.\n\nOcean currents collect floating rubbish in huge areas. The best-known of these is the Great Pacific Garbage Patch between California and Hawaii. It is not a solid island you could walk on, but a gigantic \"soup\" of plastic pieces spread over an area several times the size of Germany.\n\nSome people are trying to clean up the mess. In 2013, an eighteen-year-old Dutch student, Boyan Slat, founded The Ocean Cleanup, an organisation that develops systems to catch plastic in the ocean and in rivers before it reaches the sea. Other projects pay fishermen to bring back plastic they find in their nets.\n\nBut experts agree that cleaning up is not enough. The most important thing is to stop plastic from reaching the sea in the first place. Many countries have banned plastic bags, straws and other single-use products. Better recycling and waste collection are needed, especially in fast-growing countries in Asia and Africa. And each of us can help: by carrying a reusable bottle and bag, avoiding products with lots of packaging and never leaving rubbish on the beach.\n\nAs one ocean scientist put it: \"We can't clean the ocean with a mop while the tap is still running.\"",
+ "questions": [
+  {
+   "question": "How much plastic enters the ocean, according to the comparison?",
+   "options": [
+    "One bottle a day",
+    "A rubbish truck full every minute",
+    "One truck a year",
+    "Nobody knows"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why is plastic so dangerous for sea animals?",
+   "options": [
+    "It is too heavy",
+    "They eat it and cannot digest it",
+    "It is hot",
+    "It makes the water warmer"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is the Great Pacific Garbage Patch?",
+   "options": [
+    "A solid island of plastic",
+    "A huge area where plastic pieces collect",
+    "A recycling factory",
+    "A beach in Hawaii"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Who is Boyan Slat?",
+   "options": [
+    "A fisherman",
+    "A Dutch student who founded The Ocean Cleanup",
+    "A politician",
+    "A marine biologist from Hawaii"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the scientist's quotation mean?",
+   "options": [
+    "We need more mops",
+    "We must stop plastic from getting into the sea first",
+    "Cleaning is useless",
+    "Tap water is dirty"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Plastic has been found on islands where no people live.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "A plastic bottle breaks down in about 45 years.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Turtles sometimes think plastic bags are jellyfish.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "You can walk on the Great Pacific Garbage Patch.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The Ocean Cleanup was founded in 2013.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Boyan Slat studied marine biology.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain what microplastics are and why they are a problem.",
+   "sample": "Microplastics are very small pieces of plastic that form when larger plastic objects break down. They are a problem because animals eat them, and they have been found in tap water, sea salt and even human blood, so they can end up in our bodies."
+  },
+  {
+   "question": "What can young people do against plastic pollution? Give at least three ideas.",
+   "sample": "Young people can carry reusable bottles and bags, avoid products with a lot of packaging and take part in beach or river clean-ups. They can also tell others about the problem on social media and ask their school to stop selling drinks in plastic bottles."
+  }
+ ]
+}

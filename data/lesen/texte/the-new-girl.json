@@ -1,0 +1,123 @@
+{
+ "title": "The New Girl",
+ "grade": 8,
+ "text": "Nobody wanted to sit next to the new girl. Her name was Zara, she had arrived from Glasgow in the middle of the school year, and she had an accent that made some of the boys in 8B laugh every time she answered a question. By the end of her first week, she ate her lunch alone in the library.\n\nEllie noticed, of course. She sat two rows behind Zara in maths, and she saw how Zara's shoulders went up whenever someone whispered. But Ellie had her own group – Hannah, Priya and Sophie – and they had been friends since primary school. On Thursday, when Ellie said, \"Maybe we could ask the new girl to sit with us?\", Hannah rolled her eyes. \"Why? She's weird. She doesn't even talk.\"\n\n\"Maybe she doesn't talk because nobody talks to her,\" Ellie said. Hannah shrugged and changed the subject.\n\nThe next day, the class had to work in pairs on a science project. Mr Ahmed read out the names. \"Ellie and … Zara.\" A few people giggled. Ellie felt her face go hot. Then she picked up her bag and walked over.\n\nAt first, Zara hardly said a word. But when Ellie admitted that she had no idea how to build a model volcano, Zara smiled for the first time. \"My dad's a geologist,\" she said. \"I've built about six of them.\" By the end of the lesson, they had planned the whole project – and Ellie had found out that Zara played the drums, loved horror films and missed her best friend in Glasgow terribly.\n\nOn Monday, Ellie walked into the canteen with her tray and stopped. Hannah, Priya and Sophie were waving at her from their usual table. Zara was sitting alone by the window.\n\nEllie took a deep breath. Then she went to the window and sat down. \"Is this seat free?\"\n\nTen minutes later, Priya came over too.",
+ "questions": [
+  {
+   "question": "Why did some boys laugh at Zara?",
+   "options": [
+    "Because of her clothes",
+    "Because of her accent",
+    "Because she was late",
+    "Because of her marks"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does Hannah react to Ellie's idea?",
+   "options": [
+    "She agrees immediately",
+    "She rejects it",
+    "She asks Zara herself",
+    "She tells the teacher"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does Ellie feel when she is paired with Zara?",
+   "options": [
+    "Angry",
+    "Embarrassed at first",
+    "Bored",
+    "Excited"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Ellie find out about Zara?",
+   "options": [
+    "She hates science",
+    "Her dad is a geologist and she plays the drums",
+    "She wants to go back to Glasgow tomorrow",
+    "She has many friends"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the ending suggest?",
+   "options": [
+    "Ellie loses all her friends",
+    "Ellie's courage encourages others to include Zara",
+    "Zara leaves the school",
+    "Hannah becomes Zara's best friend"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Zara came from Glasgow.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Zara ate lunch in the library.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Ellie, Hannah, Priya and Sophie met at secondary school.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Mr Ahmed is a maths teacher.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Zara had built model volcanoes before.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "On Monday, Ellie sat with her old friends.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Describe how Ellie changes in the story.",
+   "sample": "At the beginning, Ellie notices that Zara is lonely but stays with her group. She suggests including Zara, but gives up when Hannah disagrees. After working with Zara, she gets to know her and finally has the courage to sit with her in the canteen, even though her friends are waiting for her."
+  },
+  {
+   "question": "\"Maybe she doesn't talk because nobody talks to her.\" Explain what Ellie means and say what you think about it.",
+   "sample": "Ellie means that Zara is not weird but shy and lonely, because nobody has given her a chance. I agree: people who are new often seem quiet because they feel unwelcome. If you talk to them, you often find out that they are interesting."
+  }
+ ]
+}

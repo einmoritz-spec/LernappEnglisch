@@ -1,0 +1,124 @@
+{
+ "title": "Interview: A Day in the Life of a Paramedic",
+ "grade": 9,
+ "listening": true,
+ "text": "Interviewer: Welcome to \"Career Corner\". Today I'm talking to Amara, who works as a paramedic in London. Amara, what exactly does a paramedic do?\n\nAmara: We're the people who come in the ambulance when you call 999. We treat patients at the scene – after accidents, heart attacks, falls, all kinds of emergencies – and decide whether they need to go to hospital. Basically, we bring the emergency department to the patient.\n\nInterviewer: What does a typical shift look like?\n\nAmara: There's no such thing as a typical shift! We work twelve-hour shifts, day or night. Some days I have eight or nine calls; on a busy night it can be more. One call might be an elderly lady who has fallen at home, the next a teenager who has had an allergic reaction, and the next a serious car crash on the motorway.\n\nInterviewer: That sounds stressful.\n\nAmara: It can be. You have to stay calm when everyone around you is panicking. And some situations stay with you. But we talk about difficult jobs as a team, and that really helps. The best moments are when you know that what you did made a real difference – like when a patient whose heart had stopped comes to the station months later to say thank you.\n\nInterviewer: How did you become a paramedic?\n\nAmara: I did A levels in biology and chemistry and then a three-year university degree in paramedic science. A lot of the training is practical – you spend months working on ambulances with experienced paramedics. You also need a driving licence, of course.\n\nInterviewer: What skills do you need?\n\nAmara: Good communication is probably the most important thing. You have to explain things to frightened patients and their families and work closely with doctors, nurses and the police. You need to be physically fit – you carry heavy equipment and sometimes patients down narrow stairs. And you need to be able to make quick decisions.\n\nInterviewer: Any advice for young people who are interested?\n\nAmara: Do a first aid course – it's useful anyway. Try to get some work experience in care or with an ambulance service. And ask yourself honestly if you can cope with stress and long hours. If you can, it's the best job in the world.",
+ "questions": [
+  {
+   "question": "What is the main job of a paramedic?",
+   "options": [
+    "To work in an office",
+    "To treat patients at the scene of an emergency",
+    "To drive taxis",
+    "To teach first aid"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How long are Amara's shifts?",
+   "options": [
+    "Six hours",
+    "Eight hours",
+    "Twelve hours",
+    "Twenty-four hours"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What helps Amara deal with difficult experiences?",
+   "options": [
+    "Talking about them as a team",
+    "Going on holiday",
+    "Ignoring them",
+    "Changing jobs"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What did Amara study?",
+   "options": [
+    "Medicine for six years",
+    "Paramedic science at university",
+    "Nursing at night school",
+    "Nothing – she learned on the job"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which skill does she call the most important?",
+   "options": [
+    "Driving fast",
+    "Good communication",
+    "Speaking languages",
+    "Computer skills"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "In Britain, the emergency number is 999.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Amara only works during the day.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Some patients come back to say thank you.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Amara studied biology and chemistry at A level.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Paramedics never have to carry heavy things.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Amara has worked as a paramedic for ten years.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Describe the positive and negative sides of Amara's job.",
+   "sample": "Positive: the work is varied, and paramedics can make a real difference and even save lives, which is very rewarding. Negative: the shifts are long, at day or night, the job can be very stressful, and some difficult situations stay in your mind."
+  },
+  {
+   "question": "Could you imagine doing this job? Give reasons.",
+   "sample": "I could imagine it because I am interested in medicine and like helping people. I also like that every day is different. However, I am not sure if I could cope with the stress and with seeing people who are badly hurt, so I would first do a first aid course and some work experience."
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "title": "Podcast: English Around the World",
+ "grade": 9,
+ "listening": true,
+ "text": "Host: Hello and welcome to \"Word Up\", the podcast about language. I'm Ben, and today my guest is linguist Dr Priya Nair. Priya, how many people actually speak English?\n\nPriya: It depends how you count, but around one and a half billion people speak English to some degree. Only about 400 million of them are native speakers. So most English speakers in the world today learned it as a second or foreign language – just like your listeners in Germany.\n\nHost: Why has English become so important?\n\nPriya: There are two main historical reasons. First, the British Empire, which spread English to North America, Australia, India, parts of Africa and many other places. Second, the rise of the USA as an economic and cultural superpower in the twentieth century – think of Hollywood, pop music and later the internet. Today English is the language of international business, science and air traffic control.\n\nHost: But English isn't the same everywhere, right?\n\nPriya: Not at all! There are many varieties. In India, English is an official language, and Indian English has its own words – for example, people say \"prepone\" as the opposite of \"postpone\". In Singapore, people speak a variety called Singlish, which mixes English with Chinese and Malay. You might hear someone say, \"Can or not?\" meaning \"Is that possible?\" And of course there are big differences between British and American English – \"flat\" and \"apartment\", \"lift\" and \"elevator\".\n\nHost: Is one variety more correct than the others?\n\nPriya: Linguists would say no. Every variety follows its own rules. Of course, at school it makes sense to learn one standard, but it's important to understand that a Nigerian or an Australian speaking English isn't making mistakes – they're speaking their English.\n\nHost: Some people worry that English is pushing out other languages.\n\nPriya: That's a real concern. Many small languages are disappearing, and English is one of the reasons. On the other hand, English allows people from completely different backgrounds to communicate. The best solution is to be bilingual – keep your own language and use English as a bridge.\n\nHost: Priya Nair, thank you!",
+ "questions": [
+  {
+   "question": "How many people speak English as a native language?",
+   "options": [
+    "About 1.5 billion",
+    "About 400 million",
+    "About 100 million",
+    "About 4 billion"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which is one of the historical reasons for the spread of English?",
+   "options": [
+    "The Roman Empire",
+    "The British Empire",
+    "The Olympic Games",
+    "The European Union"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does \"prepone\" mean in Indian English?",
+   "options": [
+    "To cancel",
+    "To move to an earlier time",
+    "To repeat",
+    "To postpone"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is Priya's view of different varieties of English?",
+   "options": [
+    "Only British English is correct",
+    "Every variety follows its own rules",
+    "American English is the best",
+    "Varieties should be banned"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What solution does she suggest for small languages?",
+   "options": [
+    "Everyone should only speak English",
+    "People should be bilingual",
+    "English should be banned",
+    "Nobody should learn English"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Most English speakers learned it as a second or foreign language.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "English is used in air traffic control.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Singlish mixes English with French.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "\"Lift\" is the American word for \"elevator\".",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Priya thinks a Nigerian speaking English makes mistakes.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Priya speaks five languages.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain why English has become a global language.",
+   "sample": "English became a global language because the British Empire spread it to many parts of the world, and later the USA became an economic and cultural superpower, spreading English through films, music and the internet. Today it is the main language of business, science and air traffic control."
+  },
+  {
+   "question": "\"Keep your own language and use English as a bridge.\" Comment on this statement.",
+   "sample": "I agree with this statement. English is very useful for communicating with people all over the world, for studying and for work. However, our own language is part of our culture and identity, and it would be a loss if smaller languages disappeared. Being bilingual combines both advantages."
+  }
+ ]
+}

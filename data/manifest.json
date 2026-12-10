@@ -357,6 +357,32 @@
        "n": 14
       },
       {
+       "id": "reflexivpronomen",
+       "title": "myself, yourself … und each other",
+       "grade": 6,
+       "type": "topic",
+       "file": "grammatik/satzbau/reflexivpronomen.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
+      {
+       "id": "fragewoerter",
+       "title": "Fragewörter und Fragen mit Präposition",
+       "grade": 6,
+       "type": "topic",
+       "file": "grammatik/satzbau/fragewoerter.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
+      {
        "id": "adverbien",
        "title": "Adverbien",
        "grade": 7,
@@ -399,6 +425,19 @@
        "n": 14
       },
       {
+       "id": "too-enough-so-such",
+       "title": "too, enough, so, such – zu, genug, so",
+       "grade": 7,
+       "type": "topic",
+       "file": "grammatik/satzbau/too-enough-so-such.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
+      {
        "id": "relativsaetze",
        "title": "Relativsätze",
        "grade": 8,
@@ -427,11 +466,37 @@
        "n": 14
       },
       {
+       "id": "both-either-neither",
+       "title": "both, either, neither – beide, einer von beiden, keiner",
+       "grade": 8,
+       "type": "topic",
+       "file": "grammatik/satzbau/both-either-neither.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
+      {
        "id": "relativsaetze-defining",
        "title": "Relativsätze – defining, non-defining, contact clauses",
        "grade": 9,
        "type": "topic",
        "file": "grammatik/satzbau/relativsaetze-defining.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
+      {
+       "id": "although-despite",
+       "title": "although, despite, however – Gegensätze ausdrücken",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/satzbau/although-despite.json",
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
@@ -551,6 +616,19 @@
        "n": 14
       },
       {
+       "id": "make-let-have",
+       "title": "make, let, have, get – jemanden etwas tun lassen",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/strukturen/make-let-have.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
+      {
        "id": "conditional-3",
        "title": "if-Sätze Typ III",
        "grade": 9,
@@ -619,6 +697,19 @@
         "mehr": 2
        },
        "n": 14
+      },
+      {
+       "id": "wish-if-only",
+       "title": "wish und if only – Wünsche und Bedauern",
+       "grade": 10,
+       "type": "topic",
+       "file": "grammatik/strukturen/wish-if-only.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
       },
       {
        "id": "partizipien",
@@ -1520,6 +1611,30 @@
        "n": 2
       },
       {
+       "id": "a-windmill-made-of-scrap",
+       "title": "A Windmill Made of Scrap",
+       "grade": 8,
+       "type": "text",
+       "file": "lesen/texte/a-windmill-made-of-scrap.json",
+       "n": 2
+      },
+      {
+       "id": "the-new-girl",
+       "title": "The New Girl",
+       "grade": 8,
+       "type": "text",
+       "file": "lesen/texte/the-new-girl.json",
+       "n": 2
+      },
+      {
+       "id": "how-much-screen-time-is-too-much",
+       "title": "How Much Screen Time Is Too Much?",
+       "grade": 8,
+       "type": "text",
+       "file": "lesen/texte/how-much-screen-time-is-too-much.json",
+       "n": 2
+      },
+      {
        "id": "young-people-and-climate-change",
        "title": "Young People and Climate Change",
        "grade": 9,
@@ -1544,6 +1659,30 @@
        "n": 2
       },
       {
+       "id": "malala-the-girl-who-spoke-up",
+       "title": "Malala – The Girl Who Spoke Up",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/malala-the-girl-who-spoke-up.json",
+       "n": 2
+      },
+      {
+       "id": "christmas-on-the-beach-my-exchange-year-in-australia",
+       "title": "Christmas on the Beach – My Exchange Year in Australia",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/christmas-on-the-beach-my-exchange-year-in-australia.json",
+       "n": 2
+      },
+      {
+       "id": "our-plastic-ocean",
+       "title": "Our Plastic Ocean",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/our-plastic-ocean.json",
+       "n": 2
+      },
+      {
        "id": "the-rise-of-social-media",
        "title": "The Rise of Social Media",
        "grade": 10,
@@ -1565,6 +1704,30 @@
        "grade": 10,
        "type": "text",
        "file": "lesen/texte/is-space-tourism-worth-it.json",
+       "n": 2
+      },
+      {
+       "id": "votes-at-16-ready-or-not",
+       "title": "Votes at 16 – Ready or Not?",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/votes-at-16-ready-or-not.json",
+       "n": 2
+      },
+      {
+       "id": "the-speech",
+       "title": "The Speech",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/the-speech.json",
+       "n": 2
+      },
+      {
+       "id": "sugar-tax-sweet-success-or-nanny-state",
+       "title": "Sugar Tax – Sweet Success or Nanny State?",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/sugar-tax-sweet-success-or-nanny-state.json",
        "n": 2
       },
       {
@@ -1933,6 +2096,22 @@
        "n": 3
       },
       {
+       "id": "radio-phone-in-how-much-pocket-money",
+       "title": "Radio Phone-In: How Much Pocket Money?",
+       "grade": 8,
+       "type": "text",
+       "file": "hoeren/texte/radio-phone-in-how-much-pocket-money.json",
+       "n": 3
+      },
+      {
+       "id": "tour-guide-edinburgh-castle",
+       "title": "Tour Guide: Edinburgh Castle",
+       "grade": 8,
+       "type": "text",
+       "file": "hoeren/texte/tour-guide-edinburgh-castle.json",
+       "n": 3
+      },
+      {
        "id": "an-interview-about-part-time-jobs",
        "title": "An Interview About Part-Time Jobs",
        "grade": 9,
@@ -1957,6 +2136,22 @@
        "n": 3
       },
       {
+       "id": "interview-a-day-in-the-life-of-a-paramedic",
+       "title": "Interview: A Day in the Life of a Paramedic",
+       "grade": 9,
+       "type": "text",
+       "file": "hoeren/texte/interview-a-day-in-the-life-of-a-paramedic.json",
+       "n": 3
+      },
+      {
+       "id": "podcast-english-around-the-world",
+       "title": "Podcast: English Around the World",
+       "grade": 9,
+       "type": "text",
+       "file": "hoeren/texte/podcast-english-around-the-world.json",
+       "n": 3
+      },
+      {
        "id": "debate-votes-at-sixteen",
        "title": "Debate: Votes at Sixteen?",
        "grade": 10,
@@ -1978,6 +2173,22 @@
        "grade": 10,
        "type": "text",
        "file": "hoeren/texte/radio-feature-a-four-day-school-week.json",
+       "n": 3
+      },
+      {
+       "id": "panel-discussion-is-a-gap-year-a-waste-of-time",
+       "title": "Panel Discussion: Is a Gap Year a Waste of Time?",
+       "grade": 10,
+       "type": "text",
+       "file": "hoeren/texte/panel-discussion-is-a-gap-year-a-waste-of-time.json",
+       "n": 3
+      },
+      {
+       "id": "radio-report-street-art-in-bristol",
+       "title": "Radio Report: Street Art in Bristol",
+       "grade": 10,
+       "type": "text",
+       "file": "hoeren/texte/radio-report-street-art-in-bristol.json",
        "n": 3
       },
       {
@@ -2058,6 +2269,33 @@
      "id": "dialoge",
      "title": "Dialoge",
      "entries": [
+      {
+       "id": "im-restaurant",
+       "title": "Im Restaurant bestellen",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 6,
+       "file": "hoeren/dialoge/im-restaurant.json",
+       "n": 1
+      },
+      {
+       "id": "gastfamilie-ankunft",
+       "title": "Ankunft bei der Gastfamilie",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 9,
+       "file": "hoeren/dialoge/gastfamilie-ankunft.json",
+       "n": 1
+      },
+      {
+       "id": "muendliche-pruefung-bild",
+       "title": "Mündliche Prüfung: über ein Bild sprechen",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 11,
+       "file": "hoeren/dialoge/muendliche-pruefung-bild.json",
+       "n": 1
+      },
       {
        "id": "redemittel-muendlich",
        "title": "Redemittel – mündliche Prüfung",
@@ -2197,12 +2435,39 @@
        "n": 1
       },
       {
+       "id": "diktat-relativsaetze-conditionals",
+       "title": "Relativsätze und if-Sätze",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/diktat-relativsaetze-conditionals.json",
+       "grade": 9,
+       "n": 1
+      },
+      {
        "id": "nachrichten-diktat",
        "title": "Nachrichten – Passiv und Zahlen",
        "type": "exercise",
        "format": "dictation",
        "file": "hoeren/diktat/nachrichten-diktat.json",
        "grade": 10,
+       "n": 1
+      },
+      {
+       "id": "diktat-oberstufe-gesellschaft",
+       "title": "Gesellschaft und Politik",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/diktat-oberstufe-gesellschaft.json",
+       "grade": 11,
+       "n": 1
+      },
+      {
+       "id": "diktat-oberstufe-wissenschaft",
+       "title": "Wissenschaft und Ethik",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/diktat-oberstufe-wissenschaft.json",
+       "grade": 12,
        "n": 1
       }
      ]
@@ -2607,6 +2872,14 @@
        "grade": 7,
        "type": "open",
        "file": "schreiben/mediation/veranstaltungsplakat-uebertragen.json",
+       "n": 1
+      },
+      {
+       "id": "mediation-schulhof-regeln",
+       "title": "Pausenregeln für den Austauschschüler",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/mediation/mediation-schulhof-regeln.json",
        "n": 1
       },
       {

@@ -1,0 +1,519 @@
+{
+ "id": "both-either-neither",
+ "title": "both, either, neither – beide, einer von beiden, keiner",
+ "grade": 8,
+ "explanation": "both-either-neither.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "Twins",
+    "text": "Sam and Max are twins. ___ of them have red hair. ___ of them likes football – they ___ prefer music. On Saturdays they can ___ go to the cinema or play in their band. Their mum says: \"___ Sam ___ Max ever tidies their room!\"",
+    "blanks": [
+     [
+      "Both"
+     ],
+     [
+      "Neither"
+     ],
+     [
+      "both"
+     ],
+     [
+      "either"
+     ],
+     [
+      "Neither"
+     ],
+     [
+      "nor"
+     ]
+    ],
+    "words": [
+     "Both",
+     "either",
+     "Neither",
+     "both",
+     "neither",
+     "nor",
+     "all",
+     "none"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Choosing a Holiday",
+    "text": "We had two options: Spain or Scotland. ___ places sounded great. Mum said, \"We can go to ___ – I don't mind.\" Dad didn't want to fly, and ___ did I. So we chose Scotland. I hadn't been there before, and my sister hadn't ___. In the end, we were ___ happy with the choice.",
+    "blanks": [
+     [
+      "Both"
+     ],
+     [
+      "either"
+     ],
+     [
+      "neither"
+     ],
+     [
+      "either"
+     ],
+     [
+      "both"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "A Difficult Decision",
+    "text": "Lena got two job offers. ___ of them was perfect. The first paid well, but she would have to move; the second was close, but the salary was low. She could ___ take the money ___ stay near her family. \"___ jobs have advantages,\" her father said. Lena couldn't decide, and ___ could her friends.",
+    "blanks": [
+     [
+      "Neither"
+     ],
+     [
+      "either"
+     ],
+     [
+      "or"
+     ],
+     [
+      "Both"
+     ],
+     [
+      "neither"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "___ my parents are teachers. (beide)",
+     "answers": [
+      "Both"
+     ]
+    },
+    {
+     "sentence": "I don't like ___ of these songs. (keines – mit don't)",
+     "answers": [
+      "either"
+     ]
+    },
+    {
+     "sentence": "___ of the answers is right. (keine von beiden)",
+     "answers": [
+      "Neither"
+     ]
+    },
+    {
+     "sentence": "You can take ___ seat. (irgendeinen von beiden)",
+     "answers": [
+      "either"
+     ]
+    },
+    {
+     "sentence": "I like ___ tea and coffee. (sowohl … als auch)",
+     "answers": [
+      "both"
+     ]
+    },
+    {
+     "sentence": "___ Tom nor Lisa was at school. (weder)",
+     "answers": [
+      "Neither"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "We can ___ walk or cycle. (entweder)",
+     "answers": [
+      "either"
+     ]
+    },
+    {
+     "sentence": "___ of us can swim. (wir beide)",
+     "answers": [
+      "Both"
+     ]
+    },
+    {
+     "sentence": "\"I love chocolate.\" – \"So ___ I.\"",
+     "answers": [
+      "do"
+     ]
+    },
+    {
+     "sentence": "\"I can't dance.\" – \"Neither ___ I.\"",
+     "answers": [
+      "can"
+     ]
+    },
+    {
+     "sentence": "\"I don't eat meat.\" – \"I don't ___ .\"",
+     "answers": [
+      "either"
+     ]
+    },
+    {
+     "sentence": "\"I'm tired.\" – \"So ___ I.\"",
+     "answers": [
+      "am"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "Beide Filme waren gut. → ___ films were good.",
+     "answers": [
+      "Both"
+     ]
+    },
+    {
+     "sentence": "Keiner von beiden kam. → ___ of them came.",
+     "answers": [
+      "Neither"
+     ]
+    },
+    {
+     "sentence": "Du kannst einen von beiden nehmen. → You can take ___ of them.",
+     "answers": [
+      "either"
+     ]
+    },
+    {
+     "sentence": "Ich mag weder Äpfel noch Birnen. → I like ___ apples ___ pears.",
+     "blanks": [
+      [
+       "neither"
+      ],
+      [
+       "nor"
+      ]
+     ]
+    },
+    {
+     "sentence": "Entweder du hilfst mir oder ich gehe. → ___ you help me ___ I'll leave.",
+     "blanks": [
+      [
+       "Either"
+      ],
+      [
+       "or"
+      ]
+     ]
+    },
+    {
+     "sentence": "Sie spricht sowohl Englisch als auch Französisch. → She speaks ___ English ___ French.",
+     "blanks": [
+      [
+       "both"
+      ],
+      [
+       "and"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "„Ich war noch nie in London.“ – „Ich auch nicht.“ → \"I've never been to London.\" – \"___ have I.\"",
+     "answers": [
+      "Neither",
+      "Nor"
+     ]
+    },
+    {
+     "sentence": "„Ich habe Hunger.“ – „Ich auch.“ → \"I'm hungry.\" – \"So ___ I.\"",
+     "answers": [
+      "am"
+     ]
+    },
+    {
+     "sentence": "„Er kann nicht kochen.“ – „Sie auch nicht.“ → \"He can't cook.\" – \"Neither ___ she.\"",
+     "answers": [
+      "can"
+     ]
+    },
+    {
+     "sentence": "„Wir gehen morgen.“ – „Wir auch.“ → \"We're going tomorrow.\" – \"So ___ we.\"",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "Keines der beiden Hotels war billig. → Neither hotel ___ cheap.",
+     "answers": [
+      "was"
+     ]
+    },
+    {
+     "sentence": "Beide sind richtig. → Both ___ right.",
+     "answers": [
+      "are"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Schreib neu mit neither … nor: Tom didn't call. Anna didn't call. → ___ called.",
+     "answers": [
+      "Neither Tom nor Anna"
+     ]
+    },
+    {
+     "sentence": "Schreib neu mit both … and: Lisa plays the piano. Her brother plays the piano. → ___ play the piano.",
+     "answers": [
+      "Both Lisa and her brother"
+     ]
+    },
+    {
+     "sentence": "Schreib neu mit either … or: We can watch a film. Or we can play a game. → We can ___ .",
+     "answers": [
+      "either watch a film or play a game"
+     ]
+    },
+    {
+     "sentence": "Schreib neu mit neither of: I didn't like the first book. I didn't like the second book. → I liked ___ .",
+     "answers": [
+      "neither of the books",
+      "neither of them",
+      "neither book"
+     ]
+    },
+    {
+     "sentence": "Reagiere: \"I didn't understand the question.\" – Ich auch nicht. → ___",
+     "answers": [
+      "Neither did I.",
+      "Nor did I.",
+      "Me neither.",
+      "I didn't either."
+     ]
+    },
+    {
+     "sentence": "Reagiere: \"I've finished my homework.\" – Ich auch. → ___",
+     "answers": [
+      "So have I.",
+      "Me too."
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Reagiere: \"I won't go to the party.\" – Ich auch nicht. → ___",
+     "answers": [
+      "Neither will I.",
+      "Nor will I.",
+      "Me neither.",
+      "I won't either."
+     ]
+    },
+    {
+     "sentence": "Reagiere: \"I was really tired yesterday.\" – Ich auch. → ___",
+     "answers": [
+      "So was I.",
+      "Me too."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: Neither of my friends don't like football. → ___",
+     "answers": [
+      "Neither of my friends likes football."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: I don't like horror films too. → ___",
+     "answers": [
+      "I don't like horror films either."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: Both of them is from Ireland. → ___",
+     "answers": [
+      "Both of them are from Ireland."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: You can either have tea and coffee. → ___",
+     "answers": [
+      "You can either have tea or coffee.",
+      "You can have either tea or coffee."
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "Weder meine Mutter noch mein Vater spricht Englisch. → ___",
+     "answers": [
+      "Neither my mother nor my father speaks English."
+     ]
+    },
+    {
+     "sentence": "Wir können entweder heute oder morgen gehen. → ___",
+     "answers": [
+      "We can go either today or tomorrow.",
+      "We can either go today or tomorrow."
+     ]
+    },
+    {
+     "sentence": "Beide meiner Großeltern leben in Wales. → ___",
+     "answers": [
+      "Both my grandparents live in Wales.",
+      "Both of my grandparents live in Wales."
+     ]
+    },
+    {
+     "sentence": "„Ich habe den Bus verpasst.“ – „Ich auch.“ → \"I missed the bus.\" – ___",
+     "answers": [
+      "So did I.",
+      "Me too."
+     ]
+    },
+    {
+     "sentence": "Keiner von uns wusste die Antwort. → ___",
+     "answers": [
+      "Neither of us knew the answer."
+     ]
+    },
+    {
+     "sentence": "„Ich mag kein Sushi.“ – „Ich auch nicht.“ → \"I don't like sushi.\" – ___",
+     "answers": [
+      "Neither do I.",
+      "Nor do I.",
+      "Me neither.",
+      "I don't either."
+     ]
+    }
+   ]
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "___ of my brothers are older than me.",
+     "options": [
+      "Either",
+      "Neither",
+      "Both"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "I don't like ___ of them.",
+     "options": [
+      "neither",
+      "either",
+      "both"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"I don't want to go.\" – \"___ do I.\"",
+     "options": [
+      "So",
+      "Neither",
+      "Either"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"I love this song.\" – \"___ do I.\"",
+     "options": [
+      "Neither",
+      "So",
+      "Either"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You can pay ___ by card or in cash.",
+     "options": [
+      "both",
+      "neither",
+      "either"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Neither of the answers ___ correct.",
+     "options": [
+      "are",
+      "is",
+      "aren't"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "___ Paris nor Rome is in Spain.",
+     "options": [
+      "Either",
+      "Neither",
+      "Both"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She speaks ___ German and English.",
+     "options": [
+      "either",
+      "neither",
+      "both"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "\"I can't swim.\" – \"Neither ___ I.\"",
+     "options": [
+      "do",
+      "can",
+      "am"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"He didn't come.\" – \"She didn't come ___.\"",
+     "options": [
+      "too",
+      "neither",
+      "either"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "Neither of us don't know.",
+      "Neither of us knows.",
+      "Neither of us know not."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"I've been to New York.\" – \"So ___ I.\"",
+     "options": [
+      "did",
+      "do",
+      "have"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  }
+ ]
+}

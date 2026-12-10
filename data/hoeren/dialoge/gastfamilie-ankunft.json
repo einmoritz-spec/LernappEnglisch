@@ -1,0 +1,82 @@
+{
+ "title": "Ankunft bei der Gastfamilie",
+ "type": "dialog",
+ "grade": 9,
+ "sets": [
+  {
+   "title": "Ankunft bei der Gastfamilie",
+   "situation": "Du kommst für einen Schüleraustausch bei deiner Gastfamilie in Manchester an.",
+   "lines": [
+    {
+     "who": "Host mum",
+     "text": "Hello! You must be Jonas. Welcome to Manchester! How was your journey?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you! It was quite long, but everything went well.",
+      "Hello. It was long. Very long.",
+      "Yes, my journey was going good."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "You must be tired. Would you like something to eat or drink?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "A cup of tea would be lovely, thank you.",
+      "Yes, give me tea.",
+      "I would like that you make me a tea."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "Of course. Is there anything you don't eat? Any allergies?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'm allergic to nuts, but apart from that I eat everything.",
+      "I have an allergy against nuts.",
+      "Nuts are not good for me, I think so."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "No problem, I'll remember that. Breakfast is at half past seven on school days."
+    },
+    {
+     "who": "you",
+     "options": [
+      "That's fine. Could you tell me how I get to school?",
+      "OK. And how do I come to the school?",
+      "Fine. Where is the school from here?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "Our son Liam will take you by bus. Do you have any other questions?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Would it be possible to use the Wi-Fi to call my parents?",
+      "I need the internet now.",
+      "Can I become the Wi-Fi password?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "Of course – the password is on the fridge. Make yourself at home!"
+    }
+   ]
+  }
+ ]
+}

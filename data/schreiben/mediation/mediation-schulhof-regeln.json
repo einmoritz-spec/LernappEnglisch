@@ -1,0 +1,16 @@
+{
+ "title": "Pausenregeln für den Austauschschüler",
+ "grade": 8,
+ "germanText": "Pausenordnung des Goethe-Gymnasiums\n\n1. In den großen Pausen (9:35–9:55 Uhr und 11:30–11:50 Uhr) verlassen alle Schülerinnen und Schüler der Klassen 5 bis 10 das Schulgebäude.\n2. Bei Regen dürfen die Schülerinnen und Schüler in der Aula bleiben.\n3. Das Verlassen des Schulgeländes ist nur Schülerinnen und Schülern der Oberstufe gestattet.\n4. Handys bleiben während der gesamten Schulzeit ausgeschaltet in der Tasche. Ausnahme: in Absprache mit der Lehrkraft im Unterricht.\n5. Fußballspielen ist nur auf dem Bolzplatz hinter der Turnhalle erlaubt.\n6. Der Schulkiosk ist in beiden großen Pausen geöffnet. Bitte stellt euch ordentlich an.\n7. Müll gehört in die dafür vorgesehenen Behälter. Die Klassen wechseln sich mit dem Hofdienst ab.",
+ "prompt": "Ethan (14) from Leeds is spending three weeks at your school. He doesn't understand German yet. Write him a message in which you explain the most important break rules. (Nicht Wort für Wort übersetzen – nur, was für ihn wichtig ist.)",
+ "wordCount": "ca. 100 Wörter",
+ "timeLimit": "ca. 20 Minuten",
+ "sampleSolution": "Hi Ethan, here are the most important rules for the breaks at our school. In the two long breaks (9.35–9.55 and 11.30–11.50) we all have to go outside – only if it rains can we stay in the hall. We aren't allowed to leave the school grounds; only the sixth formers can. Phones must be switched off and stay in your bag all day, unless a teacher says you can use them in class. If you want to play football, you have to go to the small pitch behind the sports hall. There's a kiosk where you can buy snacks in both breaks. Oh, and every class has to take turns picking up litter in the schoolyard! See you tomorrow, Lena",
+ "checklist": [
+  "Pausenzeiten und Regel „raus auf den Hof“?",
+  "Regenregel?",
+  "Schulgelände nicht verlassen (nur Oberstufe)?",
+  "Handyregel?",
+  "Nicht Wort für Wort, sondern sinngemäß und adressatengerecht?"
+ ]
+}

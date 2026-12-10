@@ -1,0 +1,124 @@
+{
+ "title": "Tour Guide: Edinburgh Castle",
+ "grade": 8,
+ "listening": true,
+ "text": "Guide: Good morning, everyone, and welcome to Edinburgh Castle! My name is Fiona and I'll be your guide for the next hour. Please stay close to me – it's busy today. Can everyone hear me at the back? Great.\n\nGuide: So, we are standing on Castle Rock, the remains of an old volcano that was active about 350 million years ago. People have lived on this rock for around three thousand years, because it was so easy to defend: there are steep cliffs on three sides, so the only way in is from the east, where we came in.\n\nGuide: The oldest building in the castle – in fact the oldest building in the whole of Edinburgh – is St Margaret's Chapel, which is almost nine hundred years old. We'll visit it in a few minutes. It's very small, so we'll go in in two groups.\n\nGuide: Over there you can see the Crown Room. Inside are the Honours of Scotland – the Scottish crown, sword and sceptre. They are the oldest crown jewels in the British Isles. During wars, they were hidden several times. Once, they were buried under the floor of a church for almost ten years!\n\nGuide: Now, at one o'clock every day except Sundays, a cannon is fired from the castle. It's called the One O'Clock Gun. In the past, it helped ships in the harbour to set their clocks. Today it mostly frightens the tourists, so don't worry when you hear a big bang!\n\nGuide: Before we move on – any questions? Yes?\n\nStudent: Is the castle haunted?\n\nGuide: Ha! Many people say so. There are stories about a ghost piper who disappeared in the tunnels under the castle, and visitors sometimes say they hear his bagpipes. I've worked here for twelve years and I've never heard him – but you never know! Right, follow me to the chapel, please.",
+ "questions": [
+  {
+   "question": "What is Castle Rock?",
+   "options": [
+    "An old mountain of sand",
+    "The remains of an old volcano",
+    "An artificial hill",
+    "A big stone wall"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why was the rock a good place for a castle?",
+   "options": [
+    "It had a river",
+    "It was easy to defend",
+    "It was near the sea",
+    "It was flat"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is St Margaret's Chapel?",
+   "options": [
+    "A modern church",
+    "The oldest building in Edinburgh",
+    "A museum",
+    "A restaurant"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What are the Honours of Scotland?",
+   "options": [
+    "Medals for soldiers",
+    "The Scottish crown, sword and sceptre",
+    "Famous paintings",
+    "Old books"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What was the One O'Clock Gun used for in the past?",
+   "options": [
+    "To start battles",
+    "To help ships set their clocks",
+    "To celebrate birthdays",
+    "To frighten tourists"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The guide's name is Fiona.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "People have lived on the rock for about 300 years.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "St Margaret's Chapel is very big.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The crown jewels were once buried under a church floor.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The gun is fired every day including Sundays.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The guide has heard the ghost piper many times.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Name three facts about Edinburgh Castle from the tour.",
+   "sample": "Edinburgh Castle stands on the remains of an old volcano. St Margaret's Chapel, which is almost 900 years old, is the oldest building in Edinburgh. The Honours of Scotland, the oldest crown jewels in the British Isles, are kept there."
+  },
+  {
+   "question": "Imagine you were on the tour. Write a short message to a friend about it.",
+   "sample": "Hi Tom! I'm in Edinburgh and we did a tour of the castle today. It's on an old volcano! We saw the Scottish crown jewels and a tiny chapel that's almost 900 years old. At one o'clock they fired a cannon – I nearly jumped out of my skin! See you soon!"
+  }
+ ]
+}
