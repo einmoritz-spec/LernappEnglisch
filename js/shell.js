@@ -170,9 +170,10 @@ function openSettings(){
       <div class="setting"><label>Meine Klasse<small>Tagesmix und Prüfungen passen sich an, spätere Themen werden blasser</small></label>
         <select data-klasse><option value="">keine Auswahl</option>${[5, 6, 7, 8, 9, 10, 11, 12].map(k => `<option value="${k}" ${k === s.klasse ? 'selected' : ''}>Klasse ${k}</option>`).join('')}</select></div>
       <div class="setting"><label>Stimme</label>
-        <select data-voice><option value="">automatisch (britisch)</option>${voices.map(v => `<option ${v.name === s.voice ? 'selected' : ''}>${esc(v.name)}</option>`).join('')}</select></div>
+        <select data-voice><option value="">automatisch (beste Stimme)</option>${voices.map(v => `<option value="${esc(v.name)}" ${v.name === s.voice ? 'selected' : ''}>${esc(v.name.replace(/^Microsoft /, '').replace(/ - English.*$/, ''))} · ${esc(v.lang)}${tts.isNatural(v) ? ' · natürlich' : ''}</option>`).join('')}</select></div>
+      ${voices.length && !tts.isNatural(voices[0]) ? `<p class="instruction" style="margin:-6px 0 10px;font-size:13px">Auf diesem Gerät gibt es nur einfache Stimmen. Natürlicher klingt es in Microsoft Edge oder mit einer „Premium“-Stimme (Mac/iPhone: Einstellungen › Bedienungshilfen › Gesprochene Inhalte › Stimmen › Englisch).</p>` : ''}
       <div class="setting"><label>Sprechtempo</label>
-        <span><input type="range" min="0.6" max="1.2" step="0.05" value="${s.rate || 0.95}" data-rate> <button class="btn ghost small" data-test>${icon('speaker')} Test</button></span></div>
+        <span><input type="range" min="0.6" max="1.2" step="0.05" value="${s.rate || 1}" data-rate> <button class="btn ghost small" data-test>${icon('speaker')} Test</button></span></div>
       <div class="setting"><label>Daten sichern<small>Fortschritt, Wortliste und Karteikarten als Datei</small></label>
         <span><button class="btn ghost small" data-export>${icon('down')} Sichern</button>
         <label class="btn ghost small" style="cursor:pointer">${icon('up')} Laden<input type="file" accept="application/json" hidden data-import></label></span></div>
@@ -183,7 +184,7 @@ function openSettings(){
     </div></div>`);
   box.addEventListener('click', e => {
     if(e.target.closest('[data-close]')) closeOverlay();
-    if(e.target.closest('[data-test]')) tts.speak('Hello! How are you today?');
+    if(e.target.closest('[data-test]')) tts.speak('Hello! This is how I sound. Do you like my voice?');
     if(e.target.closest('[data-export]')){
       const blob = new Blob([JSON.stringify(store.exportAll(), null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
@@ -192,7 +193,7 @@ function openSettings(){
     }
     if(e.target.closest('[data-reset]') && confirm('Wirklich den gesamten Fortschritt löschen?')){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); }
   });
-  box.querySelector('[data-voice]').addEventListener('change', e => store.set('voice', e.target.value));
+  box.querySelector('[data-voice]').addEventListener('change', e => { store.set('voice', e.target.value); tts.resetVoices(); });
   box.querySelector('[data-klasse]').addEventListener('change', e => { store.set('klasse', +e.target.value || null); window.dispatchEvent(new HashChangeEvent('hashchange')); });
   box.querySelector('[data-rate]').addEventListener('change', e => store.set('rate', +e.target.value));
   box.querySelector('[data-import]').addEventListener('change', e => {

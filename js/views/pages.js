@@ -100,7 +100,7 @@ export async function textView(entry, main){
   const textCard = el(`<section class="card" id="text">
       ${data.listening ? `<div class="player">
         <button class="btn" data-play>${icon('play')} Abspielen</button><button class="btn ghost" data-stop>${icon('stop')}</button>
-        <label>Tempo <input type="range" min="0.6" max="1.2" step="0.05" value="${store.settings().rate || 0.95}" data-rate></label>
+        <label>Tempo <input type="range" min="0.6" max="1.2" step="0.05" value="${store.settings().rate || 1}" data-rate></label>
         <button class="btn ghost small" data-show style="margin-left:auto">${icon('eye')} Text zeigen</button></div>` : ''}
       <div class="reading ${data.listening ? 'hidden-text' : ''}">${paragraphs(data.text)}</div></section>`);
   left.append(textCard);

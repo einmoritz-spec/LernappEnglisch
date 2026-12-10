@@ -67,7 +67,7 @@ export const store = {
   setDraft(k, v){ const d = read('drafts', {}); d[k] = v; write('drafts', d); },
 
   // ---------- Einstellungen
-  settings: () => read('settings', { rate: 0.95, voice: '', sideCollapsed: false, levels: {} }),
+  settings: () => read('settings', { rate: 1, voice: '', sideCollapsed: false, levels: {} }),
   set(key, value){ const s = this.settings(); s[key] = value; write('settings', s); },
 
   // ---------- Zuletzt geöffnet
