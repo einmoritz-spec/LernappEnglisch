@@ -177,6 +177,8 @@ function openSettings(){
       <div class="setting"><label>Daten sichern<small>Fortschritt, Wortliste und Karteikarten als Datei</small></label>
         <span><button class="btn ghost small" data-export>${icon('down')} Sichern</button>
         <label class="btn ghost small" style="cursor:pointer">${icon('up')} Laden<input type="file" accept="application/json" hidden data-import></label></span></div>
+      <div class="setting"><label>Auf anderes Gerät<small>Stand per QR-Code oder Link übertragen</small></label>
+        <button class="btn ghost small" data-transfer>${icon('up')} Übertragen</button></div>
       <div class="setting"><label>Fortschritt zurücksetzen<small>Wortliste und Karteikarten bleiben erhalten</small></label>
         <button class="btn ghost small" data-reset>${icon('trash')} Zurücksetzen</button></div>
       <div class="setting"><label>Tastenkürzel</label>
@@ -191,6 +193,7 @@ function openSettings(){
       a.href = URL.createObjectURL(blob); a.download = `englisch-fortschritt-${new Date().toISOString().slice(0, 10)}.json`;
       a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
     }
+    if(e.target.closest('[data-transfer]')) openTransfer();
     if(e.target.closest('[data-reset]') && confirm('Wirklich den gesamten Fortschritt löschen?')){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); }
   });
   box.querySelector('[data-voice]').addEventListener('change', e => { store.set('voice', e.target.value); tts.resetVoices(); });
@@ -200,6 +203,24 @@ function openSettings(){
     const f = e.target.files[0]; if(!f) return;
     f.text().then(t => { store.importAll(JSON.parse(t)); toast('Daten geladen'); closeOverlay(); window.dispatchEvent(new HashChangeEvent('hashchange')); })
       .catch(() => toast('Die Datei konnte nicht gelesen werden.'));
+  });
+}
+
+// ------------------------------------------------------------------ Auf anderes Gerät übertragen
+async function openTransfer(){
+  const { makeLink } = await import('./transfer.js');
+  const { link, qrFull, qr } = await makeLink();
+  const box = openOverlay(`<div class="dialog transfer" role="dialog" aria-label="Übertragen">
+    <div class="dialog-head"><h3>Auf anderes Gerät übertragen</h3><button class="icon-btn" data-close>${icon('x')}</button></div>
+    <div class="dialog-body pad">
+      ${qr ? `<div class="qr-box">${qr}</div><p class="instruction" style="text-align:center;margin:8px 0 14px">Mit der Handykamera scannen</p>` : ''}
+      <div class="transfer-link"><input class="field" readonly value="${esc(link)}"><button class="btn small" data-copy>Link kopieren</button>${navigator.share ? '<button class="btn ghost small" data-share>Teilen</button>' : ''}</div>
+      <p class="instruction" style="margin:12px 0 0;font-size:13px">Fortschritt, Wortliste, Karteikarten und Fehlerliste werden auf dem anderen Gerät zusammengeführt, nichts wird überschrieben.${qr && !qrFull ? ' Der QR-Code enthält alles außer der Fehlerliste – die kommt nur per Link mit.' : ''}${!qr ? ' Für einen QR-Code ist der Stand zu groß – schick dir den Link.' : ''}</p>
+    </div></div>`);
+  box.addEventListener('click', async e => {
+    if(e.target.closest('[data-close]')) closeOverlay();
+    if(e.target.closest('[data-copy]')){ try { await navigator.clipboard.writeText(link); toast('Link kopiert'); } catch { box.querySelector('input').select(); } }
+    if(e.target.closest('[data-share]')) navigator.share({ title: 'Englisch – Lernstand', url: link }).catch(() => {});
   });
 }
 

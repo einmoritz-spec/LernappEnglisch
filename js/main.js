@@ -10,7 +10,23 @@ import { exerciseView, vocabView, textView, openView, verbListView, guideView } 
 import { examView } from './views/exam.js';
 import { dailyView } from './views/daily.js';
 import { wordListView, flashcardsView, statsView, mistakesView, vocabTestView, learnPathView } from './views/tools.js';
-import { errorBox } from './views/common.js';
+import { errorBox, pageHead } from './views/common.js';
+import { el, esc, toast } from './util.js';
+
+// Übertragungs-Link öffnen: Zusammenfassung zeigen, dann zusammenführen
+async function transferView(main, code){
+  const { readLink, summary, merge } = await import('./transfer.js');
+  renderSidebar(null);
+  main.innerHTML = pageHead({ title: 'Lernstand übernehmen' });
+  let o;
+  try { o = await readLink(code); } catch { main.append(el('<section class="card"><p class="empty">Dieser Link ist leider beschädigt oder unvollständig.</p></section>')); return; }
+  const s = summary(o);
+  const card = el(`<section class="card"><p style="margin:0 0 6px;font-size:18px"><b>${s.exercises}</b> erledigte Übungen · <b>${s.words}</b> Wörter in der Wortliste${s.mistakes != null ? ` · <b>${s.mistakes}</b> Fehler zum Wiederholen` : ''}</p>
+    <p class="instruction" style="margin:0 0 16px">Wird mit dem Stand auf diesem Gerät zusammengeführt – hier geht nichts verloren.</p>
+    <span style="display:inline-flex;gap:8px"><button class="btn red" data-merge>Übernehmen</button><a class="btn ghost" href="#/">Abbrechen</a></span></section>`);
+  main.append(card);
+  card.querySelector('[data-merge]').addEventListener('click', () => { merge(o); store.reload(); toast('Lernstand übernommen'); location.replace('#/'); });
+}
 
 const main = $('#main');
 let navIdx = -1;   // Position im Verlauf der App (für Esc = zurück)
@@ -27,6 +43,7 @@ async function route(){
     if(!a){ setNav({}); return homeView(main); }
     if(a === 'wortliste'){ setNav({ page: a }); return wordListView(main); }
     if(a === 'karteikarten'){ setNav({ page: a }); return flashcardsView(main, b && c ? `${b}/${c}` : null); }
+    if(a === 'uebertragen' && b){ setNav({ page: a }); document.title = 'Lernstand übernehmen · Englisch'; return transferView(main, parts.slice(1).join('/')); }
     if(a === 'lernpfad'){ setNav({ page: a }); document.title = 'Lernpfad · Englisch'; return learnPathView(main, b); }
     if(a === 'vokabeltest'){ setNav({ page: 'wortliste' }); return vocabTestView(main); }
     if(a === 'statistik'){ setNav({ page: a }); return statsView(main); }

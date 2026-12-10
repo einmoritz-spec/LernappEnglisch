@@ -84,6 +84,7 @@ export const store = {
     KEYS.forEach(k => { if(o[k] != null) write(k, o[k]); });
     progress = read('progress', {}); totals = read('totals', {}); emit();
   },
+  reload(){ progress = read('progress', {}); totals = read('totals', {}); emit(); },
   resetProgress(){ progress = {}; write('progress', progress); write('speed', {}); emit(); }
 };
 
