@@ -7,10 +7,10 @@
     {
       "title": "Modalverben",
       "items": [
-        {"task": "Ich kann sehr gut schwimmen.", "answers": ["i can swim very well"]},
+        {"task": "Ich kann sehr gut schwimmen.", "answers": ["i can swim very well", "i am very good at swimming", "i can swim really well"]},
         {"task": "Du musst deine Hausaufgaben machen.", "answers": ["you must do your homework", "you have to do your homework"]},
-        {"task": "Wir sollten früher ins Bett gehen.", "answers": ["we should go to bed earlier"]},
-        {"task": "Du darfst hier nicht rauchen.", "answers": ["you mustn't smoke here", "you must not smoke here"]}
+        {"task": "Wir sollten früher ins Bett gehen.", "answers": ["we should go to bed earlier", "we ought to go to bed earlier"]},
+        {"task": "Du darfst hier nicht rauchen.", "answers": ["you mustn't smoke here", "you must not smoke here", "you are not allowed to smoke here"]}
       ]
     }
   ]

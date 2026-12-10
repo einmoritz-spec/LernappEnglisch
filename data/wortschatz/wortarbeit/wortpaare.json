@@ -3,6 +3,29 @@
   "title": "Verwechselte Wortpaare",
   "grade": 6,
   "explanation": "wortpaare.html",
+  "gapTexts": {
+    "leicht": [
+      {
+        "title": "Homework Trouble",
+        "text": "I have to ___ my homework, but I ___ a mistake. Can you ___ me your rubber? I'll ___ you a secret if you help me.",
+        "blanks": [["do"], ["made"], ["lend"], ["tell"]]
+      }
+    ],
+    "mittel": [
+      {
+        "title": "At the Library",
+        "text": "Can I ___ this book for two weeks? I want to ___ more about space. My teacher ___ us about the planets last week. Please ___ it back on Friday, the librarian ___.",
+        "blanks": [["borrow"], ["learn"], ["taught"], ["bring"], ["said"]]
+      }
+    ],
+    "schwer": [
+      {
+        "title": "Movie Night",
+        "text": "Last night we ___ a film. Suddenly I ___ a strange noise outside. I ___ out of the window, but I couldn't ___ anything. My brother ___ me it was just the wind, so we ___ carefully — and then the cat jumped in!",
+        "blanks": [["watched"], ["heard"], ["looked"], ["see"], ["told"], ["listened"]]
+      }
+    ]
+  },
   "exercises": {
     "leicht": [
       [
@@ -10,21 +33,15 @@
         {"sentence": "She always ___ the same mistake.", "answers": ["makes"]},
         {"sentence": "Can you ___ me the truth?", "answers": ["tell"]},
         {"sentence": "He wants to ___ hello to everyone.", "answers": ["say"]},
-        {"sentence": "We ___ a mistake in the report.", "answers": ["made"]}
+        {"sentence": "We ___ a mistake in the report.", "answers": ["made"]},
+        {"sentence": "Please ___ me your notebook.", "answers": ["lend"]}
       ],
       [
-        {"sentence": "Please ___ me your notebook.", "answers": ["lend"]},
         {"sentence": "Can I ___ your charger?", "answers": ["borrow"]},
         {"sentence": "She ___ a mistake in her essay.", "answers": ["made"]},
         {"sentence": "He wants to ___ his homework now.", "answers": ["do"]},
-        {"sentence": "Can you ___ me a story?", "answers": ["tell"]}
-      ],
-      [
         {"sentence": "Could you ___ me a pen?", "answers": ["lend"]},
-        {"sentence": "Can I ___ your umbrella?", "answers": ["borrow"]},
-        {"sentence": "He always ___ the same joke.", "answers": ["makes"]},
-        {"sentence": "She wants to ___ her project today.", "answers": ["do"]},
-        {"sentence": "Can you ___ me the news?", "answers": ["tell"]}
+        {"sentence": "She wants to ___ her project today.", "answers": ["do"]}
       ]
     ],
     "mittel": [
@@ -33,16 +50,13 @@
         {"sentence": "Can I ___ your bike for an hour?", "answers": ["borrow"]},
         {"sentence": "Please ___ this letter to the post office. (weg vom Sprecher)", "answers": ["take"]},
         {"sentence": "My sister ___ me how to swim. (sie bringt es mir bei)", "answers": ["taught"]},
-        {"sentence": "He ___ me his umbrella so I wouldn't get wet.", "answers": ["lent"]}
-      ],
-      [
+        {"sentence": "He ___ me his umbrella so I wouldn't get wet.", "answers": ["lent"]},
         {"sentence": "I ___ a strange smell, but I ignored it. (unbewusst)", "answers": ["smelled", "smelt"]},
-        {"sentence": "___ closely — can you see the difference? (bewusst)", "answers": ["Look"]},
-        {"sentence": "She ___ him how to cook. (bringt es ihm bei)", "answers": ["taught"]},
-        {"sentence": "Could you ___ me your dictionary for a while?", "answers": ["lend"]},
-        {"sentence": "Can I ___ your bike this afternoon?", "answers": ["borrow"]}
+        {"sentence": "___ closely — can you see the difference? (bewusst)", "answers": ["Look"]}
       ],
       [
+        {"sentence": "She ___ him how to cook. (bringt es ihm bei)", "answers": ["taught"]},
+        {"sentence": "Can I ___ your bike this afternoon?", "answers": ["borrow"]},
         {"sentence": "I ___ something burning, but didn't check. (unbewusst)", "answers": ["smelled", "smelt"]},
         {"sentence": "___ carefully at the map before we leave. (bewusst)", "answers": ["Look"]},
         {"sentence": "He ___ his son to ride a bike. (bringt es ihm bei)", "answers": ["taught"]},
@@ -56,16 +70,13 @@
         {"sentence": "We ___ a really good film at the cinema yesterday.", "answers": ["watched"]},
         {"sentence": "___ at this photo — isn't it beautiful? (bewusst hinsehen)", "answers": ["look"]},
         {"sentence": "I ___ someone knock on the door, but I didn't answer. (unbewusst)", "answers": ["heard"]},
-        {"sentence": "She ___ her little brother to read. (bringt es ihm bei)", "answers": ["taught"]}
-      ],
-      [
+        {"sentence": "She ___ her little brother to read. (bringt es ihm bei)", "answers": ["taught"]},
         {"sentence": "We ___ an interesting documentary yesterday.", "answers": ["watched"]},
-        {"sentence": "I ___ my name being called, but I wasn't sure.", "answers": ["heard"]},
-        {"sentence": "Please ___ this parcel to the post office.", "answers": ["take"]},
-        {"sentence": "She ___ her sister French. (bringt es ihr bei)", "answers": ["taught"]},
-        {"sentence": "He ___ a strange noise in the night.", "answers": ["heard"]}
+        {"sentence": "I ___ my name being called, but I wasn't sure.", "answers": ["heard"]}
       ],
       [
+        {"sentence": "She ___ her sister French. (bringt es ihr bei)", "answers": ["taught"]},
+        {"sentence": "He ___ a strange noise in the night.", "answers": ["heard"]},
         {"sentence": "We ___ a great match at the stadium.", "answers": ["watched"]},
         {"sentence": "I ___ footsteps behind me, but didn't turn around.", "answers": ["heard"]},
         {"sentence": "Please ___ these letters to the office.", "answers": ["take"]},
@@ -92,7 +103,7 @@
   },
   "multipleChoice": [
     {
-      "title": "Verwechselte Wortpaare",
+      "title": "Runde 1",
       "items": [
         {"question": "I have to ___ my homework.", "options": ["make", "do"], "correctIndex": 1},
         {"question": "She always ___ mistakes.", "options": ["makes", "does"], "correctIndex": 0},
@@ -102,22 +113,11 @@
       ]
     },
     {
-      "title": "Verwechselte Wortpaare Runde 2",
+      "title": "Runde 2",
       "items": [
-        {"question": "I have to ___ my homework.", "options": ["make", "do"], "correctIndex": 1},
-        {"question": "She always ___ mistakes.", "options": ["makes", "does"], "correctIndex": 0},
-        {"question": "Could you ___ me your pen?", "options": ["lend", "borrow"], "correctIndex": 0},
         {"question": "Can I ___ your notes?", "options": ["lend", "borrow"], "correctIndex": 1},
-        {"question": "He ___ me how to swim.", "options": ["learned", "taught"], "correctIndex": 1}
-      ]
-    },
-    {
-      "title": "Verwechselte Wortpaare Runde 3",
-      "items": [
         {"question": "We need to ___ a decision.", "options": ["make", "do"], "correctIndex": 0},
         {"question": "He always ___ his best.", "options": ["makes", "does"], "correctIndex": 1},
-        {"question": "Could you ___ me some money?", "options": ["lend", "borrow"], "correctIndex": 0},
-        {"question": "Can I ___ your charger?", "options": ["lend", "borrow"], "correctIndex": 1},
         {"question": "She ___ her sister to cook.", "options": ["learned", "taught"], "correctIndex": 1}
       ]
     }

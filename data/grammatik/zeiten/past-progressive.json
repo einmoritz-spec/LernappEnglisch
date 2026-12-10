@@ -57,20 +57,16 @@
         {"sentence": "We ___ (not / listen) when the teacher explained it.", "answers": ["weren't listening", "were not listening"]},
         {"sentence": "___ (it / rain) when you left home?", "answers": ["was it raining"]},
         {"sentence": "I ___ (not / pay) attention when he told us the homework.", "answers": ["wasn't paying", "was not paying"]},
-        {"sentence": "What ___ (you / do) at midnight last night?", "answers": ["were you doing"]}
+        {"sentence": "What ___ (you / do) at midnight last night?", "answers": ["were you doing"]},
+        {"sentence": "While we ___ (shop), it started to rain.", "answers": ["were shopping"]}
       ],
       [
-        {"sentence": "While we ___ (shop), it started to rain.", "answers": ["were shopping"]},
         {"sentence": "They ___ (not / pay) attention during the lesson.", "answers": ["weren't paying", "were not paying"]},
         {"sentence": "___ (she / read) when you called?", "answers": ["was she reading"]},
         {"sentence": "What ___ (you / do) at 6 pm yesterday?", "answers": ["were you doing"]},
-        {"sentence": "He ___ (not / listen) to the radio at that moment.", "answers": ["wasn't listening", "was not listening"]}
-      ],
-      [
+        {"sentence": "He ___ (not / listen) to the radio at that moment.", "answers": ["wasn't listening", "was not listening"]},
         {"sentence": "While I ___ (clean) the kitchen, the phone rang.", "answers": ["was cleaning"]},
         {"sentence": "They ___ (not / expect) visitors that evening.", "answers": ["weren't expecting", "were not expecting"]},
-        {"sentence": "___ (it / still / snow) when you left?", "answers": ["was it still snowing"]},
-        {"sentence": "What ___ (she / wear) at the party?", "answers": ["was she wearing"]},
         {"sentence": "We ___ (not / talk) about you, don't worry.", "answers": ["weren't talking", "were not talking"]}
       ]
     ],
@@ -119,32 +115,24 @@
   },
   "multipleChoice": [
     {
-      "title": "Past Progressive",
+      "title": "Runde 1",
       "items": [
         {"question": "I ___ TV when the phone rang.", "options": ["watch", "was watching", "watched"], "correctIndex": 1},
         {"question": "___ it raining when you left?", "options": ["Was", "Did", "Were"], "correctIndex": 0},
         {"question": "They ___ football at 5 pm yesterday.", "options": ["play", "were playing", "played"], "correctIndex": 1},
         {"question": "While she ___ dinner, the lights went out.", "options": ["cooked", "was cooking", "cooks"], "correctIndex": 1},
-        {"question": "We ___ when the accident happened.", "options": ["drive", "were driving", "drove"], "correctIndex": 1}
+        {"question": "We ___ when the accident happened.", "options": ["drive", "were driving", "drove"], "correctIndex": 1},
+        {"question": "She ___ dinner when I called.", "options": ["cooks", "was cooking", "cooked"], "correctIndex": 1}
       ]
     },
     {
-      "title": "Past Progressive Runde 2",
+      "title": "Runde 2",
       "items": [
-        {"question": "She ___ dinner when I called.", "options": ["cooks", "was cooking", "cooked"], "correctIndex": 1},
         {"question": "___ they playing when it started to rain?", "options": ["Did", "Were", "Was"], "correctIndex": 1},
-        {"question": "I ___ TV at 8 pm yesterday.", "options": ["watch", "was watching", "watched"], "correctIndex": 1},
         {"question": "While we ___, the phone rang.", "options": ["ate", "were eating", "eat"], "correctIndex": 1},
-        {"question": "He ___ when the accident happened.", "options": ["drives", "was driving", "drove"], "correctIndex": 1}
-      ]
-    },
-    {
-      "title": "Past Progressive Runde 3",
-      "items": [
         {"question": "They ___ when the lights went out.", "options": ["study", "were studying", "studied"], "correctIndex": 1},
         {"question": "___ it snowing this morning?", "options": ["Did", "Was", "Were"], "correctIndex": 1},
         {"question": "I ___ a book at 9 pm last night.", "options": ["read", "was reading", "reads"], "correctIndex": 1},
-        {"question": "While she ___, the doorbell rang.", "options": ["showered", "was showering", "showers"], "correctIndex": 1},
         {"question": "We ___ when the fire alarm rang.", "options": ["sleep", "were sleeping", "slept"], "correctIndex": 1}
       ]
     }

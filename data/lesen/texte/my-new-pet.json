@@ -1,9 +1,9 @@
 {
   "title": "My New Pet",
   "grade": 5,
-  "text": "Last weekend, my parents gave me a wonderful surprise. When I came home from school, there was a small cage in my room. Inside the cage was a little brown hamster with soft fur and tiny black eyes. I was so happy that I could not stop smiling.\n\nI decided to call him Biscuit because his fur looks like a cookie. Every afternoon, I clean his cage and give him fresh water and food. He loves carrots and small pieces of apple. At night, Biscuit runs on his wheel for hours. My little sister thinks it is very funny to watch him.\n\nNow Biscuit is my best friend at home. I talk to him when I do my homework, and he always listens quietly. My parents say that a pet also teaches responsibility, so I try to take good care of him every single day.",
+  "text": "My name is Lena and I'm eleven years old. Last weekend, my parents gave me a wonderful surprise. When I came home from school, there was a small cage in my room. Inside the cage was a little brown hamster with soft fur and tiny black eyes. I was so happy that I could not stop smiling.\n\nI decided to call him Biscuit because his fur looks like a cookie. Every afternoon, I clean his cage and give him fresh water and food. He loves carrots and small pieces of apple. At night, Biscuit runs on his wheel for hours. My little sister thinks it is very funny to watch him.\n\nNow Biscuit is my best friend at home. I talk to him when I do my homework, and he always listens quietly. My parents say that a pet also teaches responsibility, so I try to take good care of him every single day.",
   "questions": [
-    {"question": "Where did the narrator find the hamster?", "options": ["In the garden", "In her room", "At school", "At the pet shop"], "correctIndex": 1},
+    {"question": "Where did Lena find the hamster?", "options": ["In the garden", "In her room", "At school", "At the pet shop"], "correctIndex": 1},
     {
       "question": "Why did she call him Biscuit?",
       "options": ["Because he is small", "Because his fur looks like a cookie", "Because he likes biscuits", "Because her sister chose the name"],

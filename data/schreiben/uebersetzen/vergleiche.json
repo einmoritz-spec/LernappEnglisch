@@ -8,8 +8,19 @@
       "title": "Vergleiche",
       "items": [
         {"task": "Mein Bruder ist größer als ich.", "answers": ["my brother is taller than me", "my brother is taller than i am"]},
-        {"task": "Dieses Buch ist interessanter als der Film.", "answers": ["this book is more interesting than the film"]},
-        {"task": "Das ist das beste Restaurant der Stadt.", "answers": ["that is the best restaurant in the city", "this is the best restaurant in the city"]},
+        {
+          "task": "Dieses Buch ist interessanter als der Film.",
+          "answers": ["this book is more interesting than the film", "this book is more interesting than the movie"]
+        },
+        {
+          "task": "Das ist das beste Restaurant der Stadt.",
+          "answers": [
+            "that is the best restaurant in the city",
+            "this is the best restaurant in the city",
+            "this is the best restaurant in town",
+            "that is the best restaurant in town"
+          ]
+        },
         {"task": "Heute ist kälter als gestern.", "answers": ["today is colder than yesterday"]}
       ]
     }

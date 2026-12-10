@@ -2,15 +2,15 @@
   "title": "Reisen & Orte",
   "grade": 6,
   "words": [
-    {"en": "country", "de": "Land"},
-    {"en": "journey", "de": "Reise"},
-    {"en": "airport", "de": "Flughafen"},
-    {"en": "suitcase", "de": "Koffer"},
-    {"en": "map", "de": "Karte"},
-    {"en": "foreign", "de": "fremd / ausländisch"},
-    {"en": "to explore", "de": "erkunden"},
-    {"en": "coast", "de": "Küste"},
-    {"en": "village", "de": "Dorf"},
-    {"en": "souvenir", "de": "Andenken"}
+    {"en": "country", "de": "Land", "example": "Canada is a very big [country]."},
+    {"en": "journey", "de": "Reise", "example": "The [journey] to Scotland took nine hours."},
+    {"en": "airport", "de": "Flughafen", "example": "We have to be at the [airport] two hours early."},
+    {"en": "suitcase", "de": "Koffer", "example": "My [suitcase] is too heavy!"},
+    {"en": "map", "de": "Karte", "example": "Can you show me the way on the [map]?"},
+    {"en": "foreign", "de": "fremd / ausländisch", "example": "It's exciting to speak a [foreign] language on holiday."},
+    {"en": "to explore", "de": "erkunden", "example": "Let's [explore] the old town this afternoon."},
+    {"en": "coast", "de": "Küste", "example": "We spent a week on the [coast] of Cornwall."},
+    {"en": "village", "de": "Dorf", "example": "My grandparents live in a small [village]."},
+    {"en": "souvenir", "de": "Andenken", "example": "I bought a little bus as a [souvenir]."}
   ]
 }

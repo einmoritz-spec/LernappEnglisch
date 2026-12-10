@@ -30,6 +30,17 @@
       "correctIndex": 1
     }
   ],
+  "trueFalse": [
+    {"question": "The school strike movement started in Sweden.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "The protests took place only in Europe.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "All critics want students to join the strikes.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {
+      "question": "Young people are more likely to change their daily habits than earlier generations.",
+      "options": ["richtig", "falsch", "nicht im Text"],
+      "correctIndex": 0
+    },
+    {"question": "The Swedish girl is now a politician.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2}
+  ],
   "openQuestions": [
     {
       "question": "Do you agree with school strikes as a way to protest? Why or why not?",

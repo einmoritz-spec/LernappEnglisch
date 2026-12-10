@@ -1,0 +1,50 @@
+{
+  "title": "Where Have All the Bees Gone?",
+  "grade": 8,
+  "text": "Bees are small, but they are extremely important. About one third of the food we eat depends on pollination by insects, and bees do a large part of this work. Without them, there would be far fewer apples, strawberries or almonds in our supermarkets.\n\nHowever, in many parts of the world, the number of bees has fallen over the last decades. Scientists name several reasons. Many wild flowers have disappeared because fields and gardens have become too tidy. Some pesticides that farmers use to protect their crops can harm bees, too. In addition, a tiny parasite called the varroa mite attacks honeybee colonies and makes them weak.\n\nThe good news is that everybody can help. Gardens with lots of different flowers, especially native ones, give bees food from spring to autumn. Some schools have built \"bee hotels\" — small wooden boxes filled with hollow sticks where wild bees can lay their eggs. Even a pot of herbs like thyme or lavender on a balcony makes a difference.\n\nSome cities have also started to leave the grass along roads uncut for longer. It may look a bit wild, but for bees and butterflies, these strips are like a restaurant in the middle of the city.",
+  "questions": [
+    {
+      "question": "How much of our food depends on pollination by insects?",
+      "options": ["About one tenth", "About one third", "About half", "Almost all of it"],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which of these is NOT given as a reason for the decline of bees?",
+      "options": ["Too few wild flowers", "Pesticides", "A parasite", "Cold winters"],
+      "correctIndex": 3
+    },
+    {
+      "question": "What is a “bee hotel”?",
+      "options": ["A shop that sells honey", "A wooden box where wild bees can lay eggs", "A garden centre", "A farm for honeybees"],
+      "correctIndex": 1
+    },
+    {
+      "question": "Why do some cities leave the grass uncut?",
+      "options": ["To save money", "Because nobody has time", "To give bees and butterflies food", "Because people like wild gardens"],
+      "correctIndex": 2
+    },
+    {
+      "question": "What is the main message of the last two paragraphs?",
+      "options": ["Only farmers can save bees", "Small actions by many people can help bees", "Bees live best in cities", "Bee hotels are expensive"],
+      "correctIndex": 1
+    }
+  ],
+  "trueFalse": [
+    {"question": "Strawberries depend on pollination.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "The number of bees has risen in recent years.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "All pesticides are dangerous for bees.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "The varroa mite attacks wild bees only.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "Lavender is a plant that bees like.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "Bee hotels were invented in Germany.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2}
+  ],
+  "openQuestions": [
+    {
+      "question": "What could your school do to help bees? Make two suggestions.",
+      "sample": "Our school could plant a flower meadow with native flowers instead of short grass. We could also build bee hotels in our art or technology lessons and put them in a sunny place in the school garden."
+    },
+    {
+      "question": "Why do you think tidy gardens are a problem for bees?",
+      "sample": "In very tidy gardens there are often only grass and a few plants, so bees can't find enough food. Wild flowers, which bees need, are often removed as weeds."
+    }
+  ]
+}

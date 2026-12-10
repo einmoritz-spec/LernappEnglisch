@@ -3,6 +3,29 @@
   "title": "if-Sätze Typ I",
   "grade": 7,
   "explanation": "conditional-1.html",
+  "gapTexts": {
+    "leicht": [
+      {
+        "title": "Weekend Plans",
+        "text": "If the weather ___ (be) nice, we ___ (go) to the lake. If it ___ (rain), we ___ (watch) a film at home.",
+        "blanks": [["is"], ["will go", "'ll go"], ["rains"], ["will watch", "'ll watch"]]
+      }
+    ],
+    "mittel": [
+      {
+        "title": "Before the Test",
+        "text": "If you ___ (not / revise), you ___ (not / pass) the test. But if you ___ (start) today, you ___ (have) enough time. And if you ___ (need) help, I ___ (explain) it to you.",
+        "blanks": [["don't revise", "do not revise"], ["won't pass", "will not pass"], ["start"], ["will have", "'ll have"], ["need"], ["will explain", "'ll explain"]]
+      }
+    ],
+    "schwer": [
+      {
+        "title": "Saving the Planet",
+        "text": "Unless we ___ (change) our habits, the climate ___ (get) worse. If more people ___ (take) the bus, there ___ (be) less traffic. As soon as our town ___ (build) more cycle paths, I ___ (cycle) to school every day.",
+        "blanks": [["change"], ["will get", "'ll get"], ["take"], ["will be", "'ll be"], ["builds"], ["will cycle", "'ll cycle"]]
+      }
+    ]
+  },
   "exercises": {
     "leicht": [
       [
@@ -10,19 +33,16 @@
         {"sentence": "If you study hard, you ___ (pass) the exam.", "answers": ["will pass"]},
         {"sentence": "She will be happy if you ___ (come) to the party.", "answers": ["come"]},
         {"sentence": "If you heat ice, it ___ (melt).", "answers": ["melts"]},
-        {"sentence": "We ___ (be) late if the bus doesn't come soon.", "answers": ["will be"]}
+        {"sentence": "We ___ (be) late if the bus doesn't come soon.", "answers": ["will be"]},
+        {"sentence": "If she ___ (hurry), she will catch the bus.", "answers": ["hurries"]},
+        {"sentence": "If it ___ (be) sunny, we will go swimming.", "answers": ["is"]}
       ],
       [
-        {"sentence": "If she ___ (hurry), she will catch the bus.", "answers": ["hurries"]},
-        {"sentence": "If it ___ (be) sunny, we will go swimming.", "answers": ["is"]},
         {"sentence": "You will feel better if you ___ (rest).", "answers": ["rest"]},
         {"sentence": "If we ___ (leave) now, we'll arrive on time.", "answers": ["leave"]},
-        {"sentence": "She will call if she ___ (need) help.", "answers": ["needs"]}
-      ],
-      [
+        {"sentence": "She will call if she ___ (need) help.", "answers": ["needs"]},
         {"sentence": "If he ___ (study), he will pass.", "answers": ["studies"]},
         {"sentence": "If it ___ (snow), we will build a snowman.", "answers": ["snows"]},
-        {"sentence": "You will improve if you ___ (practise).", "answers": ["practise"]},
         {"sentence": "If they ___ (arrive) early, they'll get good seats.", "answers": ["arrive"]},
         {"sentence": "He will text if he ___ (need) anything.", "answers": ["needs"]}
       ]
@@ -32,17 +52,14 @@
         {"sentence": "If I ___ (have) time, I will help you.", "answers": ["have"]},
         {"sentence": "We ___ (miss) the bus if we don't hurry.", "answers": ["will miss"]},
         {"sentence": "If they ___ (not / leave) now, they'll be late.", "answers": ["don't leave"]},
-        {"sentence": "If she ___ (not / hurry), she will miss the train.", "answers": ["doesn't hurry"]},
-        {"sentence": "You will pass if you ___ (revise) properly.", "answers": ["revise"]}
-      ],
-      [
+        {"sentence": "You will pass if you ___ (revise) properly.", "answers": ["revise"]},
         {"sentence": "If you ___ (not / hurry), you'll be late.", "answers": ["don't hurry"]},
         {"sentence": "We ___ (go) to the beach if it's sunny.", "answers": ["will go"]},
-        {"sentence": "If she ___ (not / call) soon, I'll worry.", "answers": ["doesn't call"]},
-        {"sentence": "You'll pass the test if you ___ (revise) well.", "answers": ["revise"]},
-        {"sentence": "If it ___ (not / rain), we'll have a picnic.", "answers": ["doesn't rain"]}
+        {"sentence": "If she ___ (not / call) soon, I'll worry.", "answers": ["doesn't call"]}
       ],
       [
+        {"sentence": "You'll pass the test if you ___ (revise) well.", "answers": ["revise"]},
+        {"sentence": "If it ___ (not / rain), we'll have a picnic.", "answers": ["doesn't rain"]},
         {"sentence": "If you ___ (not / practise), you won't improve.", "answers": ["don't practise"]},
         {"sentence": "We ___ (stay) home if it rains.", "answers": ["will stay"]},
         {"sentence": "If he ___ (not / apologise), she'll be upset.", "answers": ["doesn't apologise"]},
@@ -98,7 +115,7 @@
   },
   "multipleChoice": [
     {
-      "title": "if-Sätze Typ I",
+      "title": "Runde 1",
       "items": [
         {"question": "If it ___, we will stay home.", "options": ["rain", "rains"], "correctIndex": 1},
         {"question": "If you study, you ___ pass.", "options": ["will", "would"], "correctIndex": 0},
@@ -108,7 +125,7 @@
       ]
     },
     {
-      "title": "if-Sätze Typ I Runde 2",
+      "title": "Runde 2",
       "items": [
         {"question": "If she ___, she'll catch the train.", "options": ["hurry", "hurries"], "correctIndex": 1},
         {"question": "If it ___ sunny, we'll swim.", "options": ["is", "was"], "correctIndex": 0},
@@ -118,7 +135,7 @@
       ]
     },
     {
-      "title": "if-Sätze Typ I Runde 3",
+      "title": "Runde 3",
       "items": [
         {"question": "If he ___, he'll pass.", "options": ["study", "studies"], "correctIndex": 1},
         {"question": "If it ___ cold, we'll stay in.", "options": ["is", "was"], "correctIndex": 0},

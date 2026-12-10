@@ -2,15 +2,15 @@
   "title": "Wetter & Jahreszeiten",
   "grade": 5,
   "words": [
-    {"en": "weather", "de": "Wetter"},
-    {"en": "rain", "de": "Regen"},
-    {"en": "snow", "de": "Schnee"},
-    {"en": "wind", "de": "Wind"},
-    {"en": "cloud", "de": "Wolke"},
-    {"en": "storm", "de": "Sturm"},
-    {"en": "temperature", "de": "Temperatur"},
-    {"en": "season", "de": "Jahreszeit"},
-    {"en": "spring", "de": "Frühling"},
-    {"en": "autumn", "de": "Herbst"}
+    {"en": "weather", "de": "Wetter", "example": "What's the [weather] like today?"},
+    {"en": "rain", "de": "Regen", "example": "Take an umbrella — there will be [rain] later."},
+    {"en": "snow", "de": "Schnee", "example": "The children built a snowman in the [snow]."},
+    {"en": "wind", "de": "Wind", "example": "The [wind] blew my hat away."},
+    {"en": "cloud", "de": "Wolke", "example": "Look, that [cloud] looks like a horse!"},
+    {"en": "storm", "de": "Sturm", "example": "The [storm] knocked down several trees."},
+    {"en": "temperature", "de": "Temperatur", "example": "The [temperature] dropped below zero last night."},
+    {"en": "season", "de": "Jahreszeit", "example": "Summer is my favourite [season]."},
+    {"en": "spring", "de": "Frühling", "example": "In [spring], the flowers start to grow."},
+    {"en": "autumn", "de": "Herbst", "example": "The leaves turn red and yellow in [autumn]."}
   ]
 }

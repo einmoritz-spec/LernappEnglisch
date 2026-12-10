@@ -57,7 +57,6 @@
       [
         {"sentence": "We ___ (play) tennis every Saturday.", "answers": ["play"]},
         {"sentence": "At the moment, I ___ (do) my homework.", "answers": ["am doing"]},
-        {"sentence": "Last summer, they ___ (travel) to Greece.", "answers": ["travelled", "traveled"]},
         {"sentence": "She ___ (never / try) Thai food before.", "answers": ["has never tried"]},
         {"sentence": "Careful, that vase ___ (fall)!", "answers": ["is going to fall"]},
         {"sentence": "I'm sure he ___ (like) the present. (Vermutung)", "answers": ["will like"]}
@@ -71,7 +70,6 @@
         {"sentence": "I'm sure it ___ (get) better soon. (Vermutung)", "answers": ["will get"]}
       ],
       [
-        {"sentence": "I ___ (walk) to school every day.", "answers": ["walk"]},
         {"sentence": "Right now, they ___ (paint) the fence.", "answers": ["are painting"]},
         {"sentence": "Two years ago, we ___ (buy) a new car.", "answers": ["bought"]},
         {"sentence": "She ___ (already / finish) the book.", "answers": ["has already finished"]},
@@ -85,21 +83,18 @@
         {"sentence": "Next year, my sister ___ (study) French at university.", "answers": ["is going to study"]},
         {"sentence": "We ___ (live) in this house since 2015.", "answers": ["have lived"]},
         {"sentence": "I'm sure the weather ___ (get) better tomorrow.", "answers": ["will get"]},
-        {"sentence": "While she ___ (read), her brother was watching TV.", "answers": ["was reading"]},
-        {"sentence": "By the time we arrived, the concert ___ (already / start).", "answers": ["had already started"]}
+        {"sentence": "While she ___ (read), her brother was watching TV.", "answers": ["was reading"]}
       ],
       [
+        {"sentence": "By the time we arrived, the concert ___ (already / start).", "answers": ["had already started"]},
         {"sentence": "Yesterday, while I ___ (cook), the phone rang.", "answers": ["was cooking"]},
         {"sentence": "Next month, my brother ___ (start) a new job.", "answers": ["is going to start"]},
         {"sentence": "We ___ (know) each other since we were kids.", "answers": ["have known"]},
-        {"sentence": "I'm sure the weather ___ (improve) tomorrow.", "answers": ["will improve"]},
-        {"sentence": "While she ___ (study), her sister was watching TV.", "answers": ["was studying"]},
         {"sentence": "By the time we got there, the film ___ (already / start).", "answers": ["had already started"]}
       ],
       [
         {"sentence": "Yesterday, while he ___ (drive) home, he saw an accident.", "answers": ["was driving"]},
         {"sentence": "Next year, she ___ (move) abroad.", "answers": ["is going to move"]},
-        {"sentence": "We ___ (live) in this flat since 2019.", "answers": ["have lived"]},
         {"sentence": "I'm sure things ___ (change) for the better.", "answers": ["will change"]},
         {"sentence": "While they ___ (talk), the teacher walked in.", "answers": ["were talking"]},
         {"sentence": "By the time the guests arrived, we ___ (already / finish) cooking.", "answers": ["had already finished"]}
@@ -130,29 +125,23 @@
   },
   "multipleChoice": [
     {
-      "title": "Zeiten kombinieren",
+      "title": "Runde 1",
       "items": [
         {"question": "Every day, she ___ to school.", "options": ["walk", "walks"], "correctIndex": 1},
         {"question": "Right now, they ___ football.", "options": ["play", "are playing"], "correctIndex": 1},
         {"question": "Yesterday, we ___ to the cinema.", "options": ["go", "went"], "correctIndex": 1},
         {"question": "I ___ never been to Rome.", "options": ["have", "has"], "correctIndex": 0},
-        {"question": "Tomorrow, I ___ visit my aunt. (schon geplant)", "options": ["will", "am going to"], "correctIndex": 1}
+        {"question": "Tomorrow, I ___ visit my aunt. (schon geplant)", "options": ["will", "am going to"], "correctIndex": 1},
+        {"question": "Every morning, he ___ to work.", "options": ["drive", "drives"], "correctIndex": 1},
+        {"question": "Right now, we ___ dinner.", "options": ["cook", "are cooking"], "correctIndex": 1}
       ]
     },
     {
-      "title": "Zeiten kombinieren Runde 2",
+      "title": "Runde 2",
       "items": [
-        {"question": "Every morning, he ___ to work.", "options": ["drive", "drives"], "correctIndex": 1},
-        {"question": "Right now, we ___ dinner.", "options": ["cook", "are cooking"], "correctIndex": 1},
         {"question": "Last night, she ___ a great film.", "options": ["watch", "watched"], "correctIndex": 1},
         {"question": "I ___ already finished my homework.", "options": ["have", "has"], "correctIndex": 0},
-        {"question": "Next week, they ___ visit us. (schon geplant)", "options": ["will", "are going to"], "correctIndex": 1}
-      ]
-    },
-    {
-      "title": "Zeiten kombinieren Runde 3",
-      "items": [
-        {"question": "Every day, she ___ the dog.", "options": ["walk", "walks"], "correctIndex": 1},
+        {"question": "Next week, they ___ visit us. (schon geplant)", "options": ["will", "are going to"], "correctIndex": 1},
         {"question": "At the moment, he ___ a letter.", "options": ["writes", "is writing"], "correctIndex": 1},
         {"question": "Two days ago, we ___ to the museum.", "options": ["go", "went"], "correctIndex": 1},
         {"question": "They ___ never been abroad.", "options": ["have", "has"], "correctIndex": 0},

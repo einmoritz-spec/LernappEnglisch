@@ -3,6 +3,29 @@
   "title": "Relativsätze",
   "grade": 8,
   "explanation": "relativsaetze.html",
+  "gapTexts": {
+    "leicht": [
+      {
+        "title": "My Neighbourhood",
+        "text": "Mr Brown is the man ___ lives next door. He has a dog ___ barks all day. The shop ___ I buy sweets is round the corner. The girl ___ bike is red is my cousin.",
+        "blanks": [["who", "that"], ["which", "that"], ["where"], ["whose"]]
+      }
+    ],
+    "mittel": [
+      {
+        "title": "A Famous Inventor",
+        "text": "Alexander Graham Bell, ___ was born in Scotland, is famous for the telephone. The year ___ he made the first call was 1876. The city ___ he worked for many years was Boston. His wife, ___ name was Mabel, could not hear. The machine ___ he invented changed the world.",
+        "blanks": [["who"], ["when"], ["where"], ["whose"], ["which", "that"]]
+      }
+    ],
+    "schwer": [
+      {
+        "title": "A Visit to Edinburgh",
+        "text": "Edinburgh, ___ is the capital of Scotland, has a famous castle. The festival ___ takes place there every August attracts thousands of visitors. J.K. Rowling, ___ books are known all over the world, wrote parts of Harry Potter in a café ___ you can still have coffee today. The people ___ I met there were very friendly. That's the reason ___ I want to go back.",
+        "blanks": [["which"], ["that", "which"], ["whose"], ["where"], ["who", "that", "whom"], ["why", "that"]]
+      }
+    ]
+  },
   "exercises": {
     "leicht": [
       [
@@ -10,16 +33,13 @@
         {"sentence": "This is the book ___ I told you about.", "answers": ["that", "which"]},
         {"sentence": "The house ___ roof is red belongs to my uncle.", "answers": ["whose"]},
         {"sentence": "That's the place ___ we met for the first time.", "answers": ["where"]},
-        {"sentence": "The dog ___ is barking belongs to my neighbour.", "answers": ["that", "which"]}
+        {"sentence": "The dog ___ is barking belongs to my neighbour.", "answers": ["that", "which"]},
+        {"sentence": "The boy ___ is playing football is my cousin.", "answers": ["who", "that"]},
+        {"sentence": "This is the film ___ I watched yesterday.", "answers": ["that", "which"]}
       ],
       [
-        {"sentence": "The boy ___ is playing football is my cousin.", "answers": ["who", "that"]},
-        {"sentence": "This is the film ___ I watched yesterday.", "answers": ["that", "which"]},
         {"sentence": "The woman ___ car is parked outside is my teacher.", "answers": ["whose"]},
         {"sentence": "That's the café ___ we had lunch.", "answers": ["where"]},
-        {"sentence": "The cat ___ is sleeping belongs to my neighbour.", "answers": ["that", "which"]}
-      ],
-      [
         {"sentence": "The girl ___ won the race is my friend.", "answers": ["who", "that"]},
         {"sentence": "This is the song ___ I love most.", "answers": ["that", "which"]},
         {"sentence": "The boy ___ bike was stolen is very upset.", "answers": ["whose"]},
@@ -33,42 +53,31 @@
         {"sentence": "I don't like people ___ are always late.", "answers": ["who", "that"]},
         {"sentence": "This is the reason ___ she left early.", "answers": ["why"]},
         {"sentence": "Do you know the girl ___ won the competition?", "answers": ["who", "that"]},
-        {"sentence": "The teacher ___ class I liked most retired last year.", "answers": ["whose"]}
+        {"sentence": "The teacher ___ class I liked most retired last year.", "answers": ["whose"]},
+        {"sentence": "I don't trust people ___ lie a lot.", "answers": ["who", "that"]}
       ],
       [
-        {"sentence": "The woman ___ bag was stolen called the police.", "answers": ["whose"]},
-        {"sentence": "I don't trust people ___ lie a lot.", "answers": ["who", "that"]},
         {"sentence": "This is the reason ___ he apologised.", "answers": ["why"]},
-        {"sentence": "Do you know the boy ___ scored the goal?", "answers": ["who", "that"]},
-        {"sentence": "The teacher ___ lessons I enjoy most is retiring.", "answers": ["whose"]}
-      ],
-      [
+        {"sentence": "The teacher ___ lessons I enjoy most is retiring.", "answers": ["whose"]},
         {"sentence": "The man ___ phone was stolen reported it.", "answers": ["whose"]},
         {"sentence": "I admire people ___ work hard.", "answers": ["who", "that"]},
-        {"sentence": "This is the reason ___ she moved away.", "answers": ["why"]},
-        {"sentence": "Do you know the girl ___ wrote this book?", "answers": ["who", "that"]},
         {"sentence": "The coach ___ training I liked most left the club.", "answers": ["whose"]}
       ]
     ],
     "schwer": [
       [
-        {"sentence": "My grandmother, ___ lives in Spain, is visiting us next week. (Zusatzinfo, mit Komma)", "answers": ["who"]},
-        {"sentence": "The film, ___ was very long, was still exciting. (Zusatzinfo, mit Komma)", "answers": ["which"]},
+        {"sentence": "My grandmother, ___ lives in Spain, is visiting us next week.", "answers": ["who"]},
+        {"sentence": "The film, ___ was very long, was still exciting.", "answers": ["which"]},
         {"sentence": "This is the town ___ I grew up.", "answers": ["where"]},
         {"sentence": "This is the shop ___ I bought my bike.", "answers": ["where"]},
-        {"sentence": "The moment ___ I realised my mistake was embarrassing.", "answers": ["when"]}
+        {"sentence": "The moment ___ I realised my mistake was embarrassing.", "answers": ["when"]},
+        {"sentence": "My uncle, ___ lives in Canada, is visiting soon.", "answers": ["who"]}
       ],
       [
-        {"sentence": "My uncle, ___ lives in Canada, is visiting soon.", "answers": ["who"]},
         {"sentence": "The concert, ___ lasted three hours, was amazing.", "answers": ["which"]},
         {"sentence": "This is the village ___ I was born.", "answers": ["where"]},
-        {"sentence": "This is the shop ___ I bought my laptop.", "answers": ["where"]},
-        {"sentence": "The moment ___ we arrived was unforgettable.", "answers": ["when"]}
-      ],
-      [
-        {"sentence": "My aunt, ___ lives in Australia, is visiting us.", "answers": ["who"]},
+        {"sentence": "The moment ___ we arrived was unforgettable.", "answers": ["when"]},
         {"sentence": "The match, ___ went into extra time, was thrilling.", "answers": ["which"]},
-        {"sentence": "This is the street ___ I grew up.", "answers": ["where"]},
         {"sentence": "This is the restaurant ___ we celebrated.", "answers": ["where"]},
         {"sentence": "The day ___ we met is one I'll never forget.", "answers": ["when"]}
       ]
@@ -86,28 +95,21 @@
   },
   "multipleChoice": [
     {
-      "title": "Relativsätze",
+      "title": "Runde 1",
       "items": [
         {"question": "The girl ___ is sitting there is my sister.", "options": ["who", "which"], "correctIndex": 0},
         {"question": "This is the book ___ I told you about.", "options": ["who", "that"], "correctIndex": 1},
         {"question": "The man ___ car was stolen called the police.", "options": ["who", "whose"], "correctIndex": 1},
         {"question": "That's the place ___ we met.", "options": ["where", "which"], "correctIndex": 0},
-        {"question": "My mother, ___ is a teacher, is visiting us.", "options": ["that", "who"], "correctIndex": 1}
-      ]
-    },
-    {
-      "title": "Relativsätze Runde 2",
-      "items": [
+        {"question": "My mother, ___ is a teacher, is visiting us.", "options": ["that", "who"], "correctIndex": 1},
         {"question": "The boy ___ is running is my brother.", "options": ["who", "which"], "correctIndex": 0},
-        {"question": "This is the film ___ I told you about.", "options": ["who", "that"], "correctIndex": 1},
-        {"question": "The woman ___ car was stolen called the police.", "options": ["who", "whose"], "correctIndex": 1},
-        {"question": "This is the place ___ we first met.", "options": ["where", "which"], "correctIndex": 0},
-        {"question": "My teacher, ___ is very kind, helped me.", "options": ["that", "who"], "correctIndex": 1}
+        {"question": "This is the place ___ we first met.", "options": ["where", "which"], "correctIndex": 0}
       ]
     },
     {
-      "title": "Relativsätze Runde 3",
+      "title": "Runde 2",
       "items": [
+        {"question": "My teacher, ___ is very kind, helped me.", "options": ["that", "who"], "correctIndex": 1},
         {"question": "The girl ___ is singing is my cousin.", "options": ["who", "which"], "correctIndex": 0},
         {"question": "This is the book ___ I recommended.", "options": ["who", "that"], "correctIndex": 1},
         {"question": "The man ___ bike was stolen is upset.", "options": ["who", "whose"], "correctIndex": 1},

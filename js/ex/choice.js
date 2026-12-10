@@ -1,5 +1,5 @@
 // Auswahl-Aufgaben: Multiple Choice, Richtig/Falsch, Form + Begründung
-import { esc, words } from '../util.js';
+import { esc, words, shuffle } from '../util.js';
 import { makeCard } from './card.js';
 
 function optionGroup(options, attrs){
@@ -27,8 +27,15 @@ function mark(group, right){
 }
 const clear = body => body.querySelectorAll('.opt').forEach(x => x.classList.remove('sel', 'ok', 'bad'));
 
+// Antwortmöglichkeiten bei jedem Aufruf neu mischen (sonst lernt man die Position statt der Form)
+export function shuffleOptions(it){
+  const order = shuffle(it.options.map((_, i) => i));
+  return { ...it, options: order.map(i => it.options[i]), correctIndex: order.indexOf(it.correctIndex) };
+}
+
 // {title, items:[{question, options, correctIndex}]}
-export function mc(set, ctx){
+export function mc(set0, ctx){
+  const set = ctx.keepOrder ? set0 : { ...set0, items: set0.items.map(shuffleOptions) };
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
     check(){
       let c = 0;

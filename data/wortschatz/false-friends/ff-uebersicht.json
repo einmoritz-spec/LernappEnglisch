@@ -34,19 +34,14 @@
         {"sentence": "Thank you for the ___ (Geschenk) — it's beautiful!", "answers": ["gift", "present"]},
         {"sentence": "My mum is very ___ (nett) to everyone.", "answers": ["kind", "nice"]},
         {"sentence": "She is very ___ (mutig) — she isn't scared of anything.", "answers": ["brave"]},
-        {"sentence": "Did you ___ (bekommen) my message?", "answers": ["get", "receive"]}
+        {"sentence": "Did you ___ (bekommen) my message?", "answers": ["get", "receive"]},
+        {"sentence": "This mushroom is dangerous, it contains ___ (Gift).", "answers": ["poison"]}
       ],
       [
-        {"sentence": "This mushroom is dangerous, it contains ___ (Gift).", "answers": ["poison"]},
         {"sentence": "He gave her a beautiful ___ (Geschenk).", "answers": ["gift"]},
         {"sentence": "She is very ___ (nett) to strangers.", "answers": ["kind", "nice"]},
         {"sentence": "The children were very ___ (brav) today.", "answers": ["well-behaved", "good"]},
-        {"sentence": "I want to ___ (werden) a pilot one day.", "answers": ["become"]}
-      ],
-      [
         {"sentence": "Be careful, that plant contains ___ (Gift).", "answers": ["poison"]},
-        {"sentence": "He bought her a lovely ___ (Geschenk).", "answers": ["gift"]},
-        {"sentence": "My grandma is very ___ (nett) to everyone.", "answers": ["kind"]},
         {"sentence": "The dog was very ___ (brav) at the vet.", "answers": ["well-behaved"]},
         {"sentence": "She wants to ___ (werden) a doctor.", "answers": ["become"]}
       ]
@@ -80,18 +75,14 @@
         {"sentence": "Please don't ___ (ausgeben) all your money on sweets.", "answers": ["spend"]},
         {"sentence": "He was ___ (verärgert) by the loud noise outside.", "answers": ["irritated", "annoyed", "angry"]},
         {"sentence": "The museum has an interesting collection of modern ___ (Kunst).", "answers": ["art"]},
-        {"sentence": "This mushroom is dangerous — it contains ___ (Gift).", "answers": ["poison"]}
-      ],
-      [
         {"sentence": "The doctor gave her some good ___ (Rat).", "answers": ["advice"]},
         {"sentence": "Please don't ___ (verschwenden) so much water.", "answers": ["waste"]},
-        {"sentence": "He felt ___ (verärgert) by the constant noise.", "answers": ["irritated", "annoyed"]},
-        {"sentence": "The gallery displayed some modern ___ (Kunst).", "answers": ["art"]},
-        {"sentence": "This berry contains a deadly ___ (Gift).", "answers": ["poison"]}
+        {"sentence": "He felt ___ (verärgert) by the constant noise.", "answers": ["irritated", "annoyed"]}
       ],
       [
+        {"sentence": "The gallery displayed some modern ___ (Kunst).", "answers": ["art"]},
+        {"sentence": "This berry contains a deadly ___ (Gift).", "answers": ["poison"]},
         {"sentence": "She gave him some helpful ___ (Rat).", "answers": ["advice"]},
-        {"sentence": "Please don't ___ (verschwenden) your money on junk.", "answers": ["waste"]},
         {"sentence": "He was ___ (verärgert) by the delay.", "answers": ["irritated", "annoyed"]},
         {"sentence": "The exhibition showed contemporary ___ (Kunst).", "answers": ["art"]},
         {"sentence": "The snake's bite contains ___ (Gift).", "answers": ["poison"]}
@@ -110,7 +101,7 @@
   },
   "multipleChoice": [
     {
-      "title": "False Friends",
+      "title": "Runde 1",
       "items": [
         {"question": "'become' bedeutet wirklich:", "options": ["bekommen", "werden"], "correctIndex": 1},
         {"question": "'gift' bedeutet wirklich:", "options": ["Geschenk", "Gift (poison)"], "correctIndex": 0},
@@ -120,7 +111,7 @@
       ]
     },
     {
-      "title": "False Friends Runde 2",
+      "title": "Runde 2",
       "items": [
         {"question": "'become' bedeutet wirklich:", "options": ["bekommen", "werden"], "correctIndex": 1},
         {"question": "'gift' bedeutet wirklich:", "options": ["Geschenk", "Gift"], "correctIndex": 0},
@@ -130,7 +121,7 @@
       ]
     },
     {
-      "title": "False Friends Runde 3",
+      "title": "Runde 3",
       "items": [
         {"question": "'poison' bedeutet wirklich:", "options": ["Geschenk", "Gift"], "correctIndex": 1},
         {"question": "'actual' bedeutet wirklich:", "options": ["aktuell", "tatsächlich"], "correctIndex": 1},

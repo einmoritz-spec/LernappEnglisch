@@ -3,81 +3,83 @@
   "title": "Adjektive & Vergleiche",
   "grade": 6,
   "explanation": "adjektive.html",
+  "gapTexts": {
+    "leicht": [
+      {
+        "title": "Two Brothers",
+        "text": "Tom is ___ (old) than his brother Ben, but Ben is ___ (tall). Tom is the ___ (fast) runner in his class. Ben thinks maths is ___ (easy) than English.",
+        "blanks": [["older"], ["taller"], ["fastest"], ["easier"]]
+      }
+    ],
+    "mittel": [
+      {
+        "title": "Choosing a Holiday",
+        "text": "Spain is ___ (hot) than Scotland, but Scotland is ___ (beautiful), I think. The hotel in Spain is ___ (cheap), but the one in Scotland is ___ (comfortable). In the end, we chose the ___ (interesting) place: Iceland!",
+        "blanks": [["hotter"], ["more beautiful"], ["cheaper"], ["more comfortable"], ["most interesting"]]
+      }
+    ],
+    "schwer": [
+      {
+        "title": "The Worst Day",
+        "text": "Yesterday was the ___ (bad) day of the year. The weather was ___ (bad) than the forecast said, and the bus was ___ (little) punctual than usual. My test was ___ (difficult) than I expected. The ___ (much) I think about it, the ___ (angry) I get!",
+        "blanks": [["worst"], ["worse"], ["less"], ["more difficult"], ["more"], ["angrier"]]
+      }
+    ]
+  },
   "exercises": {
     "leicht": [
       [
         {"sentence": "This is the ___ (big) city in the country.", "answers": ["biggest"]},
         {"sentence": "My bag is ___ (heavy) than yours.", "answers": ["heavier"]},
         {"sentence": "She is ___ (young) than her brother.", "answers": ["younger"]},
-        {"sentence": "This is the ___ (small) room in the house.", "answers": ["smallest"]},
         {"sentence": "He is ___ (tall) than his father now.", "answers": ["taller"]},
-        {"sentence": "This is the ___ (long) river in the country.", "answers": ["longest"]}
-      ],
-      [
-        {"sentence": "This is the ___ (fast) car in the race.", "answers": ["fastest"]},
-        {"sentence": "My brother is ___ (old) than me.", "answers": ["older"]},
         {"sentence": "This is the ___ (cheap) hotel in town.", "answers": ["cheapest"]},
-        {"sentence": "She is ___ (short) than her sister.", "answers": ["shorter"]},
         {"sentence": "This is the ___ (new) phone on the market.", "answers": ["newest"]}
       ],
       [
-        {"sentence": "He is ___ (strong) than his cousin.", "answers": ["stronger"]},
-        {"sentence": "This is the ___ (deep) lake in the country.", "answers": ["deepest"]},
-        {"sentence": "My room is ___ (small) than yours.", "answers": ["smaller"]},
-        {"sentence": "This is the ___ (high) mountain in Europe.", "answers": ["highest"]},
-        {"sentence": "She is ___ (fast) than the other runners.", "answers": ["faster"]}
+        {"sentence": "She is ___ (fast) than the other runners.", "answers": ["faster"]},
+        {"sentence": "An elephant is ___ (heavy) than a horse.", "answers": ["heavier"]},
+        {"sentence": "Today is the ___ (hot) day of the year.", "answers": ["hottest"]},
+        {"sentence": "My sister is ___ (happy) than me today.", "answers": ["happier"]},
+        {"sentence": "This is the ___ (good) pizza in town!", "answers": ["best"]}
       ]
     ],
     "mittel": [
       [
         {"sentence": "This film is ___ (interesting) than the book.", "answers": ["more interesting"]},
         {"sentence": "He is ___ (good) at maths than his sister.", "answers": ["better"]},
-        {"sentence": "This is the ___ (expensive) restaurant in town.", "answers": ["most expensive"]},
         {"sentence": "Winter is ___ (cold) than autumn.", "answers": ["colder"]},
         {"sentence": "This test was ___ (difficult) than I expected.", "answers": ["more difficult"]},
         {"sentence": "That was the ___ (funny) joke I've ever heard.", "answers": ["funniest"]}
       ],
       [
         {"sentence": "This book is ___ (boring) than the last one.", "answers": ["more boring"]},
-        {"sentence": "He is ___ (intelligent) than his brother.", "answers": ["more intelligent"]},
-        {"sentence": "This is the ___ (beautiful) painting in the museum.", "answers": ["most beautiful"]},
         {"sentence": "Autumn is ___ (colourful) than summer.", "answers": ["more colourful"]},
-        {"sentence": "That was the ___ (exciting) match of the season.", "answers": ["most exciting"]}
-      ],
-      [
-        {"sentence": "This road is ___ (dangerous) than the other one.", "answers": ["more dangerous"]},
-        {"sentence": "He is ___ (patient) than his sister.", "answers": ["more patient"]},
-        {"sentence": "This is the ___ (comfortable) chair in the room.", "answers": ["most comfortable"]},
-        {"sentence": "Spring is ___ (pleasant) than winter.", "answers": ["more pleasant"]},
-        {"sentence": "That was the ___ (impressive) speech I've heard.", "answers": ["most impressive"]}
+        {"sentence": "That was the ___ (exciting) match of the season.", "answers": ["most exciting"]},
+        {"sentence": "Spring is ___ (pleasant) than winter.", "answers": ["more pleasant"]}
       ]
     ],
     "schwer": [
       [
-        {"sentence": "She is as ___ (tall) as her brother.", "answers": ["tall"]},
         {"sentence": "This was the ___ (bad) day of my life.", "answers": ["worst"]},
         {
           "sentence": "The ___ (old) you get, the ___ (wise) you become.",
           "blanks": [["older"], ["wiser"]]
         },
         {"sentence": "He is the ___ (careful) driver I know.", "answers": ["most careful"]},
-        {"sentence": "The more you practise, the ___ (good) you get.", "answers": ["better"]}
+        {"sentence": "The more you practise, the ___ (good) you get.", "answers": ["better"]},
+        {"sentence": "This is by far the ___ (little) interesting chapter of the book.", "answers": ["least"]},
+        {"sentence": "This was the ___ (good) meal I've ever had.", "answers": ["best"]}
       ],
       [
-        {"sentence": "This is by far the ___ (little) interesting chapter of the book.", "answers": ["least"]},
-        {"sentence": "This was the ___ (good) meal I've ever had.", "answers": ["best"]},
         {"sentence": "The harder you work, the ___ (much) you learn.", "answers": ["more"]},
         {"sentence": "He is the ___ (funny) person in our class.", "answers": ["funniest"]},
         {
           "sentence": "My cold is getting ___ and ___ (bad).",
           "blanks": [["worse"], ["worse"]]
-        }
-      ],
-      [
+        },
         {"sentence": "She is as ___ (clever) as her teacher.", "answers": ["clever"]},
-        {"sentence": "This was the ___ (bad) mistake I've ever made.", "answers": ["worst"]},
         {"sentence": "The faster you run, the ___ (quickly) you finish.", "answers": ["more quickly"]},
-        {"sentence": "He is the ___ (careful) person I know.", "answers": ["most careful"]},
         {"sentence": "This is the ___ (far) I have ever run.", "answers": ["farthest", "furthest"]}
       ]
     ],
@@ -97,32 +99,25 @@
   },
   "multipleChoice": [
     {
-      "title": "Adjektive & Vergleiche",
+      "title": "Runde 1",
       "items": [
         {"question": "This is the ___ film I've ever seen.", "options": ["gooder", "best", "more good"], "correctIndex": 1},
         {"question": "She is ___ than her brother.", "options": ["tall", "taller", "tallest"], "correctIndex": 1},
         {"question": "This is the ___ city in the country.", "options": ["big", "bigger", "biggest"], "correctIndex": 2},
         {"question": "He is as ___ as his father.", "options": ["tall", "taller", "tallest"], "correctIndex": 0},
-        {"question": "This exercise is ___ than the last one.", "options": ["difficult", "more difficult", "most difficult"], "correctIndex": 1}
-      ]
-    },
-    {
-      "title": "Adjektive & Vergleiche Runde 2",
-      "items": [
+        {"question": "This exercise is ___ than the last one.", "options": ["difficult", "more difficult", "most difficult"], "correctIndex": 1},
         {"question": "This is the ___ book I've read.", "options": ["more interesting", "most interesting", "interestinger"], "correctIndex": 1},
-        {"question": "He is ___ than me.", "options": ["older", "oldest", "more old"], "correctIndex": 0},
-        {"question": "This is the ___ mountain in the world.", "options": ["high", "higher", "highest"], "correctIndex": 2},
-        {"question": "She is as ___ as her mother.", "options": ["tall", "taller", "tallest"], "correctIndex": 0},
-        {"question": "This exercise was ___ than I expected.", "options": ["easy", "easier", "easiest"], "correctIndex": 1}
+        {"question": "He is ___ than me.", "options": ["older", "oldest", "more old"], "correctIndex": 0}
       ]
     },
     {
-      "title": "Adjektive & Vergleiche Runde 3",
+      "title": "Runde 2",
       "items": [
+        {"question": "She is as ___ as her mother.", "options": ["tall", "taller", "tallest"], "correctIndex": 0},
+        {"question": "This exercise was ___ than I expected.", "options": ["easy", "easier", "easiest"], "correctIndex": 1},
         {"question": "This is the ___ day of the year.", "options": ["hot", "hotter", "hottest"], "correctIndex": 2},
         {"question": "He is ___ than his friend.", "options": ["stronger", "strongest", "more strong"], "correctIndex": 0},
         {"question": "This is the ___ solution.", "options": ["good", "better", "best"], "correctIndex": 2},
-        {"question": "She is not as ___ as her brother.", "options": ["fast", "faster", "fastest"], "correctIndex": 0},
         {"question": "That was the ___ test of the year.", "options": ["difficult", "more difficult", "most difficult"], "correctIndex": 2}
       ]
     }

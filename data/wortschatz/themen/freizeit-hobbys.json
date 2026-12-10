@@ -2,15 +2,15 @@
   "title": "Freizeit & Hobbys",
   "grade": 5,
   "words": [
-    {"en": "hobby", "de": "Hobby"},
-    {"en": "to swim", "de": "schwimmen"},
-    {"en": "to paint", "de": "malen"},
-    {"en": "team", "de": "Mannschaft"},
-    {"en": "weekend", "de": "Wochenende"},
-    {"en": "to relax", "de": "sich entspannen"},
-    {"en": "board game", "de": "Brettspiel"},
-    {"en": "to collect", "de": "sammeln"},
-    {"en": "member", "de": "Mitglied"},
-    {"en": "free time", "de": "Freizeit"}
+    {"en": "hobby", "de": "Hobby", "example": "Reading is my favourite [hobby]."},
+    {"en": "to swim", "de": "schwimmen", "example": "Can you [swim] across the lake?"},
+    {"en": "to paint", "de": "malen", "example": "My grandma likes to [paint] flowers."},
+    {"en": "team", "de": "Mannschaft", "example": "Our [team] won the match 3:1."},
+    {"en": "weekend", "de": "Wochenende", "example": "What are you doing at the [weekend]?"},
+    {"en": "to relax", "de": "sich entspannen", "example": "After school I like to [relax] on the sofa."},
+    {"en": "board game", "de": "Brettspiel", "example": "Monopoly is a long [board game]."},
+    {"en": "to collect", "de": "sammeln", "example": "My cousin likes to [collect] stamps."},
+    {"en": "member", "de": "Mitglied", "example": "I'm a [member] of the school choir."},
+    {"en": "free time", "de": "Freizeit", "example": "I don't have much [free time] this week."}
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "title": "Radio Report: The School Garden",
+  "grade": 8,
+  "listening": true,
+  "text": "Good morning and welcome to \"Green City\", your weekly programme about nature in our town. Today we're visiting Hillside School, where students have turned an old car park into a school garden.\n\nIt all started two years ago, when a group of Year 8 students complained that the car park behind the gym was ugly and nobody used it. Their biology teacher, Mrs Patel, suggested making it into a garden. The students wrote to the town council, collected money at a charity run and, with help from parents, removed most of the concrete during the summer holidays.\n\nToday the garden has twelve raised beds, a small greenhouse and even a pond with frogs. Every class is responsible for one bed. \"We grow tomatoes, beans and pumpkins,\" says thirteen-year-old Lily. \"In September we cook soup with our own vegetables and sell it to parents. The money goes back into the garden.\"\n\nThe project has also changed the way students learn. Maths classes measure the beds and calculate how much soil they need, and art students designed the colourful signs. Mrs Patel says some students who find classroom lessons difficult are the most enthusiastic gardeners. Next spring, the school wants to add beehives — but first, the students have to convince the head teacher that nobody will get stung.",
+  "questions": [
+    {"question": "What was there before the school garden?", "options": ["A football pitch", "A car park", "A forest", "A playground"], "correctIndex": 1},
+    {
+      "question": "How did the students get money for the project?",
+      "options": ["From a charity run", "From the head teacher", "By selling vegetables", "From a TV show"],
+      "correctIndex": 0
+    },
+    {
+      "question": "What happens to the money from the soup?",
+      "options": ["It goes to a charity", "It is used for the garden", "It pays for a school trip", "The students keep it"],
+      "correctIndex": 1
+    },
+    {
+      "question": "How do maths classes use the garden?",
+      "options": ["They count the frogs", "They measure the beds and calculate soil", "They design signs", "They sell vegetables"],
+      "correctIndex": 1
+    },
+    {"question": "What does the school want to add next spring?", "options": ["A second greenhouse", "Beehives", "Chickens", "A café"], "correctIndex": 1}
+  ],
+  "trueFalse": [
+    {"question": "The garden project began two years ago.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "Mrs Patel is an art teacher.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "There are frogs in the school garden.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "Each student has their own bed.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "The head teacher has already agreed to the beehives.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "The soup is made from pumpkins only.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2}
+  ],
+  "openQuestions": [
+    {
+      "question": "What could students learn in a school garden that they can't learn in a classroom?",
+      "sample": "They could learn how vegetables grow, how to work as a team over a long time and how to take responsibility for living things. They also see the results of their work, which can be very motivating."
+    },
+    {
+      "question": "Imagine you have to convince your head teacher to start a school garden. Write three arguments.",
+      "sample": "First, a garden would make our school more beautiful and greener. Second, many subjects such as biology, maths and art could use it for practical lessons. Third, students would learn about healthy food and sustainability."
+    }
+  ]
+}

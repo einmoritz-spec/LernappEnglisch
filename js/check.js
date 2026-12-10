@@ -19,10 +19,25 @@ export function norm(s){
   return t.split(' ').map(w => SPELLING[w] || w).join(' ');
 }
 
+// Zeitangaben dürfen am Satzanfang oder -ende stehen („Yesterday I …“ = „I … yesterday“),
+// „that“ nach said/told/thought darf fehlen.
+const TIME = /^(yesterday|today|tomorrow|tonight|now|right now|at the moment|every (?:day|morning|evening|week|weekend|summer|winter|year|sunday|monday|saturday)|on (?:mondays?|tuesdays?|wednesdays?|thursdays?|fridays?|saturdays?|sundays?)|(?:last|next|this) (?:week|weekend|month|year|summer|winter|night|morning|monday|sunday|friday|saturday)|in the (?:morning|afternoon|evening)|at the weekend|(?:a|one|two|three|four|five|\d+) (?:days?|weeks?|months?|years?) ago|in \d{4}|usually|sometimes|normally)$/;
+function variants(n){
+  const out = new Set([n.replace(/\b(said|told \w+|thought|explained|promised) that\b/g, '$1')]);
+  const w = n.split(' ');
+  if(w.length >= 4) for(let k = 1; k <= 4 && k < w.length - 1; k++){
+    const head = w.slice(0, k).join(' '), tail = w.slice(-k).join(' ');
+    if(TIME.test(head)) out.add(w.slice(k).join(' ') + ' ' + head);
+    if(TIME.test(tail)) out.add(tail + ' ' + w.slice(0, -k).join(' '));
+  }
+  return [...out];
+}
+
 export function same(given, alternatives){
   const g = norm(given);
   if(!g) return false;
-  return alternatives.some(a => norm(a) === g);
+  const gv = variants(g);
+  return alternatives.some(a => { const n = norm(a); return n === g || variants(n).some(v => gv.includes(v)); });
 }
 
 // Satz in Text und Lücken zerlegen

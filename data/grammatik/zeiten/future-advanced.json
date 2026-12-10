@@ -32,19 +32,13 @@
         {"sentence": "Don't call at 8 pm — we ___ (have) dinner then.", "answers": ["will be having"]},
         {"sentence": "By the time you arrive, I ___ (already / leave).", "answers": ["will already have left"]},
         {"sentence": "By the end of the year, she ___ (save) enough money for a trip.", "answers": ["will have saved"]},
-        {"sentence": "This time tomorrow, they ___ (fly) to Australia.", "answers": ["will be flying"]},
-        {"sentence": "By next month, I ___ (finish) reading this book.", "answers": ["will have finished"]}
-      ],
-      [
-        {"sentence": "Don't call at nine — we ___ (sleep) then.", "answers": ["will be sleeping"]},
-        {"sentence": "By the time you wake up, I ___ (already / leave).", "answers": ["will already have left"]},
+        {"sentence": "By next month, I ___ (finish) reading this book.", "answers": ["will have finished"]},
         {"sentence": "By the end of the year, he ___ (finish) his book.", "answers": ["will have finished"]},
-        {"sentence": "This time next week, we ___ (travel) home.", "answers": ["will be travelling", "will be traveling"]},
-        {"sentence": "By next month, I ___ (save) enough for a new bike.", "answers": ["will have saved"]}
+        {"sentence": "This time next week, we ___ (travel) home.", "answers": ["will be travelling", "will be traveling"]}
       ],
       [
+        {"sentence": "By next month, I ___ (save) enough for a new bike.", "answers": ["will have saved"]},
         {"sentence": "Don't disturb us at eight — we ___ (eat) dinner then.", "answers": ["will be eating"]},
-        {"sentence": "By the time you call back, I ___ (already / finish).", "answers": ["will already have finished"]},
         {"sentence": "By the end of term, she ___ (complete) all her exams.", "answers": ["will have completed"]},
         {"sentence": "This time tomorrow, they ___ (celebrate) their anniversary.", "answers": ["will be celebrating"]},
         {"sentence": "By next week, we ___ (paint) the whole house.", "answers": ["will have painted"]}
@@ -62,15 +56,8 @@
         {"sentence": "In thirty years, doctors ___ (find) cures for many diseases.", "answers": ["will have found"]},
         {"sentence": "This time next month, we ___ (live) in our new house.", "answers": ["will be living"]},
         {"sentence": "In a decade, most people ___ (drive) electric cars.", "answers": ["will be driving"]},
-        {"sentence": "By the time you arrive, I ___ (already / cook) dinner.", "answers": ["will already have cooked"]},
-        {"sentence": "This time next year, they ___ (study) abroad.", "answers": ["will be studying"]}
-      ],
-      [
-        {"sentence": "In twenty years, scientists ___ (develop) new forms of energy.", "answers": ["will have developed"]},
-        {"sentence": "This time next week, we ___ (relax) on a beach.", "answers": ["will be relaxing"]},
-        {"sentence": "In fifty years, people ___ (communicate) very differently.", "answers": ["will be communicating"]},
-        {"sentence": "By the time you read this, I ___ (already / leave).", "answers": ["will already have left"]},
-        {"sentence": "This time next year, she ___ (work) abroad.", "answers": ["will be working"]}
+        {"sentence": "This time next year, they ___ (study) abroad.", "answers": ["will be studying"]},
+        {"sentence": "In twenty years, scientists ___ (develop) new forms of energy.", "answers": ["will have developed"]}
       ]
     ],
     "profi": [
@@ -86,31 +73,24 @@
   },
   "multipleChoice": [
     {
-      "title": "Future Progressive & Perfect",
+      "title": "Runde 1",
       "items": [
         {"question": "This time tomorrow, I ___ flying to Spain.", "options": ["will be", "am"], "correctIndex": 0},
         {"question": "By next year, she ___ finished university.", "options": ["will have", "will be"], "correctIndex": 0},
         {"question": "___ you be sleeping at midnight?", "options": ["Will", "Are"], "correctIndex": 0},
         {"question": "By 2030, we ___ found new solutions.", "options": ["will have", "will be"], "correctIndex": 0},
-        {"question": "This time next week, we ___ sitting on a beach.", "options": ["will be", "will have"], "correctIndex": 0}
-      ]
-    },
-    {
-      "title": "Future Progressive & Perfect Runde 2",
-      "items": [
+        {"question": "This time next week, we ___ sitting on a beach.", "options": ["will be", "will have"], "correctIndex": 0},
         {"question": "This time tomorrow, we ___ flying home.", "options": ["will be", "are"], "correctIndex": 0},
-        {"question": "By next week, she ___ finished the project.", "options": ["will have", "will be"], "correctIndex": 0},
-        {"question": "___ you be studying at ten tonight?", "options": ["Will", "Are"], "correctIndex": 0},
-        {"question": "By 2030, we ___ found a solution.", "options": ["will have", "will be"], "correctIndex": 0},
-        {"question": "This time next month, they ___ travelling.", "options": ["will be", "will have"], "correctIndex": 0}
+        {"question": "By next week, she ___ finished the project.", "options": ["will have", "will be"], "correctIndex": 0}
       ]
     },
     {
-      "title": "Future Progressive & Perfect Runde 3",
+      "title": "Runde 2",
       "items": [
+        {"question": "___ you be studying at ten tonight?", "options": ["Will", "Are"], "correctIndex": 0},
+        {"question": "This time next month, they ___ travelling.", "options": ["will be", "will have"], "correctIndex": 0},
         {"question": "This time tomorrow, I ___ working.", "options": ["will be", "am"], "correctIndex": 0},
         {"question": "By next year, he ___ finished his studies.", "options": ["will have", "will be"], "correctIndex": 0},
-        {"question": "___ she be sleeping at midnight?", "options": ["Will", "Are"], "correctIndex": 0},
         {"question": "By 2040, scientists ___ discovered new cures.", "options": ["will have", "will be"], "correctIndex": 0},
         {"question": "This time next week, we ___ relaxing.", "options": ["will be", "will have"], "correctIndex": 0}
       ]

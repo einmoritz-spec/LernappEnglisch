@@ -56,16 +56,13 @@
         {"sentence": "He ___ (start) a new school in September.", "answers": ["is going to start"]},
         {"sentence": "___ (you / come) to the party?", "answers": ["are you going to come"]},
         {"sentence": "My parents ___ (sell) our old car soon.", "answers": ["are going to sell"]},
-        {"sentence": "___ (she / study) abroad next year?", "answers": ["is she going to study"]}
-      ],
-      [
-        {"sentence": "They ___ (not / come) to the party.", "answers": ["are not going to come", "aren't going to come"]},
+        {"sentence": "___ (she / study) abroad next year?", "answers": ["is she going to study"]},
         {"sentence": "___ (you / join) us for dinner?", "answers": ["are you going to join"]},
-        {"sentence": "My cousin ___ (start) university in autumn.", "answers": ["is going to start"]},
-        {"sentence": "___ (she / take) the exam next year?", "answers": ["is she going to take"]},
-        {"sentence": "We ___ (not / travel) abroad this year.", "answers": ["aren't going to travel", "are not going to travel"]}
+        {"sentence": "My cousin ___ (start) university in autumn.", "answers": ["is going to start"]}
       ],
       [
+        {"sentence": "___ (she / take) the exam next year?", "answers": ["is she going to take"]},
+        {"sentence": "We ___ (not / travel) abroad this year.", "answers": ["aren't going to travel", "are not going to travel"]},
         {"sentence": "He ___ (not / attend) the meeting.", "answers": ["isn't going to attend", "is not going to attend"]},
         {"sentence": "___ (they / move) house soon?", "answers": ["are they going to move"]},
         {"sentence": "My sister ___ (apply) for that job.", "answers": ["is going to apply"]},
@@ -75,20 +72,16 @@
     ],
     "schwer": [
       [
-        {"sentence": "We ___ (not / travel) to Italy this summer.", "answers": ["are not going to travel", "aren't going to travel"]},
         {"sentence": "Look at those clouds — it ___ (rain).", "answers": ["is going to rain"]},
-        {"sentence": "I ___ (not / be) late again, I promise. (going to)", "answers": ["am not going to be"]},
+        {"sentence": "I ___ (not / be) late again, I promise.", "answers": ["am not going to be"]},
         {"sentence": "Watch out, that shelf ___ (fall) over!", "answers": ["is going to fall"]},
-        {"sentence": "She ___ (meet) her friends after school today.", "answers": ["is going to meet"]}
-      ],
-      [
+        {"sentence": "She ___ (meet) her friends after school today.", "answers": ["is going to meet"]},
         {"sentence": "Watch out, that glass ___ (fall) off the table!", "answers": ["is going to fall"]},
-        {"sentence": "I ___ (not / be) late this time, I promise.", "answers": ["am not going to be"]},
         {"sentence": "Look at the sky — it ___ (snow) soon.", "answers": ["is going to snow"]},
-        {"sentence": "She ___ (meet) her old friends after work.", "answers": ["is going to meet"]},
-        {"sentence": "We ___ (not / miss) the deadline again.", "answers": ["aren't going to miss", "are not going to miss"]}
+        {"sentence": "She ___ (meet) her old friends after work.", "answers": ["is going to meet"]}
       ],
       [
+        {"sentence": "We ___ (not / miss) the deadline again.", "answers": ["aren't going to miss", "are not going to miss"]},
         {"sentence": "Careful, that ladder ___ (topple) over!", "answers": ["is going to topple"]},
         {"sentence": "I ___ (not / forget) this again, I've written it down.", "answers": ["am not going to forget"]},
         {"sentence": "Look at those dark clouds — there ___ (be) a storm tonight.", "answers": ["is going to be", "'s going to be"]},
@@ -115,28 +108,22 @@
   },
   "multipleChoice": [
     {
-      "title": "going to-Future",
+      "title": "Runde 1",
       "items": [
         {"question": "I ___ visit my grandma tomorrow.", "options": ["am going to", "will", "go to"], "correctIndex": 0},
         {"question": "Look at those clouds — it ___ rain.", "options": ["is going to", "will", "go to"], "correctIndex": 0},
         {"question": "They ___ move house next month.", "options": ["are going to", "is going to", "go to"], "correctIndex": 0},
         {"question": "___ you going to come?", "options": ["Do", "Are", "Will"], "correctIndex": 1},
-        {"question": "She ___ not going to be late.", "options": ["is", "am", "are"], "correctIndex": 0}
+        {"question": "She ___ not going to be late.", "options": ["is", "am", "are"], "correctIndex": 0},
+        {"question": "We ___ have a party next week.", "options": ["are going to", "is going to", "go to"], "correctIndex": 0},
+        {"question": "Watch out, that glass ___ fall!", "options": ["is going to", "will", "go to"], "correctIndex": 0}
       ]
     },
     {
-      "title": "going to-Future Runde 2",
+      "title": "Runde 2",
       "items": [
-        {"question": "We ___ have a party next week.", "options": ["are going to", "is going to", "go to"], "correctIndex": 0},
-        {"question": "Watch out, that glass ___ fall!", "options": ["is going to", "will", "go to"], "correctIndex": 0},
         {"question": "He ___ start a new job.", "options": ["is going to", "are going to", "go to"], "correctIndex": 0},
         {"question": "___ she going to help us?", "options": ["Do", "Is", "Will"], "correctIndex": 1},
-        {"question": "They ___ not going to be there.", "options": ["is", "are", "am"], "correctIndex": 1}
-      ]
-    },
-    {
-      "title": "going to-Future Runde 3",
-      "items": [
         {"question": "I ___ visit my cousin next week.", "options": ["am going to", "is going to", "go to"], "correctIndex": 0},
         {"question": "Look, that shelf ___ break!", "options": ["is going to", "will", "go to"], "correctIndex": 0},
         {"question": "They ___ open a new café.", "options": ["are going to", "is going to", "go to"], "correctIndex": 0},

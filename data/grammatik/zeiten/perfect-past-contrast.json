@@ -10,40 +10,32 @@
         {"sentence": "She ___ (never / be) to New York.", "answers": ["has never been"]},
         {"sentence": "We ___ (visit) our grandparents yesterday.", "answers": ["visited"]},
         {"sentence": "___ (you / finish) your homework yet?", "answers": ["have you finished"]},
-        {"sentence": "We ___ (visit) Rome in 2018.", "answers": ["visited"]}
+        {"sentence": "We ___ (visit) Rome in 2018.", "answers": ["visited"]},
+        {"sentence": "I ___ (visit) Rome last summer.", "answers": ["visited"]},
+        {"sentence": "She ___ (never / try) sushi.", "answers": ["has never tried"]}
       ],
       [
-        {"sentence": "I ___ (visit) Rome last summer.", "answers": ["visited"]},
-        {"sentence": "She ___ (never / try) sushi.", "answers": ["has never tried"]},
         {"sentence": "We ___ (see) that film on Tuesday.", "answers": ["saw"]},
         {"sentence": "___ (you / finish) breakfast yet?", "answers": ["have you finished"]},
-        {"sentence": "They ___ (move) to Spain in 2021.", "answers": ["moved"]}
-      ],
-      [
+        {"sentence": "They ___ (move) to Spain in 2021.", "answers": ["moved"]},
         {"sentence": "I ___ (visit) the castle two years ago.", "answers": ["visited"]},
         {"sentence": "She ___ (never / be) on a plane.", "answers": ["has never been"]},
         {"sentence": "We ___ (watch) that show last night.", "answers": ["watched"]},
-        {"sentence": "___ (you / do) your homework yet?", "answers": ["have you done"]},
         {"sentence": "They ___ (buy) a new car in March.", "answers": ["bought"]}
       ]
     ],
     "mittel": [
       [
         {"sentence": "You can't speak to him now — he ___ (already / leave) the house.", "answers": ["has already left", "'s already left"]},
-        {"sentence": "They ___ (move) to Berlin in 2020.", "answers": ["moved"]},
         {"sentence": "I ___ (not / see) her since Monday.", "answers": ["haven't seen"]},
         {"sentence": "When ___ (you / start) learning English?", "answers": ["did you start"]},
-        {"sentence": "She ___ (not / read) that book yet.", "answers": ["hasn't read"]}
+        {"sentence": "She ___ (not / read) that book yet.", "answers": ["hasn't read"]},
+        {"sentence": "He ___ (already / send) the email.", "answers": ["has already sent"]},
+        {"sentence": "They ___ (arrive) yesterday afternoon.", "answers": ["arrived"]}
       ],
       [
-        {"sentence": "He ___ (already / send) the email.", "answers": ["has already sent"]},
-        {"sentence": "They ___ (arrive) yesterday afternoon.", "answers": ["arrived"]},
         {"sentence": "I ___ (not / call) her since last week.", "answers": ["haven't called", "have not called"]},
         {"sentence": "When ___ (you / move) here?", "answers": ["did you move"]},
-        {"sentence": "She ___ (not / try) that dish yet.", "answers": ["hasn't tried", "has not tried"]}
-      ],
-      [
-        {"sentence": "He ___ (already / pay) the bill.", "answers": ["has already paid"]},
         {"sentence": "They ___ (leave) early this morning.", "answers": ["left"]},
         {"sentence": "I ___ (not / see) that show since April.", "answers": ["haven't seen", "have not seen"]},
         {"sentence": "When ___ (she / start) her new job?", "answers": ["did she start"]},
@@ -59,27 +51,20 @@
           "sentence": "___ (you / ever / try) sushi? — Yes, I ___ (try) it last summer.",
           "blanks": [["have you ever tried"], ["tried"]]
         },
-        {"sentence": "He ___ (work) here since January.", "answers": ["has worked"]}
+        {"sentence": "He ___ (work) here since January.", "answers": ["has worked"]},
+        {"sentence": "We ___ (know) him since we were teenagers.", "answers": ["have known"]},
+        {"sentence": "Newton ___ (discover) the laws of motion.", "answers": ["discovered"]}
       ],
       [
-        {"sentence": "We ___ (know) him since we were teenagers.", "answers": ["have known"]},
-        {"sentence": "Newton ___ (discover) the laws of motion.", "answers": ["discovered"]},
         {"sentence": "I ___ (just / finish) my final exam.", "answers": ["have just finished"]},
         {
           "sentence": "___ (you / ever / visit) Japan? — Yes, I ___ (go) there in 2019.",
           "blanks": [["have you ever visited", "have you ever been to"], ["went"]]
         },
-        {"sentence": "She ___ (teach) here since 2016.", "answers": ["has taught"]}
-      ],
-      [
+        {"sentence": "She ___ (teach) here since 2016.", "answers": ["has taught"]},
         {"sentence": "We ___ (be) neighbours for fifteen years now.", "answers": ["have been"]},
         {"sentence": "Einstein ___ (develop) the theory of relativity.", "answers": ["developed"]},
-        {"sentence": "I ___ (just / submit) my application.", "answers": ["have just submitted"]},
-        {
-          "sentence": "___ (you / ever / try) skiing? — Yes, I ___ (try) it last winter.",
-          "blanks": [["have you ever tried"], ["tried"]]
-        },
-        {"sentence": "He ___ (study) here since September.", "answers": ["has studied"]}
+        {"sentence": "I ___ (just / submit) my application.", "answers": ["have just submitted"]}
       ]
     ],
     "profi": [
@@ -107,7 +92,7 @@
   },
   "multipleChoice": [
     {
-      "title": "Present Perfect vs. Simple Past",
+      "title": "Runde 1",
       "items": [
         {"question": "I ___ him yesterday.", "options": ["have seen", "saw"], "correctIndex": 1},
         {"question": "She ___ never been abroad.", "options": ["has", "have"], "correctIndex": 0},
@@ -117,23 +102,12 @@
       ]
     },
     {
-      "title": "Present Perfect vs. Simple Past Runde 2",
+      "title": "Runde 2",
       "items": [
         {"question": "I ___ that book last year.", "options": ["have read", "read"], "correctIndex": 1},
         {"question": "She ___ never been to Egypt.", "options": ["has", "have"], "correctIndex": 0},
-        {"question": "We ___ to Greece in 2018.", "options": ["have travelled", "travelled"], "correctIndex": 1},
-        {"question": "___ you cleaned your room yet?", "options": ["Did", "Have"], "correctIndex": 1},
-        {"question": "He ___ here since 2020.", "options": ["worked", "has worked"], "correctIndex": 1}
-      ]
-    },
-    {
-      "title": "Present Perfect vs. Simple Past Runde 3",
-      "items": [
         {"question": "I ___ him at the party last night.", "options": ["have met", "met"], "correctIndex": 1},
-        {"question": "She ___ never tried snowboarding.", "options": ["has", "have"], "correctIndex": 0},
-        {"question": "We ___ to Portugal in 2017.", "options": ["have moved", "moved"], "correctIndex": 1},
-        {"question": "___ you finished the project yet?", "options": ["Did", "Have"], "correctIndex": 1},
-        {"question": "He ___ here since April.", "options": ["studied", "has studied"], "correctIndex": 1}
+        {"question": "She ___ never tried snowboarding.", "options": ["has", "have"], "correctIndex": 0}
       ]
     }
   ]

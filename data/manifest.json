@@ -172,6 +172,14 @@
             {"id": "the-school-talent-show", "title": "The School Talent Show", "grade": 6, "type": "text", "file": "lesen/texte/the-school-talent-show.json"},
             {"id": "my-favourite-book", "title": "My Favourite Book", "grade": 7, "type": "text", "file": "lesen/texte/my-favourite-book.json"},
             {"id": "a-day-without-a-phone", "title": "A Day Without a Phone", "grade": 7, "type": "text", "file": "lesen/texte/a-day-without-a-phone.json"},
+            {"id": "a-year-in-canada", "title": "A Year in Canada", "grade": 8, "type": "text", "file": "lesen/texte/a-year-in-canada.json"},
+            {
+              "id": "where-have-all-the-bees-gone",
+              "title": "Where Have All the Bees Gone?",
+              "grade": 8,
+              "type": "text",
+              "file": "lesen/texte/where-have-all-the-bees-gone.json"
+            },
             {
               "id": "young-people-and-climate-change",
               "title": "Young People and Climate Change",
@@ -179,7 +187,15 @@
               "type": "text",
               "file": "lesen/texte/young-people-and-climate-change.json"
             },
-            {"id": "the-rise-of-social-media", "title": "The Rise of Social Media", "grade": 10, "type": "text", "file": "lesen/texte/the-rise-of-social-media.json"}
+            {
+              "id": "the-true-cost-of-fast-fashion",
+              "title": "The True Cost of Fast Fashion",
+              "grade": 9,
+              "type": "text",
+              "file": "lesen/texte/the-true-cost-of-fast-fashion.json"
+            },
+            {"id": "the-rise-of-social-media", "title": "The Rise of Social Media", "grade": 10, "type": "text", "file": "lesen/texte/the-rise-of-social-media.json"},
+            {"id": "can-ai-do-my-homework", "title": "Can AI Do My Homework?", "grade": 10, "type": "text", "file": "lesen/texte/can-ai-do-my-homework.json"}
           ]
         },
         {
@@ -222,13 +238,29 @@
               "file": "hoeren/texte/volunteering-at-the-animal-shelter.json"
             },
             {
+              "id": "radio-report-the-school-garden",
+              "title": "Radio Report: The School Garden",
+              "grade": 8,
+              "type": "text",
+              "file": "hoeren/texte/radio-report-the-school-garden.json"
+            },
+            {"id": "phone-call-booking-a-trip", "title": "Phone Call: Booking a Trip", "grade": 8, "type": "text", "file": "hoeren/texte/phone-call-booking-a-trip.json"},
+            {
               "id": "an-interview-about-part-time-jobs",
               "title": "An Interview About Part-Time Jobs",
               "grade": 9,
               "type": "text",
               "file": "hoeren/texte/an-interview-about-part-time-jobs.json"
             },
-            {"id": "a-podcast-about-sleep", "title": "A Podcast About Sleep", "grade": 9, "type": "text", "file": "hoeren/texte/a-podcast-about-sleep.json"}
+            {"id": "a-podcast-about-sleep", "title": "A Podcast About Sleep", "grade": 9, "type": "text", "file": "hoeren/texte/a-podcast-about-sleep.json"},
+            {"id": "debate-votes-at-sixteen", "title": "Debate: Votes at Sixteen?", "grade": 10, "type": "text", "file": "hoeren/texte/debate-votes-at-sixteen.json"},
+            {
+              "id": "podcast-how-your-memory-works",
+              "title": "Podcast: How Your Memory Works",
+              "grade": 10,
+              "type": "text",
+              "file": "hoeren/texte/podcast-how-your-memory-works.json"
+            }
           ]
         },
         {

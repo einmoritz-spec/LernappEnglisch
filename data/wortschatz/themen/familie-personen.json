@@ -2,15 +2,15 @@
   "title": "Familie & Personen",
   "grade": 5,
   "words": [
-    {"en": "cousin", "de": "Cousin / Cousine"},
-    {"en": "aunt", "de": "Tante"},
-    {"en": "uncle", "de": "Onkel"},
-    {"en": "neighbour", "de": "Nachbar / Nachbarin"},
-    {"en": "adult", "de": "Erwachsener / Erwachsene"},
-    {"en": "childhood", "de": "Kindheit"},
-    {"en": "relative", "de": "Verwandter / Verwandte"},
-    {"en": "twin", "de": "Zwilling"},
-    {"en": "pet", "de": "Haustier"},
-    {"en": "neighbourhood", "de": "Nachbarschaft"}
+    {"en": "cousin", "de": "Cousin / Cousine", "example": "My [cousin] Lea is the daughter of my uncle."},
+    {"en": "aunt", "de": "Tante", "example": "My [aunt] is my mum's sister."},
+    {"en": "uncle", "de": "Onkel", "example": "My [uncle] lives in Australia."},
+    {"en": "neighbour", "de": "Nachbar / Nachbarin", "example": "Our [neighbour] looks after our cat."},
+    {"en": "adult", "de": "Erwachsener / Erwachsene", "example": "Children under 12 must come with an [adult]."},
+    {"en": "childhood", "de": "Kindheit", "example": "She spent her [childhood] in a small village."},
+    {"en": "relative", "de": "Verwandter / Verwandte", "example": "All our [relatives] came to the wedding."},
+    {"en": "twin", "de": "Zwilling", "example": "My brother and I are [twins] — we were born on the same day."},
+    {"en": "pet", "de": "Haustier", "example": "A rabbit is a nice [pet]."},
+    {"en": "neighbourhood", "de": "Nachbarschaft", "example": "It's a quiet [neighbourhood] with lots of trees."}
   ]
 }

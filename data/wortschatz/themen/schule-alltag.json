@@ -2,17 +2,17 @@
   "title": "Schule & Alltag",
   "grade": 5,
   "words": [
-    {"en": "school", "de": "Schule"},
-    {"en": "teacher", "de": "Lehrer / Lehrerin"},
-    {"en": "classroom", "de": "Klassenzimmer"},
-    {"en": "homework", "de": "Hausaufgabe"},
-    {"en": "timetable", "de": "Stundenplan"},
-    {"en": "break", "de": "Pause"},
-    {"en": "subject", "de": "Schulfach"},
-    {"en": "pencil case", "de": "Federmäppchen"},
-    {"en": "exercise book", "de": "Heft"},
-    {"en": "exam", "de": "Klassenarbeit / Prüfung"},
-    {"en": "to learn", "de": "lernen"},
-    {"en": "to forget", "de": "vergessen"}
+    {"en": "school", "de": "Schule", "example": "My little brother starts [school] next year."},
+    {"en": "teacher", "de": "Lehrer / Lehrerin", "example": "Our English [teacher] comes from Ireland."},
+    {"en": "classroom", "de": "Klassenzimmer", "example": "There are 28 desks in our [classroom]."},
+    {"en": "homework", "de": "Hausaufgabe", "example": "I always do my [homework] after lunch."},
+    {"en": "timetable", "de": "Stundenplan", "example": "Let's check the [timetable] — do we have PE today?"},
+    {"en": "break", "de": "Pause", "example": "We play football in the [break]."},
+    {"en": "subject", "de": "Schulfach", "example": "My favourite [subject] is biology."},
+    {"en": "pencil case", "de": "Federmäppchen", "example": "I can't find my pens — where is my [pencil case]?"},
+    {"en": "exercise book", "de": "Heft", "example": "Write the new words in your [exercise book]."},
+    {"en": "exam", "de": "Klassenarbeit / Prüfung", "example": "We have a maths [exam] on Friday."},
+    {"en": "to learn", "de": "lernen", "example": "I want to [learn] how to play the piano."},
+    {"en": "to forget", "de": "vergessen", "example": "Don't [forget] your sports bag!"}
   ]
 }

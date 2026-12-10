@@ -34,6 +34,13 @@
       "correctIndex": 1
     }
   ],
+  "trueFalse": [
+    {"question": "Twenty years ago, teenagers met friends online most of the time.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "Photos on social media are often edited.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "All countries have banned social media for young users.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "A digital detox means taking a break from social media.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "Most teenagers spend more than five hours a day online.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2}
+  ],
   "openQuestions": [
     {
       "question": "What do you think are the biggest benefits and risks of social media for teenagers?",

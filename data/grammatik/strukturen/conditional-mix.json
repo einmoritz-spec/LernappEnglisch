@@ -3,6 +3,36 @@
   "title": "if-Sätze kombinieren",
   "grade": 9,
   "explanation": "conditional-mix.html",
+  "gapTexts": {
+    "leicht": [
+      {
+        "title": "Three Wishes",
+        "text": "If it ___ (snow) tomorrow, we will build a snowman. If I ___ (have) a magic wand, I would stop the rain. If I ___ (know) about the party, I would have come.",
+        "blanks": [["snows"], ["had"], ["had known"]]
+      }
+    ],
+    "mittel": [
+      {
+        "title": "Sophie's Choice",
+        "text": "If Sophie ___ (study) hard, she ___ (get) a good grade. If she ___ (live) closer to school, she ___ (have) more time. If she ___ (start) earlier, she ___ (finish) her project by now — but she didn't.",
+        "blanks": [["studies"], ["will get", "'ll get"], ["lived"], ["would have", "'d have"], ["had started"], ["would have finished"]]
+      }
+    ],
+    "schwer": [
+      {
+        "title": "Looking Back",
+        "text": "If I ___ (learn) Spanish at school, I ___ (can) talk to my cousins now. If I ___ (not / hate) flying, I ___ (visit) them years ago. But if they ___ (come) next summer, I ___ (practise) with them every day.",
+        "blanks": [
+          ["had learnt", "had learned"],
+          ["would be able to", "could"],
+          ["didn't hate", "did not hate"],
+          ["would have visited", "'d have visited"],
+          ["come"],
+          ["will practise", "'ll practise"]
+        ]
+      }
+    ]
+  },
   "exercises": {
     "leicht": [
       [
@@ -10,14 +40,8 @@
         {"sentence": "If I ___ (have) wings, I would fly everywhere. (Typ II)", "answers": ["had"]},
         {"sentence": "If she ___ (study), she would have passed. (Typ III)", "answers": ["had studied"]},
         {"sentence": "If it rains tomorrow, we ___ (stay) inside. (Typ I)", "answers": ["will stay"]},
-        {"sentence": "If I ___ (be) a bird, I would fly everywhere. (Typ II)", "answers": ["were"]}
-      ],
-      [
         {"sentence": "If I ___ (have) time tomorrow, I will call you. (Typ I)", "answers": ["have"]},
-        {"sentence": "If I ___ (be) rich, I would travel more. (Typ II)", "answers": ["were"]},
-        {"sentence": "If she ___ (know), she would have told us. (Typ III)", "answers": ["had known"]},
-        {"sentence": "If it rains, we ___ (stay) inside. (Typ I)", "answers": ["will stay"]},
-        {"sentence": "If I ___ (have) wings, I would fly. (Typ II)", "answers": ["had"]}
+        {"sentence": "If I ___ (be) rich, I would travel more. (Typ II)", "answers": ["were"]}
       ],
       [
         {"sentence": "If he ___ (call), I will answer. (Typ I)", "answers": ["calls"]},
@@ -33,44 +57,33 @@
         {"sentence": "I would travel the world if I ___ (be) rich. (Typ II)", "answers": ["were"]},
         {"sentence": "We wouldn't have got lost if we ___ (bring) a map. (Typ III)", "answers": ["had brought"]},
         {"sentence": "If she studies hard, she ___ (pass) the exam. (Typ I)", "answers": ["will pass"]},
-        {"sentence": "If we had left earlier, we ___ (not / miss) the bus. (Typ III)", "answers": ["wouldn't have missed"]}
+        {"sentence": "If we had left earlier, we ___ (not / miss) the bus. (Typ III)", "answers": ["wouldn't have missed"]},
+        {"sentence": "If you ___ (not / study), you'll fail. (Typ I)", "answers": ["don't study"]}
       ],
       [
-        {"sentence": "If you ___ (not / study), you'll fail. (Typ I)", "answers": ["don't study"]},
         {"sentence": "I would help if I ___ (have) more time. (Typ II)", "answers": ["had"]},
         {"sentence": "We wouldn't have been late if we ___ (leave) earlier. (Typ III)", "answers": ["had left"]},
         {"sentence": "If she practises, she ___ (improve). (Typ I)", "answers": ["will improve"]},
-        {"sentence": "If we had known, we ___ (not / go). (Typ III)", "answers": ["wouldn't have gone"]}
-      ],
-      [
-        {"sentence": "If you ___ (not / hurry), you'll miss it. (Typ I)", "answers": ["don't hurry"]},
-        {"sentence": "I would travel if I ___ (have) more money. (Typ II)", "answers": ["had"]},
+        {"sentence": "If we had known, we ___ (not / go). (Typ III)", "answers": ["wouldn't have gone"]},
         {"sentence": "We wouldn't have won if we ___ (not / practise). (Typ III)", "answers": ["hadn't practised"]},
-        {"sentence": "If he trains hard, he ___ (succeed). (Typ I)", "answers": ["will succeed"]},
-        {"sentence": "If they had known, they ___ (not / leave). (Typ III)", "answers": ["wouldn't have left"]}
+        {"sentence": "If he trains hard, he ___ (succeed). (Typ I)", "answers": ["will succeed"]}
       ]
     ],
     "schwer": [
       [
-        {"sentence": "If robots ___ (can) feel emotions, would that change how we treat them? (Typ II)", "answers": ["could"]},
-        {"sentence": "She would have called you if she ___ (have) your number. (Typ III)", "answers": ["had had"]},
-        {"sentence": "If the shop ___ (be) open, we can buy some milk. (Typ I)", "answers": ["is"]},
-        {"sentence": "If I ___ (win) the lottery, I would travel the world. (Typ II)", "answers": ["won"]},
-        {"sentence": "If you ___ (not / study), you will fail. (Typ I)", "answers": ["don't study"]}
+        {"sentence": "If robots ___ (can) feel emotions, would that change how we treat them?", "answers": ["could"]},
+        {"sentence": "She would have called you if she ___ (have) your number.", "answers": ["had had"]},
+        {"sentence": "If the shop ___ (be) open, we can buy some milk.", "answers": ["is"]},
+        {"sentence": "If I ___ (win) the lottery, I would travel the world.", "answers": ["won"]},
+        {"sentence": "If you ___ (not / study), you will fail.", "answers": ["don't study"]},
+        {"sentence": "If aliens ___ (visit) Earth, would we be ready?", "answers": ["visited"]}
       ],
       [
-        {"sentence": "If aliens ___ (visit) Earth, would we be ready? (Typ II)", "answers": ["visited"]},
-        {"sentence": "She would have won if she ___ (train) harder. (Typ III)", "answers": ["had trained"]},
-        {"sentence": "If the shop ___ (be) open, we can buy milk. (Typ I)", "answers": ["is"]},
-        {"sentence": "If I ___ (win) the lottery, I would quit my job. (Typ II)", "answers": ["won"]},
-        {"sentence": "If you ___ (not / revise), you will fail. (Typ I)", "answers": ["don't revise"]}
-      ],
-      [
-        {"sentence": "If robots ___ (take over), would life be easier? (Typ II)", "answers": ["took over"]},
-        {"sentence": "He would have passed if he ___ (study) more. (Typ III)", "answers": ["had studied"]},
-        {"sentence": "If the weather ___ (be) good tomorrow, we can go hiking. (Typ I)", "answers": ["is"]},
-        {"sentence": "If I ___ (be) famous, I would help others. (Typ II)", "answers": ["were"]},
-        {"sentence": "If you ___ (not / practise), you won't improve. (Typ I)", "answers": ["don't practise"]}
+        {"sentence": "She would have won if she ___ (train) harder.", "answers": ["had trained"]},
+        {"sentence": "If robots ___ (take over), would life be easier?", "answers": ["took over"]},
+        {"sentence": "He would have passed if he ___ (study) more.", "answers": ["had studied"]},
+        {"sentence": "If the weather ___ (be) good tomorrow, we can go hiking.", "answers": ["is"]},
+        {"sentence": "If I ___ (be) famous, I would help others.", "answers": ["were"]}
       ]
     ],
     "profi": [
@@ -86,7 +99,7 @@
   },
   "multipleChoice": [
     {
-      "title": "if-Sätze kombinieren",
+      "title": "Runde 1",
       "items": [
         {"question": "If it rains tomorrow, we ___ stay home. (Typ I)", "options": ["will", "would"], "correctIndex": 0},
         {"question": "If I ___ wings, I would fly. (Typ II)", "options": ["have", "had"], "correctIndex": 1},
@@ -96,20 +109,10 @@
       ]
     },
     {
-      "title": "if-Sätze kombinieren Runde 2",
+      "title": "Runde 2",
       "items": [
-        {"question": "If it rains, we ___ stay home. (Typ I)", "options": ["will", "would"], "correctIndex": 0},
-        {"question": "If I ___ time, I would travel. (Typ II)", "options": ["have", "had"], "correctIndex": 1},
-        {"question": "If she had studied, she ___ have passed. (Typ III)", "options": ["will", "would"], "correctIndex": 1},
-        {"question": "If you hurry, you ___ catch the bus. (Typ I)", "options": ["will", "would"], "correctIndex": 0},
-        {"question": "If I were rich, I ___ help others. (Typ II)", "options": ["will", "would"], "correctIndex": 1}
-      ]
-    },
-    {
-      "title": "if-Sätze kombinieren Runde 3",
-      "items": [
+        {"question": "If I were rich, I ___ help others. (Typ II)", "options": ["will", "would"], "correctIndex": 1},
         {"question": "If it snows, we ___ build a snowman. (Typ I)", "options": ["will", "would"], "correctIndex": 0},
-        {"question": "If I ___ wings, I would fly. (Typ II)", "options": ["have", "had"], "correctIndex": 1},
         {"question": "If he had trained, he ___ have won. (Typ III)", "options": ["will", "would"], "correctIndex": 1},
         {"question": "If you practise, you ___ improve. (Typ I)", "options": ["will", "would"], "correctIndex": 0},
         {"question": "If I were you, I ___ apologise. (Typ II)", "options": ["will", "would"], "correctIndex": 1}

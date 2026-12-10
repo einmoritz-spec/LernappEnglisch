@@ -3,6 +3,30 @@
   "title": "False Friends für Fortgeschrittene",
   "grade": 9,
   "explanation": "ff-fortgeschritten.html",
+  "gapTexts": {
+    "leicht": [
+      {
+        "title": "At the Shop",
+        "text": "After the ___ (Fitnessstudio), I went shopping. I met an old friend by ___ (Zufall). I bought a very ___ (gewöhnlich) T-shirt and kept the ___ (Kassenbon).",
+        "blanks": [["gym"], ["chance"], ["ordinary"], ["receipt"]],
+        "words": ["receipt", "chance", "ordinary", "gym"]
+      }
+    ],
+    "mittel": [
+      {
+        "title": "Big News",
+        "text": "My sister got ___ (verlobt) last week! Her fiancé works as a ___ (Arzt) at a hospital. He also writes articles for a medical ___ (Fachzeitschrift). We felt a lot of ___ (Mitgefühl) for him when he told us how stressful his job is.",
+        "blanks": [["engaged"], ["physician"], ["journal"], ["sympathy"]]
+      }
+    ],
+    "schwer": [
+      {
+        "title": "A Business Idea",
+        "text": "My uncle is an ___ (Unternehmer). He sells furniture, but the ___ (Konkurrenz) from the big ___ (Warenhaus) is hard. Big companies earn several ___ (Milliarden) euros a year, but the real ___ (Zahl) for his shop is much smaller.",
+        "blanks": [["entrepreneur"], ["competition"], ["department store"], ["billion"], ["figure"]]
+      }
+    ]
+  },
   "exercises": {
     "leicht": [
       [
@@ -86,7 +110,7 @@
   },
   "multipleChoice": [
     {
-      "title": "False Friends für Fortgeschrittene",
+      "title": "Runde 1",
       "items": [
         {"question": "'gymnasium' bedeutet wirklich:", "options": ["Gymnasium (Schule)", "Turnhalle"], "correctIndex": 1},
         {"question": "Das englische 'billion' entspricht der deutschen:", "options": ["Billion", "Milliarde"], "correctIndex": 1},
@@ -96,7 +120,7 @@
       ]
     },
     {
-      "title": "False Friends für Fortgeschrittene Runde 2",
+      "title": "Runde 2",
       "items": [
         {"question": "'gymnasium' bedeutet wirklich:", "options": ["Gymnasium", "Turnhalle"], "correctIndex": 1},
         {"question": "'receipt' bedeutet wirklich:", "options": ["Rezept", "Kassenbon"], "correctIndex": 1},
@@ -106,7 +130,7 @@
       ]
     },
     {
-      "title": "False Friends für Fortgeschrittene Runde 3",
+      "title": "Runde 3",
       "items": [
         {"question": "'billion' entspricht der deutschen:", "options": ["Billion", "Milliarde"], "correctIndex": 1},
         {"question": "'undertaker' bedeutet wirklich:", "options": ["Unternehmer", "Bestatter"], "correctIndex": 1},

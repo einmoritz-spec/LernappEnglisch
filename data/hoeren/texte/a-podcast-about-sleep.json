@@ -35,6 +35,13 @@
       "correctIndex": 1
     }
   ],
+  "trueFalse": [
+    {"question": "Experts recommend eight to ten hours of sleep for teenagers.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "Blue light helps you fall asleep.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "You should switch off screens 30 minutes before bed.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "Cola contains caffeine.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "The host of the podcast is a doctor.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2}
+  ],
   "openQuestions": [
     {
       "question": "What are your own sleep habits like? Do you think you get enough sleep?",

@@ -33,22 +33,20 @@
         {"sentence": "I ___ (do) my homework right now.", "answers": ["am doing"]},
         {"sentence": "She ___ (read) a book at the moment.", "answers": ["is reading"]},
         {"sentence": "We ___ (wait) for the bus.", "answers": ["are waiting"]},
-        {"sentence": "He ___ (cook) dinner right now.", "answers": ["is cooking"]},
-        {"sentence": "They ___ (build) a new house next to ours.", "answers": ["are building"]},
-        {"sentence": "I ___ (write) an email at the moment.", "answers": ["am writing"]}
+        {"sentence": "He ___ (cook) dinner right now.", "answers": ["is cooking"]}
       ],
       [
+        {"sentence": "They ___ (build) a new house next to ours.", "answers": ["are building"]},
+        {"sentence": "I ___ (write) an email at the moment.", "answers": ["am writing"]},
         {"sentence": "Look! The dog ___ (chase) its tail.", "answers": ["is chasing"]},
         {"sentence": "We ___ (paint) the fence today.", "answers": ["are painting"]},
-        {"sentence": "She ___ (make) a cake right now.", "answers": ["is making"]},
-        {"sentence": "I ___ (talk) to my friend on the phone.", "answers": ["am talking"]},
-        {"sentence": "They ___ (clean) the classroom at the moment.", "answers": ["are cleaning"]}
+        {"sentence": "She ___ (make) a cake right now.", "answers": ["is making"]}
       ],
       [
+        {"sentence": "I ___ (talk) to my friend on the phone.", "answers": ["am talking"]},
+        {"sentence": "They ___ (clean) the classroom at the moment.", "answers": ["are cleaning"]},
         {"sentence": "Listen! Somebody ___ (play) the guitar.", "answers": ["is playing"]},
         {"sentence": "He ___ (fix) his bike right now.", "answers": ["is fixing"]},
-        {"sentence": "We ___ (wait) for the teacher.", "answers": ["are waiting"]},
-        {"sentence": "I ___ (read) a great book at the moment.", "answers": ["am reading"]},
         {"sentence": "The children ___ (draw) pictures right now.", "answers": ["are drawing"]}
       ]
     ],
@@ -59,17 +57,17 @@
         {"sentence": "___ (you / listen) to me?", "answers": ["are you listening"]},
         {"sentence": "The children ___ (not / sleep) yet.", "answers": ["aren't sleeping", "are not sleeping"]},
         {"sentence": "Why ___ (you / laugh)?", "answers": ["are you laughing"]},
-        {"sentence": "My neighbours ___ (renovate) their kitchen this month.", "answers": ["are renovating"]},
-        {"sentence": "She ___ (not / feel) well today, so she's staying in bed.", "answers": ["isn't feeling", "is not feeling"]}
+        {"sentence": "My neighbours ___ (renovate) their kitchen this month.", "answers": ["are renovating"]}
       ],
       [
+        {"sentence": "She ___ (not / feel) well today, so she's staying in bed.", "answers": ["isn't feeling", "is not feeling"]},
         {"sentence": "At the moment, she ___ (not / do) her homework.", "answers": ["isn't doing", "is not doing"]},
         {"sentence": "___ (they / watch) the match right now?", "answers": ["are they watching"]},
         {"sentence": "We ___ (not / listen) to music at the moment.", "answers": ["aren't listening", "are not listening"]},
-        {"sentence": "Why ___ (he / shout)?", "answers": ["is he shouting"]},
-        {"sentence": "My parents ___ (redecorate) the kitchen this week.", "answers": ["are redecorating"]}
+        {"sentence": "Why ___ (he / shout)?", "answers": ["is he shouting"]}
       ],
       [
+        {"sentence": "My parents ___ (redecorate) the kitchen this week.", "answers": ["are redecorating"]},
         {"sentence": "Right now, I ___ (not / study) for the test.", "answers": ["am not studying"]},
         {"sentence": "___ (she / text) someone?", "answers": ["is she texting"]},
         {"sentence": "The dogs ___ (not / sleep) at the moment.", "answers": ["aren't sleeping", "are not sleeping"]},
@@ -84,21 +82,16 @@
         {"sentence": "More and more people ___ (buy) electric cars these days.", "answers": ["are buying"]},
         {"sentence": "I'm afraid this plan ___ (not / work) out.", "answers": ["isn't working", "is not working"]},
         {"sentence": "The number of students ___ (increase) every year.", "answers": ["is increasing"]},
-        {"sentence": "Why ___ (everyone / stare) at me?", "answers": ["is everyone staring"]}
+        {"sentence": "Why ___ (everyone / stare) at me?", "answers": ["is everyone staring"]},
+        {"sentence": "___ you still working on the report?", "answers": ["Are"]}
       ],
       [
-        {"sentence": "___ you still working on the report?", "answers": ["Are"]},
         {"sentence": "The population of the city ___ (grow) quickly.", "answers": ["is growing"]},
         {"sentence": "More people ___ (choose) electric bikes these days.", "answers": ["are choosing"]},
-        {"sentence": "I'm afraid this idea ___ (not / work) out.", "answers": ["isn't working", "is not working"]},
-        {"sentence": "The number of accidents ___ (decrease) this year.", "answers": ["is decreasing"]}
-      ],
-      [
         {"sentence": "___ prices still rising?", "answers": ["Are"]},
         {"sentence": "The situation ___ (get) more complicated every day.", "answers": ["is getting"]},
         {"sentence": "Fewer people ___ (buy) newspapers nowadays.", "answers": ["are buying"]},
-        {"sentence": "I hope this plan ___ (not / fail).", "answers": ["isn't failing", "is not failing"]},
-        {"sentence": "Why ___ (everyone / laugh) at me?", "answers": ["is everyone laughing"]}
+        {"sentence": "I hope this plan ___ (not / fail).", "answers": ["isn't failing", "is not failing"]}
       ]
     ],
     "profi": [
@@ -123,33 +116,25 @@
   },
   "multipleChoice": [
     {
-      "title": "Present Progressive",
+      "title": "Runde 1",
       "items": [
         {"question": "Look! She ___ a photo.", "options": ["takes", "take", "is taking"], "correctIndex": 2},
         {"question": "___ you listening to me?", "options": ["Do", "Are", "Is"], "correctIndex": 1},
         {"question": "We ___ dinner right now.", "options": ["cook", "cooks", "are cooking"], "correctIndex": 2},
         {"question": "I ___ my homework at the moment.", "options": ["do", "am doing", "does"], "correctIndex": 1},
-        {"question": "They ___ football at the moment.", "options": ["play", "plays", "are playing"], "correctIndex": 2}
+        {"question": "They ___ football at the moment.", "options": ["play", "plays", "are playing"], "correctIndex": 2},
+        {"question": "Look! They ___ a snowman.", "options": ["build", "builds", "are building"], "correctIndex": 2}
       ]
     },
     {
-      "title": "Present Progressive Runde 2",
+      "title": "Runde 2",
       "items": [
-        {"question": "Look! They ___ a snowman.", "options": ["build", "builds", "are building"], "correctIndex": 2},
         {"question": "___ he sleeping?", "options": ["Do", "Is", "Does"], "correctIndex": 1},
-        {"question": "I ___ dinner at the moment.", "options": ["cook", "am cooking", "cooks"], "correctIndex": 1},
         {"question": "We ___ a film right now.", "options": ["watch", "watches", "are watching"], "correctIndex": 2},
-        {"question": "She ___ her homework at the moment.", "options": ["does", "is doing", "do"], "correctIndex": 1}
-      ]
-    },
-    {
-      "title": "Present Progressive Runde 3",
-      "items": [
         {"question": "Listen! She ___ the piano.", "options": ["plays", "is playing", "play"], "correctIndex": 1},
         {"question": "___ they working right now?", "options": ["Do", "Are", "Does"], "correctIndex": 1},
         {"question": "He ___ a letter at the moment.", "options": ["writes", "is writing", "write"], "correctIndex": 1},
-        {"question": "We ___ for the bus right now.", "options": ["wait", "waits", "are waiting"], "correctIndex": 2},
-        {"question": "I ___ my room at the moment.", "options": ["clean", "am cleaning", "cleans"], "correctIndex": 1}
+        {"question": "We ___ for the bus right now.", "options": ["wait", "waits", "are waiting"], "correctIndex": 2}
       ]
     }
   ]

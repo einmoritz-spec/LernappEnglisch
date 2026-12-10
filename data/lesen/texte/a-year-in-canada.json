@@ -1,0 +1,38 @@
+{
+  "title": "A Year in Canada",
+  "grade": 8,
+  "text": "When Jonas from Leipzig was fifteen, he spent ten months as an exchange student in a small town near Calgary, Canada. He lived with the Millers, a family with two children and three huge dogs.\n\nThe first weeks were not easy. Jonas understood most of what people said, but he was too shy to speak. \"I was afraid of making mistakes,\" he remembers. His host brother, Ethan, helped him a lot. He took Jonas to hockey practice and introduced him to his friends. After a month, Jonas noticed that he had started to dream in English.\n\nSchool in Canada was very different from school in Germany. Lessons ended at three, and afterwards almost everybody stayed for clubs or sports. Jonas joined the drama club and even got a small part in the school musical. \"Back home, I would never have done that,\" he says.\n\nOf course, there were difficult moments, too. At Christmas, Jonas felt homesick and missed his parents' cooking. But the Millers made sure he never felt alone. Today, two years later, Jonas still talks to his host family every week, and Ethan is going to visit him in Leipzig next summer.",
+  "questions": [
+    {"question": "How long did Jonas stay in Canada?", "options": ["Ten weeks", "Ten months", "Two years", "One summer"], "correctIndex": 1},
+    {
+      "question": "Why didn't Jonas speak much at first?",
+      "options": ["He didn't understand English", "He was afraid of making mistakes", "His host family didn't talk to him", "He was ill"],
+      "correctIndex": 1
+    },
+    {"question": "Who helped Jonas most at the beginning?", "options": ["His teacher", "His host brother", "The drama club", "His parents"], "correctIndex": 1},
+    {
+      "question": "What does Jonas mean when he says “Back home, I would never have done that”?",
+      "options": ["German schools don't have musicals", "The stay abroad made him more confident", "He didn't like acting", "His parents didn't allow it"],
+      "correctIndex": 1
+    },
+    {"question": "When did Jonas feel homesick?", "options": ["On his first day", "At Christmas", "During the musical", "On his birthday"], "correctIndex": 1}
+  ],
+  "trueFalse": [
+    {"question": "Jonas lived with a family that had dogs.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "Jonas couldn't understand English when he arrived.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "Ethan plays ice hockey.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "Jonas got the main part in the school musical.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "Jonas's parents visited him in Canada.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2},
+    {"question": "Jonas is still in contact with the Millers.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0}
+  ],
+  "openQuestions": [
+    {
+      "question": "Would you like to spend a year abroad? Give reasons.",
+      "sample": "I would love to spend a year abroad because I would improve my English much faster than at school. I would also learn to be more independent. However, I think I would miss my friends and family, especially at Christmas, like Jonas did."
+    },
+    {
+      "question": "What do you think Jonas learnt from his year in Canada apart from English?",
+      "sample": "I think he became more confident and open, because he joined the drama club and performed in a musical, which he would not have done at home. He also learnt how to deal with homesickness."
+    }
+  ]
+}

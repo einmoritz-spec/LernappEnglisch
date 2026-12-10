@@ -1,6 +1,7 @@
 // Bausteine in die richtige Reihenfolge bringen: Satzstellung (Wörter) und Anagramme (Buchstaben)
 import { esc, shuffleNew } from '../util.js';
 import { makeCard } from './card.js';
+import { same } from '../check.js';
 
 const KEEP_CAPITAL = /^(I|I'm|Berlin|London|Munich|English|Tom|Monday|Sunday)$/;
 
@@ -10,7 +11,7 @@ function tokenGame({ set, ctx, units, renderContext, solutionText }){
     check(){
       let c = 0;
       rows.forEach((r, i) => {
-        const ok = r.answer.join('|') === units[i].target.join('|');
+        const ok = r.answer.join('|') === units[i].target.join('|') || (!units[i].cls && r.pool.length === 0 && same(r.answer.join(' '), [units[i].target.join(' ')]));
         r.el.classList.toggle('ok', ok); r.el.classList.toggle('bad', !ok);
         if(ok) c++;
       });

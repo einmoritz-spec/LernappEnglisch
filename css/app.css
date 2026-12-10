@@ -411,3 +411,4 @@ body.home .sidebar-open{display:none!important}
 .hero-art,.area-art svg{stroke:none}
 .ex-body.cols2{display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:0 34px}
 body.no-sub{--sub:0px}
+.vcard .ex-sentence{font-size:13px;color:var(--faint);margin-top:6px;line-height:1.4;font-style:italic}

@@ -3,6 +3,29 @@
   "title": "Adverbien",
   "grade": 7,
   "explanation": "adverbien.html",
+  "gapTexts": {
+    "leicht": [
+      {
+        "title": "Sports Day",
+        "text": "Mia ran very ___ (quick) and won the race. Jonas jumped ___ (good), too. Paul fell, but he got up ___ (slow) and smiled ___ (happy).",
+        "blanks": [["quickly"], ["well"], ["slowly"], ["happily"]]
+      }
+    ],
+    "mittel": [
+      {
+        "title": "A Careful Driver",
+        "text": "My grandpa is a ___ (careful) driver. He always drives ___ (careful) and ___ (slow). He ___ (rare) drives at night because he can't see ___ (good) in the dark. He has ___ (nie) had an accident.",
+        "blanks": [["careful"], ["carefully"], ["slowly"], ["rarely"], ["well"], ["never"]]
+      }
+    ],
+    "schwer": [
+      {
+        "title": "The Concert",
+        "text": "The band played ___ (brilliant). The singer's voice sounded ___ (beautiful), and the drummer played ___ (incredible) ___ (fast). We could ___ (hard) hear each other because the music was so loud. We got home ___ (late), but it was worth it.",
+        "blanks": [["brilliantly"], ["beautiful"], ["incredibly"], ["fast"], ["hardly"], ["late"]]
+      }
+    ]
+  },
   "exercises": {
     "leicht": [
       [
@@ -30,19 +53,15 @@
     "mittel": [
       [
         {"sentence": "My dad drives very ___ (careful).", "answers": ["carefully"]},
-        {"sentence": "The children played ___ (noisy) in the garden.", "answers": ["noisily"]},
-        {"sentence": "She speaks French ___ (fluent).", "answers": ["fluently"]},
         {"sentence": "He tried ___ (hard), but he couldn't open the jar.", "answers": ["hard"]},
-        {"sentence": "She ___ (rare) arrives late.", "answers": ["rarely"]}
-      ],
-      [
+        {"sentence": "She ___ (rare) arrives late.", "answers": ["rarely"]},
         {"sentence": "My mum cooks very ___ (good).", "answers": ["well"]},
         {"sentence": "The weather changed ___ (sudden).", "answers": ["suddenly"]},
         {"sentence": "He explains things ___ (clear).", "answers": ["clearly"]},
-        {"sentence": "It's so dark that I can ___ (hard) see anything.", "answers": ["hardly"]},
-        {"sentence": "She arrived ___ (late) because of the traffic.", "answers": ["late"]}
+        {"sentence": "It's so dark that I can ___ (hard) see anything.", "answers": ["hardly"]}
       ],
       [
+        {"sentence": "She arrived ___ (late) because of the traffic.", "answers": ["late"]},
         {"sentence": "He plays football very ___ (good).", "answers": ["well"]},
         {"sentence": "He looked at me ___ (angry).", "answers": ["angrily"]},
         {"sentence": "She answers ___ (patient).", "answers": ["patiently"]},
@@ -53,24 +72,18 @@
     "schwer": [
       [
         {"sentence": "The food smelled ___ (good), so we went in.", "answers": ["good"]},
-        {"sentence": "She answered the question ___ (correct).", "answers": ["correctly"]},
         {"sentence": "She felt ___ (bad) about her mistake.", "answers": ["bad"]},
         {"sentence": "He did ___ (bad) in the test, so he needs to study harder.", "answers": ["badly"]},
-        {"sentence": "They walked ___ (quiet) so as not to wake the baby.", "answers": ["quietly"]}
-      ],
-      [
+        {"sentence": "They walked ___ (quiet) so as not to wake the baby.", "answers": ["quietly"]},
         {"sentence": "I have ___ (rare) seen such dedication.", "answers": ["rarely"]},
-        {"sentence": "She answered the question ___ (perfect).", "answers": ["perfectly"]},
-        {"sentence": "He is ___ (constant) checking his phone.", "answers": ["constantly"]},
-        {"sentence": "He did ___ (good) in the interview, so he got the job.", "answers": ["well"]},
-        {"sentence": "They walked ___ (silent) through the museum.", "answers": ["silently"]}
+        {"sentence": "He did ___ (good) in the interview, so he got the job.", "answers": ["well"]}
       ],
       [
+        {"sentence": "They walked ___ (silent) through the museum.", "answers": ["silently"]},
         {"sentence": "Luckily, the plan worked ___ (good).", "answers": ["well"]},
-        {"sentence": "She answered the question ___ (confident).", "answers": ["confidently"]},
         {"sentence": "This soup tastes ___ (awful).", "answers": ["awful"]},
-        {"sentence": "He did ___ (bad) in the test, so he needs to revise.", "answers": ["badly"]},
-        {"sentence": "They walked ___ (calm) through the storm.", "answers": ["calmly"]}
+        {"sentence": "The test was ___ (surprising) easy.", "answers": ["surprisingly"]},
+        {"sentence": "You look ___ (sad). What's wrong?", "answers": ["sad"]}
       ]
     ],
     "profi": [
@@ -95,33 +108,16 @@
   },
   "multipleChoice": [
     {
-      "title": "Adverbien",
+      "title": "Runde 1",
       "items": [
         {"question": "He drives very ___.", "options": ["careful", "carefully"], "correctIndex": 1},
         {"question": "She sings ___.", "options": ["good", "well"], "correctIndex": 1},
         {"question": "They ___ go to bed early.", "options": ["usual", "usually"], "correctIndex": 1},
-        {"question": "He works very ___.", "options": ["hard", "hardly"], "correctIndex": 0},
-        {"question": "I have ___ seen such a mess.", "options": ["never", "ever"], "correctIndex": 0}
-      ]
-    },
-    {
-      "title": "Adverbien Runde 2",
-      "items": [
-        {"question": "He speaks very ___.", "options": ["clear", "clearly"], "correctIndex": 1},
+        {"question": "I have ___ seen such a mess.", "options": ["never", "ever"], "correctIndex": 0},
         {"question": "She sings ___.", "options": ["beautiful", "beautifully"], "correctIndex": 1},
-        {"question": "They ___ go to bed late.", "options": ["rare", "rarely"], "correctIndex": 1},
-        {"question": "He works very ___.", "options": ["hard", "hardly"], "correctIndex": 0},
-        {"question": "I have ___ seen that before.", "options": ["never", "ever"], "correctIndex": 0}
-      ]
-    },
-    {
-      "title": "Adverbien Runde 3",
-      "items": [
-        {"question": "He walks very ___.", "options": ["slow", "slowly"], "correctIndex": 1},
+        {"question": "I have ___ seen that before.", "options": ["never", "ever"], "correctIndex": 0},
         {"question": "She dances ___.", "options": ["graceful", "gracefully"], "correctIndex": 1},
-        {"question": "They ___ eat fast food.", "options": ["seldom", "seldomly"], "correctIndex": 0},
-        {"question": "He plays very ___.", "options": ["good", "well"], "correctIndex": 1},
-        {"question": "I have ___ seen such kindness.", "options": ["never", "ever"], "correctIndex": 0}
+        {"question": "They ___ eat fast food.", "options": ["seldom", "seldomly"], "correctIndex": 0}
       ]
     }
   ]

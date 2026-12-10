@@ -2,15 +2,15 @@
   "title": "Essen & Trinken",
   "grade": 5,
   "words": [
-    {"en": "meal", "de": "Mahlzeit"},
-    {"en": "snack", "de": "Snack / Imbiss"},
-    {"en": "vegetable", "de": "Gemüse"},
-    {"en": "meat", "de": "Fleisch"},
-    {"en": "juice", "de": "Saft"},
-    {"en": "recipe", "de": "Rezept"},
-    {"en": "to taste", "de": "schmecken"},
-    {"en": "hungry", "de": "hungrig"},
-    {"en": "thirsty", "de": "durstig"},
-    {"en": "restaurant", "de": "Restaurant"}
+    {"en": "meal", "de": "Mahlzeit", "example": "Breakfast is the most important [meal] of the day."},
+    {"en": "snack", "de": "Snack / Imbiss", "example": "An apple is a healthy [snack]."},
+    {"en": "vegetable", "de": "Gemüse", "example": "Carrots are my favourite [vegetable]."},
+    {"en": "meat", "de": "Fleisch", "example": "My sister doesn't eat [meat]."},
+    {"en": "juice", "de": "Saft", "example": "Would you like some orange [juice]?"},
+    {"en": "recipe", "de": "Rezept", "example": "Can you give me the [recipe] for this cake?"},
+    {"en": "to taste", "de": "schmecken", "example": "This soup [tastes] wonderful!"},
+    {"en": "hungry", "de": "hungrig", "example": "I'm really [hungry] — when is dinner?"},
+    {"en": "thirsty", "de": "durstig", "example": "After the match we were very [thirsty]."},
+    {"en": "restaurant", "de": "Restaurant", "example": "Let's go to an Italian [restaurant] tonight."}
   ]
 }

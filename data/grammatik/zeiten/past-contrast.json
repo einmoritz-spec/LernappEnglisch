@@ -10,21 +10,16 @@
         {"sentence": "She ___ (leave) the house at 8 o'clock. (fester Zeitpunkt)", "answers": ["left"]},
         {"sentence": "While he ___ (cook), the smoke alarm went off.", "answers": ["was cooking"]},
         {"sentence": "They ___ (watch) a film when the power went out.", "answers": ["were watching"]},
-        {"sentence": "We ___ (visit) our grandparents last weekend.", "answers": ["visited"]}
+        {"sentence": "We ___ (visit) our grandparents last weekend.", "answers": ["visited"]},
+        {"sentence": "She ___ (arrive) at six o'clock. (fester Zeitpunkt)", "answers": ["arrived"]}
       ],
       [
-        {"sentence": "I ___ (cook) when the timer went off.", "answers": ["was cooking"]},
-        {"sentence": "She ___ (arrive) at six o'clock. (fester Zeitpunkt)", "answers": ["arrived"]},
         {"sentence": "While he ___ (read), the lights went out.", "answers": ["was reading"]},
         {"sentence": "They ___ (eat) dinner when the doorbell rang.", "answers": ["were eating"]},
-        {"sentence": "We ___ (visit) the zoo last Sunday.", "answers": ["visited"]}
-      ],
-      [
+        {"sentence": "We ___ (visit) the zoo last Sunday.", "answers": ["visited"]},
         {"sentence": "I ___ (shower) when the phone rang.", "answers": ["was showering"]},
         {"sentence": "She ___ (leave) work at five. (fester Zeitpunkt)", "answers": ["left"]},
-        {"sentence": "While he ___ (drive), it began to rain.", "answers": ["was driving"]},
-        {"sentence": "They ___ (watch) a match when the power cut happened.", "answers": ["were watching"]},
-        {"sentence": "We ___ (clean) the house last Saturday.", "answers": ["cleaned"]}
+        {"sentence": "While he ___ (drive), it began to rain.", "answers": ["was driving"]}
       ]
     ],
     "mittel": [
@@ -42,9 +37,7 @@
           "sentence": "The car ___ (break) down while we ___ (drive) to the coast.",
           "blanks": [["broke"], ["were driving"]]
         },
-        {"sentence": "While they ___ (talk), the teacher walked in.", "answers": ["were talking"]}
-      ],
-      [
+        {"sentence": "While they ___ (talk), the teacher walked in.", "answers": ["were talking"]},
         {
           "sentence": "While I ___ (cook), my sister ___ (set) the table.",
           "blanks": [["was cooking"], ["was setting"]]
@@ -52,15 +45,14 @@
         {
           "sentence": "We ___ (wake) up, ___ (get) dressed and ___ (leave).",
           "blanks": [["woke"], ["got"], ["left"]]
-        },
-        {"sentence": "What ___ (you / do) at 10 pm last night?", "answers": ["were you doing"]},
+        }
+      ],
+      [
         {
           "sentence": "The lights ___ (go out) while we ___ (watch) the film.",
           "blanks": [["went out"], ["were watching"]]
         },
-        {"sentence": "While they ___ (chat), the bus arrived.", "answers": ["were chatting"]}
-      ],
-      [
+        {"sentence": "While they ___ (chat), the bus arrived.", "answers": ["were chatting"]},
         {
           "sentence": "While I ___ (paint), my brother ___ (watch) TV.",
           "blanks": [["was painting"], ["was watching"]]
@@ -73,8 +65,7 @@
         {
           "sentence": "The alarm ___ (go off) while we ___ (sleep).",
           "blanks": [["went off"], ["were sleeping"]]
-        },
-        {"sentence": "While he ___ (work), the boss walked in.", "answers": ["was working"]}
+        }
       ]
     ],
     "schwer": [
@@ -92,30 +83,23 @@
           "sentence": "I ___ (lock) the door when the bell ___ (ring).",
           "blanks": [["was locking"], ["rang"]]
         },
-        {"sentence": "She ___ (finish) her homework before she went to bed. (feste Reihenfolge)", "answers": ["finished"]}
-      ],
-      [
+        {"sentence": "She ___ (finish) her homework before she went to bed.", "answers": ["finished"]},
         {
           "sentence": "While the coach ___ (explain) the tactics, some players ___ (not / listen).",
           "blanks": [["was explaining"], ["weren't listening", "were not listening"]]
         },
-        {"sentence": "I ___ (watch) a fascinating documentary last night — I finished it in one sitting.", "answers": ["watched"]},
+        {"sentence": "I ___ (watch) a fascinating documentary last night — I finished it in one sitting.", "answers": ["watched"]}
+      ],
+      [
         {"sentence": "She ___ (leave) the building when the fire alarm rang.", "answers": ["was leaving"]},
         {
           "sentence": "I ___ (work) on my laptop when it suddenly ___ (crash).",
           "blanks": [["was working"], ["crashed"]]
         },
-        {"sentence": "He ___ (finish) his essay before the deadline. (feste Reihenfolge)", "answers": ["finished"]}
-      ],
-      [
-        {
-          "sentence": "While the guide ___ (describe) the paintings, most visitors ___ (not / listen).",
-          "blanks": [["was describing"], ["weren't listening", "were not listening"]]
-        },
+        {"sentence": "He ___ (finish) his essay before the deadline.", "answers": ["finished"]},
         {"sentence": "I ___ (read) a fascinating article last week — it took me an hour.", "answers": ["read"]},
         {"sentence": "She ___ (leave) the office when her boss called her back.", "answers": ["was leaving"]},
-        {"sentence": "I ___ (close) the window when the wind blew it open again.", "answers": ["was closing"]},
-        {"sentence": "He ___ (submit) his application before the deadline.", "answers": ["submitted"]}
+        {"sentence": "I ___ (close) the window when the wind blew it open again.", "answers": ["was closing"]}
       ]
     ],
     "profi": [
@@ -146,33 +130,16 @@
   },
   "multipleChoice": [
     {
-      "title": "Simple Past vs. Past Progressive",
+      "title": "Runde 1",
       "items": [
         {"question": "I ___ home when it started to rain.", "options": ["walked", "was walking"], "correctIndex": 1},
         {"question": "She ___ to Paris last year.", "options": ["went", "was going"], "correctIndex": 0},
         {"question": "While we ___ dinner, the phone rang.", "options": ["had", "were having"], "correctIndex": 1},
         {"question": "They ___ up, had breakfast, and left.", "options": ["got", "were getting"], "correctIndex": 0},
-        {"question": "He ___ TV at 8 pm yesterday.", "options": ["watched", "was watching"], "correctIndex": 1}
-      ]
-    },
-    {
-      "title": "Simple Past vs. Past Progressive Runde 2",
-      "items": [
+        {"question": "He ___ TV at 8 pm yesterday.", "options": ["watched", "was watching"], "correctIndex": 1},
         {"question": "I ___ home when the storm started.", "options": ["walked", "was walking"], "correctIndex": 1},
-        {"question": "She ___ to Rome last year.", "options": ["went", "was going"], "correctIndex": 0},
-        {"question": "While we ___ lunch, the phone rang.", "options": ["had", "were having"], "correctIndex": 1},
-        {"question": "They ___ up, ate, and left.", "options": ["got", "were getting"], "correctIndex": 0},
-        {"question": "He ___ a book at 9 pm yesterday.", "options": ["read", "was reading"], "correctIndex": 1}
-      ]
-    },
-    {
-      "title": "Simple Past vs. Past Progressive Runde 3",
-      "items": [
         {"question": "I ___ dinner when the doorbell rang.", "options": ["cooked", "was cooking"], "correctIndex": 1},
-        {"question": "She ___ to London last month.", "options": ["flew", "was flying"], "correctIndex": 0},
-        {"question": "While we ___ TV, the lights went out.", "options": ["watched", "were watching"], "correctIndex": 1},
-        {"question": "They ___ dressed, had breakfast, and left.", "options": ["got", "were getting"], "correctIndex": 0},
-        {"question": "He ___ his bike at 5 pm yesterday.", "options": ["rode", "was riding"], "correctIndex": 1}
+        {"question": "While we ___ TV, the lights went out.", "options": ["watched", "were watching"], "correctIndex": 1}
       ]
     }
   ]

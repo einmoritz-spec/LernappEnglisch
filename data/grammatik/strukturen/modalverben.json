@@ -3,6 +3,29 @@
   "title": "Modalverben",
   "grade": 6,
   "explanation": "modalverben.html",
+  "gapTexts": {
+    "leicht": [
+      {
+        "title": "School Rules",
+        "text": "At our school you ___ (müssen) be on time. You ___ (nicht dürfen) use your phone in class. You ___ (dürfen) eat in the canteen, and you ___ (sollte) bring a water bottle.",
+        "blanks": [["must"], ["mustn't", "must not"], ["can"], ["should"]]
+      }
+    ],
+    "mittel": [
+      {
+        "title": "Advice for a Cold",
+        "text": "You look ill. You ___ (sollte) go to bed. You ___ (nicht müssen) come to school tomorrow. You ___ (nicht dürfen) go swimming with a fever. ___ (können) I bring you some tea? It ___ (könnte) help.",
+        "blanks": [["should"], ["don't have to", "needn't", "don't need to"], ["mustn't", "must not"], ["Can", "Could"], ["might", "may"]]
+      }
+    ],
+    "schwer": [
+      {
+        "title": "Where Is Tom?",
+        "text": "Tom isn't here yet. He ___ (Vermutung: muss) be stuck in traffic — he's never late. He ___ (Vermutung: kann nicht) be ill; I saw him an hour ago. He ___ (vielleicht) have forgotten the time. We ___ (nicht müssen) wait for him, though. ___ (sollen wir) we start without him?",
+        "blanks": [["must"], ["can't", "cannot"], ["might", "may", "could"], ["don't have to", "needn't"], ["Shall"]]
+      }
+    ]
+  },
   "exercises": {
     "leicht": [
       [
@@ -11,21 +34,17 @@
         {"sentence": "She ___ speak French and German.", "answers": ["can"]},
         {"sentence": "We ___ wear a seatbelt in the car.", "answers": ["must"]},
         {"sentence": "He ___ ride a bike when he was five.", "answers": ["could"]},
-        {"sentence": "You ___ be quiet in the library.", "answers": ["must"]}
+        {"sentence": "You ___ be quiet in the library.", "answers": ["must"]},
+        {"sentence": "I ___ ride a bike very well.", "answers": ["can"]}
       ],
       [
-        {"sentence": "I ___ ride a bike very well.", "answers": ["can"]},
-        {"sentence": "You ___ finish your homework before dinner.", "answers": ["must"]},
         {"sentence": "She ___ play the violin beautifully.", "answers": ["can"]},
         {"sentence": "We ___ wear helmets when cycling.", "answers": ["must"]},
-        {"sentence": "He ___ swim when he was six.", "answers": ["could"]}
-      ],
-      [
+        {"sentence": "He ___ swim when he was six.", "answers": ["could"]},
         {"sentence": "I ___ speak a little Spanish.", "answers": ["can"]},
         {"sentence": "You ___ brush your teeth every day.", "answers": ["must"]},
         {"sentence": "She ___ sing very well.", "answers": ["can"]},
-        {"sentence": "We ___ listen to the teacher.", "answers": ["must"]},
-        {"sentence": "He ___ read when he was four.", "answers": ["could"]}
+        {"sentence": "We ___ listen to the teacher.", "answers": ["must"]}
       ]
     ],
     "mittel": [
@@ -34,11 +53,10 @@
         {"sentence": "You look tired. You ___ rest a bit.", "answers": ["should"]},
         {"sentence": "When I was little, I ___ climb trees very fast.", "answers": ["could"]},
         {"sentence": "You ___ eat more vegetables — it's healthier.", "answers": ["should"]},
-        {"sentence": "___ you help me carry these bags, please?", "answers": ["could", "can"]},
-        {"sentence": "Students ___ not use their phones during the exam.", "answers": ["must"]}
+        {"sentence": "___ you help me carry these bags, please?", "answers": ["could", "can"]}
       ],
       [
-        {"sentence": "You ___ shout in the library.", "answers": ["mustn't", "must not"]},
+        {"sentence": "Students ___ not use their phones during the exam.", "answers": ["must"]},
         {"sentence": "You look ill. You ___ see a doctor.", "answers": ["should"]},
         {"sentence": "When I was young, I ___ climb any tree.", "answers": ["could"]},
         {"sentence": "You ___ drink more water — it's good for you.", "answers": ["should"]},
@@ -56,7 +74,7 @@
       [
         {"sentence": "It ___ rain later, the sky looks dark.", "answers": ["might", "may"]},
         {"sentence": "___ I open the window, please?", "answers": ["may", "could", "can"]},
-        {"sentence": "He ___ be at home — his car isn't there. (Vermutung)", "answers": ["might not", "may not"]},
+        {"sentence": "He ___ be at home — his car isn't there.", "answers": ["can't", "cannot", "might not", "may not", "isn't likely to"]},
         {"sentence": "You ___ run in the corridor, it's dangerous.", "answers": ["mustn't", "must not"]},
         {"sentence": "You ___ come to the party — it's totally up to you.", "answers": ["don't have to", "needn't"]}
       ],
@@ -91,7 +109,7 @@
   },
   "multipleChoice": [
     {
-      "title": "Modalverben",
+      "title": "Runde 1",
       "items": [
         {"question": "You ___ wear a helmet.", "options": ["must", "can", "might"], "correctIndex": 0},
         {"question": "She ___ speak three languages.", "options": ["must", "can", "should"], "correctIndex": 1},
@@ -101,22 +119,12 @@
       ]
     },
     {
-      "title": "Modalverben Runde 2",
+      "title": "Runde 2",
       "items": [
-        {"question": "You ___ wear a seatbelt.", "options": ["must", "might", "would"], "correctIndex": 0},
         {"question": "She ___ play chess very well.", "options": ["must", "can", "should"], "correctIndex": 1},
-        {"question": "You ___ shout here.", "options": ["mustn't", "don't have to", "should"], "correctIndex": 0},
         {"question": "You look pale, you ___ sit down.", "options": ["must", "should", "can"], "correctIndex": 1},
-        {"question": "It ___ rain later.", "options": ["must", "might", "can"], "correctIndex": 1}
-      ]
-    },
-    {
-      "title": "Modalverben Runde 3",
-      "items": [
         {"question": "You ___ lock the door at night.", "options": ["must", "can", "might"], "correctIndex": 0},
-        {"question": "He ___ speak three languages.", "options": ["must", "can", "should"], "correctIndex": 1},
         {"question": "You ___ touch that wire.", "options": ["mustn't", "don't have to", "should"], "correctIndex": 0},
-        {"question": "You seem tired, you ___ rest.", "options": ["must", "should", "can"], "correctIndex": 1},
         {"question": "It ___ snow tomorrow.", "options": ["must", "might", "can"], "correctIndex": 1}
       ]
     }

@@ -1,0 +1,47 @@
+{
+  "title": "Podcast: How Your Memory Works",
+  "grade": 10,
+  "listening": true,
+  "text": "Hi everyone, and welcome back to \"Brain Matters\". Today's topic is something every student needs: memory. Why do we forget most of what we learn, and what can we do about it?\n\nIn the 1880s, the German psychologist Hermann Ebbinghaus tested his own memory by learning lists of nonsense syllables. He discovered what we now call the \"forgetting curve\": without revision, we lose a large part of new information within the first day or two. The good news is that every time we review something, we forget it more slowly.\n\nThis is the idea behind \"spaced repetition\". Instead of revising a topic five times on the evening before a test, you review it a few times over several days or weeks — for example after one day, after three days and after a week. Flashcard systems like the Leitner box work exactly like this: cards you know move to a box that you review less often.\n\nA second powerful technique is \"retrieval practice\". Reading your notes again and again feels productive, but it's actually quite passive. Trying to remember information without looking — by testing yourself, explaining it to a friend or writing down everything you know — strengthens memory much more.\n\nFinally, never underestimate sleep. While you sleep, your brain sorts and stores what you have learnt during the day. Pulling an all-nighter before an exam may feel heroic, but it usually does more harm than good.\n\nSo, my tip for this week: close your notes, take a blank sheet of paper and write down everything you remember from today's lessons. That's all from me — see you next time!",
+  "questions": [
+    {"question": "What did Ebbinghaus use to test his memory?", "options": ["Poems", "Lists of nonsense syllables", "Telephone numbers", "Pictures"], "correctIndex": 1},
+    {
+      "question": "What does the “forgetting curve” show?",
+      "options": ["We forget slowly at first", "We forget a lot of new information quickly without revision", "Older people forget more", "We never forget important things"],
+      "correctIndex": 1
+    },
+    {
+      "question": "What is “spaced repetition”?",
+      "options": ["Revising everything the night before", "Reviewing information several times over days or weeks", "Learning in a quiet space", "Repeating words out loud"],
+      "correctIndex": 1
+    },
+    {
+      "question": "Why is re-reading notes less effective, according to the podcast?",
+      "options": ["It takes too long", "It is quite passive", "Notes are often wrong", "It makes you tired"],
+      "correctIndex": 1
+    },
+    {
+      "question": "What is the host's tip for this week?",
+      "options": ["Sleep less", "Write down everything you remember without looking at your notes", "Buy flashcards", "Read your notes three times"],
+      "correctIndex": 1
+    }
+  ],
+  "trueFalse": [
+    {"question": "Ebbinghaus was a German psychologist.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "Each review makes us forget more slowly.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "The Leitner box is a kind of spaced repetition.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "Retrieval practice means reading notes again and again.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "The brain stores what we have learnt while we sleep.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "Ebbinghaus also invented flashcards.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2}
+  ],
+  "openQuestions": [
+    {
+      "question": "How do you usually revise for a test? Compare your method with the tips in the podcast.",
+      "sample": "I usually read my notes several times on the evening before the test. According to the podcast, this is quite passive and too late. It would be better to test myself and to start a few days earlier so that I can review the topic several times."
+    },
+    {
+      "question": "Explain spaced repetition to a younger student in two or three sentences.",
+      "sample": "Don't learn everything at once. Look at your words again after one day, then after a few days and then after a week. Every time you repeat them, they stay in your head longer."
+    }
+  ]
+}

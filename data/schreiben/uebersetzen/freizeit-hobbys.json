@@ -8,9 +8,12 @@
       "title": "Freizeit & Hobbys",
       "items": [
         {"task": "Meine Schwester spielt gern Gitarre.", "answers": ["my sister likes playing the guitar", "my sister likes to play the guitar"]},
-        {"task": "Wir sammeln Briefmarken.", "answers": ["we collect stamps"]},
+        {"task": "Wir sammeln Briefmarken.", "answers": ["we collect stamps", "we are collecting stamps"]},
         {"task": "Er geht jeden Sonntag angeln.", "answers": ["he goes fishing every sunday"]},
-        {"task": "Sie entspannt sich gern im Garten.", "answers": ["she likes relaxing in the garden", "she likes to relax in the garden"]}
+        {
+          "task": "Sie entspannt sich gern im Garten.",
+          "answers": ["she likes relaxing in the garden", "she likes to relax in the garden", "she enjoys relaxing in the garden"]
+        }
       ]
     }
   ]

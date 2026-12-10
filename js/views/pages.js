@@ -1,5 +1,5 @@
 // Seiten für Übungssammlungen, Vokabeln, Texte, Schreibaufgaben und die Verbliste
-import { $, el, esc, icon, paragraphs, words, tts, toast } from '../util.js';
+import { $, el, esc, icon, paragraphs, words, tts, toast, shuffle } from '../util.js';
 import { load, href } from '../data.js';
 import { store } from '../store.js';
 import { renderSet } from '../ex/index.js';
@@ -19,9 +19,11 @@ export async function exerciseView(entry, main){
 // ------------------------------------------------------------------ Themenwortschatz
 export async function vocabView(entry, main){
   const data = await load(entry.file);
-  const id = `${entry.key}/zuordnen`;
-  setTotals(entry.key, [id]);
-  sidebarFor(entry, [{ title: 'Wörter', href: href(entry), anchor: 'woerter' }, { title: 'Zuordnen', href: href(entry), anchor: 'zuordnen', done: store.isDone(id) }]);
+  const id = `${entry.key}/zuordnen`, idS = `${entry.key}/saetze`;
+  const hasEx = data.words.some(w => w.example);
+  setTotals(entry.key, hasEx ? [id, idS] : [id]);
+  sidebarFor(entry, [{ title: 'Wörter', href: href(entry), anchor: 'woerter' }, { title: 'Zuordnen', href: href(entry), anchor: 'zuordnen', done: store.isDone(id) },
+    ...(hasEx ? [{ title: 'Lückensätze', href: href(entry), anchor: 'saetze', done: store.isDone(idS) }] : [])]);
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry, `${data.words.length} Wörter`) });
   const card = el(`<section class="card" id="woerter">
       <div class="toolbar">
@@ -30,7 +32,7 @@ export async function vocabView(entry, main){
         <button class="btn ghost small" data-all>${icon('plus')} Alle in die Wortliste</button>
       </div>
       <div class="vocab-grid">${data.words.map(w => `<div class="vcard" data-en="${esc(w.en)}">
-        <svg class="say"><use href="#i-speaker"/></svg><div class="en">${esc(w.en)}</div><div class="de">${esc(w.de)}</div></div>`).join('')}</div>
+        <svg class="say"><use href="#i-speaker"/></svg><div class="en">${esc(w.en)}</div><div class="de">${esc(w.de)}</div>${w.example ? `<div class="ex-sentence">${words(w.example.replace(/[\[\]]/g, ''))}</div>` : ''}</div>`).join('')}</div>
     </section>`);
   main.append(card);
   card.addEventListener('click', e => {
@@ -52,14 +54,23 @@ export async function vocabView(entry, main){
   });
   const m = renderSet('match', { pairs: data.words.map(w => ({ left: w.en, right: w.de })) }, { id, anchor: 'zuordnen', title: 'Zuordnen' });
   main.append(m);
+  if(hasEx){
+    // Lückensätze: das Wort in [Klammern] wird zur Lücke, die deutsche Bedeutung ist der Hinweis
+    const items = shuffle(data.words.filter(w => w.example)).map(w => {
+      const m = w.example.match(/\[(.*?)\]/);
+      return { sentence: w.example.replace(/\[.*?\]/, `___ (${w.de.split(/[,/]/)[0].trim()})`), answers: [m[1]] };
+    });
+    main.append(renderSet('sentences', { items }, { id: idS, anchor: 'saetze', title: 'Lückensätze' }));
+  }
 }
 
 // ------------------------------------------------------------------ Lese- und Hörtexte
 export async function textView(entry, main){
   const data = await load(entry.file);
-  const id = `${entry.key}/fragen`;
-  setTotals(entry.key, [id]);
+  const id = `${entry.key}/fragen`, idT = `${entry.key}/richtig-falsch`;
+  setTotals(entry.key, data.trueFalse ? [id, idT] : [id]);
   const subs = [{ title: data.listening ? 'Hören' : 'Text', href: href(entry), anchor: 'text' }, { title: 'Fragen', href: href(entry), anchor: 'fragen', done: store.isDone(id) }];
+  if(data.trueFalse) subs.push({ title: 'Richtig oder falsch?', href: href(entry), anchor: 'richtig-falsch', done: store.isDone(idT) });
   if(data.openQuestions?.length) subs.push({ title: 'Eigene Meinung', href: href(entry), anchor: 'vertiefung' });
   sidebarFor(entry, subs);
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry) });
@@ -83,6 +94,7 @@ export async function textView(entry, main){
     }
   });
   right.append(renderSet('mc', { items: data.questions }, { id, anchor: 'fragen', title: 'Fragen zum Text', single: true }));
+  if(data.trueFalse) right.append(renderSet('mc', { items: data.trueFalse }, { id: idT, anchor: 'richtig-falsch', title: 'Richtig, falsch oder nicht im Text?', single: true, keepOrder: true }));
   if(data.openQuestions?.length){
     const oq = el(`<section class="card" id="vertiefung"><div class="ex-head"><h3>Eigene Meinung</h3></div>
       ${data.openQuestions.map((q, i) => `<div class="open-q"><p>${i + 1}. ${words(q.question)}</p>

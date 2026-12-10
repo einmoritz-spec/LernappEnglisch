@@ -1,0 +1,31 @@
+{
+  "title": "Phone Call: Booking a Trip",
+  "grade": 8,
+  "listening": true,
+  "text": "Receptionist: Good afternoon, Lake District Youth Hostel. How can I help you?\nCaller: Hello, my name is Emma Fischer. I'm a teacher from Germany, and I'd like to book rooms for a school trip.\nReceptionist: Of course. When would you like to come?\nCaller: From the fourteenth to the eighteenth of May — so four nights. There are twenty-four students and two teachers.\nReceptionist: Let me check... Yes, we have space. We have rooms for six people, so that would be four rooms for the students, and a twin room for you and your colleague.\nCaller: Perfect. Is breakfast included?\nReceptionist: Breakfast is included, yes. For lunch, we can prepare packed lunches for five pounds per person, and dinner costs nine pounds.\nCaller: We'll take packed lunches every day, but we only need dinner on the first and last evening. On the other days we're planning a barbecue.\nReceptionist: No problem. Do any of the students have allergies?\nCaller: Yes, two students are vegetarian and one has a nut allergy.\nReceptionist: I'll make a note of that. Could you send me an email with the names of the students, please? Our address is bookings@lakeyouthhostel.co.uk.\nCaller: Certainly. And can we hire bikes from you?\nReceptionist: Unfortunately not, but there's a bike shop in the village, only five minutes' walk away.\nCaller: Great, thank you very much for your help!",
+  "questions": [
+    {"question": "How many nights will the group stay?", "options": ["Three", "Four", "Five", "Eighteen"], "correctIndex": 1},
+    {"question": "How many people are in the group altogether?", "options": ["24", "25", "26", "30"], "correctIndex": 2},
+    {"question": "What is included in the price?", "options": ["Breakfast", "Packed lunch", "Dinner", "Bike hire"], "correctIndex": 0},
+    {"question": "On how many evenings does the group need dinner at the hostel?", "options": ["One", "Two", "Four", "Every evening"], "correctIndex": 1},
+    {"question": "Where can the group hire bikes?", "options": ["At the hostel", "At a shop in the village", "At the station", "Nowhere"], "correctIndex": 1}
+  ],
+  "trueFalse": [
+    {"question": "Emma Fischer is a student.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "The rooms for the students have six beds each.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "A packed lunch costs nine pounds.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "One student has a nut allergy.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "The group will travel to the hostel by train.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2},
+    {"question": "Emma has to send the students' names by email.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0}
+  ],
+  "openQuestions": [
+    {
+      "question": "Write a short email from Emma to the hostel confirming the booking.",
+      "sample": "Dear Sir or Madam,<br>Thank you for your help on the phone today. I would like to confirm our booking for 24 students and 2 teachers from 14 to 18 May. We would like packed lunches every day and dinner on 14 and 17 May. Please note that two students are vegetarian and one has a nut allergy. You will find the list of names attached.<br>Kind regards,<br>Emma Fischer"
+    },
+    {
+      "question": "What should you think about when you book a school trip? Name three things.",
+      "sample": "You should think about the number of people and the dates, special food needs like allergies, and the costs for rooms, meals and activities."
+    }
+  ]
+}

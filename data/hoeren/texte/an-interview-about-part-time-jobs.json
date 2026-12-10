@@ -31,6 +31,13 @@
       "correctIndex": 1
     }
   ],
+  "trueFalse": [
+    {"question": "The student started working at sixteen.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "She works at the café every day.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "Her manager understands when she needs fewer shifts.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
+    {"question": "She now does her homework late at night.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
+    {"question": "She earns ten pounds an hour.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2}
+  ],
   "openQuestions": [
     {
       "question": "Do you think teenagers should have part-time jobs while at school? Why or why not?",

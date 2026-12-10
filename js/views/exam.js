@@ -4,6 +4,7 @@ import { load, entries } from '../data.js';
 import { store } from '../store.js';
 import { same, splitBlanks, blanksOf } from '../check.js';
 import { inputWidth } from '../ex/card.js';
+import { shuffleOptions } from '../ex/choice.js';
 import { pageHead, sidebarFor, setTotals } from './common.js';
 
 const CONF = {
@@ -38,7 +39,7 @@ export async function examView(entry, main){
     <button class="btn red" data-start>Prüfung starten</button></section>`);
   main.append(start);
   start.querySelector('[data-start]').addEventListener('click', async () => {
-    const items = (await pool(entry.mode)).slice(0, conf.n);
+    const items = (await pool(entry.mode)).slice(0, conf.n).map(it => entry.mode === 'mc' ? shuffleOptions(it) : it);
     run(entry, main, conf, items, id);
   });
 }

@@ -2,15 +2,15 @@
   "title": "Tiere & Natur",
   "grade": 6,
   "words": [
-    {"en": "lion", "de": "Löwe"},
-    {"en": "elephant", "de": "Elefant"},
-    {"en": "bird", "de": "Vogel"},
-    {"en": "insect", "de": "Insekt"},
-    {"en": "nature", "de": "Natur"},
-    {"en": "river", "de": "Fluss"},
-    {"en": "mountain", "de": "Berg"},
-    {"en": "lake", "de": "See"},
-    {"en": "wild", "de": "wild"},
-    {"en": "to protect", "de": "schützen"}
+    {"en": "lion", "de": "Löwe", "example": "The [lion] is called the king of the animals."},
+    {"en": "elephant", "de": "Elefant", "example": "An [elephant] can weigh more than five tonnes."},
+    {"en": "bird", "de": "Vogel", "example": "A small [bird] was singing in the tree."},
+    {"en": "insect", "de": "Insekt", "example": "A bee is an [insect]."},
+    {"en": "nature", "de": "Natur", "example": "I love walking in [nature]."},
+    {"en": "river", "de": "Fluss", "example": "The Thames is the longest [river] in England."},
+    {"en": "mountain", "de": "Berg", "example": "Ben Nevis is the highest [mountain] in Britain."},
+    {"en": "lake", "de": "See", "example": "We went swimming in the [lake]."},
+    {"en": "wild", "de": "wild", "example": "Some [wild] animals live in our forest."},
+    {"en": "to protect", "de": "schützen", "example": "We must [protect] the rainforest."}
   ]
 }
