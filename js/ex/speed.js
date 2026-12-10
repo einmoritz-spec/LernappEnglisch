@@ -13,7 +13,7 @@ export function speed(set, ctx){
 
   function idle(msg){
     card.body.innerHTML = `${msg || ''}
-      <p class="instruction" style="margin:0 0 12px">60 Sekunden · Rekord: <b>${store.best(key)}</b> richtige Antworten</p>
+      <p class="instruction" style="margin:0 0 12px">${set.seconds || 60} Sekunden · Rekord: <b>${store.best(key)}</b> richtige Antworten</p>
       <button class="btn red" data-go>Los geht's</button>`;
   }
   function next(){
@@ -21,7 +21,7 @@ export function speed(set, ctx){
     const it = set.items[st.order[st.pos]];
     const top = `<div class="speed-top"><span class="time">${st.left}s</span><span>✓ ${st.ok}</span><span>✗ ${st.bad}</span><span>Serie ${st.streak}</span></div>`;
     if(set.mode === 'choice'){
-      card.body.innerHTML = top + `<div class="speed-q">${esc(it.question)}</div>
+      card.body.innerHTML = top + (it.text ? `<div class="speed-text">${esc(it.text)}</div>` : '') + `<div class="speed-q${it.text ? ' small' : ''}">${esc(it.question)}</div>
         <div class="opts">${it.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`;
     } else {
       card.body.innerHTML = top + `<div class="speed-q">${esc(it.prompt)}</div>
@@ -42,7 +42,7 @@ export function speed(set, ctx){
   }
   card.body.addEventListener('click', e => {
     if(e.target.closest('[data-go]')){
-      st = { order: shuffle(set.items.map((_, i) => i)), pos: 0, ok: 0, bad: 0, streak: 0, left: 60 };
+      st = { order: shuffle(set.items.map((_, i) => i)), pos: 0, ok: 0, bad: 0, streak: 0, left: set.seconds || 60 };
       st.timer = setInterval(() => {
         if(!card.el.isConnected){ clearInterval(st.timer); return; }
         st.left--; const t = card.body.querySelector('.time'); if(t) t.textContent = st.left + 's';

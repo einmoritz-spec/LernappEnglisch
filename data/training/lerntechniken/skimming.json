@@ -1,0 +1,114 @@
+{
+ "title": "Skimming – Worum geht es?",
+ "type": "speed",
+ "instruction": "Überfliege den Text und wähle die Hauptidee – so schnell du kannst.",
+ "sets": [
+  {
+   "title": "Hauptidee finden",
+   "mode": "choice",
+   "seconds": 90,
+   "items": [
+    {
+     "text": "More and more cities in Europe are closing their centres to cars. In Oslo and Ghent, streets that were once full of traffic are now used by cyclists, pedestrians and cafés. Shop owners were worried at first, but many now report more customers.",
+     "question": "What is the text mainly about?",
+     "options": [
+      "Car-free city centres",
+      "Problems of cyclists",
+      "The history of Oslo"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Scientists have found that teenagers' body clocks are different from adults'. Their bodies produce the sleep hormone melatonin later in the evening, so they cannot fall asleep early. Some schools have therefore started lessons at ten o'clock.",
+     "question": "What is the main idea?",
+     "options": [
+      "Teenagers are lazy",
+      "Teenagers' sleep rhythm and later school starts",
+      "How melatonin is produced in plants"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "The red squirrel was once common all over Britain. Today, only about 280,000 are left, most of them in Scotland. The main reason is the grey squirrel, which was brought from North America in the 19th century and carries a disease that kills red squirrels.",
+     "question": "What is the text about?",
+     "options": [
+      "Animals in North America",
+      "Why red squirrels have become rare in Britain",
+      "How to feed squirrels"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "When Maria moved from Spain to Manchester, she did not speak any English. She watched English series with subtitles every evening, joined a football team and wrote ten new words on her hand every morning. After a year, she was the best in her English class.",
+     "question": "What is the main idea?",
+     "options": [
+      "How Maria learned English quickly",
+      "Football in Manchester",
+      "Spanish TV series"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Fast fashion companies produce new collections every few weeks. Clothes are cheap, but many are worn only a few times before they are thrown away. Producing one pair of jeans can use several thousand litres of water.",
+     "question": "What is the text mainly about?",
+     "options": [
+      "How to wash jeans",
+      "Environmental problems of fast fashion",
+      "The best shops for teenagers"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "The first Harry Potter book was rejected by twelve publishers. Only the eight-year-old daughter of one publisher, who read the first chapter and wanted more, convinced her father to print it. Today the series has sold more than 500 million copies.",
+     "question": "What is the main idea?",
+     "options": [
+      "A successful book that almost was not published",
+      "How to write a children's book",
+      "The life of a publisher's daughter"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "In Japan, many schools do not employ cleaners. Instead, students clean their classrooms, corridors and even toilets every day. Teachers believe that this teaches children responsibility and respect for their environment.",
+     "question": "What is the text about?",
+     "options": [
+      "Japanese school food",
+      "Students cleaning their own schools in Japan",
+      "Cleaning products"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "Volunteers on the island of Skye have built a small library inside an old red telephone box. People can take a book and leave one in return. The idea has spread, and there are now hundreds of such \"phone box libraries\" in Britain.",
+     "question": "What is the main idea?",
+     "options": [
+      "Telephone boxes being used as small libraries",
+      "The history of the telephone",
+      "Holidays on Skye"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "A recent study showed that people who spent at least two hours a week in nature were more likely to report good health and well-being. It did not matter whether they spent the time in one long visit or several short ones.",
+     "question": "What is the text about?",
+     "options": [
+      "Time in nature is good for health",
+      "How to plan a hiking trip",
+      "Two-hour exams"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Esports have become a huge industry. Professional gamers train up to ten hours a day, have coaches and nutritionists, and compete in front of thousands of fans. Some universities in the USA even offer scholarships for gamers.",
+     "question": "What is the main idea?",
+     "options": [
+      "Video games are dangerous",
+      "Esports as a professional sport",
+      "How to become a coach"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "title": "Wales – A Language Comes Back to Life",
+ "grade": 11,
+ "text": "\"Croeso i Gymru\" – welcome to Wales. Every visitor crossing the border from England sees the two languages side by side on road signs, train announcements and even supermarket shelves. For many Welsh people, this is more than a matter of politeness. It is proof that their language, once close to dying out, has a future.\n\nWelsh is one of the oldest languages in Europe. It is a Celtic language, related to Breton and Cornish, and it was spoken across Wales long before English arrived. But for centuries, English was the language of power. After Wales was joined to England by law in the sixteenth century, English became the only language of government and the courts. In the nineteenth century, some schools punished children who spoke Welsh by hanging a piece of wood with the letters \"WN\" – \"Welsh Not\" – around their necks. Industrialisation brought thousands of English-speaking workers to the coal mines of the south, and by the 1960s many people believed Welsh would soon be a language spoken only by old farmers.\n\nThe turning point came from protest. In 1962, the writer Saunders Lewis warned in a famous radio lecture that Welsh would die without political action. Young activists painted over English-only road signs and refused to fill in English-only forms. A Welsh-language television channel, S4C, was created in 1982 after a leading politician threatened to go on hunger strike. The Welsh Language Act of 1993 gave Welsh and English equal status in public life, and since 1999 Wales has had its own parliament, today called the Senedd, which can make many of its own laws.\n\nPerhaps the most important change took place in the classroom. Today, about a quarter of Welsh children attend Welsh-medium schools, where most subjects are taught in Welsh – even in areas where hardly anyone speaks the language at home. The Welsh government has set itself an ambitious goal: one million Welsh speakers by 2050.\n\nNot everybody is convinced. In the 2021 census, fewer than one in five people in Wales said they could speak Welsh, slightly fewer than ten years before. Critics say that money spent on bilingual signs would be better spent on hospitals. And in villages in the north and west, where Welsh is still the everyday language, many young people move away because houses are bought up as holiday homes by wealthy outsiders.\n\nFor supporters, however, the language is about identity, not statistics. \"English is the language I use to talk to the world,\" says Elin, a student from Cardiff. \"Welsh is the language I use to talk to my grandmother – and to myself.\"",
+ "questions": [
+  {
+   "question": "Which language family does Welsh belong to?",
+   "options": [
+    "Germanic",
+    "Celtic",
+    "Romance",
+    "Slavic"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What was the \"Welsh Not\"?",
+   "options": [
+    "A Welsh newspaper",
+    "A punishment for children who spoke Welsh at school",
+    "A Welsh political party",
+    "A sign on the border"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What started the revival of the Welsh language?",
+   "options": [
+    "The decision of the English government alone",
+    "Protest and political action from the 1960s on",
+    "A new law in 1850",
+    "Tourism"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why are Welsh-medium schools so important?",
+   "options": [
+    "They teach only Welsh history",
+    "Children learn Welsh even if their families do not speak it",
+    "They are only for adults",
+    "They are cheaper than other schools"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What problem do Welsh-speaking villages face?",
+   "options": [
+    "There are too many children",
+    "Young people move away and houses become holiday homes",
+    "Nobody visits them",
+    "Welsh is forbidden there"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Road signs in Wales are bilingual.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Welsh is related to Cornish.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "S4C is a Welsh-language radio station from the 1950s.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Wales has had its own parliament since 1999.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "According to the 2021 census, more than half of the people in Wales speak Welsh.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Elin speaks Welsh with her grandmother.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain how Welsh was pushed back and how it was revived.",
+   "sample": "Welsh was pushed back because English became the only language of government after the sixteenth century, children were punished for speaking Welsh at school and industrialisation brought many English speakers to Wales. It was revived through protest in the 1960s, a Welsh TV channel, the Welsh Language Act of 1993, the Welsh parliament and above all Welsh-medium schools."
+  },
+  {
+   "question": "\"Welsh is the language I use to talk to my grandmother – and to myself.\" Comment on the importance of minority languages for identity.",
+   "sample": "A minority language connects people with their family, their history and their region. For Elin, English is a useful tool, but Welsh is part of who she is. If a language dies, a way of seeing the world dies with it. Although money is limited, I think it is worth protecting minority languages, because they make a country richer and help people feel at home."
+  }
+ ]
+}

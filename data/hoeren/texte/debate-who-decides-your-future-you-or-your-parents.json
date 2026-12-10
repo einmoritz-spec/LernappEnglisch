@@ -1,0 +1,124 @@
+{
+ "title": "Debate: Who Decides Your Future – You or Your Parents?",
+ "grade": 12,
+ "listening": true,
+ "text": "Moderator: Good evening and welcome to \"Speak Up\", the debate show for young people. Tonight's motion is: \"Parents should have the final say about their teenagers' education and career.\" Arguing for the motion is Daniel; arguing against is Priya. Daniel, please begin.\n\nDaniel: Thank you. Let me start with a simple fact: at sixteen or seventeen, most of us don't know what we want. I've changed my mind about my career about five times in the last two years. Our parents have experience. They know us, they know the job market, and in most cases they pay for our education. So I think it's fair that they have the last word – not because they're always right, but because they carry the responsibility.\n\nModerator: Priya?\n\nPriya: I completely disagree. It's true that we don't always know what we want. But how are we supposed to find out if somebody else decides for us? My cousin studied law because his parents wanted him to. He finished his degree, worked in a law firm for two years and was miserable. Now he's retraining as a primary school teacher – at twenty-seven. That's five years of his life he can't get back. It's our life, so it should be our decision.\n\nDaniel: But that's one example. I could give you examples of people who were grateful that their parents pushed them – who wanted to drop out of school and are now glad they didn't.\n\nPriya: Pushing someone to finish school is different from choosing their career. I'm not saying parents should stay out of it. Of course they should give advice. But advice is not the same as a decision.\n\nModerator: Let's take a question from the audience. Yes, you in the second row.\n\nHannah: Hi, I'm Hannah. Daniel, you said parents pay, so they decide. But doesn't that mean only rich kids get to choose?\n\nDaniel: That's a good point. I suppose… well, it's a question of fairness. If my parents pay for university, I think they have the right to expect that I choose something with a future.\n\nPriya: And who decides what has a future? Twenty years ago, nobody had heard of app developers or social media managers. Parents often judge by the job market of their own youth. The world is changing faster than ever.\n\nModerator: We're almost out of time. One last sentence each. Daniel?\n\nDaniel: Listen to your parents – they may know you better than you think.\n\nPriya: Listen to your parents – and then make your own decision.\n\nModerator: Thank you both. Now it's your turn at home: vote on our website until midnight.",
+ "questions": [
+  {
+   "question": "What is the motion of the debate?",
+   "options": [
+    "Teenagers should leave school at sixteen",
+    "Parents should have the final say about their teenagers' education and career",
+    "University should be free",
+    "Parents should not give advice"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which argument does Daniel use?",
+   "options": [
+    "Teenagers always know what they want",
+    "Parents have experience and carry responsibility",
+    "Parents never pay for education",
+    "Careers are not important"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What example does Priya give?",
+   "options": [
+    "Her brother who became a doctor",
+    "Her cousin who studied law against his wishes",
+    "Her mother who changed jobs",
+    "Her teacher"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What point does Hannah make?",
+   "options": [
+    "Only rich teenagers would be able to choose",
+    "Parents should always decide",
+    "University is too easy",
+    "Teachers should decide"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What is the difference between the speakers' final sentences?",
+   "options": [
+    "There is no difference",
+    "Daniel stresses listening to parents, Priya stresses making your own decision",
+    "Both want teenagers to ignore their parents",
+    "Priya agrees with Daniel completely"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Daniel has changed his career plans several times.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Priya's cousin is now a lawyer.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Priya thinks parents should not give any advice.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Hannah asks Priya a question.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Priya says jobs change faster than ever.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The audience at home can vote until midnight.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Summarise Priya's arguments.",
+   "sample": "Priya argues that teenagers can only find out what they want if they are allowed to make their own decisions. She gives the example of her cousin, who studied law because of his parents and was unhappy, and she says that parents often judge careers by the job market of their own youth, although the world is changing quickly. Parents should advise, but not decide."
+  },
+  {
+   "question": "Whose arguments convince you more? Give reasons.",
+   "sample": "I find Priya's arguments more convincing, because a career is something you have to live with every day, and only the person concerned can know what motivates them. Daniel is right that parents have experience and that teenagers often change their minds, but this is an argument for good advice, not for parents having the final say. The best solution is an open conversation in which both sides listen."
+  }
+ ]
+}

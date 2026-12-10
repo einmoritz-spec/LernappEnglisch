@@ -1,0 +1,124 @@
+{
+ "title": "Interview: The American Dream at Ellis Island",
+ "grade": 11,
+ "listening": true,
+ "text": "Host: Welcome back to \"History Talks\". I'm standing in the Great Hall on Ellis Island, in New York Harbor, with historian Dr Maria Lopez. Dr Lopez, what happened in this room?\n\nDr Lopez: Between 1892 and 1954, about twelve million immigrants passed through this building. Imagine – you've been at sea for a week or two, often in the cheapest, most crowded part of the ship, and the first thing you see of America is the Statue of Liberty. Then you're brought here, into this huge hall, with thousands of other people speaking dozens of languages.\n\nHost: And what happened to them?\n\nDr Lopez: They were inspected. Doctors watched them climb the stairs to see who was out of breath. If they suspected an illness, they wrote a letter on your coat with chalk – an \"E\" for eye problems, for example. Inspectors asked questions: Where are you going? Do you have money? Do you have a job? Most people were allowed in after a few hours. Only about two per cent were sent back. But for those families, it was a tragedy. That's why some people called this place the \"Island of Tears\".\n\nHost: Why did so many people come?\n\nDr Lopez: For many reasons. Some fled poverty and hunger – in Ireland, in southern Italy. Jews fled persecution in Russia and Eastern Europe. Others simply wanted a better life. They believed in what we call the American Dream – the idea that in America, anyone can succeed if they work hard enough, no matter where they come from.\n\nHost: Did it come true?\n\nDr Lopez: For some, yes. Their children went to college; their grandchildren became doctors, senators, business leaders. But most of the first generation worked extremely hard in factories, mines or sweatshops for very little money. And they faced prejudice. Signs saying \"No Irish need apply\" were common. In the 1920s, new laws limited immigration, especially from southern and eastern Europe and almost completely from Asia.\n\nHost: Today, immigration is again one of the most controversial topics in American politics.\n\nDr Lopez: Exactly. The questions haven't really changed. Who should be allowed to come? How many? What do newcomers owe their new country – and what does the country owe them? Interestingly, around forty per cent of Americans can trace at least one ancestor back to this island. So when people argue about immigrants today, they are often talking about people very much like their own great-grandparents.\n\nHost: Dr Lopez, thank you.\n\nDr Lopez: My pleasure.",
+ "questions": [
+  {
+   "question": "How many immigrants passed through Ellis Island?",
+   "options": [
+    "About two million",
+    "About twelve million",
+    "About forty million",
+    "About one million"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why did doctors watch immigrants climb the stairs?",
+   "options": [
+    "To see who was strong enough to work",
+    "To find out who was out of breath and might be ill",
+    "To count them",
+    "To take photographs"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why was Ellis Island called the \"Island of Tears\"?",
+   "options": [
+    "Because it rained a lot",
+    "Because some families were sent back",
+    "Because the food was bad",
+    "Because nobody spoke English"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Dr Lopez say about the first generation of immigrants?",
+   "options": [
+    "They all became rich quickly",
+    "Most worked very hard for little money and faced prejudice",
+    "They did not want to work",
+    "They returned home after a year"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is Dr Lopez's point about today's debate on immigration?",
+   "options": [
+    "It has nothing to do with history",
+    "The questions are similar to those of the past",
+    "Nobody in America is interested in it",
+    "All Americans agree"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Ellis Island was used as an immigration station until 1954.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "About half of the immigrants were sent back.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "An \"E\" written on a coat stood for eye problems.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Laws in the 1920s limited immigration.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Dr Lopez's own family came through Ellis Island.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Around forty per cent of Americans have an ancestor who came through Ellis Island.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain what the \"American Dream\" meant to immigrants and how far it came true.",
+   "sample": "For immigrants, the American Dream meant the hope that anyone could succeed in America through hard work, regardless of their origin. For many of their children and grandchildren it came true, as they went to college and found good jobs. However, most first-generation immigrants worked hard for low wages in factories and mines and faced prejudice and restrictive laws."
+  },
+  {
+   "question": "\"When people argue about immigrants today, they are often talking about people very much like their own great-grandparents.\" Comment.",
+   "sample": "This statement reminds Americans that most of them are descendants of immigrants who were also poor, spoke other languages and faced prejudice. It suggests that today's newcomers deserve the same chance. On the other hand, every country has to decide how many people it can integrate. Still, I think remembering one's own family history can make the debate more humane."
+  }
+ ]
+}

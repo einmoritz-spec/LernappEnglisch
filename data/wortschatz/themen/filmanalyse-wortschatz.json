@@ -1,0 +1,131 @@
+{
+ "title": "Film Analysis",
+ "grade": 10,
+ "words": [
+  {
+   "en": "shot",
+   "de": "Einstellung",
+   "example": "The film opens with a long [shot] of an empty street."
+  },
+  {
+   "en": "extreme long shot",
+   "de": "Panorama/Weit",
+   "example": "An [extreme long shot] shows the whole city from above."
+  },
+  {
+   "en": "long shot",
+   "de": "Totale",
+   "example": "In a [long shot], we see the character from head to toe in his surroundings."
+  },
+  {
+   "en": "medium shot",
+   "de": "Halbnahe",
+   "example": "A [medium shot] shows the two people from the waist up."
+  },
+  {
+   "en": "close-up",
+   "de": "Großaufnahme",
+   "example": "A [close-up] of her face reveals her fear."
+  },
+  {
+   "en": "extreme close-up",
+   "de": "Detailaufnahme",
+   "example": "An [extreme close-up] shows only his trembling hand."
+  },
+  {
+   "en": "high-angle shot",
+   "de": "Vogelperspektive/Aufsicht",
+   "example": "A [high-angle shot] makes the boy look small and helpless."
+  },
+  {
+   "en": "low-angle shot",
+   "de": "Froschperspektive/Untersicht",
+   "example": "A [low-angle shot] makes the villain look powerful."
+  },
+  {
+   "en": "eye-level shot",
+   "de": "Normalsicht",
+   "example": "Most dialogues are filmed with an [eye-level shot]."
+  },
+  {
+   "en": "point-of-view shot",
+   "de": "subjektive Kamera",
+   "example": "The [point-of-view shot] lets us see the room through her eyes."
+  },
+  {
+   "en": "pan",
+   "de": "Schwenk",
+   "example": "A slow [pan] from left to right shows the empty classroom."
+  },
+  {
+   "en": "tracking shot",
+   "de": "Kamerafahrt",
+   "example": "A [tracking shot] follows the girl as she runs through the forest."
+  },
+  {
+   "en": "zoom in",
+   "de": "heranzoomen",
+   "example": "The camera [zooms in] on the letter on the table."
+  },
+  {
+   "en": "cut",
+   "de": "Schnitt",
+   "example": "A sudden [cut] takes us from the party to the hospital."
+  },
+  {
+   "en": "fade-out",
+   "de": "Abblende",
+   "example": "The scene ends with a [fade-out] to black."
+  },
+  {
+   "en": "flashback",
+   "de": "Rückblende",
+   "example": "A [flashback] shows the main character as a child."
+  },
+  {
+   "en": "diegetic sound",
+   "de": "Ton aus der Filmhandlung",
+   "example": "The radio playing in the kitchen is [diegetic sound]."
+  },
+  {
+   "en": "non-diegetic sound",
+   "de": "Ton von außerhalb der Handlung",
+   "example": "The dramatic music in the background is [non-diegetic sound]."
+  },
+  {
+   "en": "voice-over",
+   "de": "Stimme aus dem Off",
+   "example": "A [voice-over] tells us what the character is thinking."
+  },
+  {
+   "en": "soundtrack",
+   "de": "Filmmusik",
+   "example": "The [soundtrack] creates a sad atmosphere."
+  },
+  {
+   "en": "lighting",
+   "de": "Beleuchtung",
+   "example": "Dark [lighting] makes the scene look threatening."
+  },
+  {
+   "en": "setting",
+   "de": "Schauplatz",
+   "example": "The [setting] of the film is a small town in Ohio."
+  },
+  {
+   "en": "mise-en-scène",
+   "de": "Bildgestaltung (alles im Bild)",
+   "example": "Costumes, props and lighting are all part of the [mise-en-scène]."
+  },
+  {
+   "en": "foreground",
+   "de": "Vordergrund",
+   "example": "In the [foreground], we see a broken bicycle."
+  },
+  {
+   "en": "to create suspense",
+   "de": "Spannung erzeugen",
+   "example": "Fast cuts and loud music [create suspense]."
+  }
+ ]
+}

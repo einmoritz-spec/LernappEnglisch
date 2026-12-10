@@ -1,0 +1,25 @@
+{
+ "title": "Giving directions – den Weg beschreiben",
+ "grade": 6,
+ "sourceTitle": "Map",
+ "sourceHtml": "<svg class=\"pic\" viewBox=\"0 0 520 340\" role=\"img\" aria-label=\"Stadtplan\" style=\"width:100%;max-width:560px;display:block;margin:0 auto;font-family:inherit\">\n  <rect width=\"520\" height=\"340\" fill=\"#f4f1e8\"/>\n  <g fill=\"#fff\" stroke=\"#cfc8b8\" stroke-width=\"1.5\">\n    <rect x=\"0\" y=\"150\" width=\"520\" height=\"34\"/><rect x=\"150\" y=\"0\" width=\"34\" height=\"340\"/><rect x=\"360\" y=\"0\" width=\"34\" height=\"340\"/><rect x=\"184\" y=\"270\" width=\"176\" height=\"28\"/>\n  </g>\n  <g font-size=\"12\" fill=\"#6b6556\" font-style=\"italic\"><text x=\"20\" y=\"171\">High Street</text><text x=\"420\" y=\"171\">High Street</text><text x=\"158\" y=\"210\" transform=\"rotate(90 158 210)\">Station Road</text><text x=\"368\" y=\"40\" transform=\"rotate(90 368 40)\">Park Lane</text><text x=\"215\" y=\"289\">Mill Street</text></g>\n  <g font-size=\"13\" font-weight=\"700\" fill=\"#1c2a44\">\n    <rect x=\"20\" y=\"40\" width=\"110\" height=\"80\" rx=\"6\" fill=\"#dfe8f3\"/><text x=\"38\" y=\"85\">🚉 Station</text>\n    <rect x=\"200\" y=\"30\" width=\"140\" height=\"100\" rx=\"6\" fill=\"#e6f0dc\"/><text x=\"235\" y=\"85\">🌳 Park</text>\n    <rect x=\"200\" y=\"200\" width=\"70\" height=\"56\" rx=\"6\" fill=\"#f6e3d3\"/><text x=\"207\" y=\"233\">🏦 Bank</text>\n    <rect x=\"280\" y=\"200\" width=\"70\" height=\"56\" rx=\"6\" fill=\"#f3dede\"/><text x=\"283\" y=\"233\">⛪ Church</text>\n    <rect x=\"410\" y=\"200\" width=\"100\" height=\"70\" rx=\"6\" fill=\"#fff3c4\"/><text x=\"417\" y=\"232\">🛏️ Youth</text><text x=\"430\" y=\"250\">Hostel</text>\n    <rect x=\"20\" y=\"200\" width=\"110\" height=\"70\" rx=\"6\" fill=\"#ece3f3\"/><text x=\"30\" y=\"240\">🛒 Supermarket</text>\n    <rect x=\"410\" y=\"40\" width=\"100\" height=\"80\" rx=\"6\" fill=\"#dff0ef\"/><text x=\"425\" y=\"85\">🏊 Pool</text>\n  </g>\n  <circle cx=\"167\" cy=\"132\" r=\"9\" fill=\"#e4463b\"/><text x=\"180\" y=\"128\" font-size=\"12\" font-weight=\"700\" fill=\"#e4463b\">You are here</text>\n</svg>",
+ "tasks": [
+  {
+   "prompt": "1. You are at the red dot near the station. A tourist asks you the way to the youth hostel. Describe the way.",
+   "sample": "Go down Station Road to High Street and turn left. Go straight on along High Street. Walk past the bank and the church on your right. Cross Park Lane. The youth hostel is on your right, on the corner of High Street and Park Lane, opposite the swimming pool. It takes about five minutes."
+  },
+  {
+   "prompt": "2. Now describe the way from the youth hostel to the supermarket.",
+   "sample": "From the youth hostel, go back along High Street and cross Park Lane. Go straight on past the church and the bank and cross Station Road. The supermarket is on your left, on the corner of High Street and Station Road, opposite the station."
+  }
+ ],
+ "wordCount": "je 40–60 Wörter",
+ "timeLimit": "ca. 15 Minuten",
+ "checklist": [
+  "Imperativ verwendet?",
+  "left / right richtig?",
+  "Orientierungspunkte genannt?",
+  "Ziel genau beschrieben (next to, opposite …)?"
+ ],
+ "guide": "<p>Bei einer Wegbeschreibung erklärst du Schritt für Schritt, wie man von A nach B kommt. Du benutzt den Imperativ und Präpositionen des Ortes.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Start</strong></td><td>From the station, …</td></tr><tr><td><strong>Schritte</strong></td><td>Go straight on … Turn left/right into … Walk past …</td></tr><tr><td><strong>Ziel</strong></td><td>It's on your left/right, next to/opposite …</td></tr><tr><td><strong>Dauer</strong></td><td>It takes about five minutes.</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Richtung</strong></p><ul class=\"phrases\"><li><em>Go straight on.</em></li><li><em>Turn left / right into …</em></li><li><em>Take the first / second street on the left.</em></li><li><em>Cross the road.</em></li><li><em>Go along … until you get to …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Ort</strong></p><ul class=\"phrases\"><li><em>It's next to / opposite / between / behind / in front of …</em></li><li><em>on the corner of … and …</em></li><li><em>at the end of the street</em></li></ul>\n<h4>Tipps</h4><ul><li>Imperativ: Turn, Go, Cross – ohne you.</li><li>Orientierungspunkte nennen (the church, the bank).</li><li>Kurze, klare Sätze.</li></ul>"
+}

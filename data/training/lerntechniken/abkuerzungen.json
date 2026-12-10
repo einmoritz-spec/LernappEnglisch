@@ -1,0 +1,80 @@
+{
+ "title": "Abkürzungen und Symbole",
+ "type": "match",
+ "sets": [
+  {
+   "title": "Abkürzungen",
+   "pairs": [
+    {
+     "left": "e.g.",
+     "right": "for example"
+    },
+    {
+     "left": "i.e.",
+     "right": "that is"
+    },
+    {
+     "left": "etc.",
+     "right": "and so on"
+    },
+    {
+     "left": "b/c",
+     "right": "because"
+    },
+    {
+     "left": "w/o",
+     "right": "without"
+    },
+    {
+     "left": "approx.",
+     "right": "approximately"
+    },
+    {
+     "left": "govt",
+     "right": "government"
+    },
+    {
+     "left": "sb",
+     "right": "somebody"
+    }
+   ]
+  },
+  {
+   "title": "Symbole",
+   "pairs": [
+    {
+     "left": "→",
+     "right": "leads to"
+    },
+    {
+     "left": "↑",
+     "right": "increase"
+    },
+    {
+     "left": "↓",
+     "right": "decrease"
+    },
+    {
+     "left": "≠",
+     "right": "is different from"
+    },
+    {
+     "left": "≈",
+     "right": "about"
+    },
+    {
+     "left": "∴",
+     "right": "therefore"
+    },
+    {
+     "left": "+",
+     "right": "advantage"
+    },
+    {
+     "left": "?",
+     "right": "unclear – check later"
+    }
+   ]
+  }
+ ]
+}

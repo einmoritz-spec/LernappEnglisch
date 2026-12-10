@@ -1,0 +1,508 @@
+{
+ "id": "artikel-plural",
+ "title": "Artikel und Plural – a, an, the",
+ "grade": 5,
+ "explanation": "artikel-plural.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "My Lunchbox",
+    "text": "In my lunchbox there is ___ sandwich, ___ apple and ___ egg. There is also ___ banana. ___ sandwich is with cheese. My mum always gives me ___ cookies too.",
+    "blanks": [
+     [
+      "a"
+     ],
+     [
+      "an"
+     ],
+     [
+      "an"
+     ],
+     [
+      "a"
+     ],
+     [
+      "The"
+     ],
+     [
+      "two"
+     ]
+    ],
+    "words": [
+     "a",
+     "an",
+     "an",
+     "a",
+     "the",
+     "two"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "At the Zoo",
+    "text": "Yesterday we went to the zoo. We saw three ___ (monkey), two ___ (giraffe) and lots of ___ (sheep). The ___ (child) laughed at the penguins. A zookeeper fed the ___ (fish) and gave the ___ (mouse) some cheese. We also saw two ___ (wolf) and some ___ (butterfly).",
+    "blanks": [
+     [
+      "monkeys"
+     ],
+     [
+      "giraffes"
+     ],
+     [
+      "sheep"
+     ],
+     [
+      "children"
+     ],
+     [
+      "fish"
+     ],
+     [
+      "mice"
+     ],
+     [
+      "wolves"
+     ],
+     [
+      "butterflies"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Holidays in Scotland",
+    "text": "Last summer we travelled to ___ (Schottland) by ___ (mit dem Zug). We stayed in ___ small hotel near Loch Ness. ___ hotel was really old. Every morning we had ___ (Frühstück) at eight. My brother played ___ (Fußball) with some boys, and I read ___ book about ___ history of ___ Highlands. It was ___ amazing holiday!",
+    "blanks": [
+     [
+      "Scotland"
+     ],
+     [
+      "train"
+     ],
+     [
+      "a"
+     ],
+     [
+      "The"
+     ],
+     [
+      "breakfast"
+     ],
+     [
+      "football"
+     ],
+     [
+      "a"
+     ],
+     [
+      "the"
+     ],
+     [
+      "the"
+     ],
+     [
+      "an"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "I have got ___ dog. (a/an)",
+     "answers": [
+      "a"
+     ]
+    },
+    {
+     "sentence": "She eats ___ orange every day. (a/an)",
+     "answers": [
+      "an"
+     ]
+    },
+    {
+     "sentence": "We waited for ___ hour. (a/an)",
+     "answers": [
+      "an"
+     ]
+    },
+    {
+     "sentence": "He goes to ___ university in Leeds. (a/an)",
+     "answers": [
+      "a"
+     ]
+    },
+    {
+     "sentence": "Can I have ___ umbrella? (a/an)",
+     "answers": [
+      "an"
+     ]
+    },
+    {
+     "sentence": "two ___ (box)",
+     "answers": [
+      "boxes"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "three ___ (baby)",
+     "answers": [
+      "babies"
+     ]
+    },
+    {
+     "sentence": "four ___ (child)",
+     "answers": [
+      "children"
+     ]
+    },
+    {
+     "sentence": "two ___ (knife)",
+     "answers": [
+      "knives"
+     ]
+    },
+    {
+     "sentence": "five ___ (foot)",
+     "answers": [
+      "feet"
+     ]
+    },
+    {
+     "sentence": "many ___ (woman)",
+     "answers": [
+      "women"
+     ]
+    },
+    {
+     "sentence": "some ___ (tomato)",
+     "answers": [
+      "tomatoes"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "I love ___ . (Musik – allgemein)",
+     "answers": [
+      "music"
+     ]
+    },
+    {
+     "sentence": "Please close ___ door. (the / –)",
+     "answers": [
+      "the"
+     ]
+    },
+    {
+     "sentence": "We have ___ at one o'clock. (Mittagessen)",
+     "answers": [
+      "lunch"
+     ]
+    },
+    {
+     "sentence": "My sister plays ___ . (Tennis)",
+     "answers": [
+      "tennis"
+     ]
+    },
+    {
+     "sentence": "___ film we saw last night was boring. (The / –)",
+     "answers": [
+      "The"
+     ]
+    },
+    {
+     "sentence": "She lives in ___ USA. (the / –)",
+     "answers": [
+      "the"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He was born in ___ . (Deutschland)",
+     "answers": [
+      "Germany"
+     ]
+    },
+    {
+     "sentence": "The ___ are on the table. (dish)",
+     "answers": [
+      "dishes"
+     ]
+    },
+    {
+     "sentence": "Look at those ___ ! (leaf)",
+     "answers": [
+      "leaves"
+     ]
+    },
+    {
+     "sentence": "There are three ___ in this town. (church)",
+     "answers": [
+      "churches"
+     ]
+    },
+    {
+     "sentence": "I need some ___ for my trip. (information – Singular oder Plural?)",
+     "answers": [
+      "information"
+     ]
+    },
+    {
+     "sentence": "My ___ are too small. (jeans)",
+     "answers": [
+      "jeans"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Er ist Lehrer. → He is ___ teacher.",
+     "answers": [
+      "a"
+     ]
+    },
+    {
+     "sentence": "Das Leben ist schön. → ___ is beautiful.",
+     "answers": [
+      "Life"
+     ]
+    },
+    {
+     "sentence": "Ich gehe zu Fuß zur Schule. → I go to ___ on foot.",
+     "answers": [
+      "school"
+     ]
+    },
+    {
+     "sentence": "Die Kinder spielen draußen. → The ___ are playing outside.",
+     "answers": [
+      "children"
+     ]
+    },
+    {
+     "sentence": "Wir fahren mit dem Bus. → We go by ___ .",
+     "answers": [
+      "bus"
+     ]
+    },
+    {
+     "sentence": "Sie hat zwei Mäuse. → She has two ___ .",
+     "answers": [
+      "mice"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Die Nachrichten sind schlecht. → The news ___ bad.",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "Meine Brille ist kaputt. → My glasses ___ broken.",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "Er spielt Gitarre. → He plays ___ guitar.",
+     "answers": [
+      "the"
+     ]
+    },
+    {
+     "sentence": "Ich hätte gern einen Rat. → I'd like a piece of ___ .",
+     "answers": [
+      "advice"
+     ]
+    },
+    {
+     "sentence": "Die Menschen in London sind nett. → The ___ in London are nice.",
+     "answers": [
+      "people"
+     ]
+    },
+    {
+     "sentence": "Sie ist Europäerin. → She is ___ European.",
+     "answers": [
+      "a"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "Die Themse fließt durch London. → ___ flows through London.",
+     "answers": [
+      "The Thames"
+     ]
+    },
+    {
+     "sentence": "Hunde sind treue Tiere. → ___ are loyal animals.",
+     "answers": [
+      "Dogs"
+     ]
+    },
+    {
+     "sentence": "Ich bin um zehn ins Bett gegangen. → I went to ___ at ten.",
+     "answers": [
+      "bed"
+     ]
+    },
+    {
+     "sentence": "Die Möbel sind neu. → The furniture ___ new.",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "Er hat sich zwei Zähne ausgeschlagen. → He knocked out two ___ .",
+     "answers": [
+      "teeth"
+     ]
+    },
+    {
+     "sentence": "Wir waren eine halbe Stunde dort. → We were there for ___ .",
+     "answers": [
+      "half an hour"
+     ]
+    }
+   ]
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "She is ___ honest person.",
+     "options": [
+      "a",
+      "an",
+      "the"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He wants to go to ___ university.",
+     "options": [
+      "an",
+      "a",
+      "–"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I don't like ___ cats. (allgemein)",
+     "options": [
+      "the",
+      "a",
+      "–"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Can you pass me ___ salt, please?",
+     "options": [
+      "a",
+      "the",
+      "–"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My brother plays ___ piano.",
+     "options": [
+      "a",
+      "the",
+      "–"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We visited ___ Netherlands.",
+     "options": [
+      "–",
+      "the",
+      "a"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "Plural of \"city\":",
+     "options": [
+      "citys",
+      "cities",
+      "cityes"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Plural of \"photo\":",
+     "options": [
+      "photos",
+      "photoes",
+      "photi"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Plural of \"person\":",
+     "options": [
+      "persones",
+      "people",
+      "peoples"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The news ___ really good today.",
+     "options": [
+      "are",
+      "is",
+      "were"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which word is uncountable?",
+     "options": [
+      "chair",
+      "furniture",
+      "table"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My trousers ___ too long.",
+     "options": [
+      "is",
+      "are",
+      "was"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

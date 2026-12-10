@@ -1,0 +1,123 @@
+{
+ "title": "Designer Babies – Should We Edit Our Genes?",
+ "grade": 12,
+ "text": "In November 2018, the Chinese scientist He Jiankui announced to a shocked world that the first gene-edited babies had been born: twin girls whose DNA he had changed as embryos to make them resistant to HIV. Instead of praise, he received a storm of criticism. Scientists called the experiment reckless and unethical, and a court in China sentenced him to three years in prison. But the question his experiment raised has not gone away: should humans change the genes of future generations?\n\nThe technology that made the experiment possible is called CRISPR-Cas9. Developed in 2012 by the biochemists Jennifer Doudna and Emmanuelle Charpentier, who received the Nobel Prize in Chemistry for it in 2020, it works like a pair of molecular scissors. Scientists can cut DNA at a precise point and remove, repair or replace a section of a gene. Compared with older methods, CRISPR is cheap, fast and relatively easy to use – which is exactly what makes it so promising and so worrying.\n\nThe promises are enormous. Thousands of diseases, such as cystic fibrosis or sickle cell anaemia, are caused by a single faulty gene. In 2023, the UK became the first country to approve a CRISPR-based treatment for sickle cell disease, in which a patient's own blood cells are edited outside the body and then returned. Such changes affect only the patient and are not passed on to their children. Few people object to them.\n\nEditing embryos is a different matter. Changes made at this early stage would be passed on to all future generations. Supporters argue that it could free families from hereditary diseases for ever: if we can prevent a child from suffering, isn't it our duty to do so? Critics warn that the technology is not yet safe; \"off-target\" cuts could cause new, unknown diseases. And they fear a slippery slope: from preventing illness to choosing eye colour, height or intelligence. Would rich parents be able to buy their children advantages, creating a new genetic class divide? And what would it mean for people with disabilities if society came to see their lives as \"mistakes\" that could have been edited away?\n\nMany countries, including Germany, currently forbid editing the genes of embryos that are meant to grow into babies. But laws differ, and science moves fast. As Jennifer Doudna herself has said, the question is no longer whether we can change the human genome, but how – and whether – we should.",
+ "questions": [
+  {
+   "question": "Why was He Jiankui sentenced to prison?",
+   "options": [
+    "He stole the CRISPR technology",
+    "He carried out an unethical experiment on embryos",
+    "He refused to publish his results",
+    "He worked without a university degree"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What makes CRISPR both promising and worrying?",
+   "options": [
+    "It is very expensive and slow",
+    "It is cheap, fast and relatively easy to use",
+    "It only works on plants",
+    "Nobody understands how it works"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is special about the UK treatment approved in 2023?",
+   "options": [
+    "It edits embryos",
+    "It edits a patient's blood cells and is not passed on to children",
+    "It changes eye colour",
+    "It is forbidden in Germany"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do critics mean by a \"slippery slope\"?",
+   "options": [
+    "A dangerous laboratory",
+    "The fear that preventing illness could lead to choosing other traits",
+    "A new type of disease",
+    "Falling prices for medicine"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is Doudna's point at the end?",
+   "options": [
+    "Gene editing is impossible",
+    "The real question is how and whether we should use it",
+    "Germany should allow everything",
+    "Science should stop"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The first gene-edited babies were born in 2018.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "CRISPR was developed in 2012.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Doudna and Charpentier received the Nobel Prize in Physics.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Changes in embryos are passed on to future generations.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Germany allows the editing of embryos for babies.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "He Jiankui now works at a German university.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain the difference between editing a patient's cells and editing an embryo.",
+   "sample": "When a patient's cells are edited, the changes only affect that person and are not passed on to their children, so the risks are limited to one individual who can agree to the treatment. When an embryo is edited, the changes are passed on to all future generations, who cannot give their consent, and possible mistakes could spread."
+  },
+  {
+   "question": "\"If we can prevent a child from suffering, isn't it our duty to do so?\" Discuss.",
+   "sample": "This argument is strong because it is hard to justify letting a child suffer from a serious disease if it could be prevented. However, the technology is not yet safe, and once we accept editing for health, it may become difficult to draw a line before \"designer babies\". In addition, there are already alternatives such as embryo screening. In my opinion, editing embryos should remain forbidden until it is safe and clear international rules exist."
+  }
+ ]
+}

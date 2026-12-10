@@ -1,0 +1,123 @@
+{
+ "title": "1968 – The Year America Came Apart",
+ "grade": 11,
+ "text": "For many Americans, 1968 felt like the year the country was falling apart. In just twelve months, two of its most admired leaders were murdered, cities burned, students occupied universities and the war in Vietnam turned into a nightmare that was shown every evening on television.\n\nThe year began with a shock. On 30 January, during the Vietnamese New Year festival of Tet, North Vietnamese and Viet Cong troops attacked more than a hundred cities and towns in South Vietnam. Militarily, the American and South Vietnamese forces won the battle. But the images of fighting even inside the US embassy in Saigon destroyed the government's claim that the war was almost won. When the respected news anchor Walter Cronkite told his viewers that the war would probably end in a stalemate, President Lyndon B. Johnson is said to have remarked: \"If I've lost Cronkite, I've lost middle America.\" At the end of March, Johnson announced that he would not run for re-election.\n\nBy then, more than half a million American soldiers were in Vietnam, many of them young men who had been drafted against their will. Black Americans and poor whites were more likely to be sent to the front than college students, who could often postpone their military service. Anti-war protests spread across the country.\n\nOn 4 April, Martin Luther King was shot dead on a motel balcony in Memphis, Tennessee. King had led the civil rights movement for more than a decade. His non-violent campaigns had helped to achieve the Civil Rights Act of 1964, which banned discrimination in public places and at work, and the Voting Rights Act of 1965. In the days after his death, riots broke out in more than a hundred cities. Only two months later, Senator Robert Kennedy, the brother of the murdered President John F. Kennedy and a hope of many young and Black voters, was shot in Los Angeles.\n\nIn August, as the Democratic Party met in Chicago, police beat anti-war demonstrators in front of television cameras while the crowd chanted, \"The whole world is watching.\" In November, Republican Richard Nixon won the presidential election with the promise to restore \"law and order\".\n\nYet 1968 was not only a year of violence. At the Olympic Games in Mexico City, the sprinters Tommie Smith and John Carlos raised their fists on the winners' podium in protest against racism. And on Christmas Eve, the astronauts of Apollo 8 became the first humans to orbit the Moon. Their photograph \"Earthrise\", showing the blue planet rising over the lunar horizon, became one of the most famous images ever taken – a reminder, in a year of division, that all humans share one small world.",
+ "questions": [
+  {
+   "question": "Why was the Tet Offensive a turning point although the US won militarily?",
+   "options": [
+    "It ended the war",
+    "It destroyed the belief that the war was almost won",
+    "It led to a peace treaty",
+    "It was never shown on TV"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Who was more likely to be sent to fight in Vietnam?",
+   "options": [
+    "College students",
+    "Black Americans and poor whites",
+    "Politicians' sons",
+    "Women"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What had Martin Luther King helped to achieve?",
+   "options": [
+    "The end of the Vietnam War",
+    "The Civil Rights Act and the Voting Rights Act",
+    "The election of Nixon",
+    "The Moon landing"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did Nixon promise during his campaign?",
+   "options": [
+    "To end all protests with the army",
+    "To restore \"law and order\"",
+    "To raise taxes",
+    "To send more soldiers immediately"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does the text end with the \"Earthrise\" photograph?",
+   "options": [
+    "To show that America won the space race",
+    "To contrast the divisions of 1968 with the idea that all humans share one world",
+    "To criticise the astronauts",
+    "To show that 1968 was a boring year"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The Tet Offensive began on 30 January 1968.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "President Johnson ran for re-election in 1968.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Martin Luther King was murdered in Memphis.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Robert Kennedy was the son of John F. Kennedy.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The Democratic Party met in Chicago in August.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Apollo 8 landed on the Moon.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain why many Americans felt in 1968 that their country was \"coming apart\".",
+   "sample": "Within one year, the Tet Offensive showed that the Vietnam War could not be won quickly, anti-war protests spread, Martin Luther King and Robert Kennedy were murdered, riots broke out in many cities and the police attacked protesters in Chicago. The country was deeply divided over the war, race and the question of law and order."
+  },
+  {
+   "question": "Assess the role of television in 1968.",
+   "sample": "Television brought the war into American living rooms and showed the violence in Chicago to the whole nation. It changed public opinion, as the example of Walter Cronkite shows, and made it harder for the government to control the story. At the same time, images of riots may have frightened many viewers and helped Nixon's \"law and order\" campaign. So television did not only inform people; it also influenced political decisions."
+  }
+ ]
+}

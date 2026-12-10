@@ -1,0 +1,123 @@
+{
+ "title": "Northern Ireland – Behind the Peace Walls",
+ "grade": 11,
+ "text": "In the west of Belfast, a wall up to eight metres high runs between rows of terraced houses. On one side live mostly Catholic families, many of whom see themselves as Irish; on the other side live mostly Protestant families, most of whom feel British. The gates in the wall are still closed every night. Officially, it is called a \"peace line\". More than twenty-five years after the end of the conflict known as \"the Troubles\", dozens of such walls still stand in the city.\n\nThe roots of the conflict go back centuries. In the seventeenth century, English and Scottish Protestants were settled on land taken from Irish Catholics in the north of Ireland. When most of Ireland became independent in the 1920s, six northern counties with a Protestant majority remained part of the United Kingdom. Many Catholics in Northern Ireland felt like second-class citizens: they were discriminated against when it came to jobs, housing and voting.\n\nIn 1968, a civil rights movement inspired by Martin Luther King began to demand equal rights. The marches were met with violence, and the situation quickly escalated. British soldiers were sent in, paramilitary groups on both sides – such as the IRA, which wanted a united Ireland, and loyalist groups, which wanted to remain British – carried out bombings and shootings. On \"Bloody Sunday\" in 1972, British soldiers shot dead thirteen unarmed civil rights marchers in Derry. By the end of the Troubles, more than 3,500 people had been killed.\n\nPeace finally came with the Good Friday Agreement of 1998. Both communities agreed to share power in a government in Belfast, paramilitary groups gave up their weapons, and people in Northern Ireland were allowed to see themselves as British, Irish or both. The agreement also made sure that the border between Northern Ireland and the Republic of Ireland became practically invisible.\n\nBrexit put this peace under new pressure. Since the Republic of Ireland stayed in the European Union, the question of where to check goods became highly sensitive: a \"hard border\" on the island of Ireland seemed unacceptable, but checks between Northern Ireland and Great Britain angered many unionists. It took years of difficult negotiations to find compromises.\n\nToday, young people in Northern Ireland have grown up without bombs and checkpoints. Yet more than ninety per cent of children still go to schools that are mainly Catholic or mainly Protestant. \"We play football together and go to the same parties,\" says eighteen-year-old Aoife. \"But when it comes to flags, history and the future, many people still live behind invisible walls.\"",
+ "questions": [
+  {
+   "question": "What are the \"peace lines\" in Belfast?",
+   "options": [
+    "Lines on the road for cyclists",
+    "Walls that separate Catholic and Protestant areas",
+    "Bus routes",
+    "Borders between Ireland and Scotland"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why did many Catholics feel like second-class citizens?",
+   "options": [
+    "They were not allowed to go to church",
+    "They were discriminated against in jobs, housing and voting",
+    "They had to pay higher taxes",
+    "They could not speak English"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What happened on \"Bloody Sunday\"?",
+   "options": [
+    "A peace agreement was signed",
+    "British soldiers shot thirteen unarmed marchers",
+    "The IRA gave up its weapons",
+    "A wall was built in Belfast"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did the Good Friday Agreement achieve?",
+   "options": [
+    "A united Ireland",
+    "The end of all walls",
+    "Power-sharing and the right to feel British, Irish or both",
+    "Northern Ireland's exit from the UK"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does Aoife mean by \"invisible walls\"?",
+   "options": [
+    "The peace lines have been painted",
+    "Divisions in people's minds still exist",
+    "Young people never meet",
+    "There are new secret walls"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The gates in the peace walls are still closed at night.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Northern Ireland became independent in the 1920s.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The civil rights movement began in 1968.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "About 350 people died during the Troubles.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The Republic of Ireland left the EU together with the UK.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Most children in Northern Ireland go to mixed schools.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Summarise the causes of the Troubles.",
+   "sample": "The Troubles had their roots in the settlement of Protestants on Catholic land in the seventeenth century and in the partition of Ireland in the 1920s. Catholics in Northern Ireland were discriminated against in jobs, housing and voting. When the civil rights movement of 1968 was met with violence, the conflict escalated between paramilitary groups, the British army and the two communities."
+  },
+  {
+   "question": "Discuss whether integrated schools could help to overcome the \"invisible walls\".",
+   "sample": "Integrated schools would allow Catholic and Protestant children to learn together, make friends and understand each other's history from an early age. However, schools alone cannot change attitudes if families, neighbourhoods and flags still divide people. In my opinion, integrated schools are an important step, but they must be combined with shared housing, sport and youth projects."
+  }
+ ]
+}

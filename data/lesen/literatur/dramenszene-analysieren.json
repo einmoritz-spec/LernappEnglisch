@@ -1,0 +1,68 @@
+{
+ "title": "Dramenszene analysieren – Friday at the Crown",
+ "grade": 11,
+ "sourceTitle": "Friday at the Crown (scene from a play)",
+ "tasks": [
+  {
+   "prompt": "1. Outline the conflict between Liam and Karen.",
+   "sample": "Liam, seventeen, wants to become a musician and has secretly been playing in a pub instead of revising. His mother Karen, a nurse, has just received his poor mock results and is afraid that he will have no future without a university degree. The conflict is also about Liam's absent father, who apparently failed as a musician."
+  },
+  {
+   "prompt": "2. Analyse how the dialogue and the stage directions reveal the characters' feelings.",
+   "sample": "The scene opens with short, cold lines. Liam answers \"(not looking at her)\" (l. 6), which shows that he expects a quarrel and wants to avoid it. Karen's questions sound like an interrogation (\"With what?\"), and her bitter remark \"While I thought you were at Josh's revising\" reveals that she feels betrayed.<br><br>The letter with the results, placed \"between them\" (l. 16), is a visual symbol of the problem that separates mother and son. Karen's repetition \"An E\" and her rhetorical question \"Do you know what it means?\" show her despair. Liam's reaction, \"(standing up)\", marks the climax of the argument.<br><br>The mention of Liam's father is the turning point. The stage direction \"(Silence. LIAM stares at her. KAREN looks away.)\" (l. 27) shows that Karen has gone too far and feels guilty. Her real motive is revealed: \"I can't watch it happen twice.\" Her anger is fear. Liam's gesture of picking up the guitar case and putting it down again (l. 31) shows that he wants to leave but chooses to stay and offers her an invitation.<br><br>The open ending – Karen does not answer, the lights fade while the kettle boils – leaves the conflict unresolved, but the boiling kettle may suggest that something is changing."
+  },
+  {
+   "prompt": "3. Continue the scene: Karen comes to the pub on Friday. Write the scene including stage directions (about 200 words).",
+   "sample": "Individuelle Lösung. Achte auf: Bühnenanweisungen in Klammern, Sprecher in Großbuchstaben, passende Sprache der Figuren, eine glaubwürdige Entwicklung (z. B. Karen steht hinten, Liam sieht sie, Gespräch nach dem Auftritt)."
+  }
+ ],
+ "wordCount": "350–500 Wörter",
+ "timeLimit": "ca. 60 Minuten",
+ "checklist": [
+  "Konflikt und Motive der Figuren erklärt?",
+  "Bühnenanweisungen gedeutet?",
+  "Wendepunkt erkannt?",
+  "Dialoggestaltung (Fragen, Wiederholung, Länge) beachtet?",
+  "Belege mit Zeilenangaben?"
+ ],
+ "guide": "<p>In einem Drama gibt es keinen Erzähler: Figuren zeigen sich durch Dialog, Bühnenanweisungen (stage directions), Pausen und Handlungen. Analysiere, wie der Konflikt aufgebaut, gesteigert und (nicht) gelöst wird.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Einleitung</strong></td><td>Titel, Textsorte (scene from a play), Situation, Konflikt</td></tr><tr><td><strong>Konflikt</strong></td><td>Wer will was? Wie steigert sich der Streit?</td></tr><tr><td><strong>Dialog</strong></td><td>Länge der Repliken, Fragen, Unterbrechungen, Wiederholungen, Register</td></tr><tr><td><strong>Bühnenanweisungen</strong></td><td>Gesten, Pausen, Licht, Geräusche – was verraten sie?</td></tr><tr><td><strong>Figuren</strong></td><td>Motive, Gefühle, Entwicklung</td></tr><tr><td><strong>Schluss</strong></td><td>Wirkung des Endes, Deutung</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Dialog</strong></p><ul class=\"phrases\"><li><em>The short, sharp lines reflect the growing tension.</em></li><li><em>Karen's rhetorical question shows …</em></li><li><em>The repetition of \"…\" emphasises …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Bühnenanweisungen</strong></p><ul class=\"phrases\"><li><em>The stage direction \"(not looking at her)\" suggests that …</em></li><li><em>The pause marks a turning point.</em></li><li><em>The fading lights create …</em></li></ul>\n<h4>Tipps</h4><ul><li>Bühnenanweisungen sind genauso wichtig wie der Dialog.</li><li>Achte auf das, was NICHT gesagt wird (Pausen, Schweigen).</li><li>Zitiere mit Zeilenangaben.</li></ul>",
+ "sourceLines": [
+  "A small kitchen in Leeds. Evening. LIAM (17) sits at",
+  "the table with a guitar case beside him. His mother,",
+  "KAREN (45), still in her nurse's uniform, comes in and",
+  "puts her bag down heavily.",
+  "",
+  "KAREN: Is that new?",
+  "LIAM (not looking at her): It's second-hand. I paid",
+  "for it myself.",
+  "KAREN: With what? You told me you'd stopped working at",
+  "the café.",
+  "LIAM: I have. I've been playing gigs. Fridays, at the",
+  "Crown.",
+  "KAREN (sitting down slowly): In a pub. While I thought",
+  "you were at Josh's revising.",
+  "LIAM: I was revising. Before.",
+  "(Pause. KAREN takes a letter from the fridge door and",
+  "puts it on the table between them.)",
+  "KAREN: Your mock results came. Two Ds and an E, Liam.",
+  "An E.",
+  "LIAM: I know what an E is.",
+  "KAREN: Do you? Do you know what it means? It means no",
+  "university. It means you end up doing night shifts",
+  "like me for the rest of your life.",
+  "LIAM (standing up): Maybe I don't want university!",
+  "Maybe I want to do something I'm actually good at.",
+  "KAREN: Music isn't a job. It's a hobby. Your father",
+  "thought it was a job, too. Look where that got him.",
+  "(Silence. LIAM stares at her. KAREN looks away.)",
+  "LIAM (quietly): I'm not him.",
+  "KAREN: I know you're not. (She rubs her eyes.) I just",
+  "… I can't watch it happen twice.",
+  "LIAM (picking up the guitar case, then putting it down",
+  "again): Then come and watch something else. Friday.",
+  "Nine o'clock. Just once.",
+  "(KAREN looks at the letter, then at her son. She",
+  "doesn't answer. The lights fade slowly as the kettle",
+  "begins to boil.)"
+ ]
+}

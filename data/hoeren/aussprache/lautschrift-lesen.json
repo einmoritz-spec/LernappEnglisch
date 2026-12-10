@@ -1,0 +1,80 @@
+{
+ "title": "Lautschrift lesen",
+ "type": "match",
+ "sets": [
+  {
+   "title": "Einfache Wörter",
+   "pairs": [
+    {
+     "left": "/θɪŋk/",
+     "right": "think"
+    },
+    {
+     "left": "/ðɪs/",
+     "right": "this"
+    },
+    {
+     "left": "/ʃɒp/",
+     "right": "shop"
+    },
+    {
+     "left": "/ˈwɔːtə/",
+     "right": "water"
+    },
+    {
+     "left": "/haʊs/",
+     "right": "house"
+    },
+    {
+     "left": "/kʌp/",
+     "right": "cup"
+    },
+    {
+     "left": "/biːtʃ/",
+     "right": "beach"
+    },
+    {
+     "left": "/dʒuːs/",
+     "right": "juice"
+    }
+   ]
+  },
+  {
+   "title": "Schwierigere Wörter",
+   "pairs": [
+    {
+     "left": "/ˈfɒrən/",
+     "right": "foreign"
+    },
+    {
+     "left": "/ˈwenzdeɪ/",
+     "right": "Wednesday"
+    },
+    {
+     "left": "/naɪf/",
+     "right": "knife"
+    },
+    {
+     "left": "/ˈθʌrə/",
+     "right": "thorough"
+    },
+    {
+     "left": "/ˈbɪzi/",
+     "right": "busy"
+    },
+    {
+     "left": "/ˈkʌlə/",
+     "right": "colour"
+    },
+    {
+     "left": "/jɒt/",
+     "right": "yacht"
+    },
+    {
+     "left": "/ˈaɪlənd/",
+     "right": "island"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "title": "Report – einen Bericht für die Schülerzeitung schreiben",
+ "grade": 8,
+ "sourceTitle": "Your notes",
+ "sourceHtml": "<ul><li>Charity run for a children's hospital – Friday, 23rd May, 2–5 pm</li><li>school sports ground, 420 runners (students, teachers, parents)</li><li>sponsored per lap: €4,860 collected</li><li>fastest runner: Jonas Weber (Year 9), 28 laps</li><li>headteacher Mrs Krüger: \"I'm so proud of our school community.\"</li><li>surprise: Mr Schmidt (PE) ran in a dinosaur costume</li><li>next year: plan to invite other schools</li></ul>",
+ "prompt": "Use your notes to write a report about the charity run for the English section of your school magazine.",
+ "wordCount": "150–180 Wörter",
+ "timeLimit": "ca. 30 Minuten",
+ "sampleSolution": "<b>Running for a Good Cause – €4,860 for Children's Hospital</b><br><br>On Friday, 23rd May, 420 students, teachers and parents took part in a charity run on our school sports ground. The aim was to collect money for the local children's hospital.<br><br>The run started at 2 pm and lasted three hours. Every runner had found sponsors who paid a certain amount for each lap. The fastest runner was Jonas Weber from Year 9, who completed an amazing 28 laps. One of the highlights was PE teacher Mr Schmidt, who ran the whole time in a dinosaur costume – much to the delight of the spectators.<br><br>In the end, €4,860 was collected. \"I'm so proud of our school community,\" said headteacher Mrs Krüger after the event. The money will be handed over to the hospital next month.<br><br>Because the event was so successful, the school is planning to invite other schools to take part next year.",
+ "checklist": [
+  "Informative Überschrift?",
+  "W-Fragen in der Einleitung?",
+  "Alle wichtigen Infos aus den Notizen?",
+  "Zitat eingebaut?",
+  "Sachlich, ohne eigene Meinung?",
+  "Simple Past?"
+ ],
+ "guide": "<p>Ein Bericht informiert sachlich über ein Ereignis. Er beantwortet die W-Fragen (who, what, when, where, why, how) – das Wichtigste zuerst.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Überschrift</strong></td><td>kurz und informativ</td></tr><tr><td><strong>Einleitung (lead)</strong></td><td>Die wichtigsten W-Fragen in 1–2 Sätzen</td></tr><tr><td><strong>Hauptteil</strong></td><td>Details in sinnvoller Reihenfolge, evtl. ein Zitat</td></tr><tr><td><strong>Schluss</strong></td><td>Ergebnis, Ausblick</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Einleitung</strong></p><ul class=\"phrases\"><li><em>On Friday, … students took part in …</em></li><li><em>Last week, our school held …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Details</strong></p><ul class=\"phrases\"><li><em>The event started at …</em></li><li><em>According to …, …</em></li><li><em>\"…,\" said …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Schluss</strong></p><ul class=\"phrases\"><li><em>The money will be used for …</em></li><li><em>Next year, the school is planning to …</em></li></ul>\n<h4>Tipps</h4><ul><li>Sachlich: keine eigene Meinung, keine Gefühle des Schreibers.</li><li>Simple Past, ggf. Passiv (The money was collected …).</li><li>Zahlen und Namen genau übernehmen.</li></ul>"
+}

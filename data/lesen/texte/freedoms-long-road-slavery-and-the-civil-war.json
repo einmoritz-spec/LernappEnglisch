@@ -1,0 +1,123 @@
+{
+ "title": "Freedom's Long Road – Slavery and the Civil War",
+ "grade": 11,
+ "text": "In August 1619, a ship arrived at Point Comfort in the English colony of Virginia carrying \"20 and odd\" Africans who had been captured in Angola. They were sold in exchange for food. It is one of the earliest recorded moments in a history that would shape the United States for centuries: the history of slavery.\n\nBy the time the United States declared its independence in 1776, slavery existed in all thirteen colonies. The Declaration of Independence claimed that \"all men are created equal\" – yet its author, Thomas Jefferson, owned more than six hundred enslaved people during his life. After 1800, slavery gradually ended in the North, but in the South it grew. The invention of the cotton gin made cotton farming enormously profitable, and by 1860 almost four million people were enslaved in the Southern states. They had no rights: families could be torn apart and sold, and learning to read was forbidden in many states.\n\nEnslaved people resisted in many ways – by working slowly, running away or, more rarely, by open rebellion. Thousands escaped to the North with the help of the \"Underground Railroad\", a secret network of routes and safe houses. One of its most famous \"conductors\" was Harriet Tubman, who escaped from slavery herself and then went back again and again to free others.\n\nThe question of whether slavery should be allowed in the new Western territories split the country. When Abraham Lincoln, who opposed the expansion of slavery, was elected president in 1860, eleven Southern states left the Union and formed the Confederacy. The Civil War that followed (1861–1865) was the bloodiest war in American history; more than 600,000 soldiers died. In 1863, Lincoln's Emancipation Proclamation declared enslaved people in the rebel states free, and almost 200,000 Black soldiers fought for the Union. In 1865, the 13th Amendment to the Constitution abolished slavery in the whole country.\n\nBut freedom was not the same as equality. After a short period of progress known as Reconstruction, Southern states passed \"Jim Crow\" laws that separated Black and white Americans in schools, buses and restaurants and made it almost impossible for Black citizens to vote. Lynch mobs spread terror. It would take another hundred years and the civil rights movement of the 1950s and 1960s to end legal segregation.\n\nToday, Americans still argue about how to remember this past – about monuments to Confederate generals, about what children should learn at school and about the lasting effects of slavery on wealth and opportunity. In 2021, June 19th, or \"Juneteenth\", became a national holiday. It marks the day in 1865 when the last enslaved people in Texas learned that they were free.",
+ "questions": [
+  {
+   "question": "What happened in Virginia in 1619?",
+   "options": [
+    "The first colony was founded",
+    "One of the first recorded groups of enslaved Africans arrived",
+    "Slavery was abolished",
+    "The Civil War began"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does the text mention Thomas Jefferson?",
+   "options": [
+    "He fought against slavery",
+    "He wrote that all men are equal but owned enslaved people himself",
+    "He invented the cotton gin",
+    "He freed all enslaved people"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What was the Underground Railroad?",
+   "options": [
+    "A train line under New York",
+    "A secret network that helped enslaved people escape",
+    "A Confederate army unit",
+    "A law of 1865"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What triggered the secession of eleven Southern states?",
+   "options": [
+    "The election of Abraham Lincoln",
+    "The end of the cotton trade",
+    "The death of Harriet Tubman",
+    "A war with Britain"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What were the \"Jim Crow\" laws?",
+   "options": [
+    "Laws that gave Black Americans land",
+    "Laws that separated Black and white Americans",
+    "Laws that ended the Civil War",
+    "Laws about the railways"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "By 1860, almost four million people were enslaved in the South.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Harriet Tubman was never enslaved herself.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The Civil War lasted from 1861 to 1865.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "No Black soldiers fought in the Civil War.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The 13th Amendment abolished slavery.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Juneteenth became a national holiday in 1965.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain why the end of slavery did not lead to equality.",
+   "sample": "After a short period of Reconstruction, Southern states introduced Jim Crow laws that segregated Black and white Americans and made it almost impossible for Black citizens to vote. Violence such as lynching spread fear. Legal segregation only ended about a hundred years later as a result of the civil rights movement."
+  },
+  {
+   "question": "Comment on the contradiction between the words \"all men are created equal\" and the reality of slavery.",
+   "sample": "The contradiction shows that the ideals of the young nation were not meant for everybody. The founders spoke of freedom while depriving millions of people of it. On the other hand, these words later became a powerful argument for abolitionists and civil rights activists, who reminded America of its own promise. In my view, the history of the USA can be seen as a long struggle to make these words true for all."
+  }
+ ]
+}

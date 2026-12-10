@@ -1,0 +1,76 @@
+{
+ "title": "Lyrik, Drama oder Erzählung?",
+ "type": "sort",
+ "sets": [
+  {
+   "title": "Typisch für …",
+   "categories": [
+    "Gedicht (poetry)",
+    "Drama",
+    "Erzähltext (prose)"
+   ],
+   "items": [
+    {
+     "text": "stanza",
+     "cat": 0
+    },
+    {
+     "text": "rhyme scheme",
+     "cat": 0
+    },
+    {
+     "text": "metre",
+     "cat": 0
+    },
+    {
+     "text": "enjambment",
+     "cat": 0
+    },
+    {
+     "text": "lyrical I / speaker",
+     "cat": 0
+    },
+    {
+     "text": "stage directions",
+     "cat": 1
+    },
+    {
+     "text": "act and scene",
+     "cat": 1
+    },
+    {
+     "text": "soliloquy",
+     "cat": 1
+    },
+    {
+     "text": "aside",
+     "cat": 1
+    },
+    {
+     "text": "cast list",
+     "cat": 1
+    },
+    {
+     "text": "narrator",
+     "cat": 2
+    },
+    {
+     "text": "chapter",
+     "cat": 2
+    },
+    {
+     "text": "narrative perspective",
+     "cat": 2
+    },
+    {
+     "text": "interior monologue",
+     "cat": 2
+    },
+    {
+     "text": "paragraph",
+     "cat": 2
+    }
+   ]
+  }
+ ]
+}

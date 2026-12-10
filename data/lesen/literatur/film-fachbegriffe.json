@@ -1,0 +1,125 @@
+{
+ "title": "Film-Fachbegriffe",
+ "type": "mc",
+ "instruction": "Welcher Fachbegriff passt zur Beschreibung?",
+ "sets": [
+  {
+   "title": "Kamera",
+   "items": [
+    {
+     "question": "The camera looks down on a crying child, who looks small and helpless.",
+     "options": [
+      "low-angle shot",
+      "high-angle shot",
+      "tracking shot"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We see only the character's eyes filling with tears.",
+     "options": [
+      "long shot",
+      "extreme close-up",
+      "medium shot"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The camera shows the whole city from a helicopter.",
+     "options": [
+      "extreme long shot",
+      "close-up",
+      "point-of-view shot"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "We see the room exactly as the character sees it.",
+     "options": [
+      "over-the-shoulder shot",
+      "point-of-view shot",
+      "pan"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The camera moves along beside a running character.",
+     "options": [
+      "tracking shot",
+      "zoom out",
+      "fade-out"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "A giant robot is filmed from below and looks threatening.",
+     "options": [
+      "high-angle shot",
+      "eye-level shot",
+      "low-angle shot"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Schnitt und Ton",
+   "items": [
+    {
+     "question": "A character sings along to the radio in her car. The song is …",
+     "options": [
+      "non-diegetic sound",
+      "diegetic sound",
+      "a voice-over"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Sad violin music plays while two characters say goodbye. Nobody in the scene can hear it.",
+     "options": [
+      "diegetic sound",
+      "non-diegetic sound",
+      "silence"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The image slowly turns black at the end of a scene.",
+     "options": [
+      "cut",
+      "fade-out",
+      "pan"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "During a fight, the shots change every second.",
+     "options": [
+      "fast cutting",
+      "long take",
+      "slow motion"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "We hear the adult main character telling us about her childhood while we see her as a child.",
+     "options": [
+      "voice-over",
+      "diegetic dialogue",
+      "soundtrack"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Two characters argue; the camera switches between their faces.",
+     "options": [
+      "shot – reverse shot",
+      "tracking shot",
+      "extreme long shot"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

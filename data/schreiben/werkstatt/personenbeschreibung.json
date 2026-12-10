@@ -1,0 +1,26 @@
+{
+ "title": "Describing a person – Steckbrief und Personenbeschreibung",
+ "grade": 5,
+ "sourceTitle": "Profile",
+ "sourceHtml": "<table><tr><td><strong>Name</strong></td><td>Jamie Clarke</td></tr><tr><td><strong>Age</strong></td><td>11</td></tr><tr><td><strong>From</strong></td><td>Manchester</td></tr><tr><td><strong>Looks</strong></td><td>tall, short red hair, green eyes, freckles</td></tr><tr><td><strong>Character</strong></td><td>funny, helpful, a bit chaotic</td></tr><tr><td><strong>Hobbies</strong></td><td>skateboarding, drawing comics</td></tr><tr><td><strong>Favourite food</strong></td><td>pizza</td></tr><tr><td><strong>Pet</strong></td><td>a tortoise called Speedy</td></tr></table>",
+ "tasks": [
+  {
+   "prompt": "1. Write a description of Jamie using the profile.",
+   "sample": "This is Jamie Clarke. He is eleven years old and comes from Manchester. Jamie is tall and has got short red hair, green eyes and lots of freckles. He is very funny – he always makes me laugh. He is also helpful, but he is a bit chaotic: he often forgets his homework! In his free time, Jamie likes skateboarding and drawing comics. His favourite food is pizza, and he has got a tortoise called Speedy."
+  },
+  {
+   "prompt": "2. Write a profile and a description of your best friend or a family member.",
+   "sample": "Individuelle Lösung – nutze die Redemittel und den Aufbau."
+  }
+ ],
+ "wordCount": "60–90 Wörter",
+ "timeLimit": "ca. 20 Minuten",
+ "checklist": [
+  "Name, Alter, Herkunft?",
+  "Aussehen (Haare, Augen, Größe)?",
+  "Charakter mit Beispiel?",
+  "Hobbys?",
+  "has got / is richtig verwendet?"
+ ],
+ "guide": "<p>In einer Personenbeschreibung stellst du jemanden vor: Aussehen, Charakter, Hobbys. Ein Steckbrief (profile) sammelt die Infos in Stichpunkten, die Beschreibung macht daraus einen Text.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Einleitung</strong></td><td>Wer ist die Person? (This is my best friend …)</td></tr><tr><td><strong>Aussehen</strong></td><td>Alter, Größe, Haare, Augen, Kleidung</td></tr><tr><td><strong>Charakter</strong></td><td>Wie ist die Person? Mit Beispiel!</td></tr><tr><td><strong>Hobbys/Vorlieben</strong></td><td>Was macht sie gern?</td></tr><tr><td><strong>Schluss</strong></td><td>Warum magst du sie?</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Aussehen</strong></p><ul class=\"phrases\"><li><em>She is tall / short / medium height.</em></li><li><em>He has got short, curly, brown hair.</em></li><li><em>She has got blue eyes and wears glasses.</em></li><li><em>He usually wears jeans and a hoodie.</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Charakter</strong></p><ul class=\"phrases\"><li><em>She is very friendly / funny / helpful / shy.</em></li><li><em>He is a bit lazy, but …</em></li><li><em>She always helps me when …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Hobbys</strong></p><ul class=\"phrases\"><li><em>In her free time, she likes …</em></li><li><em>He is good at …</em></li></ul>\n<h4>Tipps</h4><ul><li>Reihenfolge Adjektive: Größe – Form – Farbe: long curly black hair</li><li>Charaktereigenschaften mit einem Beispiel belegen.</li><li>Simple Present verwenden.</li></ul>"
+}

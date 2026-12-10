@@ -1,0 +1,123 @@
+{
+ "title": "Elizabeth I – The Queen Who Made England Great?",
+ "grade": 11,
+ "text": "When Elizabeth Tudor became Queen of England in 1558, few people expected her to last. She was twenty-five, unmarried and the daughter of Anne Boleyn, a woman her own father, Henry VIII, had executed. The country was poor, divided by religion and threatened by powerful Catholic neighbours. Forty-five years later, when she died in 1603, England had become a self-confident Protestant nation with a growing navy and a flourishing culture. No wonder her reign is still called the \"Golden Age\".\n\nOne reason for her success was her careful handling of religion. Her half-sister Mary had burned almost three hundred Protestants; Elizabeth chose a middle way. The Church of England became Protestant again, but Elizabeth famously said she did not want to \"make windows into men's souls\". As long as people went to church and obeyed the law, she did not ask what they believed in private. Later in her reign, however, when Catholic plots against her life multiplied, priests were hunted down and many Catholics were executed.\n\nHer most famous victory came in 1588. Philip II of Spain sent an enormous fleet, the Armada, to invade England. The smaller, faster English ships, bad weather and storms off the coasts of Scotland and Ireland destroyed much of the Spanish fleet. Elizabeth used the victory brilliantly for propaganda: portraits showed her with her hand on a globe, a queen whose power reached across the oceans.\n\nThe Elizabethan Age was also a time of explorers and writers. Francis Drake sailed around the world, and the first attempts were made to found an English colony in North America. In London, theatres such as the Globe attracted thousands of spectators, and a young playwright from Stratford, William Shakespeare, began his career.\n\nHistorians today paint a more mixed picture. England's wealth often came from piracy against Spanish ships, and the early slave voyages of John Hawkins were supported by the Queen. In Ireland, English rule was brutal. And while Elizabeth herself was celebrated, the lives of most ordinary people were hard, short and poor. The \"Golden Age\" was golden mainly for a small elite.\n\nStill, Elizabeth's skill as a ruler is hard to deny. A woman in a world run by men, she refused to marry, called herself the \"Virgin Queen\" and turned her single status into a political strength. \"I know I have the body of a weak and feeble woman,\" she told her soldiers in 1588, \"but I have the heart and stomach of a king.\"",
+ "questions": [
+  {
+   "question": "Why did few people expect Elizabeth to be successful at first?",
+   "options": [
+    "She was too old",
+    "She was young, unmarried and England was weak and divided",
+    "She was a Catholic",
+    "She had no claim to the throne at all"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What was Elizabeth's attitude to religion at the beginning of her reign?",
+   "options": [
+    "She forced everyone to become Protestant in their hearts",
+    "She chose a middle way and did not ask about private beliefs",
+    "She made England Catholic again",
+    "She did not care about the Church"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What helped England to defeat the Armada?",
+   "options": [
+    "A larger fleet",
+    "Help from France",
+    "Faster ships and bad weather",
+    "A peace treaty"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How do many historians judge the \"Golden Age\" today?",
+   "options": [
+    "As golden for everybody",
+    "As a myth with no positive sides",
+    "As golden mainly for a small elite",
+    "As the worst time in English history"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does Elizabeth's quotation at the end show?",
+   "options": [
+    "She felt weak and wanted to give up",
+    "She presented herself as strong despite the expectations placed on women",
+    "She wanted a king to rule beside her",
+    "She did not trust her soldiers"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Elizabeth reigned for about forty-five years.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Elizabeth's mother was executed by Henry VIII.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "No Catholics were executed during Elizabeth's reign.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The Armada was sent by the King of France.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Shakespeare started his career during the Elizabethan Age.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Elizabeth had three children.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain why the reign of Elizabeth I is called the \"Golden Age\" and why this label is criticised.",
+   "sample": "It is called the \"Golden Age\" because England became more stable, self-confident and powerful: Elizabeth found a religious compromise, the Armada was defeated, explorers like Drake sailed the world and theatre and literature flourished. Critics point out that England's wealth was partly based on piracy and early slave voyages, that English rule in Ireland was brutal and that most ordinary people lived poor and hard lives."
+  },
+  {
+   "question": "Comment on the way Elizabeth used images and words to strengthen her power.",
+   "sample": "Elizabeth was very aware of propaganda. Portraits like the one with her hand on a globe presented her as a ruler of the seas, and her speech at Tilbury turned the common prejudice that women were weak into a sign of strength. Calling herself the \"Virgin Queen\" made her single status look like a sacrifice for her country. In my opinion, this shows that she understood that power depends not only on armies but also on how people see their leader."
+  }
+ ]
+}

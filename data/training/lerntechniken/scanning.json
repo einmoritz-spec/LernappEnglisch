@@ -1,0 +1,114 @@
+{
+ "title": "Scanning – Infos schnell finden",
+ "type": "speed",
+ "instruction": "Suche nur die gefragte Information – nicht alles lesen!",
+ "sets": [
+  {
+   "title": "Details finden",
+   "mode": "choice",
+   "seconds": 90,
+   "items": [
+    {
+     "text": "Trains to Edinburgh\n08.15 – platform 4 – arrives 12.40\n09.30 – platform 2 – arrives 13.55\n11.05 – platform 4 – arrives 15.25",
+     "question": "When does the 09.30 train arrive?",
+     "options": [
+      "12.40",
+      "13.55",
+      "15.25"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "Museum of Science – Opening hours\nMon: closed · Tue–Fri: 10 am – 6 pm · Sat–Sun: 9 am – 7 pm\nTickets: adults £12, students £8, children under 12 free",
+     "question": "How much does a student ticket cost?",
+     "options": [
+      "£12",
+      "£8",
+      "free"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "Summer Camp 2026 – for 12 to 16-year-olds\nDates: 20 July – 3 August\nActivities: kayaking, climbing, film-making\nPrice: £450 (including food)\nApply by 31 May",
+     "question": "What is the last day to apply?",
+     "options": [
+      "20 July",
+      "3 August",
+      "31 May"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "The Great Barrier Reef, off the coast of Queensland, Australia, is the largest coral reef system in the world. It stretches over 2,300 kilometres and can be seen from space.",
+     "question": "How long is the Great Barrier Reef?",
+     "options": [
+      "over 2,300 km",
+      "over 23,000 km",
+      "about 230 km"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Pizza Palace – Menu\nMargherita £8.50 · Pepperoni £9.90 · Veggie Supreme £10.20 · Hawaiian £9.50\nAll pizzas also available gluten-free (+£1.50)",
+     "question": "How much is the Hawaiian pizza?",
+     "options": [
+      "£9.90",
+      "£9.50",
+      "£10.20"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "Shakespeare was born in Stratford-upon-Avon in 1564. He married Anne Hathaway in 1582, moved to London around 1590 and wrote about 37 plays. He died in 1616.",
+     "question": "When did Shakespeare get married?",
+     "options": [
+      "1564",
+      "1582",
+      "1616"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "Weather tomorrow\nLondon: cloudy, 14 °C · Manchester: rain, 11 °C · Edinburgh: sunny, 9 °C · Cardiff: windy, 13 °C",
+     "question": "Where will it be sunny?",
+     "options": [
+      "London",
+      "Manchester",
+      "Edinburgh"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "text": "Ben's week: Mon – football training · Tue – piano lesson · Wed – dentist at 4 · Thu – free · Fri – cinema with Leo",
+     "question": "On which day does Ben have a free afternoon?",
+     "options": [
+      "Tuesday",
+      "Thursday",
+      "Friday"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "Canada has ten provinces and three territories. Its capital is Ottawa, its largest city is Toronto, and its two official languages are English and French.",
+     "question": "What is the capital of Canada?",
+     "options": [
+      "Toronto",
+      "Ottawa",
+      "Montreal"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "text": "Lost and found: a black backpack with a blue water bottle and a maths book was found in room 204 on Tuesday. Please collect it from Mrs Evans in the school office.",
+     "question": "Where can the owner get the backpack?",
+     "options": [
+      "In room 204",
+      "In the school office",
+      "In the sports hall"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

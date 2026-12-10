@@ -1,0 +1,101 @@
+{
+ "title": "Intonation – Satzmelodie",
+ "type": "mc",
+ "sets": [
+  {
+   "title": "Steigt oder fällt die Stimme?",
+   "items": [
+    {
+     "question": "Are you coming tonight? (Ja/Nein-Frage)",
+     "options": [
+      "Die Stimme steigt am Ende ↗",
+      "Die Stimme fällt am Ende ↘"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Where do you live? (Fragewort-Frage)",
+     "options": [
+      "Die Stimme steigt am Ende ↗",
+      "Die Stimme fällt am Ende ↘"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I live in Magdeburg. (Aussage)",
+     "options": [
+      "Die Stimme steigt am Ende ↗",
+      "Die Stimme fällt am Ende ↘"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's a lovely day, isn't it? ↘ – Was meint der Sprecher?",
+     "options": [
+      "Er ist unsicher und will es wissen",
+      "Er erwartet Zustimmung"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You're coming tomorrow, aren't you? ↗ – Was meint die Sprecherin?",
+     "options": [
+      "Sie ist unsicher und fragt wirklich",
+      "Sie ist sich sicher"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Would you like tea, coffee or juice? (Auswahl)",
+     "options": [
+      "↗ bei tea, ↗ bei coffee, ↘ bei juice",
+      "↘ bei allen drei",
+      "↗ bei allen drei"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Betonung verändert die Bedeutung",
+   "items": [
+    {
+     "question": "\"I didn't take your BIKE.\" – Was ist gemeint?",
+     "options": [
+      "Jemand anderes hat es genommen",
+      "Ich habe etwas anderes genommen, nicht das Fahrrad",
+      "Ich habe es nur geliehen"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"I didn't take YOUR bike.\" – Was ist gemeint?",
+     "options": [
+      "Ich habe das Fahrrad von jemand anderem genommen",
+      "Ich habe gar nichts genommen",
+      "Ich habe dein Auto genommen"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"I didn't TAKE your bike.\" – Was ist gemeint?",
+     "options": [
+      "Ich habe es mir nur geliehen / nur angeschaut",
+      "Jemand anderes war es",
+      "Ich mag Fahrräder nicht"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"I didn't take your bike.\" (Betonung auf I) – Was ist gemeint?",
+     "options": [
+      "Jemand anderes hat es genommen",
+      "Ich habe es repariert",
+      "Ich habe ein anderes Fahrrad"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

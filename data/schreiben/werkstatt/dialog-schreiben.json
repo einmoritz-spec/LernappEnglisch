@@ -1,0 +1,16 @@
+{
+ "title": "Dialog schreiben – ein Gespräch gestalten",
+ "grade": 7,
+ "prompt": "You bought a T-shirt in a shop in London, but at home you noticed that it has a hole. Write the dialogue between you and the shop assistant when you take it back.",
+ "wordCount": "120–160 Wörter",
+ "timeLimit": "ca. 20 Minuten",
+ "sampleSolution": "ASSISTANT: Good morning! Can I help you?<br>YOU: Yes, please. I bought this T-shirt here yesterday, but when I got home I noticed that it has a hole.<br>ASSISTANT: Oh, I'm sorry about that. Can I have a look? … Yes, you're right. Have you got the receipt?<br>YOU: Yes, here it is.<br>ASSISTANT: Thank you. Would you like a new one in the same size, or would you prefer your money back?<br>YOU: I'd like a new one, please. It's a medium.<br>ASSISTANT: Let me check … I'm afraid we haven't got this colour in medium any more. We've got it in blue or green.<br>YOU: Hmm, could I try on the green one?<br>ASSISTANT: Of course. The changing rooms are over there.<br>YOU: … It fits perfectly. I'll take it.<br>ASSISTANT: Great. Here you are. Sorry again for the trouble.<br>YOU: No problem. Thanks for your help. Goodbye!",
+ "checklist": [
+  "Sprechernamen vor jeder Zeile?",
+  "Begrüßung und Verabschiedung?",
+  "Problem klar beschrieben?",
+  "Höfliche Redemittel?",
+  "Lösung am Ende?"
+ ],
+ "guide": "<p>Ein Dialog zeigt ein Gespräch zwischen zwei oder mehr Personen. Er soll natürlich klingen und zur Situation passen – höflich beim Einkaufen, locker unter Freunden.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Begrüßung</strong></td><td>Hello, can I help you? / Hi, what's up?</td></tr><tr><td><strong>Anliegen</strong></td><td>Worum geht es?</td></tr><tr><td><strong>Gespräch</strong></td><td>Fragen, Antworten, Reaktionen, vielleicht ein Problem</td></tr><tr><td><strong>Abschluss</strong></td><td>Lösung, Verabschiedung</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Höflich</strong></p><ul class=\"phrases\"><li><em>Excuse me, could you …?</em></li><li><em>I'd like to …</em></li><li><em>Would it be possible to …?</em></li><li><em>Thank you very much.</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Reagieren</strong></p><ul class=\"phrases\"><li><em>Really? / Oh no! / That's great!</em></li><li><em>I see. / I'm sorry to hear that.</em></li><li><em>Sorry, could you repeat that?</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Locker</strong></p><ul class=\"phrases\"><li><em>Hey, how's it going?</em></li><li><em>No way!</em></li><li><em>See you later!</em></li></ul>\n<h4>Tipps</h4><ul><li>Sprechernamen vor jede Zeile (ASSISTANT: …).</li><li>Kurze Sätze und Reaktionen machen es natürlich.</li><li>Register beachten: formell oder informell?</li></ul>"
+}

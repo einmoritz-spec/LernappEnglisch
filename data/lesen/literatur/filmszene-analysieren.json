@@ -1,0 +1,70 @@
+{
+ "title": "Filmszene analysieren – The Last Train",
+ "grade": 11,
+ "sourceTitle": "Screenplay excerpt: \"The Last Train\"",
+ "tasks": [
+  {
+   "prompt": "1. Analyse how camera work and sound create suspense in this scene and how the tension is released.",
+   "sample": "The scene opens with an extreme long shot from a high angle (l. 2), which shows Ellie as a tiny figure on an empty platform. She looks small and vulnerable, and the single flickering lamp and the rain create a threatening atmosphere. At first there is no music, only diegetic sounds such as rain and the hum of the lamp, which makes the place seem lonely and realistic.<br><br>Suspense grows through a series of closer shots. The close-up of her breath shows her nervousness, and the point-of-view shot of the dark end of the platform (l. 11) makes the viewer share her fear: like Ellie, we cannot tell whether someone is standing there. At the same time, non-diegetic music begins – a single low cello note that gets louder – and signals danger. The tracking shot from behind (l. 16) makes us feel as if someone were following her.<br><br>The climax is the low-angle shot of the lamp going out and the cut to black (l. 21). Two seconds of darkness and silence leave the audience in complete uncertainty. The tension is released by the extreme close-up of a kind old man's face and his humorous line. The music stops, Ellie laughs, and the final long shot shows them both \"very small on the empty platform\" – no longer a scene of threat but of two lonely people who have found each other."
+  },
+  {
+   "prompt": "2. Explain why many films use a \"false alarm\" like this one.",
+   "sample": "A false alarm plays with the audience's expectations. Viewers expect danger because of the typical signs – darkness, music, a lonely girl – and the relief when the danger turns out to be harmless creates a strong emotional effect, often with humour. It also makes the audience less sure of what to expect later, so that real danger can come as a bigger surprise."
+  }
+ ],
+ "wordCount": "300–400 Wörter",
+ "timeLimit": "ca. 50 Minuten",
+ "checklist": [
+  "Mindestens fünf Fachbegriffe verwendet?",
+  "Immer Technik + Beschreibung + Wirkung?",
+  "Ton (diegetic/non-diegetic, Stille) analysiert?",
+  "Wendepunkt (Spannungsabbau) erklärt?",
+  "Belege mit Zeilenangaben?"
+ ],
+ "guide": "<p>In der Filmanalyse beschreibst du, wie Kamera, Schnitt, Ton und Licht eine Wirkung erzeugen – z. B. Spannung, Mitgefühl oder Bedrohung. Fachbegriff + Beschreibung + Wirkung gehören immer zusammen.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Einleitung</strong></td><td>Film/Szene, Situation, Hauptwirkung (In this scene, suspense is created by …)</td></tr><tr><td><strong>Kamera</strong></td><td>Einstellungsgrößen, Perspektiven, Bewegungen</td></tr><tr><td><strong>Schnitt</strong></td><td>harte Schnitte, Blenden, Tempo</td></tr><tr><td><strong>Ton</strong></td><td>diegetic/non-diegetic sound, Musik, Stille</td></tr><tr><td><strong>Licht &amp; Bild</strong></td><td>mise-en-scène: Licht, Farben, Requisiten</td></tr><tr><td><strong>Schluss</strong></td><td>Zusammenfassung der Wirkung</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Technik + Wirkung</strong></p><ul class=\"phrases\"><li><em>The extreme long shot shows … and makes her look small and vulnerable.</em></li><li><em>The point-of-view shot makes the viewer share her fear.</em></li><li><em>The non-diegetic music builds up tension.</em></li><li><em>The sudden cut to black shocks the audience.</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Wendung</strong></p><ul class=\"phrases\"><li><em>The tension is released when …</em></li><li><em>The final shot creates a contrast between … and …</em></li></ul>\n<h4>Tipps</h4><ul><li>Immer Technik → Beschreibung → Wirkung.</li><li>Stille ist auch ein Gestaltungsmittel.</li><li>Die Fachbegriffe findest du im Wortschatz „Film Analysis“ und auf der Seite „Filmanalyse – Fachbegriffe“.</li></ul>",
+ "sourceLines": [
+  "EXT. DISUSED RAILWAY STATION – NIGHT",
+  "",
+  "EXTREME LONG SHOT, HIGH ANGLE: An empty platform under",
+  "a single flickering lamp. Rain. A small figure – ELLIE",
+  "(16) – enters from the left, pulling up her hood.",
+  "",
+  "Sound: rain, distant traffic, the hum of the lamp. No",
+  "music.",
+  "",
+  "MEDIUM SHOT: Ellie stops and looks at her phone. The",
+  "screen lights up her face. \"No signal.\"",
+  "",
+  "CLOSE-UP: Her breath, visible in the cold air. She",
+  "looks over her shoulder.",
+  "",
+  "POINT-OF-VIEW SHOT: The dark end of the platform.",
+  "Something – or someone – might be standing by the old",
+  "ticket office. It is impossible to tell.",
+  "",
+  "Non-diegetic music begins: a single low note on a",
+  "cello, getting slowly louder.",
+  "",
+  "TRACKING SHOT: The camera follows Ellie from behind as",
+  "she walks faster along the platform. Her footsteps",
+  "echo.",
+  "",
+  "LOW-ANGLE SHOT: The lamp above her flickers – and goes",
+  "out.",
+  "",
+  "CUT TO BLACK. Silence. Two seconds.",
+  "",
+  "Diegetic sound: a match being struck.",
+  "",
+  "EXTREME CLOSE-UP: A small flame. Behind it, an old",
+  "man's face, kind and tired.",
+  "",
+  "OLD MAN: Last train left in 1987, love. You're a bit",
+  "late.",
+  "",
+  "The music stops. Ellie laughs nervously. The camera",
+  "slowly ZOOMS OUT to a LONG SHOT of the two of them in",
+  "the light of the match, very small on the empty",
+  "platform."
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "title": "Report: Megacities – Life in the Urban Century",
+ "grade": 12,
+ "listening": true,
+ "text": "Reporter: It's six in the morning in Lagos, Nigeria, and the city is already awake. Traffic is moving – slowly – on the bridges to Lagos Island, street sellers are weaving between the cars with bread, phone chargers and bottles of water, and the air is full of the sound of horns. Lagos is one of the fastest-growing cities on Earth. Nobody knows exactly how many people live here – estimates range from fifteen to more than twenty million.\n\nLagos is part of a global trend. In 1950, fewer than one in three people in the world lived in cities. Today, it's more than half. By 2050, according to the United Nations, almost seven out of ten people will be city dwellers. Most of this growth is happening in Africa and Asia.\n\nI asked Tunde, a twenty-four-year-old software developer, why he moved here from a small town in the north.\n\nTunde: Opportunity. Simple as that. In my hometown there was one bank, one secondary school and no jobs for someone like me. Here there are tech start-ups, there's music, there's energy. Lagos is chaotic, but it's where things happen.\n\nReporter: But the city's growth has a price. Around two thirds of the people here live in informal settlements – areas without proper water supply, sewers or legal security. Floods during the rainy season are becoming more frequent as the sea level rises. And the commute can take three or four hours a day. I spoke to urban planner Dr Ngozi Eze.\n\nDr Eze: The problem is not that cities grow. Cities are actually very efficient: people use less energy per person, it's easier to provide schools and hospitals, and most economic growth happens in cities. The problem is that the growth is unplanned. Public transport, housing and infrastructure can't keep up.\n\nReporter: What could help?\n\nDr Eze: Investment in public transport, for one thing. Lagos now has its first rail lines – that's a start. We also need to stop seeing informal settlements only as a problem. The people there are entrepreneurs, workers, students. If you give them legal security for their homes, they will invest in them themselves.\n\nReporter: And what about the countryside?\n\nDr Eze: That's the other side of the coin. When young people leave, villages are left with the old and the very young. If we want to slow down migration to the cities, rural areas need schools, electricity, internet and jobs – not only in farming.\n\nReporter: Back in the traffic jam, Tunde shows me the app he's working on – it tells commuters which roads are blocked in real time.\n\nTunde: You see? Lagos creates problems. But it also creates the people who solve them.\n\nReporter: For \"World Report\", this is Ama Owusu in Lagos.",
+ "questions": [
+  {
+   "question": "What does the reporter say about the population of Lagos?",
+   "options": [
+    "It is exactly ten million",
+    "Nobody knows exactly – estimates range from 15 to over 20 million",
+    "It is shrinking",
+    "It is the same as in 1950"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What share of the world's population will live in cities by 2050?",
+   "options": [
+    "About one third",
+    "About half",
+    "Almost seven out of ten",
+    "Nearly everybody"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why did Tunde move to Lagos?",
+   "options": [
+    "To study medicine",
+    "Because of job opportunities and energy",
+    "Because his family lives there",
+    "Because it is quiet"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "According to Dr Eze, what is the main problem?",
+   "options": [
+    "Cities are inefficient",
+    "Growth is unplanned and infrastructure cannot keep up",
+    "There are too many schools",
+    "People use too much energy in cities"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Dr Eze suggest for rural areas?",
+   "options": [
+    "Close the villages",
+    "Provide schools, electricity, internet and jobs",
+    "Build more farms only",
+    "Move everybody to the cities"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "In 1950, fewer than one in three people lived in cities.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Most urban growth is happening in Europe.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "About two thirds of people in Lagos live in informal settlements.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Dr Eze thinks cities are very inefficient.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Lagos has no rail lines.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Tunde is developing a traffic app.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Outline the advantages and problems of megacities mentioned in the report.",
+   "sample": "Megacities offer jobs, start-ups, culture and energy, and they are efficient because people use less energy per person and schools and hospitals are easier to provide. Problems include informal settlements without water or sewers, flooding, long commutes and unplanned growth that infrastructure cannot keep up with."
+  },
+  {
+   "question": "\"Lagos creates problems. But it also creates the people who solve them.\" Comment.",
+   "sample": "Tunde's statement is optimistic but convincing: cities bring together many young, creative people who develop new solutions, like his traffic app. However, individual creativity cannot replace public investment in housing, transport and flood protection. Cities need both – innovative citizens and good planning."
+  }
+ ]
+}

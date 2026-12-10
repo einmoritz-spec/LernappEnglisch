@@ -1,0 +1,124 @@
+{
+ "title": "Radio Feature: The Windrush Generation",
+ "grade": 11,
+ "listening": true,
+ "text": "Presenter: On the 22nd of June 1948, a ship called the Empire Windrush docked at Tilbury, near London. On board were around a thousand passengers, most of them from Jamaica and other Caribbean islands. Seventy-five years later, I'm talking to Mrs Hyacinth Clarke, whose father was one of them. Mrs Clarke, why did your father come to Britain?\n\nMrs Clarke: Well, the war had just ended and Britain needed workers – desperately. There were adverts in the Jamaican newspapers. And remember, Jamaica was a British colony, so my father had a British passport. He'd been taught at school that Britain was the \"mother country\". He thought he was coming home.\n\nPresenter: And was it like coming home?\n\nMrs Clarke: Not at all. He told us it was cold, grey and he couldn't believe how small the houses were. And it was hard to find a room. There were signs in the windows saying \"No Irish, no Blacks, no dogs\". People spat at him in the street. But he found a job with London Transport, driving buses, and he did that for thirty-one years.\n\nPresenter: Your mother came later?\n\nMrs Clarke: Yes, in 1955. She was a nurse. A lot of the women from the Caribbean worked for the new National Health Service. Honestly, the NHS would not have survived without them.\n\nPresenter: Many people know the word \"Windrush\" today because of a scandal.\n\nMrs Clarke: That's right. In 2018 it came out that people who had come as children in the fifties and sixties were being treated as illegal immigrants. They'd lived here all their lives, paid taxes, but they had never been given papers. Some lost their jobs, some were refused hospital treatment, and some were even deported to countries they hadn't seen since they were babies. My cousin was one of them. He was sent a letter telling him to leave the country. He was sixty-two.\n\nPresenter: The government apologised and promised compensation.\n\nMrs Clarke: It did. But many people are still waiting, and some died before they got anything. An apology is a start. But it doesn't give you back the years you lost.\n\nPresenter: Since 2018, the 22nd of June has been celebrated as Windrush Day. What does it mean to you?\n\nMrs Clarke: It means we are part of the story. My father helped to build this country. His grandchildren are teachers, engineers, one is a doctor. When I see young people dancing at the carnival, I think – this is Britain too. We're not guests. We're home.",
+ "questions": [
+  {
+   "question": "Why did Britain invite workers from the Caribbean after the war?",
+   "options": [
+    "To play music",
+    "Because it needed workers",
+    "Because they had no passports",
+    "To fight in another war"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why did Mrs Clarke's father think he was \"coming home\"?",
+   "options": [
+    "He was born in London",
+    "He had been taught that Britain was the \"mother country\"",
+    "His wife lived in Britain",
+    "He had visited Britain before"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Where did many Caribbean women work?",
+   "options": [
+    "In the army",
+    "In the NHS as nurses",
+    "In banks",
+    "On farms"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What was the Windrush scandal?",
+   "options": [
+    "A ship accident",
+    "Long-time residents were treated as illegal immigrants",
+    "A strike of bus drivers",
+    "A carnival that was cancelled"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does Mrs Clarke feel about the government's apology?",
+   "options": [
+    "Completely satisfied",
+    "It is a start but not enough",
+    "She did not know about it",
+    "She thinks it was unnecessary"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The Windrush docked at Tilbury in 1948.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Mrs Clarke's father worked as a bus driver.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Her mother came to Britain at the same time as her father.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Mrs Clarke's cousin was deported to Jamaica.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Windrush Day is celebrated on the 22nd of June.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "None of the father's grandchildren went to university.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Describe the experiences of the Windrush generation in Britain.",
+   "sample": "The Windrush generation came to fill gaps in the labour market but met cold weather, poor housing and open racism, such as signs refusing rooms to Black people. Nevertheless, they worked hard, for example on the buses and in the NHS, and helped to rebuild Britain. Decades later, some of them were wrongly treated as illegal immigrants in the Windrush scandal."
+  },
+  {
+   "question": "\"We're not guests. We're home.\" Explain what Mrs Clarke means.",
+   "sample": "Mrs Clarke means that people of Caribbean origin are not visitors who are only tolerated, but a natural part of British society. Her family has lived and worked in Britain for generations and contributed to its success, so Britain is their home just as much as anyone else's."
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "title": "Umschreiben üben",
+ "type": "mc",
+ "instruction": "Welche Umschreibung passt am besten?",
+ "sets": [
+  {
+   "title": "Welches Wort ist gemeint?",
+   "items": [
+    {
+     "question": "It's a person who looks after sick animals.",
+     "options": [
+      "a nurse",
+      "a vet",
+      "a farmer"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's a place where you can borrow books.",
+     "options": [
+      "a bookshop",
+      "a library",
+      "a museum"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's something you use to open a locked door.",
+     "options": [
+      "a key",
+      "a handle",
+      "a bell"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's the opposite of \"generous\" – a person who doesn't like spending money.",
+     "options": [
+      "shy",
+      "stingy",
+      "lazy"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's a kind of building with a light that warns ships.",
+     "options": [
+      "a lighthouse",
+      "a harbour",
+      "a tower bridge"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's a person who travels to work every day, often by train.",
+     "options": [
+      "a tourist",
+      "a commuter",
+      "a passenger pilot"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Deutsches Wort umschreiben",
+   "items": [
+    {
+     "question": "Wie erklärst du „Hausmeister“?",
+     "options": [
+      "the master of the house",
+      "the person who looks after the school building and repairs things",
+      "the owner of a house"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Wie erklärst du „Pfand“?",
+     "options": [
+      "money you get back when you return a bottle",
+      "a kind of drink",
+      "a tax on bottles that you never get back"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Wie erklärst du „Abitur“?",
+     "options": [
+      "a university degree",
+      "the final exams at the end of secondary school in Germany",
+      "a driving test"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Wie erklärst du „Ehrenamt“?",
+     "options": [
+      "an honorary office in government",
+      "work that you do for free to help others",
+      "a job in a bank"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Wie erklärst du „Feierabend“?",
+     "options": [
+      "a party in the evening",
+      "the time when you finish work for the day",
+      "a public holiday"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Wie erklärst du „Kita“?",
+     "options": [
+      "a place where small children are looked after while their parents work",
+      "a primary school",
+      "a children's hospital"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

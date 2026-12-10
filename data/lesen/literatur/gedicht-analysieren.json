@@ -1,0 +1,56 @@
+{
+ "title": "Gedicht analysieren – Morning Train",
+ "grade": 10,
+ "sourceTitle": "Morning Train (anonymous)",
+ "tasks": [
+  {
+   "prompt": "1. Summarise what happens in the poem.",
+   "sample": "The poem \"Morning Train\" describes a group of commuters on a train in the morning. The speaker observes the passengers, who sit side by side without talking and are absorbed in their phones (l. 9). When the sun suddenly breaks through over the river, everybody looks up at the same time and shares a short moment of connection (l. 16). Then the train arrives, the doors open and the passengers go their separate ways without speaking about what they have felt."
+  },
+  {
+   "prompt": "2. Analyse how the form and the language of the poem present the relationship between the passengers.",
+   "sample": "The poem consists of five stanzas of four lines each with a regular ABAB rhyme scheme and a steady rhythm, which imitates the monotonous movement of the train and the routine of the commuters.<br><br>In the first three stanzas, the speaker stresses the isolation of the passengers. They are \"strangers, side by side\" (l. 2) – the alliteration and the paradox of being close but strangers show their distance. They keep their thoughts \"locked up inside\" (l. 4), a metaphor of a prison. The simile \"like little moons\" (l. 9) presents the phones as cold, artificial lights, and the metaphor \"we scroll through other people's noons / and lose our own\" (ll. 11–12) suggests that the passengers live in other people's lives instead of their own.<br><br>The fourth stanza marks a turning point, introduced by \"Then\". The sun breaks through \"the morning grey\", and the synecdoche \"forty heads and eighty eyes\" (l. 15) turns the individuals into one group that looks \"together, all one way\". For a moment, they are a community.<br><br>The last stanza returns to the beginning: the short sentences \"Then phones light up. The doors unseal.\" (l. 18) show how quickly the moment ends. The final line, \"and no one says the thing we feel\", suggests that the shared feeling is real but cannot be expressed."
+  },
+  {
+   "prompt": "3. \"Modern technology connects us with everybody – except the people next to us.\" Discuss this statement with reference to the poem.",
+   "sample": "The poem supports this statement: the passengers are absorbed in their screens and ignore the people beside them, although they are physically very close. Only a natural event – the sun – brings them together for a moment.<br><br>On the other hand, technology also allows us to stay in touch with friends and family far away, and many people on a train would not talk to strangers even without a phone. The isolation of commuters is older than the smartphone.<br><br>In my opinion, technology does not create isolation, but it makes it easier to hide in it. The poem reminds us that moments of real connection are still possible – if we look up."
+  }
+ ],
+ "wordCount": "300–450 Wörter",
+ "timeLimit": "ca. 60 Minuten",
+ "checklist": [
+  "Einleitung mit Titel und Thema?",
+  "Form beschrieben (Strophen, Reim, Rhythmus) und gedeutet?",
+  "Mindestens drei Stilmittel mit Wirkung und Zeile?",
+  "Wendepunkt erkannt?",
+  "„the speaker“ statt „the author“?",
+  "Simple Present?"
+ ],
+ "guide": "<p>Bei einer Gedichtanalyse untersuchst du, WAS das Gedicht sagt (Inhalt, Thema) und WIE es das sagt (Form, Sprache, Bilder) – und wie beides zusammenwirkt. Jede Aussage belegst du mit Zeilenangaben.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Einleitung</strong></td><td>Titel, Autor/in, Thema in einem Satz (The poem \"…\" deals with …)</td></tr><tr><td><strong>Inhalt kurz</strong></td><td>Was passiert Strophe für Strophe? Gibt es einen Wendepunkt?</td></tr><tr><td><strong>Form</strong></td><td>Strophen, Verse, Reimschema (ABAB), Metrum (z. B. iambic tetrameter), Sprecher (lyrical I / speaker)</td></tr><tr><td><strong>Sprache &amp; Bilder</strong></td><td>Stilmittel mit Wirkung: simile, metaphor, personification, alliteration, enjambment …</td></tr><tr><td><strong>Deutung</strong></td><td>Wie unterstützen Form und Sprache die Aussage?</td></tr><tr><td><strong>Schluss</strong></td><td>Gesamtdeutung, ggf. eigene Bewertung</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Form beschreiben</strong></p><ul class=\"phrases\"><li><em>The poem consists of five stanzas of four lines each.</em></li><li><em>The rhyme scheme is ABAB throughout.</em></li><li><em>The regular rhythm reflects …</em></li><li><em>Enjambment in lines … creates a sense of …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Wirkung erklären</strong></p><ul class=\"phrases\"><li><em>The simile \"…\" (l. …) suggests that …</em></li><li><em>This image emphasises …</em></li><li><em>The contrast between … and … highlights …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Wendepunkt</strong></p><ul class=\"phrases\"><li><em>Stanza four marks a turning point.</em></li><li><em>The mood changes from … to …</em></li></ul>\n<h4>Tipps</h4><ul><li>Der Sprecher ist nicht automatisch der Autor – schreibe „the speaker“.</li><li>Nicht Stilmittel aufzählen: immer die Wirkung erklären.</li><li>Simple Present verwenden.</li><li>Achte auf Gegensätze – sie zeigen oft das Thema.</li></ul>",
+ "sourceLines": [
+  "Grey faces pressed against the glass,",
+  "a hundred strangers, side by side;",
+  "we watch the sleeping suburbs pass",
+  "and keep our thoughts locked up inside.",
+  "",
+  "A woman reads the same page twice,",
+  "a boy is drumming on his knee,",
+  "a man in black, polite and nice,",
+  "has never once looked up at me.",
+  "",
+  "The screens light up like little moons",
+  "in every hand, in every face;",
+  "we scroll through other people's noons",
+  "and lose our own in time and space.",
+  "",
+  "Then, by the river, someone sighs –",
+  "the sun breaks through the morning grey,",
+  "and forty heads and eighty eyes",
+  "look up, together, all one way.",
+  "",
+  "For one brief moment, no one speaks.",
+  "Then phones light up. The doors unseal.",
+  "We scatter into separate weeks,",
+  "and no one says the thing we feel."
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "title": "Kurzgeschichte analysieren – Seat 14B",
+ "grade": 10,
+ "sourceTitle": "Seat 14B (short story)",
+ "tasks": [
+  {
+   "prompt": "1. Describe Maya's situation.",
+   "sample": "Maya, a fifteen-year-old girl, is on a plane to visit her father, whom she has not seen since she was about seven (l. 4). He has only sent her birthday cards with money every year. She is nervous about meeting him and has practised what to say. On the plane, a friendly older woman talks to her. When the plane lands, Maya seems ready to meet him."
+  },
+  {
+   "prompt": "2. Analyse how the author presents Maya's feelings. Consider the narrative perspective, symbols and the ending.",
+   "sample": "The story is told by a third-person limited narrator who only reveals Maya's thoughts and feelings. The reader therefore experiences her nervousness directly, for example when she rehearses different greetings and rejects them as \"too friendly\" or \"too cold\" (l. 12). This shows how uncertain she is about her relationship with her father.<br><br>The photo is the central symbol of the story. It is creased so that her father's face is \"cut in two: one half laughing, one half in shadow\" (l. 4), which reflects Maya's divided image of him – a loving father and an absent one. The shoebox of birthday cards that she has kept secretly (l. 25) reveals that she cares much more about him than she admits.<br><br>The turning point comes when she folds the photo \"the other way, so that the laughing half was on the outside\" (l. 31). This small gesture shows that she has decided to give her father a chance. The open ending – she unfastens her seat belt \"before the sign went off\" – suggests impatience and hope, but the reader does not learn how the meeting goes."
+  },
+  {
+   "prompt": "3. Write the first conversation between Maya and her father at the airport (about 150 words).",
+   "sample": "Example: <i>He was taller than she remembered, and greyer. He was holding a piece of cardboard with her name on it, as if she were a stranger. \"Maya?\" She nodded. \"You got my cards?\" he asked, and then shook his head. \"Stupid question. Sorry. I'm … I'm not good at this.\" \"Me neither,\" said Maya. … </i>(Individuelle Lösung: Figuren passend zur Geschichte, Dialog mit Gefühlen und Pausen, Sprache natürlich.)"
+  }
+ ],
+ "wordCount": "350–450 Wörter",
+ "timeLimit": "ca. 60 Minuten",
+ "checklist": [
+  "Erzählperspektive benannt und Wirkung erklärt?",
+  "Symbol (Foto, Karten) gedeutet?",
+  "Wendepunkt und offenes Ende erklärt?",
+  "Belege mit Zeilenangaben?",
+  "Simple Present?"
+ ],
+ "guide": "<p>Typisch für eine short story: kurze Zeitspanne, wenige Figuren, oft ein unvermittelter Anfang, ein Wendepunkt und ein offenes Ende. Analysiere, wie Erzählperspektive, Figurenzeichnung, Symbole und Sprache die Wirkung erzeugen.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Einleitung</strong></td><td>Titel, Autor/in, Textsorte, Thema</td></tr><tr><td><strong>Inhalt kurz</strong></td><td>Nur so viel, wie zur Analyse nötig ist</td></tr><tr><td><strong>Erzählperspektive</strong></td><td>first-person narrator, third-person limited, omniscient narrator – und ihre Wirkung</td></tr><tr><td><strong>Figuren</strong></td><td>direkte/indirekte Charakterisierung, Gedanken, Entwicklung</td></tr><tr><td><strong>Gestaltung</strong></td><td>Aufbau, Wendepunkt, Symbole, Sprache, offenes Ende</td></tr><tr><td><strong>Schluss</strong></td><td>Deutung der Gesamtaussage</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Perspektive</strong></p><ul class=\"phrases\"><li><em>The story is told by a third-person limited narrator who focuses on …</em></li><li><em>The reader only learns what … thinks and feels, which …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Symbole</strong></p><ul class=\"phrases\"><li><em>The … can be seen as a symbol of …</em></li><li><em>This detail suggests that …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Ende</strong></p><ul class=\"phrases\"><li><em>The story has an open ending.</em></li><li><em>The reader is left wondering whether …</em></li></ul>\n<h4>Tipps</h4><ul><li>Nicht nacherzählen – jede Beobachtung braucht eine Deutung.</li><li>Kleine Details (Gegenstände, Gesten) sind oft Symbole.</li><li>Zitate kurz halten und mit Zeilen belegen.</li></ul>",
+ "sourceLines": [
+  "The plane had been in the air for forty minutes when",
+  "Maya finally took the photo out of her pocket. It was",
+  "creased down the middle, so that her father's face was",
+  "cut in two: one half laughing, one half in shadow. She",
+  "had been seven when it was taken. She was fifteen now.",
+  "",
+  "\"Visiting family?\" asked the woman in seat 14C. She",
+  "had grey hair and a cardigan the colour of strawberry",
+  "yoghurt, and she had already offered Maya two mints.",
+  "",
+  "\"Sort of,\" said Maya.",
+  "",
+  "She had practised what she would say to him. She had",
+  "practised it in the shower, on the bus, in front of",
+  "the mirror at three in the morning. \"Hi, Dad.\" No –",
+  "too friendly. \"Hello.\" Too cold. \"Why did you never",
+  "call?\" Too much, too soon. Every version sounded like",
+  "a line from a film that nobody wanted to watch.",
+  "",
+  "Her mother had driven her to the airport without",
+  "saying much. At security, she had hugged Maya for a",
+  "long time and then said, \"You don't have to like him,",
+  "you know. You just have to meet him.\" Maya had nodded",
+  "as if that made sense.",
+  "",
+  "Outside the window, the clouds looked solid enough to",
+  "walk on. Maya thought about the birthday cards that",
+  "had arrived every year, always a week late, always",
+  "with a twenty-pound note and the same three words:",
+  "\"Love you, Dad.\" She had kept them all in a shoebox",
+  "under her bed. She had never told anyone that.",
+  "",
+  "\"Cabin crew, prepare for landing,\" said a voice.",
+  "",
+  "The woman in 14C patted her hand. \"Whoever it is,\" she",
+  "said, \"they're lucky you're coming.\"",
+  "",
+  "Maya looked at the photo again. Then, carefully, she",
+  "folded it the other way, so that the laughing half was",
+  "on the outside.",
+  "",
+  "The wheels touched the ground with a bump. Through the",
+  "window, she could see the terminal building, grey and",
+  "ordinary, full of people waiting for other people.",
+  "",
+  "She unfastened her seat belt before the sign went off."
+ ]
+}

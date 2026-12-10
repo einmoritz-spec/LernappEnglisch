@@ -1,0 +1,123 @@
+{
+ "title": "The Generation Gap – Do Parents Still Understand Their Children?",
+ "grade": 12,
+ "text": "When Jess, seventeen, told her parents that she wanted to take a gap year to work on an organic farm in New Zealand instead of going straight to university, her father put down his fork and stared at her as if she had announced she was joining a circus. \"We didn't work this hard so that you could pick apples on the other side of the world,\" he said. The rest of dinner was silent.\n\nScenes like this are as old as families themselves. Already in ancient Greece, writers complained that young people had bad manners and no respect for their elders. In the 1950s, the arrival of rock 'n' roll made parents fear that their children were going wild; in the 1960s, long hair and protest songs became symbols of a whole generation's rebellion. The term \"generation gap\" itself became popular in that decade.\n\nToday, however, researchers notice something surprising. In many surveys, young people say that they get on well with their parents – better, in fact, than their parents did with their own. Teenagers spend more time with their families than a generation ago; many of them describe their mother or father as a friend. Parents and children listen to the same music, wear similar trainers and share accounts on streaming services. Some sociologists even speak of the \"end of the generation gap\".\n\nSo is the conflict over? Not quite. The gap seems to have moved from lifestyle to life chances. Many young people feel that the promises their parents grew up with – a secure job, an affordable home, a stable climate – no longer apply to them. In Britain, a young adult today is far less likely to own a house at thirty than their parents were. Climate protests are full of placards accusing older generations of having \"stolen\" the future. \"OK, boomer\", a phrase young people use to dismiss older people's advice, became a viral expression of this frustration.\n\nOlder people, on the other hand, often feel misunderstood. They point out that they, too, faced unemployment, wars and economic crises, and that every generation has to find its own way. Many grandparents are also deeply involved in their grandchildren's lives, providing childcare and financial support.\n\nFor Jess, the conflict ended with a compromise. She agreed to apply to university first and to defer her place for a year. Her father, a little embarrassed, helped her buy her plane ticket. \"In the end,\" she says, \"I think he wasn't against my plan. He was just afraid that the world isn't as safe as it was when he was young. And maybe he's right. That's exactly why I want to see it now.\"",
+ "questions": [
+  {
+   "question": "How does Jess's father react to her plan?",
+   "options": [
+    "He is enthusiastic",
+    "He is shocked and against it",
+    "He wants to come with her",
+    "He does not care"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the text say about the history of the generation gap?",
+   "options": [
+    "It began with the Internet",
+    "Complaints about young people are very old",
+    "It only existed in the 1960s",
+    "It never existed before 2000"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do many surveys show today?",
+   "options": [
+    "Teenagers hate their parents",
+    "Young people get on well with their parents",
+    "Parents never spend time with their children",
+    "Families no longer eat together"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "According to the text, where has the gap \"moved\" to?",
+   "options": [
+    "From music to clothes",
+    "From lifestyle to life chances",
+    "From politics to sport",
+    "From cities to villages"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does Jess interpret her father's reaction in the end?",
+   "options": [
+    "He was jealous",
+    "He was afraid for her",
+    "He wanted her to study medicine",
+    "He did not love her"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Jess wants to work on a farm in Australia.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The term \"generation gap\" became popular in the 1960s.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Teenagers today spend less time with their families than a generation ago.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Young adults in Britain are less likely to own a house at thirty than their parents were.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Many grandparents provide childcare.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Jess finally gives up her plan.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain why some sociologists speak of the \"end of the generation gap\" and why others disagree.",
+   "sample": "Some sociologists speak of the end of the generation gap because young people today get on well with their parents, spend more time with them and share similar tastes in music and fashion. Others disagree because the conflict has moved to life chances: many young people feel that jobs, homes and a stable climate are less secure for them than for their parents, and they blame older generations."
+  },
+  {
+   "question": "Write a short comment: \"Every generation has to find its own way.\"",
+   "sample": "This statement is true in many respects. Every generation faces new problems – from war to economic crises to climate change – and must find answers that fit its own time. Advice from parents and grandparents can help, but it cannot replace one's own experience. However, finding one's own way does not mean rejecting everything older people say. The best solutions often come when generations listen to each other, as Jess and her father finally did."
+  }
+ ]
+}

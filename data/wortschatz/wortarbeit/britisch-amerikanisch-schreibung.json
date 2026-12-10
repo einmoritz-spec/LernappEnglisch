@@ -1,0 +1,79 @@
+{
+ "title": "Schreibweise: BE oder AE?",
+ "type": "sort",
+ "sets": [
+  {
+   "title": "Britisch oder amerikanisch geschrieben?",
+   "categories": [
+    "British English",
+    "American English"
+   ],
+   "items": [
+    {
+     "text": "colour",
+     "cat": 0
+    },
+    {
+     "text": "color",
+     "cat": 1
+    },
+    {
+     "text": "centre",
+     "cat": 0
+    },
+    {
+     "text": "center",
+     "cat": 1
+    },
+    {
+     "text": "theatre",
+     "cat": 0
+    },
+    {
+     "text": "theater",
+     "cat": 1
+    },
+    {
+     "text": "organise",
+     "cat": 0
+    },
+    {
+     "text": "organize",
+     "cat": 1
+    },
+    {
+     "text": "travelled",
+     "cat": 0
+    },
+    {
+     "text": "traveled",
+     "cat": 1
+    },
+    {
+     "text": "programme",
+     "cat": 0
+    },
+    {
+     "text": "program (TV)",
+     "cat": 1
+    },
+    {
+     "text": "defence",
+     "cat": 0
+    },
+    {
+     "text": "defense",
+     "cat": 1
+    },
+    {
+     "text": "grey",
+     "cat": 0
+    },
+    {
+     "text": "gray",
+     "cat": 1
+    }
+   ]
+  }
+ ]
+}

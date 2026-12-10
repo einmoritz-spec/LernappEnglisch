@@ -1,0 +1,16 @@
+{
+ "title": "Postcard – eine Urlaubskarte schreiben",
+ "grade": 5,
+ "prompt": "You are on holiday by the sea in Cornwall. Write a postcard to your English friend Tom. Say where you are, what the weather is like, what you did yesterday and what you are going to do tomorrow.",
+ "wordCount": "50–70 Wörter",
+ "timeLimit": "ca. 15 Minuten",
+ "sampleSolution": "Hi Tom,<br><br>greetings from Cornwall! We are staying in a small hotel near the beach in St Ives. The weather is sunny and warm, but the sea is very cold! Yesterday we went surfing. I fell into the water ten times, but it was great fun. Tomorrow we are going to visit an old castle.<br><br>See you soon!<br>Love,<br>Lena",
+ "checklist": [
+  "Anrede und Gruß?",
+  "Ort genannt?",
+  "Wetter beschrieben?",
+  "Was du gestern gemacht hast (Simple Past)?",
+  "Was du morgen machst (going to)?"
+ ],
+ "guide": "<p>Eine Postkarte ist kurz und persönlich. Du erzählst, wo du bist, was du machst und wie es dir gefällt.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Anrede</strong></td><td>Dear Grandma, / Hi Lisa,</td></tr><tr><td><strong>Wo bist du?</strong></td><td>We are in … for a week.</td></tr><tr><td><strong>Was machst du?</strong></td><td>Yesterday we … / Today we are …</td></tr><tr><td><strong>Wie ist es?</strong></td><td>The weather is … The food is …</td></tr><tr><td><strong>Schluss</strong></td><td>See you soon! / Love, … / Bye for now,</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Wetter</strong></p><ul class=\"phrases\"><li><em>The weather is sunny / rainy / hot.</em></li><li><em>It's really warm here.</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Erlebnisse</strong></p><ul class=\"phrases\"><li><em>Yesterday we went to …</em></li><li><em>Today we are visiting …</em></li><li><em>Tomorrow we are going to …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Meinung</strong></p><ul class=\"phrases\"><li><em>It's great / fantastic / boring.</em></li><li><em>I love the beach.</em></li></ul>\n<h4>Tipps</h4><ul><li>Kurz und lebendig schreiben – Postkarten sind klein!</li><li>Simple Past für gestern, Present Progressive für jetzt.</li><li>Nicht vergessen: Anrede und Gruß.</li></ul>"
+}

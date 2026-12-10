@@ -1,0 +1,120 @@
+{
+ "title": "Stumme Buchstaben",
+ "type": "mc",
+ "instruction": "Welcher Buchstabe wird NICHT gesprochen?",
+ "sets": [
+  {
+   "title": "Was hört man nicht?",
+   "items": [
+    {
+     "question": "knife",
+     "options": [
+      "k",
+      "n",
+      "f"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "write",
+     "options": [
+      "w",
+      "r",
+      "t"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "island",
+     "options": [
+      "i",
+      "s",
+      "l"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "climb",
+     "options": [
+      "c",
+      "m",
+      "b"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "hour",
+     "options": [
+      "h",
+      "o",
+      "r"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "listen",
+     "options": [
+      "l",
+      "s",
+      "t"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "half",
+     "options": [
+      "h",
+      "l",
+      "f"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "answer",
+     "options": [
+      "a",
+      "s",
+      "w"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Wednesday",
+     "options": [
+      "W",
+      "d",
+      "y"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "castle",
+     "options": [
+      "c",
+      "s",
+      "t"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "honest",
+     "options": [
+      "h",
+      "n",
+      "s"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "debt",
+     "options": [
+      "d",
+      "b",
+      "t"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

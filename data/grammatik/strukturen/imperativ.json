@@ -1,0 +1,529 @@
+{
+ "id": "imperativ",
+ "title": "Imperativ – Aufforderungen",
+ "grade": 5,
+ "explanation": "imperativ.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "In the Classroom",
+    "text": "Good morning, class! ___ your books at page 24, please. ___ the text quietly. ___ to your neighbour now. ___ to the CD carefully. ___ the new words in your exercise book. And ___ your homework for Friday!",
+    "blanks": [
+     [
+      "Open"
+     ],
+     [
+      "Read"
+     ],
+     [
+      "Don't talk",
+      "Do not talk"
+     ],
+     [
+      "Listen"
+     ],
+     [
+      "Write"
+     ],
+     [
+      "Don't forget",
+      "Do not forget"
+     ]
+    ],
+    "words": [
+     "Open",
+     "Read",
+     "Don't talk",
+     "Listen",
+     "Don't forget",
+     "Write",
+     "Opens",
+     "To write",
+     "Not talk"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Pancakes",
+    "text": "First, ___ (geben) 200 g of flour into a bowl. Then ___ (hinzufügen) two eggs and some milk. ___ (mischen) everything well. ___ (nicht machen) the batter too thick. ___ (erhitzen) some oil in a pan. ___ (gießen) a little batter into the pan. ___ (nicht anfassen) the hot pan! ___ (lass uns essen)!",
+    "blanks": [
+     [
+      "put"
+     ],
+     [
+      "add"
+     ],
+     [
+      "Mix"
+     ],
+     [
+      "Don't make",
+      "Do not make"
+     ],
+     [
+      "Heat"
+     ],
+     [
+      "Pour"
+     ],
+     [
+      "Don't touch",
+      "Do not touch"
+     ],
+     [
+      "Let's eat"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Rules for the School Trip",
+    "text": "Listen, everyone. ___ at the station at 7.30 tomorrow. ___ late – the train won't wait. ___ a packed lunch and enough water. ___ with your group all the time and ___ the museum without a teacher. If you get lost, ___ Mr Brown on his mobile. ___ it a great day!",
+    "blanks": [
+     [
+      "Be"
+     ],
+     [
+      "Don't be",
+      "Do not be"
+     ],
+     [
+      "Bring"
+     ],
+     [
+      "Stay"
+     ],
+     [
+      "don't leave",
+      "do not leave"
+     ],
+     [
+      "call"
+     ],
+     [
+      "Let's make"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "___ the door, please. (open)",
+     "answers": [
+      "Open"
+     ]
+    },
+    {
+     "sentence": "___ your name on the paper. (write)",
+     "answers": [
+      "Write"
+     ]
+    },
+    {
+     "sentence": "___ quiet, please. (be)",
+     "answers": [
+      "Be"
+     ]
+    },
+    {
+     "sentence": "___ the window. It's cold. (close)",
+     "answers": [
+      "Close"
+     ]
+    },
+    {
+     "sentence": "___ to me! (listen)",
+     "answers": [
+      "Listen"
+     ]
+    },
+    {
+     "sentence": "___ down, please. (sit)",
+     "answers": [
+      "Sit"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ in the corridor! (not run)",
+     "answers": [
+      "Don't run",
+      "Do not run"
+     ]
+    },
+    {
+     "sentence": "___ your homework! (not forget)",
+     "answers": [
+      "Don't forget",
+      "Do not forget"
+     ]
+    },
+    {
+     "sentence": "___ late! (not be)",
+     "answers": [
+      "Don't be",
+      "Do not be"
+     ]
+    },
+    {
+     "sentence": "___ the dog. It bites. (not touch)",
+     "answers": [
+      "Don't touch",
+      "Do not touch"
+     ]
+    },
+    {
+     "sentence": "___ to the cinema tonight! (let's / go)",
+     "answers": [
+      "Let's go"
+     ]
+    },
+    {
+     "sentence": "___ a pizza! (let's / order)",
+     "answers": [
+      "Let's order"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "Turn left and then ___ straight on. (go)",
+     "answers": [
+      "go"
+     ]
+    },
+    {
+     "sentence": "___ your phone in class! (not use)",
+     "answers": [
+      "Don't use",
+      "Do not use"
+     ]
+    },
+    {
+     "sentence": "___ me your pencil, please. (give)",
+     "answers": [
+      "Give"
+     ]
+    },
+    {
+     "sentence": "___ careful – the floor is wet! (be)",
+     "answers": [
+      "Be"
+     ]
+    },
+    {
+     "sentence": "___ the words in the box. (underline)",
+     "answers": [
+      "Underline"
+     ]
+    },
+    {
+     "sentence": "___ the bus. Let's walk. (not take)",
+     "answers": [
+      "Don't take",
+      "Do not take"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ about it. It's not important. (not worry)",
+     "answers": [
+      "Don't worry",
+      "Do not worry"
+     ]
+    },
+    {
+     "sentence": "___ the eggs and the sugar. (mix)",
+     "answers": [
+      "Mix"
+     ]
+    },
+    {
+     "sentence": "___ the questions in full sentences. (answer)",
+     "answers": [
+      "Answer"
+     ]
+    },
+    {
+     "sentence": "___ argue. (let's / not)",
+     "answers": [
+      "Let's not"
+     ]
+    },
+    {
+     "sentence": "___ so loud, please! (not be)",
+     "answers": [
+      "Don't be",
+      "Do not be"
+     ]
+    },
+    {
+     "sentence": "___ the second street on the right. (take)",
+     "answers": [
+      "Take"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Mach bitte das Licht aus. → ___ the light, please.",
+     "answers": [
+      "Turn off",
+      "Switch off",
+      "Turn out"
+     ]
+    },
+    {
+     "sentence": "Lass uns zusammen lernen. → ___ together.",
+     "answers": [
+      "Let's study",
+      "Let's learn"
+     ]
+    },
+    {
+     "sentence": "Sei nicht so traurig. → ___ so sad.",
+     "answers": [
+      "Don't be",
+      "Do not be"
+     ]
+    },
+    {
+     "sentence": "Hört auf zu reden! → ___ talking!",
+     "answers": [
+      "Stop"
+     ]
+    },
+    {
+     "sentence": "Lasst uns nicht zu spät kommen. → ___ late.",
+     "answers": [
+      "Let's not be"
+     ]
+    },
+    {
+     "sentence": "Vergiss nicht, mich anzurufen. → ___ to call me.",
+     "answers": [
+      "Don't forget",
+      "Do not forget"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Nimm deinen Regenschirm mit. → ___ your umbrella.",
+     "answers": [
+      "Take"
+     ]
+    },
+    {
+     "sentence": "Hab keine Angst! → ___ afraid!",
+     "answers": [
+      "Don't be",
+      "Do not be"
+     ]
+    },
+    {
+     "sentence": "Ruf mich morgen an. → ___ me tomorrow.",
+     "answers": [
+      "Call",
+      "Phone",
+      "Ring"
+     ]
+    },
+    {
+     "sentence": "Iss nicht so schnell! → ___ so fast!",
+     "answers": [
+      "Don't eat",
+      "Do not eat"
+     ]
+    },
+    {
+     "sentence": "Geht an der Ampel nach rechts. → ___ right at the traffic lights.",
+     "answers": [
+      "Turn"
+     ]
+    },
+    {
+     "sentence": "Schreib mir bald! → ___ to me soon!",
+     "answers": [
+      "Write"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "Mach dir keine Sorgen, ich helfe dir. → ___ , I'll help you.",
+     "answers": [
+      "Don't worry",
+      "Do not worry"
+     ]
+    },
+    {
+     "sentence": "Lass uns nicht streiten. → ___ .",
+     "answers": [
+      "Let's not argue",
+      "Let's not fight"
+     ]
+    },
+    {
+     "sentence": "Seid bitte leise, das Baby schläft. → ___ , please – the baby is sleeping.",
+     "answers": [
+      "Be quiet"
+     ]
+    },
+    {
+     "sentence": "Fasst die Bilder nicht an. → ___ the pictures.",
+     "answers": [
+      "Don't touch",
+      "Do not touch"
+     ]
+    },
+    {
+     "sentence": "Lass uns um sechs treffen. → ___ at six.",
+     "answers": [
+      "Let's meet"
+     ]
+    },
+    {
+     "sentence": "Komm nicht zu spät nach Hause! → ___ home too late!",
+     "answers": [
+      "Don't come",
+      "Do not come"
+     ]
+    }
+   ]
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "___ the window, please.",
+     "options": [
+      "Opens",
+      "Open",
+      "To open"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ in the classroom!",
+     "options": [
+      "Not run",
+      "Don't to run",
+      "Don't run"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ late tomorrow!",
+     "options": [
+      "Be not",
+      "Don't be",
+      "Not be"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ go swimming!",
+     "options": [
+      "Let",
+      "Let's",
+      "Lets us"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is the most polite?",
+     "options": [
+      "Give me the salt.",
+      "Could you pass me the salt, please?",
+      "You give me the salt."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ your books, please.",
+     "options": [
+      "Close",
+      "Closes",
+      "Closing"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "___ about the test. You'll be fine.",
+     "options": [
+      "Don't worry",
+      "Worry not",
+      "Not worry"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Let's ___ a film tonight.",
+     "options": [
+      "to watch",
+      "watching",
+      "watch"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ careful with that knife!",
+     "options": [
+      "Are",
+      "Be",
+      "Being"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which is an instruction in a recipe?",
+     "options": [
+      "Cut the onions into small pieces.",
+      "I am cutting the onions.",
+      "The onions are cut."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ talk during the test.",
+     "options": [
+      "Not",
+      "Don't",
+      "Doesn't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Let's ___ waste time.",
+     "options": [
+      "don't",
+      "not",
+      "no"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

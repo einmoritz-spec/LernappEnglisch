@@ -1,0 +1,80 @@
+{
+ "title": "Britisch oder amerikanisch?",
+ "type": "match",
+ "sets": [
+  {
+   "title": "Alltag",
+   "pairs": [
+    {
+     "left": "flat",
+     "right": "apartment"
+    },
+    {
+     "left": "lift",
+     "right": "elevator"
+    },
+    {
+     "left": "holiday",
+     "right": "vacation"
+    },
+    {
+     "left": "mobile phone",
+     "right": "cell phone"
+    },
+    {
+     "left": "rubbish",
+     "right": "garbage / trash"
+    },
+    {
+     "left": "autumn",
+     "right": "fall"
+    },
+    {
+     "left": "queue",
+     "right": "line"
+    },
+    {
+     "left": "postcode",
+     "right": "zip code"
+    }
+   ]
+  },
+  {
+   "title": "Essen, Verkehr, Schule",
+   "pairs": [
+    {
+     "left": "chips",
+     "right": "French fries"
+    },
+    {
+     "left": "crisps",
+     "right": "chips"
+    },
+    {
+     "left": "biscuit",
+     "right": "cookie"
+    },
+    {
+     "left": "sweets",
+     "right": "candy"
+    },
+    {
+     "left": "underground",
+     "right": "subway"
+    },
+    {
+     "left": "petrol",
+     "right": "gas"
+    },
+    {
+     "left": "motorway",
+     "right": "highway / freeway"
+    },
+    {
+     "left": "timetable",
+     "right": "schedule"
+    }
+   ]
+  }
+ ]
+}

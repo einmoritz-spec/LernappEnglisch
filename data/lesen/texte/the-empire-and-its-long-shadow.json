@@ -1,0 +1,123 @@
+{
+ "title": "The Empire and Its Long Shadow",
+ "grade": 11,
+ "text": "At its height, shortly after the First World War, the British Empire covered about a quarter of the world's land and ruled roughly one in five people on the planet. It was, as the proud saying went, \"the empire on which the sun never sets\". Today, only fourteen small Overseas Territories remain. Yet the Empire has not simply disappeared. It lives on in the way Britain sees itself, in its cities and in some of its fiercest public debates.\n\nThe Empire was built over more than three centuries. Trading companies, above all the East India Company, made huge profits from tea, cotton, spices and sugar. In the Caribbean, sugar plantations depended on the labour of enslaved Africans; British ships transported more than three million people across the Atlantic before the slave trade was abolished in 1807. In India, Britain took control step by step until, in 1858, the Crown ruled the country directly.\n\nSupporters of the Empire claimed that Britain brought railways, schools, law and order to the world. Critics answer that the railways were built mainly to transport raw materials to the ports, that famines in India killed millions while food was still being exported, and that local people were rarely asked what they wanted.\n\nAfter 1945, Britain was exhausted by war and could no longer hold on to its colonies. India and Pakistan became independent in 1947; most African and Caribbean colonies followed in the 1950s and 1960s. Many former colonies joined the Commonwealth, a voluntary association of 56 countries that still exists today.\n\nAt the same time, people from the former colonies came to Britain to fill gaps in the labour market. The first ship to bring a large group from the Caribbean, the Empire Windrush, arrived in 1948. The \"Windrush generation\" helped to rebuild the country, worked in hospitals, factories and public transport, and changed British culture for ever – from food and music to the Notting Hill Carnival.\n\nHow should Britain remember its imperial past? In 2020, during Black Lives Matter protests, demonstrators in Bristol pulled down the statue of Edward Colston, a seventeenth-century merchant who had made his fortune from the slave trade, and threw it into the harbour. For some, this was an act of vandalism against history. For others, it was overdue: why should a city honour a slave trader? Museums, universities and even the National Trust have since begun to examine their links to slavery and colonialism – and have been both praised and attacked for doing so.\n\nThe debate shows that history is never really over. As the writer Afua Hirsch puts it, the question is not whether Britain should feel guilty, but whether it is ready to tell the whole story.",
+ "questions": [
+  {
+   "question": "How big was the British Empire at its height?",
+   "options": [
+    "About a tenth of the world's land",
+    "About a quarter of the world's land",
+    "Half of the world's land",
+    "Only parts of Europe"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What role did enslaved Africans play in the Empire?",
+   "options": [
+    "They had no role",
+    "They worked on sugar plantations in the Caribbean",
+    "They ran the East India Company",
+    "They built the railways in India"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why did Britain give up most of its colonies after 1945?",
+   "options": [
+    "The colonies were no longer profitable at all",
+    "Britain was exhausted by war and could not hold on to them",
+    "The USA bought them",
+    "The Queen decided to free them"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the text say about the Windrush generation?",
+   "options": [
+    "They stayed only for a few months",
+    "They helped to rebuild Britain and changed its culture",
+    "They were all soldiers",
+    "They came from India"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the example of the Colston statue show?",
+   "options": [
+    "Everybody in Britain agrees about the past",
+    "The imperial past still causes strong public debates",
+    "Statues are no longer important",
+    "Bristol has no connection to the slave trade"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Britain still rules about a quarter of the world today.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The slave trade was abolished in 1807.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "India became independent in 1947.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The Commonwealth has 56 member states.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The Empire Windrush arrived in 1958.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The National Trust refused to examine its links to slavery.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Outline the arguments for and against the claim that the Empire brought progress.",
+   "sample": "Supporters say that Britain brought railways, schools, law and order to its colonies. Critics argue that the railways mainly served to transport raw materials to the ports, that millions died in famines while food was exported and that local people had no say in how they were ruled."
+  },
+  {
+   "question": "Discuss whether statues like the one of Edward Colston should be removed.",
+   "sample": "On the one hand, removing statues may look like erasing history, and the decision should be made democratically, not by a crowd. On the other hand, a statue is not a history book but a sign of honour, and it is hard to justify honouring a man who made money from human suffering. In my view, such statues belong in museums, where they can be shown together with the whole story."
+  }
+ ]
+}

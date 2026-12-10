@@ -1,0 +1,16 @@
+{
+ "title": "Schwimmbad-Regeln erklären",
+ "grade": 6,
+ "germanText": "Freibad Sonnenwiese – Badeordnung (Auszug)\n\nÖffnungszeiten: täglich 9–20 Uhr, bei Gewitter wird das Bad geschlossen.\nEintritt: Kinder bis 14 Jahre 2 €, Erwachsene 4 €.\nKinder unter 10 Jahren nur in Begleitung eines Erwachsenen.\nVor dem Baden bitte duschen.\nSpringen vom 5-Meter-Turm nur, wenn der Bademeister es erlaubt.\nGlasflaschen sind verboten.\nKiosk mit Pommes, Eis und Getränken am Eingang.",
+ "prompt": "You are at the outdoor swimming pool with your Irish friend Liam (11) and his sister Aoife (8). Their parents are not with you. Explain the most important rules and information to Liam in English.",
+ "wordCount": "ca. 70 Wörter",
+ "timeLimit": "ca. 15 Minuten",
+ "sampleSolution": "Look, Liam, these are the rules. The pool is open every day from 9 am to 8 pm, but it closes when there's a thunderstorm. Tickets for kids under 14 cost two euros. Children under ten must come with an adult – so I'll be responsible for Aoife, okay? We have to have a shower before we swim, and you can only jump from the five-metre tower when the lifeguard says it's okay. Glass bottles aren't allowed. But there's a kiosk with chips and ice cream at the entrance!",
+ "checklist": [
+  "Öffnungszeiten und Gewitterregel?",
+  "Preis für Kinder?",
+  "Regel für Kinder unter 10 – passend zur Situation erklärt?",
+  "Weitere wichtige Regeln?",
+  "Nicht Wort für Wort übersetzt?"
+ ]
+}

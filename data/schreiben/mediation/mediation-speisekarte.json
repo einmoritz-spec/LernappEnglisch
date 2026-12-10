@@ -1,0 +1,16 @@
+{
+ "title": "Speisekarte für Gäste erklären",
+ "grade": 5,
+ "germanText": "Gasthaus „Zur Linde“ – Mittagskarte\n\nTagessuppe: Kartoffelsuppe mit Würstchen – 4,50 €\nSchnitzel mit Pommes und Salat – 9,90 €\nGemüselasagne (vegetarisch) – 8,50 €\nKinderteller: Fischstäbchen mit Kartoffelbrei – 5,90 €\nApfelstrudel mit Vanilleeis – 4,20 €\n\nAlle Gerichte auch zum Mitnehmen. Montag Ruhetag.",
+ "prompt": "Your English friend Emily and her family are visiting you. They want to have lunch at this restaurant, but they don't speak German. Emily is a vegetarian, and her little brother Ben loves fish. Tell Emily in English what is on the menu and what she and Ben could eat. (Du musst nicht alles übersetzen.)",
+ "wordCount": "ca. 60 Wörter",
+ "timeLimit": "ca. 15 Minuten",
+ "sampleSolution": "Hi Emily, here is the menu. There's potato soup with sausages, schnitzel with chips and salad, and a vegetable lasagne – that one is vegetarian, so it's perfect for you. It costs €8.50. For Ben, there's a children's meal with fish fingers and mashed potatoes for €5.90. And for dessert there's apple strudel with vanilla ice cream! Oh, and the restaurant is closed on Mondays.",
+ "checklist": [
+  "Nur das Wichtige übertragen, nicht Wort für Wort?",
+  "Vegetarisches Gericht für Emily genannt?",
+  "Fischgericht für Ben genannt?",
+  "Preise oder Ruhetag erwähnt?",
+  "Freundlicher, passender Ton?"
+ ]
+}

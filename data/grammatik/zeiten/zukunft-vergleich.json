@@ -1,0 +1,533 @@
+{
+ "id": "zukunft-vergleich",
+ "title": "Zukunftsformen im Vergleich",
+ "grade": 9,
+ "explanation": "zukunft-vergleich.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "Weekend Plans",
+    "text": "On Saturday I ___ my cousin at the station. Her train ___ Leipzig at ten. Then we ___ visit the zoo – we decided that last week. – Oh, you haven't got a ticket yet? No problem, I ___ book one for you now.",
+    "blanks": [
+     [
+      "'m meeting",
+      "am meeting"
+     ],
+     [
+      "leaves"
+     ],
+     [
+      "'re going to",
+      "are going to"
+     ],
+     [
+      "'ll",
+      "will"
+     ]
+    ],
+    "words": [
+     "'m meeting",
+     "leaves",
+     "'re going to",
+     "'ll",
+     "will leaving",
+     "'m going"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "A Busy Week",
+    "text": "On Monday I ___ (go – fest verabredet) to the dentist at four. My English course ___ (start – Kursplan) on Tuesday at 9.30. I think it ___ (be – Vermutung) difficult. On Wednesday I ___ (clean – Absicht) my room. Look at the sky – it ___ (snow – sichtbares Anzeichen)! I'll text you as soon as I ___ (get) home.",
+    "blanks": [
+     [
+      "'m going",
+      "am going"
+     ],
+     [
+      "starts"
+     ],
+     [
+      "will be"
+     ],
+     [
+      "'m going to clean",
+      "am going to clean"
+     ],
+     [
+      "'s going to snow",
+      "is going to snow"
+     ],
+     [
+      "get"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Exams Are Coming",
+    "text": "By the end of May, I ___ (finish) all my exams. This time next month I ___ (travel) around Scotland with my friends. We ___ (leave – Tickets gebucht) on 3 June. Our ferry ___ (depart – Fahrplan) from Aberdeen at 6 pm. I'm sure we ___ (have – Vermutung) a great time. If it ___ (rain), we'll go to the pubs and listen to music!",
+    "blanks": [
+     [
+      "'ll have finished",
+      "will have finished"
+     ],
+     [
+      "'ll be travelling",
+      "will be travelling",
+      "'ll be traveling",
+      "will be traveling"
+     ],
+     [
+      "'re leaving",
+      "are leaving"
+     ],
+     [
+      "departs"
+     ],
+     [
+      "'ll have",
+      "will have"
+     ],
+     [
+      "rains"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "\"It's cold in here.\" – \"I ___ the window.\" (close – spontan)",
+     "answers": [
+      "'ll close",
+      "will close"
+     ]
+    },
+    {
+     "sentence": "I ___ a new bike next week. I've saved enough money. (buy – Plan)",
+     "answers": [
+      "'m going to buy",
+      "am going to buy"
+     ]
+    },
+    {
+     "sentence": "The bus ___ at 8.05. (leave – Fahrplan)",
+     "answers": [
+      "leaves"
+     ]
+    },
+    {
+     "sentence": "I ___ my grandma on Sunday. We arranged it yesterday. (visit – Verabredung)",
+     "answers": [
+      "'m visiting",
+      "am visiting"
+     ]
+    },
+    {
+     "sentence": "I think Germany ___ the match. (win – Vermutung)",
+     "answers": [
+      "will win",
+      "'ll win"
+     ]
+    },
+    {
+     "sentence": "Look out! You ___ ! (fall – sichtbares Anzeichen)",
+     "answers": [
+      "'re going to fall",
+      "are going to fall"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The film ___ at 8 pm. (begin – Programm)",
+     "answers": [
+      "begins"
+     ]
+    },
+    {
+     "sentence": "Don't worry, I ___ anybody. (not tell – Versprechen)",
+     "answers": [
+      "won't tell",
+      "will not tell"
+     ]
+    },
+    {
+     "sentence": "We ___ a party on Saturday. Everyone is invited! (have – organisiert)",
+     "answers": [
+      "'re having",
+      "are having"
+     ]
+    },
+    {
+     "sentence": "She ___ a doctor when she grows up. (be – Absicht)",
+     "answers": [
+      "'s going to be",
+      "is going to be"
+     ]
+    },
+    {
+     "sentence": "I'll call you when I ___ home. (get)",
+     "answers": [
+      "get"
+     ]
+    },
+    {
+     "sentence": "Our plane ___ at 6.30 tomorrow morning. (land – Flugplan)",
+     "answers": [
+      "lands"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "\"I've got a headache.\" – \"Wait, I ___ you an aspirin.\" (get)",
+     "answers": [
+      "'ll get",
+      "will get"
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ after school? (do – Plan)",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "going to do"
+      ]
+     ]
+    },
+    {
+     "sentence": "Hurry up! The concert ___ in ten minutes. (start)",
+     "answers": [
+      "starts"
+     ]
+    },
+    {
+     "sentence": "I ___ tennis with Ben at five. It's in my diary. (play)",
+     "answers": [
+      "'m playing",
+      "am playing"
+     ]
+    },
+    {
+     "sentence": "In 2050, people ___ in flying cars. (probably / travel)",
+     "answers": [
+      "will probably travel"
+     ]
+    },
+    {
+     "sentence": "He has bought paint. He ___ his room. (paint)",
+     "answers": [
+      "'s going to paint",
+      "is going to paint"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If you ___ , you'll miss the bus. (not hurry)",
+     "answers": [
+      "don't hurry",
+      "do not hurry"
+     ]
+    },
+    {
+     "sentence": "Before you ___ , turn off the lights. (leave)",
+     "answers": [
+      "leave"
+     ]
+    },
+    {
+     "sentence": "This time tomorrow, I ___ my driving test. (take)",
+     "answers": [
+      "'ll be taking",
+      "will be taking"
+     ]
+    },
+    {
+     "sentence": "By 2030, scientists ___ a cure. (find)",
+     "answers": [
+      "will have found",
+      "'ll have found"
+     ]
+    },
+    {
+     "sentence": "The shop ___ at 9 on Saturdays. (open)",
+     "answers": [
+      "opens"
+     ]
+    },
+    {
+     "sentence": "I promise I ___ late again. (not be)",
+     "answers": [
+      "won't be",
+      "will not be"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Ich treffe mich heute Abend mit Anna. (verabredet) → I ___ Anna tonight.",
+     "answers": [
+      "'m meeting",
+      "am meeting"
+     ]
+    },
+    {
+     "sentence": "Ich glaube, es wird morgen regnen. → I think it ___ tomorrow.",
+     "answers": [
+      "will rain",
+      "'ll rain"
+     ]
+    },
+    {
+     "sentence": "Der Zug fährt um 9 Uhr ab. → The train ___ at 9 o'clock.",
+     "answers": [
+      "leaves",
+      "departs"
+     ]
+    },
+    {
+     "sentence": "Ich werde Medizin studieren. (fester Plan) → I ___ medicine.",
+     "answers": [
+      "'m going to study",
+      "am going to study"
+     ]
+    },
+    {
+     "sentence": "Ich helfe dir! (spontan) → I ___ you!",
+     "answers": [
+      "'ll help",
+      "will help"
+     ]
+    },
+    {
+     "sentence": "Ruf mich an, sobald du ankommst. → Call me as soon as you ___ .",
+     "answers": [
+      "arrive"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Morgen um diese Zeit sitze ich im Flugzeug. → This time tomorrow I ___ on the plane.",
+     "answers": [
+      "'ll be sitting",
+      "will be sitting"
+     ]
+    },
+    {
+     "sentence": "Bis Juli werde ich 200 Seiten gelesen haben. → By July I ___ 200 pages.",
+     "answers": [
+      "'ll have read",
+      "will have read"
+     ]
+    },
+    {
+     "sentence": "Pass auf, das Glas fällt gleich runter! → Careful, the glass ___ !",
+     "answers": [
+      "'s going to fall",
+      "is going to fall"
+     ]
+    },
+    {
+     "sentence": "Wir fliegen nächsten Montag nach Dublin. (gebucht) → We ___ to Dublin next Monday.",
+     "answers": [
+      "'re flying",
+      "are flying"
+     ]
+    },
+    {
+     "sentence": "Ich werde es niemandem verraten. → I ___ anyone.",
+     "answers": [
+      "won't tell",
+      "will not tell"
+     ]
+    },
+    {
+     "sentence": "Wenn es morgen schneit, bleiben wir zu Hause. → If it ___ tomorrow, we'll stay at home.",
+     "answers": [
+      "snows"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "Korrigiere: I will meet my friends at 7, we arranged it on Monday. → ___",
+     "answers": [
+      "I'm meeting my friends at 7, we arranged it on Monday.",
+      "I am meeting my friends at 7, we arranged it on Monday."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: When I will be older, I will travel the world. → ___",
+     "answers": [
+      "When I am older, I will travel the world.",
+      "When I'm older, I'll travel the world.",
+      "When I'm older, I will travel the world.",
+      "When I am older, I'll travel the world."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: The lesson will start at 8 every Monday. → ___",
+     "answers": [
+      "The lesson starts at 8 every Monday."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: \"The doorbell is ringing!\" – \"I'm going to open it.\" → ___",
+     "answers": [
+      "\"The doorbell is ringing!\" – \"I'll open it.\"",
+      "\"The doorbell is ringing!\" – \"I will open it.\""
+     ]
+    },
+    {
+     "sentence": "Korrigiere: By the time you arrive, we will finish dinner. → ___",
+     "answers": [
+      "By the time you arrive, we will have finished dinner.",
+      "By the time you arrive, we'll have finished dinner."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: Look at that car! It will crash! → ___",
+     "answers": [
+      "Look at that car! It's going to crash!",
+      "Look at that car! It is going to crash!"
+     ]
+    }
+   ]
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "\"There's someone at the door.\" – \"I ___ .\"",
+     "options": [
+      "'m going to go",
+      "'ll go",
+      "go"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ my aunt tomorrow. I've already bought the train ticket.",
+     "options": [
+      "will visit",
+      "'m visiting",
+      "visit"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The museum ___ at 10 am.",
+     "options": [
+      "is opening",
+      "will be open to",
+      "opens"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Look at the dark clouds! It ___ .",
+     "options": [
+      "will rain",
+      "'s going to rain",
+      "rains"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I think robots ___ many jobs in the future.",
+     "options": [
+      "will do",
+      "are doing",
+      "do"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I'll text you as soon as I ___ .",
+     "options": [
+      "will arrive",
+      "arrive",
+      "am going to arrive"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "This time next week we ___ on the beach.",
+     "options": [
+      "will lie",
+      "will be lying",
+      "lie"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "By 2035, I ___ university.",
+     "options": [
+      "will finish",
+      "will have finished",
+      "finish"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ a vet. She has always wanted to work with animals.",
+     "options": [
+      "will be",
+      "is going to be",
+      "is being"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence expresses a promise?",
+     "options": [
+      "I'm going to study tonight.",
+      "I'll never lie to you again.",
+      "The lesson starts at 8."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ a barbecue on Saturday – do you want to come?",
+     "options": [
+      "are having",
+      "will have had",
+      "have"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "If you ___ me, I'll help you.",
+     "options": [
+      "will call",
+      "call",
+      "are going to call"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "title": "Erzählperspektive erkennen",
+ "type": "mc",
+ "instruction": "Lies den Ausschnitt und bestimme die Erzählperspektive.",
+ "sets": [
+  {
+   "title": "Wer erzählt?",
+   "items": [
+    {
+     "question": "\"I didn't want to go to the party, but Mum said I needed to get out more. So there I was, standing in the corner with a glass of warm lemonade.\" – Who tells the story?",
+     "options": [
+      "first-person narrator",
+      "third-person limited narrator",
+      "omniscient narrator"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"Tom walked into the room. He wondered whether anyone had noticed his new haircut. Probably not, he thought.\" – Who tells the story?",
+     "options": [
+      "first-person narrator",
+      "third-person limited narrator",
+      "omniscient narrator"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"Mrs Hill thought the boy was rude. The boy, however, was only terrified, and the dog, which nobody had noticed, was quietly eating the cake.\" – Who tells the story?",
+     "options": [
+      "first-person narrator",
+      "third-person limited narrator",
+      "omniscient narrator"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "\"She looked at the letter for a long time. What if he never came back? She couldn't bear the thought.\" – Who tells the story?",
+     "options": [
+      "first-person narrator",
+      "third-person limited narrator",
+      "omniscient narrator"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"Little did the villagers know that this would be the last peaceful summer for many years.\" – Who tells the story?",
+     "options": [
+      "first-person narrator",
+      "third-person limited narrator",
+      "omniscient narrator"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "\"My grandfather never talked about the war. I only found out the truth after his funeral.\" – Who tells the story?",
+     "options": [
+      "first-person narrator",
+      "third-person limited narrator",
+      "omniscient narrator"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Welche Wirkung?",
+   "items": [
+    {
+     "question": "What is a typical effect of a first-person narrator?",
+     "options": [
+      "The story seems objective and complete",
+      "The story seems personal, but the reader only sees one subjective view",
+      "The reader knows the thoughts of all characters"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "What is a typical effect of an omniscient narrator?",
+     "options": [
+      "The reader has an overview and may know more than the characters",
+      "The reader is as confused as the main character",
+      "There is no narrator at all"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Why might an author choose a third-person limited narrator for a mystery story?",
+     "options": [
+      "So that the reader knows the solution from the start",
+      "So that the reader shares the main character's limited knowledge and suspense grows",
+      "Because it is shorter"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "What is an \"unreliable narrator\"?",
+     "options": [
+      "A narrator who cannot write well",
+      "A narrator whose account the reader cannot fully trust",
+      "A narrator who appears only at the end"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

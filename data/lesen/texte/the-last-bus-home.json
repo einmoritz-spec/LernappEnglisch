@@ -1,0 +1,123 @@
+{
+ "title": "The Last Bus Home",
+ "grade": 12,
+ "text": "The bus to Ballymore only ran twice a day now. Ciara knew the timetable by heart: 7.40 in the morning, 5.15 in the evening. If you missed the evening bus, you walked eleven kilometres or you stayed in town. Tonight, for the first time, she would not be on it.\n\nShe sat on her suitcase at the bus stop outside the old creamery, which had closed when she was six. Across the road was the shop where Mrs Doyle had sold bread, stamps, fishing hooks and gossip for forty years. Its windows were covered with newspaper now. The school had closed two years ago; the younger children were driven to town in a minibus that smelled of wet coats. Of the fourteen pupils in her class, only three still lived in the village.\n\n\"You'll be back,\" her father had said that morning, without looking at her. He had been saying it all summer, like a prayer. He had said it to her brother Seán, too, four years ago, when Seán left for Dublin, and then for Sydney. Seán came home every second Christmas now, with a suntan and an accent that made their mother laugh and cry at the same time.\n\nCiara had a place at university in Galway to study marine biology. She had wanted it more than anything. She had imagined the lecture halls, the friends she would make, the cinema, the cafés where nobody knew who her grandfather had been or what had happened at the parish disco in 2019. And yet, now that the moment had come, she found herself looking at everything as if she had to remember it for an exam: the grey stone wall with the yellow lichen, the smell of turf smoke, the way the clouds sat on the top of the hill like a hat.\n\nAt 5.14 her mother's car came round the corner. Her mother got out, but she did not say anything. She just put a paper bag into Ciara's hands. Inside were four of her brown scones, still warm, wrapped in a tea towel.\n\n\"There's no proper bread in the city,\" her mother said.\n\n\"Mam, there's a bakery on every corner in Galway.\"\n\n\"Not proper bread.\"\n\nThe bus appeared at the end of the road, its headlights on although it was still light. Ciara stood up. She wanted to say something important, something that would make leaving all right, but all she could think of was the timetable.\n\n\"Seven forty and five fifteen,\" she said.\n\nHer mother smiled for the first time that day. \"We'll be here,\" she said.\n\nFrom the back window, Ciara watched the village grow smaller until the bend in the road swallowed it, and only the hill was left, with its cloud on top, exactly where it had always been.",
+ "questions": [
+  {
+   "question": "What does the bus timetable tell us about Ballymore?",
+   "options": [
+    "It is a busy town",
+    "It is a small, isolated village with poor transport",
+    "It has a train station",
+    "Nobody lives there any more"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which details show that the village is declining?",
+   "options": [
+    "A new school and a new shop",
+    "The closed creamery, shop and school",
+    "More and more tourists",
+    "A growing population"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does the father keep saying \"You'll be back\"?",
+   "options": [
+    "He is sure she will fail",
+    "He hopes she will return but fears she won't, like her brother",
+    "He wants her to stay in Galway",
+    "He is angry with her"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do the scones symbolise?",
+   "options": [
+    "Her mother's criticism of the city",
+    "Home, care and love that she takes with her",
+    "Her mother's job as a baker",
+    "Hunger in the village"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the final image of the hill suggest?",
+   "options": [
+    "The village will disappear",
+    "Home stays the same while Ciara's life changes",
+    "Ciara will never come back",
+    "The weather will change"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Ciara is going to study marine biology in Galway.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The village school is still open.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Ciara's brother now lives in Sydney.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Ciara's father drives her to the bus stop.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Her mother gives her scones.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Ciara has a boyfriend in Galway.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Analyse how the author presents Ciara's mixed feelings about leaving.",
+   "sample": "Ciara is excited about university and the anonymity of the city, which is shown by the list of things she has imagined – lecture halls, friends, cafés. At the same time, she looks at the village \"as if she had to remember it for an exam\", which reveals her sadness and fear of losing her home. The repetition of the timetable shows that she cannot put her feelings into words and clings to something familiar."
+  },
+  {
+   "question": "Discuss what could be done to keep young people in rural areas.",
+   "sample": "To keep young people in the countryside, rural areas need good public transport, fast internet, schools, doctors and affordable housing. Remote work could allow people to live in villages while working for city companies, and universities could open smaller branches in regional towns. However, many young people want to experience city life, and that is natural. The aim should be that they have a real choice to come back."
+  }
+ ]
+}

@@ -217,6 +217,19 @@
         "mehr": 3
        },
        "n": 16
+      },
+      {
+       "id": "zukunft-vergleich",
+       "title": "Zukunftsformen im Vergleich",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/zeiten/zukunft-vergleich.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
       }
      ]
     },
@@ -309,6 +322,19 @@
        "n": 14
       },
       {
+       "id": "artikel-plural",
+       "title": "Artikel und Plural – a, an, the",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/satzbau/artikel-plural.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
+      {
        "id": "adjektive",
        "title": "Adjektive & Vergleiche",
        "grade": 6,
@@ -393,6 +419,19 @@
        "n": 14
       },
       {
+       "id": "relativsaetze-defining",
+       "title": "Relativsätze – defining, non-defining, contact clauses",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/satzbau/relativsaetze-defining.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
+      {
        "id": "emphasis-inversion",
        "title": "Emphasis und Inversion – Betonen und gehobener Stil",
        "grade": 10,
@@ -412,6 +451,19 @@
      "id": "strukturen",
      "title": "Verben & Strukturen",
      "entries": [
+      {
+       "id": "imperativ",
+       "title": "Imperativ – Aufforderungen",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/strukturen/imperativ.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2
+       },
+       "n": 12
+      },
       {
        "id": "modalverben",
        "title": "Modalverben",
@@ -765,6 +817,14 @@
        "n": 2
       },
       {
+       "id": "filmanalyse-wortschatz",
+       "title": "Film Analysis",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/filmanalyse-wortschatz.json",
+       "n": 2
+      },
+      {
        "id": "great-britain",
        "title": "Great Britain – Gesellschaft & Geschichte",
        "grade": 11,
@@ -786,6 +846,14 @@
        "grade": 11,
        "type": "vocab",
        "file": "wortschatz/themen/textanalyse.json",
+       "n": 2
+      },
+      {
+       "id": "human-experience",
+       "title": "The Human Experience",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/human-experience.json",
        "n": 2
       },
       {
@@ -814,6 +882,24 @@
         "multiple-choice": 2
        },
        "n": 12
+      },
+      {
+       "id": "britisch-amerikanisch",
+       "title": "Britisch oder amerikanisch?",
+       "grade": 7,
+       "type": "exercise",
+       "format": "match",
+       "file": "wortschatz/wortarbeit/britisch-amerikanisch.json",
+       "n": 2
+      },
+      {
+       "id": "britisch-amerikanisch-schreibung",
+       "title": "Schreibweise: BE oder AE?",
+       "grade": 8,
+       "type": "exercise",
+       "format": "sort",
+       "file": "wortschatz/wortarbeit/britisch-amerikanisch-schreibung.json",
+       "n": 1
       },
       {
        "id": "signalwoerter",
@@ -1202,6 +1288,54 @@
        "n": 2
       },
       {
+       "id": "elizabeth-i-the-queen-who-made-england-great",
+       "title": "Elizabeth I – The Queen Who Made England Great?",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/elizabeth-i-the-queen-who-made-england-great.json",
+       "n": 2
+      },
+      {
+       "id": "the-empire-and-its-long-shadow",
+       "title": "The Empire and Its Long Shadow",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/the-empire-and-its-long-shadow.json",
+       "n": 2
+      },
+      {
+       "id": "wales-a-language-comes-back-to-life",
+       "title": "Wales – A Language Comes Back to Life",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/wales-a-language-comes-back-to-life.json",
+       "n": 2
+      },
+      {
+       "id": "northern-ireland-behind-the-peace-walls",
+       "title": "Northern Ireland – Behind the Peace Walls",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/northern-ireland-behind-the-peace-walls.json",
+       "n": 2
+      },
+      {
+       "id": "freedoms-long-road-slavery-and-the-civil-war",
+       "title": "Freedom's Long Road – Slavery and the Civil War",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/freedoms-long-road-slavery-and-the-civil-war.json",
+       "n": 2
+      },
+      {
+       "id": "1968-the-year-america-came-apart",
+       "title": "1968 – The Year America Came Apart",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/1968-the-year-america-came-apart.json",
+       "n": 2
+      },
+      {
        "id": "conformity-and-rebellion-the-uniform",
        "title": "Conformity and Rebellion: The Uniform",
        "grade": 12,
@@ -1216,6 +1350,129 @@
        "type": "text",
        "file": "lesen/texte/is-school-preparing-us-for-life.json",
        "n": 2
+      },
+      {
+       "id": "the-generation-gap-do-parents-still-understand-their-children",
+       "title": "The Generation Gap – Do Parents Still Understand Their Children?",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/the-generation-gap-do-parents-still-understand-their-children.json",
+       "n": 2
+      },
+      {
+       "id": "same-city-different-worlds",
+       "title": "Same City, Different Worlds",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/same-city-different-worlds.json",
+       "n": 2
+      },
+      {
+       "id": "the-last-bus-home",
+       "title": "The Last Bus Home",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/the-last-bus-home.json",
+       "n": 2
+      },
+      {
+       "id": "who-pays-for-our-coffee-the-north-south-divide",
+       "title": "Who Pays for Our Coffee? The North–South Divide",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/who-pays-for-our-coffee-the-north-south-divide.json",
+       "n": 2
+      },
+      {
+       "id": "designer-babies-should-we-edit-our-genes",
+       "title": "Designer Babies – Should We Edit Our Genes?",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/designer-babies-should-we-edit-our-genes.json",
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "literatur",
+     "title": "Literatur & Film",
+     "entries": [
+      {
+       "id": "fachbegriffe",
+       "title": "Literarische Fachbegriffe",
+       "type": "guide",
+       "file": "lesen/literatur/fachbegriffe.html"
+      },
+      {
+       "id": "film",
+       "title": "Filmanalyse – Fachbegriffe",
+       "type": "guide",
+       "file": "lesen/literatur/film.html"
+      },
+      {
+       "id": "ganzschrift",
+       "title": "Eine Ganzschrift lesen",
+       "type": "guide",
+       "file": "lesen/literatur/ganzschrift.html"
+      },
+      {
+       "id": "gedicht-analysieren",
+       "title": "Gedicht analysieren – Morning Train",
+       "grade": 10,
+       "type": "open",
+       "file": "lesen/literatur/gedicht-analysieren.json",
+       "n": 1
+      },
+      {
+       "id": "kurzgeschichte-analysieren",
+       "title": "Kurzgeschichte analysieren – Seat 14B",
+       "grade": 10,
+       "type": "open",
+       "file": "lesen/literatur/kurzgeschichte-analysieren.json",
+       "n": 1
+      },
+      {
+       "id": "erzaehlperspektive",
+       "title": "Erzählperspektive erkennen",
+       "grade": 10,
+       "type": "exercise",
+       "format": "mc",
+       "file": "lesen/literatur/erzaehlperspektive.json",
+       "n": 2
+      },
+      {
+       "id": "film-fachbegriffe",
+       "title": "Film-Fachbegriffe",
+       "grade": 10,
+       "type": "exercise",
+       "format": "mc",
+       "file": "lesen/literatur/film-fachbegriffe.json",
+       "n": 2
+      },
+      {
+       "id": "gattungen-sortieren",
+       "title": "Lyrik, Drama oder Erzählung?",
+       "grade": 10,
+       "type": "exercise",
+       "format": "sort",
+       "file": "lesen/literatur/gattungen-sortieren.json",
+       "n": 1
+      },
+      {
+       "id": "dramenszene-analysieren",
+       "title": "Dramenszene analysieren – Friday at the Crown",
+       "grade": 11,
+       "type": "open",
+       "file": "lesen/literatur/dramenszene-analysieren.json",
+       "n": 1
+      },
+      {
+       "id": "filmszene-analysieren",
+       "title": "Filmszene analysieren – The Last Train",
+       "grade": 11,
+       "type": "open",
+       "file": "lesen/literatur/filmszene-analysieren.json",
+       "n": 1
       }
      ]
     },
@@ -1436,6 +1693,22 @@
        "n": 3
       },
       {
+       "id": "radio-feature-the-windrush-generation",
+       "title": "Radio Feature: The Windrush Generation",
+       "grade": 11,
+       "type": "text",
+       "file": "hoeren/texte/radio-feature-the-windrush-generation.json",
+       "n": 3
+      },
+      {
+       "id": "interview-the-american-dream-at-ellis-island",
+       "title": "Interview: The American Dream at Ellis Island",
+       "grade": 11,
+       "type": "text",
+       "file": "hoeren/texte/interview-the-american-dream-at-ellis-island.json",
+       "n": 3
+      },
+      {
        "id": "debate-should-robots-pay-taxes",
        "title": "Debate: Should Robots Pay Taxes?",
        "grade": 12,
@@ -1449,6 +1722,30 @@
        "grade": 12,
        "type": "text",
        "file": "hoeren/texte/interview-choosing-a-path-after-school.json",
+       "n": 3
+      },
+      {
+       "id": "debate-who-decides-your-future-you-or-your-parents",
+       "title": "Debate: Who Decides Your Future – You or Your Parents?",
+       "grade": 12,
+       "type": "text",
+       "file": "hoeren/texte/debate-who-decides-your-future-you-or-your-parents.json",
+       "n": 3
+      },
+      {
+       "id": "report-megacities-life-in-the-urban-century",
+       "title": "Report: Megacities – Life in the Urban Century",
+       "grade": 12,
+       "type": "text",
+       "file": "hoeren/texte/report-megacities-life-in-the-urban-century.json",
+       "n": 3
+      },
+      {
+       "id": "podcast-the-hidden-cost-of-your-smartphone",
+       "title": "Podcast: The Hidden Cost of Your Smartphone",
+       "grade": 12,
+       "type": "text",
+       "file": "hoeren/texte/podcast-the-hidden-cost-of-your-smartphone.json",
        "n": 3
       }
      ]
@@ -1611,6 +1908,48 @@
      "title": "Aussprache",
      "entries": [
       {
+       "id": "lautschrift",
+       "title": "Lautschrift – die wichtigsten Zeichen",
+       "type": "guide",
+       "file": "hoeren/aussprache/lautschrift.html"
+      },
+      {
+       "id": "lautschrift-lesen",
+       "title": "Lautschrift lesen",
+       "grade": 5,
+       "type": "exercise",
+       "format": "match",
+       "file": "hoeren/aussprache/lautschrift-lesen.json",
+       "n": 2
+      },
+      {
+       "id": "stumme-buchstaben",
+       "title": "Stumme Buchstaben",
+       "grade": 6,
+       "type": "exercise",
+       "format": "mc",
+       "file": "hoeren/aussprache/stumme-buchstaben.json",
+       "n": 1
+      },
+      {
+       "id": "wortbetonung",
+       "title": "Wortbetonung",
+       "grade": 7,
+       "type": "exercise",
+       "format": "mc",
+       "file": "hoeren/aussprache/wortbetonung.json",
+       "n": 2
+      },
+      {
+       "id": "intonation",
+       "title": "Intonation – Satzmelodie",
+       "grade": 7,
+       "type": "exercise",
+       "format": "mc",
+       "file": "hoeren/aussprache/intonation.json",
+       "n": 2
+      },
+      {
        "id": "kurzer-vs-langer-vokal",
        "title": "Kurzer vs. langer Vokal",
        "type": "exercise",
@@ -1729,6 +2068,86 @@
        "file": "schreiben/werkstatt/stilmittel.html"
       },
       {
+       "id": "postkarte",
+       "title": "Postcard – eine Urlaubskarte schreiben",
+       "grade": 5,
+       "type": "open",
+       "file": "schreiben/werkstatt/postkarte.json",
+       "n": 1
+      },
+      {
+       "id": "einladung",
+       "title": "Invitation – eine Einladung schreiben",
+       "grade": 5,
+       "type": "open",
+       "file": "schreiben/werkstatt/einladung.json",
+       "n": 1
+      },
+      {
+       "id": "personenbeschreibung",
+       "title": "Describing a person – Steckbrief und Personenbeschreibung",
+       "grade": 5,
+       "type": "open",
+       "file": "schreiben/werkstatt/personenbeschreibung.json",
+       "n": 1
+      },
+      {
+       "id": "wegbeschreibung",
+       "title": "Giving directions – den Weg beschreiben",
+       "grade": 6,
+       "type": "open",
+       "file": "schreiben/werkstatt/wegbeschreibung.json",
+       "n": 1
+      },
+      {
+       "id": "bildgeschichte",
+       "title": "Picture story – eine Bildgeschichte erzählen",
+       "grade": 6,
+       "type": "open",
+       "file": "schreiben/werkstatt/bildgeschichte.json",
+       "n": 1
+      },
+      {
+       "id": "erlebnisbericht",
+       "title": "Erlebnisbericht – über ein Erlebnis berichten",
+       "grade": 6,
+       "type": "open",
+       "file": "schreiben/werkstatt/erlebnisbericht.json",
+       "n": 1
+      },
+      {
+       "id": "dialog-schreiben",
+       "title": "Dialog schreiben – ein Gespräch gestalten",
+       "grade": 7,
+       "type": "open",
+       "file": "schreiben/werkstatt/dialog-schreiben.json",
+       "n": 1
+      },
+      {
+       "id": "tagebucheintrag-7",
+       "title": "Diary entry – einen Tagebucheintrag schreiben",
+       "grade": 7,
+       "type": "open",
+       "file": "schreiben/werkstatt/tagebucheintrag-7.json",
+       "n": 1
+      },
+      {
+       "id": "bericht-schulzeitung",
+       "title": "Report – einen Bericht für die Schülerzeitung schreiben",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/werkstatt/bericht-schulzeitung.json",
+       "n": 1
+      },
+      {
+       "id": "bildbeschreibung",
+       "title": "Describing a picture – ein Bild beschreiben",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/werkstatt/bildbeschreibung.json",
+       "n": 1
+      },
+      {
        "id": "summary",
        "title": "Summary – einen Text zusammenfassen",
        "grade": 9,
@@ -1750,6 +2169,14 @@
        "grade": 9,
        "type": "open",
        "file": "schreiben/werkstatt/formal-enquiry.json",
+       "n": 1
+      },
+      {
+       "id": "application-cv",
+       "title": "Bewerbung mit Lebenslauf (CV)",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/werkstatt/application-cv.json",
        "n": 1
       },
       {
@@ -1825,14 +2252,6 @@
        "n": 1
       },
       {
-       "id": "application-cv",
-       "title": "Bewerbung mit Lebenslauf (CV)",
-       "grade": 11,
-       "type": "open",
-       "file": "schreiben/werkstatt/application-cv.json",
-       "n": 1
-      },
-      {
        "id": "text-transformation",
        "title": "Text umgestalten – Perspektive wechseln",
        "grade": 12,
@@ -1854,6 +2273,22 @@
      "id": "mediation",
      "title": "Mediation",
      "entries": [
+      {
+       "id": "mediation-speisekarte",
+       "title": "Speisekarte für Gäste erklären",
+       "grade": 5,
+       "type": "open",
+       "file": "schreiben/mediation/mediation-speisekarte.json",
+       "n": 1
+      },
+      {
+       "id": "mediation-schwimmbad",
+       "title": "Schwimmbad-Regeln erklären",
+       "grade": 6,
+       "type": "open",
+       "file": "schreiben/mediation/mediation-schwimmbad.json",
+       "n": 1
+      },
       {
        "id": "elternbrief-zusammenfassen",
        "title": "Elternbrief zusammenfassen",
@@ -2238,6 +2673,66 @@
        "type": "exam",
        "mode": "vocab",
        "n": 1
+      }
+     ]
+    },
+    {
+     "id": "lerntechniken",
+     "title": "Lerntechniken",
+     "entries": [
+      {
+       "id": "notizen",
+       "title": "Notizen machen – note-taking",
+       "type": "guide",
+       "file": "training/lerntechniken/notizen.html"
+      },
+      {
+       "id": "lesetechniken",
+       "title": "Lesetechniken – skimming und scanning",
+       "type": "guide",
+       "file": "training/lerntechniken/lesetechniken.html"
+      },
+      {
+       "id": "umschreiben",
+       "title": "Umschreiben – wenn dir ein Wort fehlt",
+       "type": "guide",
+       "file": "training/lerntechniken/umschreiben.html"
+      },
+      {
+       "id": "abkuerzungen",
+       "title": "Abkürzungen und Symbole",
+       "grade": 7,
+       "type": "exercise",
+       "format": "match",
+       "file": "training/lerntechniken/abkuerzungen.json",
+       "n": 2
+      },
+      {
+       "id": "skimming",
+       "title": "Skimming – Worum geht es?",
+       "grade": 7,
+       "type": "exercise",
+       "format": "speed",
+       "file": "training/lerntechniken/skimming.json",
+       "n": 1
+      },
+      {
+       "id": "scanning",
+       "title": "Scanning – Infos schnell finden",
+       "grade": 7,
+       "type": "exercise",
+       "format": "speed",
+       "file": "training/lerntechniken/scanning.json",
+       "n": 1
+      },
+      {
+       "id": "umschreiben-ueben",
+       "title": "Umschreiben üben",
+       "grade": 8,
+       "type": "exercise",
+       "format": "mc",
+       "file": "training/lerntechniken/umschreiben-ueben.json",
+       "n": 2
       }
      ]
     }

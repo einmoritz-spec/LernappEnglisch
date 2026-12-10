@@ -1,0 +1,123 @@
+{
+ "title": "Who Pays for Our Coffee? The North–South Divide",
+ "grade": 12,
+ "text": "Every day, people around the world drink more than two billion cups of coffee. In a café in London or Berlin, a cappuccino can cost three or four euros. Of that price, the farmer who grew the beans – in Ethiopia, Honduras or Vietnam – often receives only a few cents. Coffee is a good example of what is often called the divide between the Global North and the Global South.\n\nThe terms are not purely geographical. Australia lies in the south but belongs to the \"North\"; many countries in Asia lie north of the equator but are counted as part of the \"South\". The idea goes back to 1980, when a report led by the former German Chancellor Willy Brandt drew a line around the world: above it, the rich industrialised countries; below it, the poorer countries that had often been colonies and still exported mainly raw materials.\n\nMany of these countries are caught in a trap. They sell coffee, cocoa, cotton or minerals at low prices on the world market, while the profits from roasting, processing, branding and selling are made elsewhere. When the world price for a product falls, millions of small farmers lose their income overnight. Debts taken on to build roads or hospitals can become impossible to repay. At the same time, the countries of the South are often hit hardest by climate change, which they did the least to cause: droughts destroy harvests, and rising temperatures are pushing coffee farming further up the mountains.\n\nThe picture, however, is not as simple as \"rich North, poor South\". Over the past decades, hundreds of millions of people, above all in China and India, have escaped extreme poverty. Countries such as South Korea, once poorer than many African states, are now among the world's leading economies. Mobile banking spread faster in Kenya than in Europe. Many economists argue that trade, investment and technology have done more to reduce poverty than aid ever could.\n\nConsumers in the North can also make a difference. Fair-trade organisations guarantee farmers a minimum price and pay an extra premium for community projects such as schools or clean water. Critics say that fair trade still only reaches a small share of farmers and that the label is sometimes more about the conscience of the buyer than about real change. Some coffee companies now buy directly from farmers and pay far higher prices – which shows that a different model is possible.\n\nThe next time you order a cappuccino, it might be worth asking: who earned what along the way?",
+ "questions": [
+  {
+   "question": "Why is coffee used as an example in the text?",
+   "options": [
+    "Because it is cheap everywhere",
+    "Because the farmer receives only a tiny part of the price",
+    "Because it is only grown in Europe",
+    "Because nobody drinks it"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why are the terms \"Global North\" and \"Global South\" not purely geographical?",
+   "options": [
+    "They describe the weather",
+    "Some rich countries lie in the south and some poorer ones in the north",
+    "They were invented by tourists",
+    "They only describe Europe"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What \"trap\" are many countries of the South caught in?",
+   "options": [
+    "They export cheap raw materials while others make the profits",
+    "They produce too many cars",
+    "They have no farmers",
+    "They import too much coffee"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Why is the picture \"not as simple as rich North, poor South\"?",
+   "options": [
+    "Poverty has increased everywhere",
+    "Many people in Asia have escaped extreme poverty and some countries have become rich",
+    "All countries are equally rich now",
+    "The North has become poor"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What criticism of fair trade is mentioned?",
+   "options": [
+    "It pays farmers too much",
+    "It reaches only a small share of farmers",
+    "It is illegal",
+    "It only sells tea"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "More than two billion cups of coffee are drunk every day.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The Brandt Report was published in 1980.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Australia is considered part of the Global South.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "South Korea was always richer than African states.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Fair trade guarantees a minimum price.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Most coffee is grown in Germany.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain why climate change is described as especially unfair for the Global South.",
+   "sample": "Climate change is unfair for the Global South because these countries have produced the smallest share of greenhouse gases, but they suffer most from its effects. Droughts destroy harvests, and rising temperatures force coffee farmers to move further up the mountains, which threatens their income."
+  },
+  {
+   "question": "Discuss whether buying fair-trade products is an effective way to fight global inequality.",
+   "sample": "Buying fair-trade products helps individual farmers by guaranteeing minimum prices and funding schools and clean water. It also raises awareness among consumers. However, fair trade reaches only a small share of farmers and cannot change the structures of world trade on its own. In my opinion, it is a useful first step, but fair trade rules, investment and political decisions are needed to close the gap."
+  }
+ ]
+}

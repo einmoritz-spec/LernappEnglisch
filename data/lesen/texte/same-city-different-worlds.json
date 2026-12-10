@@ -1,0 +1,123 @@
+{
+ "title": "Same City, Different Worlds",
+ "grade": 12,
+ "text": "Take the Elizabeth line from Canary Wharf, London's glittering financial district, and travel just a few stops east. In less than ten minutes, you leave behind glass towers where bankers earn six-figure salaries and arrive in neighbourhoods where many children grow up in overcrowded flats and rely on free school meals. The two places are close enough to see each other – and yet they seem to belong to different countries.\n\nThe United Kingdom is one of the richest countries in the world, but it is also one of the most unequal in Western Europe. The richest ten per cent of households own around half of all wealth, while millions of people depend on food banks. In England, men living in the most deprived areas can expect to live almost ten years less than men in the richest areas – and they spend far more of their shorter lives in poor health.\n\nInequality is not only about income. It begins before birth and continues through childhood. Children from poorer families often start school with a smaller vocabulary, have less space to do their homework and cannot afford school trips, music lessons or private tutoring. At the end of secondary school, they are, on average, well behind their better-off classmates. Only a small share of pupils go to private schools, yet former private-school pupils still make up a large proportion of top judges, senior journalists and members of the government.\n\nWhy does this matter? Supporters of the free market argue that some inequality is natural and even useful: the chance to become rich motivates people to work hard, start businesses and invent new products. What matters, they say, is not that everyone has the same, but that everyone has a fair chance – and that the poorest are better off than they would be in other systems.\n\nCritics reply that this fair chance is exactly what is missing. The epidemiologists Richard Wilkinson and Kate Pickett have shown that more unequal societies tend to have more health problems, more crime and less trust between people – not only for the poor but for everyone. Inequality, they argue, damages the \"social glue\" that holds a society together.\n\nThere are many ideas about how to close the gap: higher taxes on wealth, more money for schools in poorer areas, cheaper housing, a higher minimum wage. Each of these proposals is controversial. But a growing number of people agree that the place where a child is born should not decide how long they will live.",
+ "questions": [
+  {
+   "question": "What is the point of the journey described at the beginning?",
+   "options": [
+    "To show how fast the Elizabeth line is",
+    "To show how close rich and poor areas are to each other",
+    "To advertise Canary Wharf",
+    "To describe London's history"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the text say about life expectancy in England?",
+   "options": [
+    "It is the same everywhere",
+    "Men in the poorest areas live almost ten years less than in the richest",
+    "Poor people live longer",
+    "Only women live longer in rich areas"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which example shows inequality in education?",
+   "options": [
+    "All children start school at the same level",
+    "Poorer children often cannot afford tutoring or school trips",
+    "Private schools are free",
+    "Rich children have smaller vocabularies"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do supporters of the free market argue?",
+   "options": [
+    "All inequality must be abolished",
+    "Some inequality motivates people and is acceptable if everyone has a fair chance",
+    "Taxes should be 100 %",
+    "Schools are not important"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do Wilkinson and Pickett claim?",
+   "options": [
+    "Inequality only harms the poor",
+    "Unequal societies have more problems for everyone",
+    "Inequality makes people trust each other more",
+    "Crime has nothing to do with inequality"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Canary Wharf is a financial district in London.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The UK is one of the most equal countries in Western Europe.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The richest ten per cent own around half of all wealth.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Most pupils in the UK go to private schools.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Wilkinson and Pickett are economists from the USA.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Everybody agrees on how to reduce inequality.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Summarise the different forms of inequality mentioned in the text.",
+   "sample": "The text mentions inequality of income and wealth, of health and life expectancy, of educational opportunities and of access to top jobs. Poorer people live shorter lives, their children have fewer chances at school, and people from private schools are overrepresented in powerful positions."
+  },
+  {
+   "question": "\"The place where a child is born should not decide how long they will live.\" Discuss.",
+   "sample": "Most people would agree with this statement in principle, because it is unfair that a child's health and future depend on its parents' income or neighbourhood. However, opinions differ on how far the state should go. Higher taxes and more support for poorer areas could reduce the gap, but they cost money and may discourage some people. In my view, equal chances in education and health care are the minimum a rich society owes its children."
+  }
+ ]
+}

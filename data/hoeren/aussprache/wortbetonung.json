@@ -1,0 +1,154 @@
+{
+ "title": "Wortbetonung",
+ "type": "mc",
+ "instruction": "Welche Silbe wird betont? Großbuchstaben = betonte Silbe.",
+ "sets": [
+  {
+   "title": "Häufige Wörter",
+   "items": [
+    {
+     "question": "photograph",
+     "options": [
+      "PHO-to-graph",
+      "pho-TO-graph",
+      "pho-to-GRAPH"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "photographer",
+     "options": [
+      "PHO-to-gra-pher",
+      "pho-TO-gra-pher",
+      "pho-to-GRA-pher"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "hotel",
+     "options": [
+      "HO-tel",
+      "ho-TEL"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "interesting",
+     "options": [
+      "IN-teres-ting",
+      "in-TE-res-ting",
+      "in-te-RES-ting"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "computer",
+     "options": [
+      "COM-pu-ter",
+      "com-PU-ter",
+      "com-pu-TER"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "comfortable",
+     "options": [
+      "COM-for-ta-ble",
+      "com-FOR-ta-ble",
+      "com-for-TA-ble"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "vegetable",
+     "options": [
+      "VE-ge-ta-ble",
+      "ve-GE-ta-ble",
+      "ve-ge-TA-ble"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "understand",
+     "options": [
+      "UN-der-stand",
+      "un-DER-stand",
+      "un-der-STAND"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Nomen oder Verb?",
+   "items": [
+    {
+     "question": "a record (eine Schallplatte, ein Rekord)",
+     "options": [
+      "RE-cord",
+      "re-CORD"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "to record (aufnehmen)",
+     "options": [
+      "RE-cord",
+      "re-CORD"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "a present (ein Geschenk)",
+     "options": [
+      "PRE-sent",
+      "pre-SENT"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "to present (präsentieren)",
+     "options": [
+      "PRE-sent",
+      "pre-SENT"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "an increase (ein Anstieg)",
+     "options": [
+      "IN-crease",
+      "in-CREASE"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "to object (widersprechen)",
+     "options": [
+      "OB-ject",
+      "ob-JECT"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "economy",
+     "options": [
+      "E-co-no-my",
+      "e-CO-no-my",
+      "e-co-NO-my"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "economic",
+     "options": [
+      "E-co-no-mic",
+      "e-CO-no-mic",
+      "e-co-NO-mic"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  }
+ ]
+}
