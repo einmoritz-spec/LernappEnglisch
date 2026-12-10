@@ -10,26 +10,43 @@ import { renderSet } from '../ex/index.js';
 // ------------------------------------------------------------------ Wortliste
 export function wordListView(main){
   renderSidebar(null);
-  main.innerHTML = pageHead({ title: 'Meine Wortliste', meta: 'Wörter per Rechtsklick in jedem englischen Text sammeln' });
-  const card = el(`<section class="card">
+  main.innerHTML = pageHead({ title: 'Meine Wortliste' });
+  const card = el(`<section class="card wl">
     <div class="toolbar">
       <input type="text" data-en placeholder="Englisch"><input type="text" data-de placeholder="Deutsch">
       <button class="btn" data-add>${icon('plus')} Hinzufügen</button>
       <span style="flex:1"></span>
-      <button class="btn ghost small" data-hide>${icon('eye')} Deutsch verdecken</button>
-      <a class="btn ghost small" href="#/karteikarten">${icon('cards')} Üben</a>
-      <button class="btn ghost small" data-csv>${icon('down')} CSV</button>
-      <button class="btn ghost small" data-clear>${icon('trash')} Leeren</button>
+      <button class="btn ghost small" data-dir></button>
+      <button class="icon-btn plain" data-hide></button>
+      <a class="btn small" href="#/karteikarten">${icon('cards')} Üben</a>
+      <button class="icon-btn plain" data-csv data-tip="Als CSV herunterladen">${icon('down')}</button>
+      <button class="icon-btn plain" data-clear data-tip="Liste leeren">${icon('trash')}</button>
     </div><div data-list></div></section>`);
   main.append(card);
   let hide = false;
+  const deFirst = () => store.settings().wlDir === 'de';
+  const dots = n => `<span class="wl-box" title="Fach ${n} von 5">${[1, 2, 3, 4, 5].map(i => `<i${i <= n ? ' class="on"' : ''}></i>`).join('')}</span>`;
   const draw = () => {
-    const list = store.words();
-    card.querySelector('[data-list]').innerHTML = list.length ? `<table class="table"><thead><tr><th>Englisch</th><th>Deutsch</th><th>Gefunden in</th><th>Fach</th><th></th></tr></thead><tbody>
-      ${list.map(w => `<tr><td>${esc(w.en)}</td><td>${hide ? `<button class="btn ghost small" data-reveal>zeigen</button><span hidden>${esc(w.de)}</span>` : esc(w.de)}</td>
-        <td style="color:var(--muted);font-size:14px">${esc(w.source || '')}</td><td style="color:var(--muted)">${store.box(w.en)}/5</td>
-        <td style="text-align:right"><button class="icon-btn" data-del="${esc(w.en)}" title="Entfernen">${icon('x')}</button></td></tr>`).join('')}</tbody></table>`
-      : `<p class="empty">Noch leer. Klicke in einem englischen Text mit der rechten Maustaste auf ein Wort.</p>`;
+    const list = store.words(), rev = deFirst();
+    const dirBtn = card.querySelector('[data-dir]');
+    dirBtn.innerHTML = `${rev ? 'Deutsch' : 'Englisch'} ${icon('swap')} ${rev ? 'Englisch' : 'Deutsch'}`;
+    dirBtn.dataset.tip = 'Richtung tauschen';
+    const hb = card.querySelector('[data-hide]');
+    hb.innerHTML = icon(hide ? 'eye-off' : 'eye');
+    hb.dataset.tip = hide ? `${rev ? 'Englisch' : 'Deutsch'} zeigen` : `${rev ? 'Englisch' : 'Deutsch'} verdecken`;
+    hb.classList.toggle('on', hide);
+    const key = w => (rev ? w.de : w.en).replace(/^(to|a|an|the|der|die|das|ein|eine|sich)\s+/i, '');
+    const sorted = [...list].sort((x, y) => key(x).localeCompare(key(y), 'de', { sensitivity: 'base' }));
+    card.querySelector('[data-list]').innerHTML = list.length ? `<p class="wl-count">${list.length} ${list.length === 1 ? 'Wort' : 'Wörter'}</p><ul class="wl-list">
+      ${sorted.map(w => {
+        const a = rev ? w.de : w.en, b = rev ? w.en : w.de;
+        return `<li><button class="wl-say" data-say="${esc(w.en)}" data-tip="Vorlesen">${icon('speaker')}</button>
+          <span class="wl-a${rev ? '' : ' en'}">${esc(a)}</span>
+          <span class="wl-b${hide ? ' hid' : ''}${rev ? ' en' : ''}" ${hide ? 'data-reveal' : ''}>${esc(b)}</span>
+          ${dots(store.box(w.en))}
+          <button class="wl-del" data-del="${esc(w.en)}" data-tip="Entfernen">${icon('x')}</button></li>`;
+      }).join('')}</ul>`
+      : `<p class="empty">Noch leer. Klicke in einem englischen Text mit der rechten Maustaste auf ein Wort oder halte es gedrückt.</p>`;
   };
   draw();
   const en = card.querySelector('[data-en]'), de = card.querySelector('[data-de]');
@@ -42,13 +59,15 @@ export function wordListView(main){
       en.value = de.value = ''; en.focus(); draw();
     }
     const d = e.target.closest('[data-del]'); if(d){ store.removeWord(d.dataset.del); draw(); }
-    if(e.target.closest('[data-reveal]')){ const b = e.target.closest('[data-reveal]'); b.nextElementSibling.hidden = false; b.remove(); }
+    const s = e.target.closest('[data-say]'); if(s) tts.speak(s.dataset.say, 0.9);
+    const r = e.target.closest('[data-reveal]'); if(r){ r.classList.toggle('hid'); }
     if(e.target.closest('[data-hide]')){ hide = !hide; draw(); }
+    if(e.target.closest('[data-dir]')){ store.set('wlDir', deFirst() ? 'en' : 'de'); draw(); }
     if(e.target.closest('[data-clear]') && store.words().length && confirm('Wirklich alle Wörter löschen?')){ store.clearWords(); draw(); }
     if(e.target.closest('[data-csv]')){
-      const rows = [['Englisch', 'Deutsch', 'Quelle'], ...store.words().map(w => [w.en, w.de, w.source || ''])];
+      const rows = [['Englisch', 'Deutsch'], ...store.words().map(w => [w.en, w.de])];
       const csv = rows.map(r => r.map(x => `"${String(x).replace(/"/g, '""')}"`).join(';')).join('\n');
-      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['﻿' + csv], { type: 'text/csv' })); a.download = 'wortliste.csv'; a.click();
+      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + csv], { type: 'text/csv' })); a.download = 'wortliste.csv'; a.click();
     }
   });
   de.addEventListener('keydown', e => { if(e.key === 'Enter') card.querySelector('[data-add]').click(); });
@@ -68,7 +87,7 @@ export async function flashcardsView(main, unitPath){
     main.append(el(`<section class="card"><p class="empty">Deine Wortliste ist noch leer. Sammle Wörter per Rechtsklick oder übe einen <a href="#/wortschatz/themen">Themenwortschatz</a>.</p></section>`));
     return;
   }
-  let reverse = false;
+  let reverse = !unitPath && store.settings().wlDir === 'de';
   // niedrige Fächer zuerst, innerhalb gemischt
   const deck = () => { const byBox = {}; words.forEach(w => (byBox[store.box(w.en)] ||= []).push(w)); return Object.keys(byBox).sort().flatMap(b => shuffle(byBox[b])); };
   let cards = deck(), pos = 0, known = 0, again = 0;
@@ -85,7 +104,7 @@ export async function flashcardsView(main, unitPath){
     const w = cards[pos];
     const front = reverse ? w.de : w.en, back = reverse ? w.en : w.de;
     card.innerHTML = `<div class="toolbar" style="justify-content:space-between"><span class="instruction" style="margin:0">Karte ${pos + 1} von ${cards.length} · Fach ${store.box(w.en)}</span>
-        <span style="display:flex;gap:8px"><button class="icon-btn" data-say title="Vorlesen">${icon('speaker')}</button><button class="btn ghost small" data-dir>${reverse ? 'Deutsch → Englisch' : 'Englisch → Deutsch'}</button></span></div>
+        <span style="display:flex;gap:8px"><button class="icon-btn" data-say title="Vorlesen">${icon('speaker')}</button><button class="btn ghost small" data-dir>${reverse ? 'Deutsch' : 'Englisch'} ${icon('swap')} ${reverse ? 'Englisch' : 'Deutsch'}</button></span></div>
       <div class="flash"><div class="flash-inner"><div class="flash-face">${esc(front)}</div><div class="flash-face flash-back">${esc(back)}</div></div></div>
       <div class="flash-actions" hidden><button class="btn ghost" data-k="0">Nochmal</button><button class="btn" data-k="1">${icon('check')} Gewusst</button></div>
       <p class="instruction" style="text-align:center;margin:10px 0 0" data-tipline>Karte antippen oder Leertaste zum Umdrehen</p>
@@ -97,7 +116,7 @@ export async function flashcardsView(main, unitPath){
     if(e.target.closest('.flash')) flip();
     const k = e.target.closest('[data-k]'); if(k) answer(k.dataset.k === '1');
     if(e.target.closest('[data-new]')){ cards = deck(); pos = known = again = 0; draw(); }
-    if(e.target.closest('[data-dir]')){ reverse = !reverse; draw(); }
+    if(e.target.closest('[data-dir]')){ reverse = !reverse; if(!unitPath) store.set('wlDir', reverse ? 'de' : 'en'); draw(); }
     if(e.target.closest('[data-say]')) tts.speak(cards[pos].en);
   });
   const keys = e => {
