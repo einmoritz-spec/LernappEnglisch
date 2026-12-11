@@ -30,7 +30,7 @@
   --display:'Bricolage Grotesque', 'Lexend', system-ui, sans-serif;
 
   --top:58px; --sub:44px;
-  --side:236px;
+  --side:184px;
   --r:12px; --r-sm:8px;
   --shadow:0 1px 2px rgba(15,27,51,.05), 0 6px 24px -12px rgba(15,27,51,.18);
 }
@@ -813,3 +813,8 @@ body.side-rail .sidebar-open{display:none !important}
 .mark-entry.on{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
 .mark-entry.on svg{background:var(--ok);border-color:var(--ok);color:#fff}
 .mark-done[data-tip]:hover::after{right:-6px;left:auto;transform:none}
+/* schmalere Seitenleiste (Tablet) */
+.sidebar .side-item{padding-left:14px;font-size:14px}
+.sidebar .side-item:first-child{padding-right:36px}
+.sidebar .side-subs{padding-left:15px}
+@media (max-width:1180px){:root{--side:164px}.main{padding-left:28px;padding-right:28px}}

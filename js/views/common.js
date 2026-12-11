@@ -16,15 +16,12 @@ export function levelSwitch(available, current, linkFor){
 export const metaLine = (e, extra) => [gradeLabel(e.grade) && `ab ${gradeLabel(e.grade)}`, e.areaTitle, extra].filter(Boolean).map(esc).join(' · ');
 
 // Seitenleiste eines Unterbereichs
+// Seitenleiste nur für die aktuelle Aufgabe: Titel + ihre Abschnitte. Ohne Abschnitte keine Seitenleiste.
+// (Alle Einträge eines Bereichs zeigt die Übersichtsseite des Bereichs.)
 export function sidebarFor(entry, subs){
-  const list = entries.filter(e => e.tab === entry.tab && e.area === entry.area);
-  // ein einzelner Eintrag ohne Abschnitte braucht keine Seitenleiste
-  if(list.length === 1 && !(subs && subs.length > 1)){ renderSidebar(null); return; }
-  renderSidebar(list.map(e => ({
-    key: e.key, title: e.title, grade: e.grade, href: href(e),
-    active: e.key === entry.key, done: store.prefixDone(e.key),
-    subs: e.key === entry.key ? subs : null
-  })));
+  // nur Abschnitte auf derselben Seite (Anker) → keine Seitenleiste, man scrollt einfach
+  if(!(subs && subs.length > 1) || subs.every(x => x.anchor)){ renderSidebar(null); return; }
+  renderSidebar([{ key: entry.key, title: entry.title, href: href(entry), active: true, done: store.prefixDone(entry.key), subs }]);
 }
 
 export function setTotals(entryKey, ids){

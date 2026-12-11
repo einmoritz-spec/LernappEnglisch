@@ -106,9 +106,12 @@ function onKey(e){
     return;
   }
   if((k === 'ArrowUp' || k === 'ArrowDown') && sideState && sideState.length){
-    const cur = sideState.find(s => s.active);
-    const next = step(sideState, cur, k === 'ArrowDown' ? 1 : -1);
-    if(next && next !== cur){ e.preventDefault(); location.hash = next.href; }
+    const subs = $$('.side-sub');
+    if(subs.length){
+      const cur = subs.find(x => x.classList.contains('active')) || null;
+      const next = step(subs, cur, k === 'ArrowDown' ? 1 : -1);
+      if(next && next !== cur){ e.preventDefault(); next.click(); }
+    }
     return;
   }
   if(k === 'h' || k === 'H'){ document.body.classList.toggle('no-head'); return; }

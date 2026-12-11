@@ -75,7 +75,8 @@ async function route(){
     else if(entry.type === 'exam') await examView(entry, main);
     else if(entry.type === 'mistakes') mistakesView(entry, main);
     else if(entry.type === 'daily') await dailyView(entry, main);
-    if(entry.type !== 'daily' && entry.type !== 'mistakes') markEntry(entry);
+    if(!['daily', 'mistakes', 'fflist', 'verblist'].includes(entry.type)) markEntry(entry);
+    backToArea(entry);
   } catch(err){
     console.error(err);
     main.innerHTML = errorBox(err.message);
@@ -83,6 +84,12 @@ async function route(){
     if(!a) document.title = 'Englisch';
     fromPath();
   }
+}
+
+// Zurück zur Übersicht des Bereichs (oben links)
+function backToArea(entry){
+  if(main.querySelector('.area-back')) return;
+  main.prepend(el(`<a class="lp-back area-back" href="#/${entry.tab}/${entry.area}"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>${esc(entry.areaTitle)}</span></a>`));
 }
 
 // Ganzen Eintrag selbst als erledigt abhaken (Knopf im Seitenkopf)
@@ -120,6 +127,7 @@ function fromPath(){
   document.body.classList.add('from-lp', 'side-collapsed');
   const k = (lp.back.match(/lernpfad\/(\d+)/) || [])[1];
   main.querySelector('.lp-back')?.remove();
+  main.querySelector('.area-back')?.remove();
   main.prepend(el(`<a class="lp-back" href="${lp.back}"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>Lernpfad${k ? ` <small>Klasse ${k}</small>` : ''}</span></a>`));
 }
 
