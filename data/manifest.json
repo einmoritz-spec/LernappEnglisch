@@ -1486,6 +1486,14 @@
        "file": "wortschatz/verben/liste.json"
       },
       {
+       "id": "trainer",
+       "title": "Verben-Trainer",
+       "type": "exercise",
+       "format": "irrtrainer",
+       "file": "wortschatz/verben/trainer.json",
+       "n": 1
+      },
+      {
        "id": "unregelmaessige-verben",
        "title": "Unregelmäßige Verben",
        "grade": 6,

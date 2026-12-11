@@ -1,0 +1,11 @@
+{
+ "title": "Verben-Trainer",
+ "type": "irrtrainer",
+ "instruction": "Immer neue Sätze und Formen zu den unregelmäßigen Verben.",
+ "sets": [
+  {
+   "title": "",
+   "source": "wortschatz/verben/liste.json"
+  }
+ ]
+}
