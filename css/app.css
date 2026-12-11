@@ -800,3 +800,16 @@ body.side-rail .sidebar-open{display:none !important}
 .tr-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
 .tr-tags i{font-style:normal;font-size:12px;background:var(--surface-2);border-radius:6px;padding:2px 8px;color:var(--ink)}
 .tr-last{font-size:12.5px;color:var(--ok);margin-top:4px}
+/* selbst abhaken */
+.mark-done{all:unset;cursor:pointer;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--line-strong);color:transparent;flex:none;position:relative;transition:background .12s,border-color .12s,color .12s}
+.mark-done svg{width:14px;height:14px;stroke-width:3}
+.mark-done:hover{border-color:var(--ok);color:var(--ok)}
+.mark-done.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.ex-head .score{margin-left:auto}
+.mark-entry{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 10px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface);font-weight:600;font-size:14px;color:var(--ink);align-self:center;white-space:nowrap;margin-left:12px}
+.mark-entry svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.6;padding:2px;border-radius:50%;border:1.5px solid var(--line-strong);box-sizing:border-box;color:transparent}
+.mark-entry:hover{border-color:var(--ok)}
+.mark-entry:hover svg{color:var(--ok);border-color:var(--ok)}
+.mark-entry.on{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.mark-entry.on svg{background:var(--ok);border-color:var(--ok);color:#fff}
+.mark-done[data-tip]:hover::after{right:-6px;left:auto;transform:none}

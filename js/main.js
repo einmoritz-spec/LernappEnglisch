@@ -75,6 +75,7 @@ async function route(){
     else if(entry.type === 'exam') await examView(entry, main);
     else if(entry.type === 'mistakes') mistakesView(entry, main);
     else if(entry.type === 'daily') await dailyView(entry, main);
+    if(entry.type !== 'daily' && entry.type !== 'mistakes') markEntry(entry);
   } catch(err){
     console.error(err);
     main.innerHTML = errorBox(err.message);
@@ -82,6 +83,20 @@ async function route(){
     if(!a) document.title = 'Englisch';
     fromPath();
   }
+}
+
+// Ganzen Eintrag selbst als erledigt abhaken (Knopf im Seitenkopf)
+function markEntry(entry){
+  const head = main.querySelector('.page-head'); if(!head) return;
+  const btn = el(`<button type="button" class="mark-entry"></button>`);
+  const draw = () => { const done = store.prefixDone(entry.key);
+    btn.classList.toggle('on', done);
+    btn.innerHTML = `<svg><use href="#i-check"/></svg><span>${done ? 'Erledigt' : 'Als erledigt abhaken'}</span>`;
+    btn.title = done ? (store.isManual(entry.key) ? 'Klicken zum Zurücknehmen' : 'Alle Übungen geschafft') : ''; };
+  btn.addEventListener('click', () => store.setManual(entry.key, !store.isManual(entry.key)));
+  const upd = () => { if(!btn.isConnected) return window.removeEventListener('progress', upd); draw(); };
+  window.addEventListener('progress', upd);
+  head.append(btn); draw();
 }
 
 // Vom Lernpfad aus geöffnet: Seitenleiste eingeklappt, oben ein Pfeil zurück zum Lernpfad
@@ -112,16 +127,17 @@ function fromPath(){
 window.addEventListener('progress', () => {
   document.querySelectorAll('.side-item').forEach(a => {
     const key = a.getAttribute('href').replace(/^#\//, '');
-    if(store.prefixDone(key) && !a.querySelector('.done')){
-      a.querySelector('.grade')?.remove();
-      a.insertAdjacentHTML('beforeend', '<svg class="done"><use href="#i-check"/></svg>');
-    }
+    const done = store.prefixDone(key), tick = a.querySelector('.done');
+    if(done && !tick){ a.querySelector('.grade')?.remove(); a.insertAdjacentHTML('beforeend', '<svg class="done"><use href="#i-check"/></svg>'); }
+    if(!done && tick) tick.remove();
   });
   document.querySelectorAll('.side-sub').forEach(s => {
     const anchor = s.dataset.anchor, h = s.getAttribute('href').replace(/^#\//, '');
     const key = anchor && anchor.startsWith('set-') ? `${h}/${anchor.slice(4)}` : (anchor ? `${h}/${anchor === 'zuordnen' ? 'zuordnen' : anchor}` : h);
     const done = anchor ? store.isDone(key) : store.prefixDone(h);
-    if(done && !s.querySelector('.done')) s.insertAdjacentHTML('beforeend', '<svg class="done"><use href="#i-check"/></svg>');
+    const tick = s.querySelector('.done');
+    if(done && !tick) s.insertAdjacentHTML('beforeend', '<svg class="done"><use href="#i-check"/></svg>');
+    if(!done && tick) tick.remove();
   });
 });
 

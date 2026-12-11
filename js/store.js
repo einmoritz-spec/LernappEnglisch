@@ -2,17 +2,22 @@
 const P = 'lae.';
 const read = (k, d) => { try { const v = localStorage.getItem(P + k); return v == null ? d : JSON.parse(v); } catch { return d; } };
 const write = (k, v) => { try { localStorage.setItem(P + k, JSON.stringify(v)); } catch {} };
-const KEYS = ['progress', 'totals', 'words', 'leitner', 'settings', 'last', 'speed', 'drafts', 'dict', 'mistakes'];
+const KEYS = ['progress', 'totals', 'words', 'leitner', 'settings', 'last', 'speed', 'drafts', 'dict', 'mistakes', 'manual'];
 
 let progress = read('progress', {});
 let totals = read('totals', {});
+let manual = read('manual', {});   // selbst abgehakte Einträge/Runden: key → true
+const covers = id => { if(manual[id]) return true; for(const k in manual) if(id.startsWith(k + '/')) return true; return false; };
 
 const emit = () => window.dispatchEvent(new CustomEvent('progress'));
 
 export const store = {
   // ---------- Fortschritt: id → {best, total, done}
   result: id => progress[id],
-  isDone: id => !!(progress[id] && progress[id].done),
+  isDone: id => !!(progress[id] && progress[id].done) || covers(id),
+  isManual: key => !!manual[key],
+  covered: id => covers(id),
+  setManual(key, on){ if(on) manual[key] = true; else delete manual[key]; write('manual', manual); emit(); },
   save(id, correct, total){
     const prev = progress[id] || {};
     progress[id] = { best: Math.max(prev.best || 0, correct), total, done: !!prev.done || (total > 0 && correct === total), t: Date.now() };
@@ -22,12 +27,12 @@ export const store = {
     progress[id] = { ...(progress[id] || {}), done, t: Date.now() };
     write('progress', progress); emit();
   },
-  countDone(prefix){ let n = 0; for(const k in progress) if(k.startsWith(prefix) && progress[k].done) n++; return n; },
+  countDone(prefix){ if(covers(prefix.replace(/\/$/, ''))) return Infinity; let n = 0; for(const k in progress) if(k.startsWith(prefix) && progress[k].done) n++; return n; },
   // Anteil erledigter Übungen über mehrere Einträge (0–1), Summen kommen aus dem Manifest
   share(list){ let n = 0, d = 0; list.forEach(e => { if(!e.n) return; n += e.n; d += Math.min(e.n, this.countDone(e.key + '/')); }); return n ? d / n : 0; },
   setTotal(prefix, n){ if(totals[prefix] !== n){ totals[prefix] = n; write('totals', totals); } },
   total: prefix => totals[prefix] || 0,
-  prefixDone(prefix){ const t = totals[prefix]; return t > 0 && this.countDone(prefix + '/') >= t; },
+  prefixDone(prefix){ if(covers(prefix)) return true; const t = totals[prefix]; return t > 0 && this.countDone(prefix + '/') >= t; },
 
   // ---------- Meine Fehler: falsch beantwortete Sätze und Fragen zum Wiederholen
   mistakes: () => read('mistakes', []),
@@ -84,7 +89,7 @@ export const store = {
     KEYS.forEach(k => { if(o[k] != null) write(k, o[k]); });
     progress = read('progress', {}); totals = read('totals', {}); emit();
   },
-  reload(){ progress = read('progress', {}); totals = read('totals', {}); emit(); },
+  reload(){ progress = read('progress', {}); totals = read('totals', {}); manual = read('manual', {}); emit(); },
   resetProgress(){ progress = {}; write('progress', progress); write('speed', {}); emit(); }
 };
 

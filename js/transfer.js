@@ -16,7 +16,7 @@ function payload(withMistakes){
   for(const k in p) prog[k] = [p[k].best || 0, p[k].total || 0, p[k].done ? 1 : 0];
   const s = read('settings', {});
   return { v: 1, p: prog, w: read('words', []).map(w => [w.en, w.de, w.source || '']), l: read('leitner', {}), d: read('dict', {}),
-    s: read('speed', {}), k: s.klasse || null, ...(withMistakes ? { m: read('mistakes', []) } : {}) };
+    s: read('speed', {}), k: s.klasse || null, x: Object.keys(read('manual', {})), ...(withMistakes ? { m: read('mistakes', []) } : {}) };
 }
 // Link enthält immer alles; der QR-Code nur, solange er noch gut lesbar ist
 // (sonst ohne Fehlerliste bzw. gar nicht)
@@ -61,5 +61,6 @@ export function merge(o){
   write('dict', { ...o.d, ...read('dict', {}) });
   const sp = read('speed', {}); for(const k in o.s) sp[k] = Math.max(sp[k] || 0, o.s[k]); write('speed', sp);
   if(o.m){ const m = read('mistakes', []), ks = new Set(m.map(x => x.k)); o.m.forEach(x => { if(!ks.has(x.k)) m.push(x); }); write('mistakes', m.slice(0, 300)); }
+  if(o.x){ const x = read('manual', {}); o.x.forEach(k => x[k] = true); write('manual', x); }
   const s = read('settings', {}); if(!s.klasse && o.k){ s.klasse = o.k; write('settings', s); }
 }

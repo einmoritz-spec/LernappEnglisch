@@ -12,7 +12,7 @@ export function makeCard({ id, title, check, solve, reset, anchor, rule }){
       <span class="result"></span>
     </div>` : '';
   const card = el(`<section class="card ex" ${anchor ? `id="${anchor}"` : ''}>
-      ${title ? `<div class="ex-head"><h3>${esc(title)}</h3><span class="score"></span></div>` : '<div class="ex-head" hidden><span class="score"></span></div>'}
+      ${title ? `<div class="ex-head"><h3>${esc(title)}</h3><span class="score"></span>${id ? `<button type="button" class="mark-done" data-mark data-tip="Als erledigt abhaken" aria-label="Als erledigt abhaken">${icon('check')}</button>` : ''}</div>` : '<div class="ex-head" hidden><span class="score"></span></div>'}
       <div class="ex-body"></div>${foot}
     </section>`);
   const body = card.querySelector('.ex-body');
@@ -21,13 +21,25 @@ export function makeCard({ id, title, check, solve, reset, anchor, rule }){
   const hint = rule && check ? ruleHint(rule) : null;
   if(hint) card.append(hint);
 
+  const markBtn = card.querySelector('[data-mark]');
   const showScore = () => {
-    const r = store.result(id);
-    if(!r || !scoreEl) return;
-    if(r.done){ scoreEl.innerHTML = `${icon('check')} geschafft`; scoreEl.className = 'score full'; scoreEl.querySelector('svg').style.cssText = 'width:15px;height:15px;vertical-align:-2px;stroke-width:2.6'; }
+    const r = store.result(id) || {}, done = !!id && store.isDone(id);
+    markBtn?.classList.toggle('on', done);
+    markBtn?.setAttribute('data-tip', done ? 'Erledigt – nochmal klicken zum Zurücknehmen' : 'Als erledigt abhaken');
+    if(!scoreEl) return;
+    if(!done && !r.total){ scoreEl.textContent = ''; scoreEl.className = 'score'; return; }
+    if(done){ scoreEl.innerHTML = `${icon('check')} geschafft`; scoreEl.className = 'score full'; scoreEl.querySelector('svg').style.cssText = 'width:15px;height:15px;vertical-align:-2px;stroke-width:2.6'; }
     else if(r.total) { scoreEl.textContent = `Bestwert ${r.best} / ${r.total}`; scoreEl.className = 'score'; }
   };
   showScore();
+  const onProg = () => { if(!card.isConnected) return window.removeEventListener('progress', onProg); showScore(); };
+  window.addEventListener('progress', onProg);
+  markBtn?.addEventListener('click', e => {
+    e.stopPropagation();
+    if(store.isDone(id)){ store.setManual(id, false); if(store.isDone(id)) store.markDone(id, false); }
+    else store.setManual(id, true);
+    showScore();
+  });
 
   const api = {
     el: card, body,
