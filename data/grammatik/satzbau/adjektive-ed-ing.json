@@ -1,0 +1,646 @@
+{
+ "id": "adjektive-ed-ing",
+ "title": "bored oder boring? – Adjektive auf -ed und -ing",
+ "grade": 7,
+ "explanation": "adjektive-ed-ing.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "A Rainy Sunday",
+    "text": "It was a rainy Sunday and I was really ___. There was nothing on TV – just a ___ programme about cars. Then Mum suggested a museum. I wasn't very ___ at first, but the museum was really ___. In the evening I was ___ after such a long day.",
+    "blanks": [
+     [
+      "bored"
+     ],
+     [
+      "boring"
+     ],
+     [
+      "interested"
+     ],
+     [
+      "interesting"
+     ],
+     [
+      "tired"
+     ]
+    ],
+    "words": [
+     "bored",
+     "boring",
+     "tired",
+     "tiring",
+     "interested",
+     "interesting",
+     "excited"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "The School Play",
+    "text": "Our school play was last night. I was very ___ (excite) before the show. The first act was a bit ___ (confuse) for the audience, but the second act was ___ (amaze). When I forgot my lines, I felt so ___ (embarrass)! But my parents weren't ___ (disappoint) at all.",
+    "blanks": [
+     [
+      "excited",
+      "nervous"
+     ],
+     [
+      "confusing"
+     ],
+     [
+      "amazing"
+     ],
+     [
+      "embarrassed"
+     ],
+     [
+      "disappointed"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "A Bad Holiday",
+    "text": "Our holiday was really ___ (disappoint). The flight was ___ (tire), and the hotel was not as ___ (relax) as the brochure promised. The noise from the street was so ___ (annoy) that we couldn't sleep. We were ___ (surprise) that nobody else complained. The only ___ (amuse) thing was the hotel parrot.",
+    "blanks": [
+     [
+      "disappointing"
+     ],
+     [
+      "tiring"
+     ],
+     [
+      "relaxing"
+     ],
+     [
+      "annoying"
+     ],
+     [
+      "surprised"
+     ],
+     [
+      "amusing"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "The film was really ___ (bore).",
+     "answers": [
+      "boring"
+     ]
+    },
+    {
+     "sentence": "I was ___ (bore) during the long speech.",
+     "answers": [
+      "bored"
+     ]
+    },
+    {
+     "sentence": "This book is very ___ (interest).",
+     "answers": [
+      "interesting"
+     ]
+    },
+    {
+     "sentence": "Are you ___ (interest) in football?",
+     "answers": [
+      "interested"
+     ]
+    },
+    {
+     "sentence": "After the match we were very ___ (tire).",
+     "answers": [
+      "tired"
+     ]
+    },
+    {
+     "sentence": "Moving house is a ___ (tire) job.",
+     "answers": [
+      "tiring"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The children were ___ (excite) about the trip.",
+     "answers": [
+      "excited"
+     ]
+    },
+    {
+     "sentence": "It was an ___ (excite) game.",
+     "answers": [
+      "exciting"
+     ]
+    },
+    {
+     "sentence": "I was ___ (frighten) of the big dog.",
+     "answers": [
+      "frightened",
+      "scared"
+     ]
+    },
+    {
+     "sentence": "The storm was really ___ (frighten).",
+     "answers": [
+      "frightening"
+     ]
+    },
+    {
+     "sentence": "We were ___ (surprise) to see snow in May.",
+     "answers": [
+      "surprised"
+     ]
+    },
+    {
+     "sentence": "The ending of the story was ___ (surprise).",
+     "answers": [
+      "surprising"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "The instructions were so ___ (confuse) that nobody understood them.",
+     "answers": [
+      "confusing"
+     ]
+    },
+    {
+     "sentence": "I was ___ (confuse) by the new timetable.",
+     "answers": [
+      "confused"
+     ]
+    },
+    {
+     "sentence": "My little brother is so ___ (annoy)!",
+     "answers": [
+      "annoying"
+     ]
+    },
+    {
+     "sentence": "She was ___ (annoy) because the bus was late.",
+     "answers": [
+      "annoyed"
+     ]
+    },
+    {
+     "sentence": "It was ___ (embarrass) when I fell in front of the class.",
+     "answers": [
+      "embarrassing"
+     ]
+    },
+    {
+     "sentence": "I felt ___ (embarrass) when I forgot her name.",
+     "answers": [
+      "embarrassed"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The results were ___ (disappoint).",
+     "answers": [
+      "disappointing"
+     ]
+    },
+    {
+     "sentence": "The fans were ___ (disappoint) after the defeat.",
+     "answers": [
+      "disappointed"
+     ]
+    },
+    {
+     "sentence": "A warm bath is very ___ (relax).",
+     "answers": [
+      "relaxing"
+     ]
+    },
+    {
+     "sentence": "You look very ___ (relax) today.",
+     "answers": [
+      "relaxed"
+     ]
+    },
+    {
+     "sentence": "Your drawing is ___ (amaze)!",
+     "answers": [
+      "amazing"
+     ]
+    },
+    {
+     "sentence": "We were ___ (amaze) by the fireworks.",
+     "answers": [
+      "amazed"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Ich langweile mich. → I am ___ .",
+     "answers": [
+      "bored"
+     ]
+    },
+    {
+     "sentence": "Der Lehrer ist langweilig. → The teacher is ___ .",
+     "answers": [
+      "boring"
+     ]
+    },
+    {
+     "sentence": "Das ist eine spannende Geschichte. → It's an ___ story.",
+     "answers": [
+      "exciting"
+     ]
+    },
+    {
+     "sentence": "Sie war enttäuscht. → She was ___ .",
+     "answers": [
+      "disappointed"
+     ]
+    },
+    {
+     "sentence": "Das Wetter ist deprimierend. → The weather is ___ .",
+     "answers": [
+      "depressing"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Ich bin erschöpft. → I am ___ .",
+     "answers": [
+      "exhausted"
+     ]
+    },
+    {
+     "sentence": "Die Nachricht war schockierend. → The news was ___ .",
+     "answers": [
+      "shocking"
+     ]
+    },
+    {
+     "sentence": "Wir waren schockiert. → We were ___ .",
+     "answers": [
+      "shocked"
+     ]
+    },
+    {
+     "sentence": "Er ist an Kunst interessiert. → He is ___ in art.",
+     "answers": [
+      "interested"
+     ]
+    },
+    {
+     "sentence": "Ich habe Angst vor Spinnen. → I'm ___ of spiders.",
+     "answers": [
+      "frightened",
+      "scared"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "The lecture was so ___ (bore) that half the students were ___ (bore) after ten minutes.",
+     "blanks": [
+      [
+       "boring"
+      ],
+      [
+       "bored"
+      ]
+     ]
+    },
+    {
+     "sentence": "I was ___ (amaze) at how ___ (amaze) the view was.",
+     "blanks": [
+      [
+       "amazed"
+      ],
+      [
+       "amazing"
+      ]
+     ]
+    },
+    {
+     "sentence": "It's ___ (frustrate) when the computer crashes – I get really ___ (frustrate).",
+     "blanks": [
+      [
+       "frustrating"
+      ],
+      [
+       "frustrated"
+      ]
+     ]
+    },
+    {
+     "sentence": "The ___ (surprise) news left everybody ___ (surprise).",
+     "blanks": [
+      [
+       "surprising"
+      ],
+      [
+       "surprised"
+      ]
+     ]
+    },
+    {
+     "sentence": "She found the task ___ (challenge), but she wasn't ___ (worry).",
+     "blanks": [
+      [
+       "challenging"
+      ],
+      [
+       "worried"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   ""
+  ],
+  "mittel": [
+   "",
+   ""
+  ],
+  "schwer": [
+   "",
+   ""
+  ],
+  "profi": [
+   ""
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "I'm so ___! There's nothing to do.",
+     "options": [
+      "boring",
+      "bored",
+      "bore"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The film was ___. I fell asleep.",
+     "options": [
+      "bored",
+      "boring",
+      "bore"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Are you ___ in history?",
+     "options": [
+      "interesting",
+      "interested",
+      "interest"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "That was a really ___ day – I need a rest.",
+     "options": [
+      "tired",
+      "tiring",
+      "tire"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She was ___ when she saw the spider.",
+     "options": [
+      "frightening",
+      "frightened",
+      "fright"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The news was very ___.",
+     "options": [
+      "surprised",
+      "surprising",
+      "surprise"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "I felt so ___ when I sang the wrong song.",
+     "options": [
+      "embarrassing",
+      "embarrassed",
+      "embarrass"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "These instructions are ___.",
+     "options": [
+      "confused",
+      "confusing",
+      "confuse"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence means 'Ich langweile mich'?",
+     "options": [
+      "I am boring.",
+      "I am bored.",
+      "I have boring."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "The match was excited.",
+      "The match was exciting.",
+      "The match was excite."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My neighbour's music is so ___.",
+     "options": [
+      "annoyed",
+      "annoying",
+      "annoy"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We were ___ with the bad service.",
+     "options": [
+      "disappointing",
+      "disappointed",
+      "disappoint"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Sätze bauen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I was really bored during the film.",
+    "The film was really boring.",
+    "Are you interested in art?",
+    "The news was very surprising.",
+    "We were excited about the trip.",
+    "It was an exhausting day at school.",
+    "She felt embarrassed after the mistake.",
+    "The instructions were confusing."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I am boring. There is nothing to do.",
+     "answers": [
+      "I am bored. There is nothing to do."
+     ]
+    },
+    {
+     "task": "The match was very excited.",
+     "answers": [
+      "The match was very exciting."
+     ]
+    },
+    {
+     "task": "She is interesting in music.",
+     "answers": [
+      "She is interested in music."
+     ]
+    },
+    {
+     "task": "We were very surprising to see him.",
+     "answers": [
+      "We were very surprised to see him."
+     ]
+    },
+    {
+     "task": "The test was confused.",
+     "answers": [
+      "The test was confusing."
+     ]
+    },
+    {
+     "task": "I'm so tiring after the trip.",
+     "answers": [
+      "I'm so tired after the trip."
+     ]
+    },
+    {
+     "task": "He was annoying because we were late.",
+     "answers": [
+      "He was annoyed because we were late."
+     ]
+    },
+    {
+     "task": "That was an embarrassed moment.",
+     "answers": [
+      "That was an embarrassing moment."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Gefühl oder Ursache?",
+   "instruction": "Beschreibt das Wort ein Gefühl (-ed) oder die Ursache (-ing)?",
+   "categories": [
+    "Gefühl (-ed)",
+    "Ursache (-ing)"
+   ],
+   "items": [
+    {
+     "text": "bored",
+     "cat": 0
+    },
+    {
+     "text": "boring",
+     "cat": 1
+    },
+    {
+     "text": "excited",
+     "cat": 0
+    },
+    {
+     "text": "exciting",
+     "cat": 1
+    },
+    {
+     "text": "tired",
+     "cat": 0
+    },
+    {
+     "text": "tiring",
+     "cat": 1
+    },
+    {
+     "text": "confused",
+     "cat": 0
+    },
+    {
+     "text": "confusing",
+     "cat": 1
+    },
+    {
+     "text": "amazed",
+     "cat": 0
+    },
+    {
+     "text": "amazing",
+     "cat": 1
+    },
+    {
+     "text": "annoyed",
+     "cat": 0
+    },
+    {
+     "text": "annoying",
+     "cat": 1
+    }
+   ]
+  }
+ ]
+}

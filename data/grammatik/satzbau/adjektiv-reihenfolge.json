@@ -1,0 +1,589 @@
+{
+ "id": "adjektiv-reihenfolge",
+ "title": "Reihenfolge der Adjektive – a lovely old red car",
+ "grade": 8,
+ "explanation": "adjektiv-reihenfolge.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "My New Room",
+    "text": "My new room is great! I have a ___ (white / big) bed and a ___ (wooden / small) desk. On the wall there is a ___ (old / beautiful) map. My favourite thing is my ___ (green / comfortable) chair.",
+    "blanks": [
+     [
+      "big white"
+     ],
+     [
+      "small wooden"
+     ],
+     [
+      "beautiful old"
+     ],
+     [
+      "comfortable green"
+     ]
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "At the Market",
+    "text": "At the market I bought a ___ (little / lovely) bowl and a ___ (cotton / blue) T-shirt. My mum found an ___ (Italian / old) cookbook. We also bought some ___ (fresh / delicious) bread and a ___ (round / big) cheese.",
+    "blanks": [
+     [
+      "lovely little"
+     ],
+     [
+      "blue cotton"
+     ],
+     [
+      "old Italian"
+     ],
+     [
+      "delicious fresh"
+     ],
+     [
+      "big round"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "The Lost Property Office",
+    "text": "Lost: a ___ (leather / black / small) bag with a ___ (silver / old / beautiful) ring inside. Also lost: a ___ (woollen / red / long) scarf and a pair of ___ (running / white / new) shoes. If you find them, please call the ___ (young / friendly) woman at reception.",
+    "blanks": [
+     [
+      "small black leather"
+     ],
+     [
+      "beautiful old silver"
+     ],
+     [
+      "long red woollen"
+     ],
+     [
+      "new white running"
+     ],
+     [
+      "friendly young"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "She has a ___ (red / big) car.",
+     "answers": [
+      "big red"
+     ]
+    },
+    {
+     "sentence": "We live in a ___ (old / small) house.",
+     "answers": [
+      "small old"
+     ]
+    },
+    {
+     "sentence": "He bought a ___ (black / new) phone.",
+     "answers": [
+      "new black"
+     ]
+    },
+    {
+     "sentence": "It was a ___ (lovely / sunny) day.",
+     "answers": [
+      "lovely sunny"
+     ]
+    },
+    {
+     "sentence": "I saw a ___ (white / little) cat.",
+     "answers": [
+      "little white"
+     ]
+    },
+    {
+     "sentence": "They have a ___ (beautiful / big) garden.",
+     "answers": [
+      "beautiful big"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My grandma has an ___ (wooden / old) chair.",
+     "answers": [
+      "old wooden"
+     ]
+    },
+    {
+     "sentence": "She wore a ___ (blue / long) dress.",
+     "answers": [
+      "long blue"
+     ]
+    },
+    {
+     "sentence": "He has ___ (blue / big) eyes.",
+     "answers": [
+      "big blue"
+     ]
+    },
+    {
+     "sentence": "We stayed in a ___ (nice / small) hotel.",
+     "answers": [
+      "nice small"
+     ]
+    },
+    {
+     "sentence": "Look at that ___ (brown / ugly) dog!",
+     "answers": [
+      "ugly brown"
+     ]
+    },
+    {
+     "sentence": "I want a ___ (cheap / new) bike.",
+     "answers": [
+      "cheap new"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "a ___ (Italian / delicious) pizza",
+     "answers": [
+      "delicious Italian"
+     ]
+    },
+    {
+     "sentence": "a ___ (plastic / green) bottle",
+     "answers": [
+      "green plastic"
+     ]
+    },
+    {
+     "sentence": "an ___ (German / old) song",
+     "answers": [
+      "old German"
+     ]
+    },
+    {
+     "sentence": "a ___ (round / small) table",
+     "answers": [
+      "small round"
+     ]
+    },
+    {
+     "sentence": "a ___ (silk / white) shirt",
+     "answers": [
+      "white silk"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "a ___ (sleeping / new) bag",
+     "answers": [
+      "new sleeping"
+     ]
+    },
+    {
+     "sentence": "a ___ (French / famous) painter",
+     "answers": [
+      "famous French"
+     ]
+    },
+    {
+     "sentence": "a ___ (metal / heavy) box",
+     "answers": [
+      "heavy metal"
+     ]
+    },
+    {
+     "sentence": "an ___ (square / ugly) building",
+     "answers": [
+      "ugly square"
+     ]
+    },
+    {
+     "sentence": "a ___ (leather / brown) jacket",
+     "answers": [
+      "brown leather"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "a ___ (wooden / beautiful / old) table",
+     "answers": [
+      "beautiful old wooden"
+     ]
+    },
+    {
+     "sentence": "a ___ (red / Japanese / small) car",
+     "answers": [
+      "small red Japanese"
+     ]
+    },
+    {
+     "sentence": "some ___ (cotton / white / new) T-shirts",
+     "answers": [
+      "new white cotton"
+     ]
+    },
+    {
+     "sentence": "a ___ (black / leather / expensive) bag",
+     "answers": [
+      "expensive black leather"
+     ]
+    },
+    {
+     "sentence": "a ___ (round / big / Italian) cake",
+     "answers": [
+      "big round Italian"
+     ]
+    },
+    {
+     "sentence": "an ___ (English / old / lovely) castle",
+     "answers": [
+      "lovely old English"
+     ]
+    },
+    {
+     "sentence": "a ___ (silver / tiny / old) key",
+     "answers": [
+      "tiny old silver"
+     ]
+    },
+    {
+     "sentence": "a ___ (football / new / blue) shirt",
+     "answers": [
+      "new blue football"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "Mum bought a ___ (glass / small / beautiful) vase and a ___ (red / silk / long) scarf.",
+     "blanks": [
+      [
+       "beautiful small glass"
+      ],
+      [
+       "long red silk"
+      ]
+     ]
+    },
+    {
+     "sentence": "He drives a ___ (German / black / huge) car and wears a ___ (wool / grey / old) coat.",
+     "blanks": [
+      [
+       "huge black German"
+      ],
+      [
+       "old grey wool"
+      ]
+     ]
+    },
+    {
+     "sentence": "We found a ___ (wooden / round / ancient) box with a ___ (gold / tiny) key inside.",
+     "blanks": [
+      [
+       "ancient round wooden"
+      ],
+      [
+       "tiny gold"
+      ]
+     ]
+    },
+    {
+     "sentence": "She has ___ (curly / long / black) hair and ___ (green / big) eyes.",
+     "blanks": [
+      [
+       "long curly black"
+      ],
+      [
+       "big green"
+      ]
+     ]
+    },
+    {
+     "sentence": "It was a ___ (cold / dark / long) night.",
+     "answers": [
+      "long cold dark",
+      "long dark cold"
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   ""
+  ],
+  "mittel": [
+   "",
+   ""
+  ],
+  "schwer": [
+   ""
+  ],
+  "profi": [
+   ""
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "Which is correct?",
+     "options": [
+      "a red big ball",
+      "a big red ball",
+      "a ball big red"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which is correct?",
+     "options": [
+      "an wooden old box",
+      "an old wooden box",
+      "a box old wooden"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which is correct?",
+     "options": [
+      "a Spanish lovely city",
+      "a lovely Spanish city",
+      "a city lovely Spanish"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which is correct?",
+     "options": [
+      "a leather black bag",
+      "a black leather bag",
+      "a bag black leather"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which is correct?",
+     "options": [
+      "some running new shoes",
+      "some new running shoes",
+      "some shoes new running"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which is correct?",
+     "options": [
+      "a round little table",
+      "a little round table",
+      "a table little round"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "What comes first?",
+     "options": [
+      "colour",
+      "opinion",
+      "material"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "What comes last (before the noun)?",
+     "options": [
+      "size",
+      "purpose",
+      "age"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which is correct?",
+     "options": [
+      "a silver beautiful old ring",
+      "a beautiful old silver ring",
+      "an old beautiful silver ring"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which is correct?",
+     "options": [
+      "a French small café",
+      "a small French café",
+      "a café small French"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which is correct?",
+     "options": [
+      "a plastic green bottle",
+      "a green plastic bottle",
+      "a bottle plastic green"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "OSASCOMP: What does the 'C' stand for?",
+     "options": [
+      "country",
+      "colour",
+      "cost"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Adjektive ordnen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "She has a lovely old house.",
+    "He bought a small black car.",
+    "I love my new red trainers.",
+    "We ate delicious Italian pizza.",
+    "They live in a big white house.",
+    "She wore a long blue silk dress.",
+    "He found a tiny old silver coin.",
+    "It was a cold dark night."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Falsche Reihenfolge",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "She drives a red big car.",
+     "answers": [
+      "She drives a big red car."
+     ]
+    },
+    {
+     "task": "I have a wooden old table.",
+     "answers": [
+      "I have an old wooden table."
+     ]
+    },
+    {
+     "task": "We visited a French beautiful village.",
+     "answers": [
+      "We visited a beautiful French village."
+     ]
+    },
+    {
+     "task": "He wore a leather black jacket.",
+     "answers": [
+      "He wore a black leather jacket."
+     ]
+    },
+    {
+     "task": "I bought running new shoes.",
+     "answers": [
+      "I bought new running shoes."
+     ]
+    },
+    {
+     "task": "It's a round small table.",
+     "answers": [
+      "It's a small round table."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Welche Gruppe?",
+   "instruction": "Ordne jedes Adjektiv seiner Gruppe zu.",
+   "categories": [
+    "Meinung",
+    "Größe",
+    "Alter",
+    "Farbe",
+    "Herkunft",
+    "Material"
+   ],
+   "items": [
+    {
+     "text": "lovely",
+     "cat": 0
+    },
+    {
+     "text": "ugly",
+     "cat": 0
+    },
+    {
+     "text": "big",
+     "cat": 1
+    },
+    {
+     "text": "tiny",
+     "cat": 1
+    },
+    {
+     "text": "old",
+     "cat": 2
+    },
+    {
+     "text": "new",
+     "cat": 2
+    },
+    {
+     "text": "red",
+     "cat": 3
+    },
+    {
+     "text": "grey",
+     "cat": 3
+    },
+    {
+     "text": "Italian",
+     "cat": 4
+    },
+    {
+     "text": "Japanese",
+     "cat": 4
+    },
+    {
+     "text": "wooden",
+     "cat": 5
+    },
+    {
+     "text": "plastic",
+     "cat": 5
+    }
+   ]
+  }
+ ]
+}

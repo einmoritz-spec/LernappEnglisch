@@ -350,12 +350,21 @@
        "type": "topic",
        "file": "grammatik/satzbau/adjektive.json",
        "parts": {
-        "uebungen": 7,
-        "lueckentexte": 3,
-        "multiple-choice": 2,
-        "mehr": 2
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
        },
-       "n": 14
+       "n": 38
+      },
+      {
+       "id": "steigerungs-trainer",
+       "title": "Steigerungs-Trainer",
+       "grade": 6,
+       "type": "exercise",
+       "format": "adjtrainer",
+       "file": "grammatik/satzbau/steigerungs-trainer.json",
+       "n": 1
       },
       {
        "id": "reflexivpronomen",
@@ -439,6 +448,20 @@
        "n": 12
       },
       {
+       "id": "adjektive-ed-ing",
+       "title": "bored oder boring? – Adjektive auf -ed und -ing",
+       "grade": 7,
+       "type": "topic",
+       "file": "grammatik/satzbau/adjektive-ed-ing.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 3
+       },
+       "n": 15
+      },
+      {
        "id": "relativsaetze",
        "title": "Relativsätze",
        "grade": 8,
@@ -478,6 +501,20 @@
         "multiple-choice": 2
        },
        "n": 12
+      },
+      {
+       "id": "adjektiv-reihenfolge",
+       "title": "Reihenfolge der Adjektive – a lovely old red car",
+       "grade": 8,
+       "type": "topic",
+       "file": "grammatik/satzbau/adjektiv-reihenfolge.json",
+       "parts": {
+        "uebungen": 6,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 3
+       },
+       "n": 14
       },
       {
        "id": "relativsaetze-defining",

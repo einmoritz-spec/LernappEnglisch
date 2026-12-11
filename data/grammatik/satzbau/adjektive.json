@@ -25,6 +25,49 @@
       "easiest"
      ]
     ]
+   },
+   {
+    "title": "My Family",
+    "text": "My dad is ___ (tall) than my mum, but my brother is the ___ (tall) person in our family. My sister is ___ (young) than me. Our grandma is the ___ (old) – she is 89! Our dog is ___ (big) than our cat, but the cat is much ___ (clever).",
+    "blanks": [
+     [
+      "taller"
+     ],
+     [
+      "tallest"
+     ],
+     [
+      "younger"
+     ],
+     [
+      "oldest"
+     ],
+     [
+      "bigger"
+     ],
+     [
+      "cleverer",
+      "more clever"
+     ]
+    ]
+   },
+   {
+    "title": "Animals",
+    "text": "The cheetah is the ___ (fast) animal on land. An elephant is ___ (heavy) than a rhino. The blue whale is the ___ (big) animal in the world. Snakes are ___ (dangerous) than rabbits, of course!",
+    "blanks": [
+     [
+      "fastest"
+     ],
+     [
+      "heavier"
+     ],
+     [
+      "biggest"
+     ],
+     [
+      "more dangerous"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -46,6 +89,48 @@
      ],
      [
       "most interesting"
+     ]
+    ]
+   },
+   {
+    "title": "Two Cities",
+    "text": "London is ___ (big) than Manchester, and it is also ___ (expensive). But Manchester is not as ___ (crowded) as London. Many people think London is the ___ (exciting) city in Britain. In my opinion, Manchester has the ___ (good) football clubs!",
+    "blanks": [
+     [
+      "bigger"
+     ],
+     [
+      "more expensive"
+     ],
+     [
+      "crowded"
+     ],
+     [
+      "most exciting"
+     ],
+     [
+      "best"
+     ]
+    ]
+   },
+   {
+    "title": "A Test Result",
+    "text": "My English test was ___ (good) than last time. I got a B – that's my ___ (good) mark this year! My maths test was ___ (bad), though. Maths is the ___ (difficult) subject for me, but it's not as ___ (boring) as chemistry.",
+    "blanks": [
+     [
+      "better"
+     ],
+     [
+      "best"
+     ],
+     [
+      "worse"
+     ],
+     [
+      "most difficult"
+     ],
+     [
+      "boring"
      ]
     ]
    }
@@ -72,6 +157,62 @@
      ],
      [
       "angrier"
+     ]
+    ]
+   },
+   {
+    "title": "The Smartphone Test",
+    "text": "We compared three phones. The Alpha is the ___ (cheap), but its camera is the ___ (bad). The Beta is far ___ (expensive), but it is also much ___ (fast). The Gamma is a bit ___ (heavy) than the others. The ___ (much) you pay, the ___ (good) the phone – usually!",
+    "blanks": [
+     [
+      "cheapest"
+     ],
+     [
+      "worst"
+     ],
+     [
+      "more expensive"
+     ],
+     [
+      "faster"
+     ],
+     [
+      "heavier"
+     ],
+     [
+      "more"
+     ],
+     [
+      "better"
+     ]
+    ]
+   },
+   {
+    "title": "Life in the Past",
+    "text": "Life 100 years ago was ___ (hard) than today. Houses were ___ (cold) and ___ (little) comfortable. People travelled ___ (little) and journeys took ___ (long). But some people say life was ___ (simple) and ___ (quiet).",
+    "blanks": [
+     [
+      "harder"
+     ],
+     [
+      "colder"
+     ],
+     [
+      "less"
+     ],
+     [
+      "less"
+     ],
+     [
+      "longer"
+     ],
+     [
+      "simpler",
+      "more simple"
+     ],
+     [
+      "quieter",
+      "more quiet"
      ]
     ]
    }
@@ -149,6 +290,120 @@
       "best"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "A train is ___ (fast) than a bus.",
+     "answers": [
+      "faster"
+     ]
+    },
+    {
+     "sentence": "My room is ___ (small) than my sister's room.",
+     "answers": [
+      "smaller"
+     ]
+    },
+    {
+     "sentence": "This is the ___ (old) church in our town.",
+     "answers": [
+      "oldest"
+     ]
+    },
+    {
+     "sentence": "Winter nights are ___ (long) than summer nights.",
+     "answers": [
+      "longer"
+     ]
+    },
+    {
+     "sentence": "Who is the ___ (tall) person in your family?",
+     "answers": [
+      "tallest"
+     ]
+    },
+    {
+     "sentence": "Today it is ___ (warm) than yesterday.",
+     "answers": [
+      "warmer"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "An elephant is ___ (big) than a horse.",
+     "answers": [
+      "bigger"
+     ]
+    },
+    {
+     "sentence": "July is usually ___ (hot) than May.",
+     "answers": [
+      "hotter"
+     ]
+    },
+    {
+     "sentence": "This exercise is ___ (easy) than the last one.",
+     "answers": [
+      "easier"
+     ]
+    },
+    {
+     "sentence": "That was the ___ (funny) film I have ever seen.",
+     "answers": [
+      "funniest"
+     ]
+    },
+    {
+     "sentence": "My new phone is ___ (thin) than my old one.",
+     "answers": [
+      "thinner"
+     ]
+    },
+    {
+     "sentence": "Saturday is the ___ (busy) day in the bakery.",
+     "answers": [
+      "busiest"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "A car is ___ (expensive) than a bike.",
+     "answers": [
+      "more expensive"
+     ]
+    },
+    {
+     "sentence": "This is the ___ (beautiful) beach on the island.",
+     "answers": [
+      "most beautiful"
+     ]
+    },
+    {
+     "sentence": "Maths is ___ (difficult) than art for me.",
+     "answers": [
+      "more difficult"
+     ]
+    },
+    {
+     "sentence": "Football is the ___ (popular) sport in Germany.",
+     "answers": [
+      "most popular"
+     ]
+    },
+    {
+     "sentence": "The second book was ___ (exciting) than the first.",
+     "answers": [
+      "more exciting"
+     ]
+    },
+    {
+     "sentence": "This is the ___ (comfortable) chair in the house.",
+     "answers": [
+      "most comfortable"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -210,6 +465,121 @@
      "answers": [
       "more pleasant",
       "pleasanter"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My English is ___ (good) than last year.",
+     "answers": [
+      "better"
+     ]
+    },
+    {
+     "sentence": "This is the ___ (bad) pizza I have ever eaten.",
+     "answers": [
+      "worst"
+     ]
+    },
+    {
+     "sentence": "Who is the ___ (good) singer in your class?",
+     "answers": [
+      "best"
+     ]
+    },
+    {
+     "sentence": "The weather is ___ (bad) today than yesterday.",
+     "answers": [
+      "worse"
+     ]
+    },
+    {
+     "sentence": "Leipzig is ___ (far) from here than Halle.",
+     "answers": [
+      "farther",
+      "further"
+     ]
+    },
+    {
+     "sentence": "My cold is getting ___ (bad).",
+     "answers": [
+      "worse"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Tom is as ___ (tall) as his father.",
+     "answers": [
+      "tall"
+     ]
+    },
+    {
+     "sentence": "This film isn't as ___ (good) as the book.",
+     "answers": [
+      "good"
+     ]
+    },
+    {
+     "sentence": "My bike is not as ___ (fast) as yours.",
+     "answers": [
+      "fast"
+     ]
+    },
+    {
+     "sentence": "Today is just as ___ (cold) as yesterday.",
+     "answers": [
+      "cold"
+     ]
+    },
+    {
+     "sentence": "The test wasn't as ___ (difficult) as I thought.",
+     "answers": [
+      "difficult"
+     ]
+    },
+    {
+     "sentence": "Lisa is as ___ (funny) as her brother.",
+     "answers": [
+      "funny"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Of all my friends, Mia is the ___ (kind).",
+     "answers": [
+      "kindest"
+     ]
+    },
+    {
+     "sentence": "Is a whale ___ (heavy) than an elephant?",
+     "answers": [
+      "heavier"
+     ]
+    },
+    {
+     "sentence": "This is the ___ (interesting) museum in the city.",
+     "answers": [
+      "most interesting"
+     ]
+    },
+    {
+     "sentence": "My dog is ___ (lazy) than my cat.",
+     "answers": [
+      "lazier"
+     ]
+    },
+    {
+     "sentence": "Which is the ___ (long) river in Europe?",
+     "answers": [
+      "longest"
+     ]
+    },
+    {
+     "sentence": "Trains are ___ (comfortable) than buses.",
+     "answers": [
+      "more comfortable"
      ]
     }
    ]
@@ -305,6 +675,151 @@
       "furthest"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "My new school is much ___ (big) than my old one.",
+     "answers": [
+      "bigger"
+     ]
+    },
+    {
+     "sentence": "This phone is far ___ (expensive) than I thought.",
+     "answers": [
+      "more expensive"
+     ]
+    },
+    {
+     "sentence": "Can you speak a bit ___ (slow), please?",
+     "answers": [
+      "slower",
+      "more slowly"
+     ]
+    },
+    {
+     "sentence": "The second test was a lot ___ (easy) than the first.",
+     "answers": [
+      "easier"
+     ]
+    },
+    {
+     "sentence": "It's much ___ (cold) in the mountains.",
+     "answers": [
+      "colder"
+     ]
+    },
+    {
+     "sentence": "Your essay is far ___ (good) than mine.",
+     "answers": [
+      "better"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The ___ (old) he gets, the ___ (quiet) he becomes.",
+     "blanks": [
+      [
+       "older"
+      ],
+      [
+       "quieter"
+      ]
+     ]
+    },
+    {
+     "sentence": "The ___ (much) you read, the ___ (good) your English gets.",
+     "blanks": [
+      [
+       "more"
+      ],
+      [
+       "better"
+      ]
+     ]
+    },
+    {
+     "sentence": "The ___ (early) we leave, the ___ (soon) we arrive.",
+     "blanks": [
+      [
+       "earlier"
+      ],
+      [
+       "sooner"
+      ]
+     ]
+    },
+    {
+     "sentence": "The ___ (expensive) the ticket, the ___ (good) the seat.",
+     "blanks": [
+      [
+       "more expensive"
+      ],
+      [
+       "better"
+      ]
+     ]
+    },
+    {
+     "sentence": "The ___ (long) the holidays, the ___ (happy) the pupils.",
+     "blanks": [
+      [
+       "longer"
+      ],
+      [
+       "happier"
+      ]
+     ]
+    },
+    {
+     "sentence": "The ___ (little) you sleep, the ___ (bad) you feel.",
+     "blanks": [
+      [
+       "less"
+      ],
+      [
+       "worse"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "This film is ___ interesting than the last one. – weniger.",
+     "answers": [
+      "less"
+     ]
+    },
+    {
+     "sentence": "It was the ___ expensive hotel we could find. – am wenigsten.",
+     "answers": [
+      "least"
+     ]
+    },
+    {
+     "sentence": "I have ___ (little) free time than my brother.",
+     "answers": [
+      "less"
+     ]
+    },
+    {
+     "sentence": "Of all the subjects, chemistry is the one I like ___ – am wenigsten.",
+     "answers": [
+      "least"
+     ]
+    },
+    {
+     "sentence": "Today the bus was ___ crowded than usual. – weniger.",
+     "answers": [
+      "less"
+     ]
+    },
+    {
+     "sentence": "She is the ___ patient person I know. – am wenigsten.",
+     "answers": [
+      "least"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -354,7 +869,136 @@
       "less"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Your handwriting is ___ (bad) than mine, but mine isn't ___ (good) either.",
+     "blanks": [
+      [
+       "worse"
+      ],
+      [
+       "good"
+      ]
+     ]
+    },
+    {
+     "sentence": "This is ___ (by far / good) idea anyone has had.",
+     "answers": [
+      "by far the best"
+     ]
+    },
+    {
+     "sentence": "The ___ (far) you walk, the ___ (hungry) you get.",
+     "blanks": [
+      [
+       "farther",
+       "further"
+      ],
+      [
+       "hungrier"
+      ]
+     ]
+    },
+    {
+     "sentence": "She is ___ (clever) than her brother, but not as ___ (hard-working).",
+     "blanks": [
+      [
+       "cleverer",
+       "more clever"
+      ],
+      [
+       "hard-working"
+      ]
+     ]
+    },
+    {
+     "sentence": "It's the ___ (little) exciting game in the whole collection.",
+     "answers": [
+      "least"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My flat is ___ (small) than yours, but it's ___ (modern).",
+     "blanks": [
+      [
+       "smaller"
+      ],
+      [
+       "more modern"
+      ]
+     ]
+    },
+    {
+     "sentence": "This is the ___ (good) and the ___ (cheap) restaurant in town.",
+     "blanks": [
+      [
+       "best"
+      ],
+      [
+       "cheapest"
+      ]
+     ]
+    },
+    {
+     "sentence": "Prices are getting ___ and ___ (high).",
+     "blanks": [
+      [
+       "higher"
+      ],
+      [
+       "higher"
+      ]
+     ]
+    },
+    {
+     "sentence": "The film was ___ (long) and ___ (boring) than I expected.",
+     "blanks": [
+      [
+       "longer"
+      ],
+      [
+       "more boring"
+      ]
+     ]
+    },
+    {
+     "sentence": "Which is ___ (dangerous): a shark or a crocodile?",
+     "answers": [
+      "more dangerous"
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "-er und -est",
+   "Verdopplung und -ier",
+   "more und most"
+  ],
+  "mittel": [
+   "",
+   "",
+   "good, bad, far",
+   "as … as und not as … as",
+   "Komparativ oder Superlativ?"
+  ],
+  "schwer": [
+   "",
+   "",
+   "much, far, a bit + Komparativ",
+   "the … the (je … desto)",
+   "less und least"
+  ],
+  "profi": [
+   "",
+   "Gemischte Fallen",
+   "Mehrere Lücken"
   ]
  },
  "multipleChoice": [
@@ -484,6 +1128,183 @@
      "correctIndex": 2
     }
    ]
+  },
+  {
+   "title": "Formen",
+   "items": [
+    {
+     "question": "This box is ___ than that one.",
+     "options": [
+      "heavyer",
+      "heavier",
+      "more heavy"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She is the ___ girl in the class.",
+     "options": [
+      "most tall",
+      "tallest",
+      "taller"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "This book is ___ than the film.",
+     "options": [
+      "interestinger",
+      "more interesting",
+      "most interesting"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My marks are ___ than yours.",
+     "options": [
+      "gooder",
+      "better",
+      "more good"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "That was the ___ day of the year.",
+     "options": [
+      "hotest",
+      "hottest",
+      "most hot"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Today is ___ than yesterday.",
+     "options": [
+      "more cold",
+      "colder",
+      "coldest"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "than, as oder the?",
+   "items": [
+    {
+     "question": "My bike is faster ___ yours.",
+     "options": [
+      "as",
+      "than",
+      "then"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She is as clever ___ her sister.",
+     "options": [
+      "than",
+      "as",
+      "like"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He is ___ best player in the team.",
+     "options": [
+      "a",
+      "the",
+      "–"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "This isn't as good ___ I expected.",
+     "options": [
+      "than",
+      "as",
+      "so"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "London is bigger ___ Berlin.",
+     "options": [
+      "as",
+      "than",
+      "that"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's the most beautiful place ___ the world.",
+     "options": [
+      "of",
+      "in",
+      "at"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Bedeutung",
+   "items": [
+    {
+     "question": "'Tom is not as tall as Ben.' means …",
+     "options": [
+      "Tom is taller.",
+      "Ben is taller.",
+      "They are the same."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'This test was less difficult.' means …",
+     "options": [
+      "It was more difficult.",
+      "It was easier.",
+      "It was the same."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'The more, the better.' means …",
+     "options": [
+      "je mehr, desto besser",
+      "mehr oder besser",
+      "am meisten, am besten"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "She is more taller than me.",
+      "She is much taller than me.",
+      "She is very taller than me."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "It's the worse film ever.",
+      "It's the worst film ever.",
+      "It's the baddest film ever."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "He is as fast than me.",
+      "He is as fast as me.",
+      "He is so fast than me."
+     ],
+     "correctIndex": 1
+    }
+   ]
   }
  ],
  "more": [
@@ -570,6 +1391,225 @@
     {
      "left": "He is by far",
      "right": "the best player in the team."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Vergleiche bauen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "My brother is taller than my dad.",
+    "This is the most beautiful lake in Germany.",
+    "Her bike is not as fast as mine.",
+    "The film was much better than the book.",
+    "Who is the best player in your team?",
+    "The more you practise, the better you get.",
+    "Today is a bit warmer than yesterday.",
+    "It was the worst day of my life."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Vergleiche umformen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "not as … as: Tom is taller than Ben.",
+     "answers": [
+      "Ben is not as tall as Tom.",
+      "Ben isn't as tall as Tom."
+     ]
+    },
+    {
+     "task": "not as … as: The book is better than the film.",
+     "answers": [
+      "The film is not as good as the book.",
+      "The film isn't as good as the book."
+     ]
+    },
+    {
+     "task": "Komparativ mit than: Lisa is not as old as Mia.",
+     "answers": [
+      "Mia is older than Lisa."
+     ]
+    },
+    {
+     "task": "Superlativ: No mountain in Germany is higher than the Zugspitze.",
+     "answers": [
+      "The Zugspitze is the highest mountain in Germany."
+     ]
+    },
+    {
+     "task": "Superlativ: No subject is more interesting than history for me.",
+     "answers": [
+      "History is the most interesting subject for me."
+     ]
+    },
+    {
+     "task": "as … as: Both boxes weigh 5 kg. (heavy)",
+     "answers": [
+      "This box is as heavy as that one.",
+      "One box is as heavy as the other."
+     ]
+    },
+    {
+     "task": "je … desto: If you train more, you get fitter.",
+     "answers": [
+      "The more you train, the fitter you get."
+     ]
+    },
+    {
+     "task": "Komparativ mit much: The hotel was a lot more expensive than the hostel. (much)",
+     "answers": [
+      "The hotel was much more expensive than the hostel."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "My brother is more taller than me.",
+     "answers": [
+      "My brother is taller than me.",
+      "My brother is taller than I am."
+     ]
+    },
+    {
+     "task": "This is the most cheapest shop in town.",
+     "answers": [
+      "This is the cheapest shop in town."
+     ]
+    },
+    {
+     "task": "Maths is more easy than physics.",
+     "answers": [
+      "Maths is easier than physics."
+     ]
+    },
+    {
+     "task": "She is the most intelligentest girl in class.",
+     "answers": [
+      "She is the most intelligent girl in class."
+     ]
+    },
+    {
+     "task": "This film is gooder than the last one.",
+     "answers": [
+      "This film is better than the last one."
+     ]
+    },
+    {
+     "task": "He is as tall than his father.",
+     "answers": [
+      "He is as tall as his father."
+     ]
+    },
+    {
+     "task": "This is the baddest day ever.",
+     "answers": [
+      "This is the worst day ever."
+     ]
+    },
+    {
+     "task": "It's the bigest house in the street.",
+     "answers": [
+      "It's the biggest house in the street."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Wie wird gesteigert?",
+   "instruction": "Ordne jedes Adjektiv der richtigen Steigerungsart zu.",
+   "categories": [
+    "-er / -est",
+    "Verdopplung",
+    "-y → -ier",
+    "more / most",
+    "unregelmäßig"
+   ],
+   "items": [
+    {
+     "text": "tall",
+     "cat": 0
+    },
+    {
+     "text": "cheap",
+     "cat": 0
+    },
+    {
+     "text": "old",
+     "cat": 0
+    },
+    {
+     "text": "big",
+     "cat": 1
+    },
+    {
+     "text": "hot",
+     "cat": 1
+    },
+    {
+     "text": "thin",
+     "cat": 1
+    },
+    {
+     "text": "happy",
+     "cat": 2
+    },
+    {
+     "text": "easy",
+     "cat": 2
+    },
+    {
+     "text": "funny",
+     "cat": 2
+    },
+    {
+     "text": "beautiful",
+     "cat": 3
+    },
+    {
+     "text": "expensive",
+     "cat": 3
+    },
+    {
+     "text": "dangerous",
+     "cat": 3
+    },
+    {
+     "text": "good",
+     "cat": 4
+    },
+    {
+     "text": "bad",
+     "cat": 4
+    },
+    {
+     "text": "far",
+     "cat": 4
+    },
+    {
+     "text": "sad",
+     "cat": 1
+    },
+    {
+     "text": "heavy",
+     "cat": 2
+    },
+    {
+     "text": "modern",
+     "cat": 3
     }
    ]
   }

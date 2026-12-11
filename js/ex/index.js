@@ -12,8 +12,9 @@ import { spot } from './spot.js';
 import { dialog } from './dialog.js';
 import { generator } from './generator.js';
 import { fftrainer } from './fftrainer.js';
+import { adjtrainer } from './adjtrainer.js';
 
-export const FORMATS = { sentences, gaptext, mc, truefalse, mcreason, match, order, anagram, free, deen, sort, speed, dictation, minpairs, verbtable, spot, dialog, generator, fftrainer };
+export const FORMATS = { sentences, gaptext, mc, truefalse, mcreason, match, order, anagram, free, deen, sort, speed, dictation, minpairs, verbtable, spot, dialog, generator, fftrainer, adjtrainer };
 
 export function renderSet(format, set, ctx){
   const fn = FORMATS[format];
