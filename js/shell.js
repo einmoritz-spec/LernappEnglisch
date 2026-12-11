@@ -36,6 +36,7 @@ function sideTitle(t){
 // items: [{key, title, grade, href, active, done, subs:[{title, href, active, done, anchor}]}]
 export function renderSidebar(items){
   sideState = items;
+  document.body.classList.remove('side-rail');
   const side = $('#sidebar');
   document.body.classList.toggle('has-side', !!(items && items.length));
   if(!items || !items.length){ side.innerHTML = ''; return; }
@@ -56,6 +57,13 @@ export function renderSidebar(items){
     if(r.top < s.top || r.bottom > s.bottom) act.scrollIntoView({ block: 'nearest' });
   }
 }
+// ganz schmale Leiste nur mit Symbolen (z. B. Tagesmix)
+export function renderRail(items){
+  sideState = null;
+  const side = $('#sidebar');
+  document.body.classList.add('has-side', 'side-rail');
+  side.innerHTML = items.map(it => `<a class="rail-btn${it.active ? ' active' : ''}" href="${it.href}" data-tip="${esc(it.tip)}" aria-label="${esc(it.tip)}">${icon(it.icon)}${it.badge ? `<i>${it.badge}</i>` : ''}</a>`).join('');
+}
 export function refreshSidebar(fn){ if(sideState) renderSidebar(fn(sideState)); }
 
 function applyCollapse(){ document.body.classList.toggle('side-collapsed', !!store.settings().sideCollapsed); }
@@ -69,6 +77,7 @@ function step(list, current, dir){
 }
 function onKey(e){
   if(e.key === 'Escape'){
+    if($('.klasse-menu')){ $('.klasse-menu').remove(); return; }
     if(!$('#popover').hidden){ $('#popover').hidden = true; return; }
     if(!$('#overlay').hidden){ closeOverlay(); return; }
     if(typing(e)){ e.target.blur(); return; }
@@ -198,7 +207,7 @@ function openSettings(){
     if(e.target.closest('[data-reset]') && confirm('Wirklich den gesamten Fortschritt löschen?')){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); }
   });
   box.querySelector('[data-voice]').addEventListener('change', e => { store.set('voice', e.target.value); tts.resetVoices(); });
-  box.querySelector('[data-klasse]').addEventListener('change', e => { store.set('klasse', +e.target.value || null); window.dispatchEvent(new HashChangeEvent('hashchange')); });
+  box.querySelector('[data-klasse]').addEventListener('change', e => { store.set('klasse', +e.target.value || null); showKlasse(); window.dispatchEvent(new HashChangeEvent('hashchange')); });
   box.querySelector('[data-rate]').addEventListener('change', e => store.set('rate', +e.target.value));
   box.querySelector('[data-import]').addEventListener('change', e => {
     const f = e.target.files[0]; if(!f) return;
@@ -301,13 +310,37 @@ function lookupAt(x, y){
   return true;
 }
 
+// ------------------------------------------------------------------ Meine Klasse (Kopfzeile)
+export function showKlasse(){
+  const k = store.settings().klasse, b = $('.tool-klasse b');
+  if(b) b.textContent = k || '';
+  $('.tool-klasse')?.classList.toggle('set', !!k);
+}
+function openKlasse(){
+  if($('.klasse-menu')){ $('.klasse-menu').remove(); return; }
+  const k = store.settings().klasse, btn = $('.tool-klasse'), r = btn.getBoundingClientRect();
+  const m = document.createElement('div');
+  m.className = 'klasse-menu';
+  m.innerHTML = `<small>Meine Klasse</small><div>${[5, 6, 7, 8, 9, 10, 11, 12].map(n => `<button data-k="${n}" class="${n === k ? 'on' : ''}">${n}</button>`).join('')}</div>${k ? '<button data-k="0" class="none">keine Auswahl</button>' : ''}`;
+  m.style.top = (r.bottom + 8) + 'px'; m.style.right = (document.documentElement.clientWidth - r.right) + 'px';
+  m.addEventListener('click', e => {
+    const b = e.target.closest('[data-k]'); if(!b) return;
+    store.set('klasse', +b.dataset.k || null); m.remove(); showKlasse();
+    window.dispatchEvent(new HashChangeEvent('hashchange'));
+  });
+  document.body.append(m);
+}
+
 // ------------------------------------------------------------------ Start
 export function initShell(){
   applyCollapse();
+  showKlasse();
   document.addEventListener('keydown', onKey);
   document.addEventListener('click', e => {
     if(e.target.closest('[data-tool="search"]')) openSearch();
     if(e.target.closest('[data-tool="settings"]')) openSettings();
+    if(e.target.closest('[data-tool="klasse"]')){ openKlasse(); return; }
+    if(!e.target.closest('.klasse-menu')) $('.klasse-menu')?.remove();
     if(e.target.closest('.side-collapse')){ store.set('sideCollapsed', true); applyCollapse(); }
     if(e.target.closest('#sidebar-open')){ store.set('sideCollapsed', false); applyCollapse(); }
     const a = e.target.closest('.side-sub[data-anchor]');

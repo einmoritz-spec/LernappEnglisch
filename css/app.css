@@ -716,3 +716,27 @@ body.no-sub{--sub:0px}
 .lp-back small{color:var(--muted);font-weight:500;margin-left:4px}
 .lp-back:hover{border-color:var(--line-strong)}
 .lp-back:hover svg{transform:translateX(-3px)}
+/* Meine Klasse in der Kopfzeile */
+.tool-klasse{width:auto;min-width:38px;padding:0 8px;grid-auto-flow:column;gap:5px}
+.tool-klasse b{font-size:14px;font-weight:700;color:#fff}
+.tool-klasse:not(.set) b{display:none}
+.klasse-menu{position:fixed;z-index:60;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgba(15,27,51,.18);padding:10px 12px 12px;min-width:200px}
+.klasse-menu small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 8px 2px}
+.klasse-menu div{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.klasse-menu button{all:unset;cursor:pointer;text-align:center;padding:7px 0;border-radius:8px;border:1px solid var(--line);font-weight:700;font-size:15px;color:var(--ink)}
+.klasse-menu button:hover{border-color:var(--ink)}
+.klasse-menu button.on{background:var(--navy-800);border-color:var(--navy-800);color:#fff}
+.klasse-menu button.none{display:block;width:100%;margin-top:8px;border:0;font-size:13px;font-weight:500;color:var(--muted);padding:4px 0}
+/* vom Lernpfad aus: ohne Unterleiste */
+body.from-lp{--sub:0px}
+body.from-lp .subbar{display:none}
+/* schmale Symbol-Leiste (Tagesmix / Meine Fehler) */
+body.side-rail{--side:60px}
+body.side-rail .sidebar{display:flex !important;flex-direction:column;align-items:center;gap:8px;padding:14px 0;overflow:visible}
+body.side-rail .sidebar-open{display:none !important}
+.rail-btn{position:relative;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;color:var(--muted);text-decoration:none}
+.rail-btn svg{width:20px;height:20px}
+.rail-btn:hover{background:var(--surface);color:var(--ink)}
+.rail-btn.active{background:var(--navy-800);color:#fff}
+.rail-btn i{position:absolute;top:-3px;right:-5px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--red,#e8493a);color:#fff;font-size:10.5px;font-weight:700;font-style:normal;display:grid;place-items:center;box-sizing:border-box}
+.rail-btn[data-tip]:hover::after{top:50%;left:calc(100% + 10px);right:auto;transform:translateY(-50%)}

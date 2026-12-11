@@ -2,7 +2,7 @@
 import { el, esc, icon, shuffle, tts, toast } from '../util.js';
 import { manifest, entries, load, href, entryByKey } from '../data.js';
 import { store } from '../store.js';
-import { renderSidebar } from '../shell.js';
+import { renderSidebar, renderRail } from '../shell.js';
 import { translate } from '../dictionary.js';
 import { pageHead, sidebarFor } from './common.js';
 import { renderSet } from '../ex/index.js';
@@ -218,6 +218,8 @@ export function statsView(main){
 // Falsch beantwortete Sätze und Fragen aus allen Übungen. Richtig gelöst → verschwindet aus der Liste.
 export function mistakesView(entry, main){
   sidebarFor(entry, null);
+  const daily = entries.find(e => e.type === 'daily');
+  if(daily) renderRail([{ href: href(daily), icon: 'play', tip: 'Tagesmix' }, { href: href(entry), icon: 'reset', tip: 'Meine Fehler', active: true, badge: store.mistakes().length || '' }]);
   const list = store.mistakes();
   const sents = list.filter(m => m.f === 's'), mcs = list.filter(m => m.f === 'm');
   main.innerHTML = pageHead({ title: 'Meine Fehler', meta: list.length ? `${list.length} offen · richtig gelöst verschwinden sie` : '' });

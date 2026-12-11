@@ -1,6 +1,7 @@
 // Tagesmix: jeden Tag eine feste Mischung aus offenen Fehlern, Grammatik und Vokabeln der eigenen Klasse
 import { el, esc, icon } from '../util.js';
-import { load, entries, entryByKey } from '../data.js';
+import { load, entries, entryByKey, href } from '../data.js';
+import { renderRail } from '../shell.js';
 import { store } from '../store.js';
 import { renderSet } from '../ex/index.js';
 import { pageHead, sidebarFor } from './common.js';
@@ -34,6 +35,9 @@ export function streak(){
 
 export async function dailyView(entry, main){
   sidebarFor(entry, null);
+  const fehler = entries.find(e => e.type === 'mistakes');
+  renderRail([{ href: href(entry), icon: 'play', tip: 'Tagesmix', active: true },
+    ...(fehler ? [{ href: href(fehler), icon: 'reset', tip: 'Meine Fehler', badge: store.mistakes().length || '' }] : [])]);
   const klasse = store.settings().klasse || 12;
   const d = today(), rnd = seeded(d + klasse);
   const levels = g => g >= klasse ? ['leicht', 'mittel'] : g >= klasse - 2 ? ['mittel', 'schwer'] : ['schwer', 'profi'];
