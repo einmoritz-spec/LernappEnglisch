@@ -537,9 +537,16 @@ body.no-sub{--sub:0px}
 .wl-del{opacity:0}
 .wl-list li:hover .wl-del{opacity:1}
 @media (hover:none){.wl-del{opacity:.6}}
-.wl-box{display:inline-flex;gap:3px}
-.wl-box i{width:6px;height:6px;border-radius:50%;background:var(--line-strong)}
-.wl-box i.on{background:var(--accent-ink,var(--navy-800))}
+.wl-box{display:inline-flex;align-items:center;gap:0;padding:2px 4px;border-radius:999px}
+.wl-box button{all:unset;cursor:pointer;width:8px;height:8px;padding:5px 3px;background:var(--line-strong);background-clip:content-box;border-radius:50%;transition:background-color .12s,transform .12s}
+.wl-box button.on{background-color:var(--accent-ink,var(--navy-800))}
+.wl-box b{font-size:11px;font-weight:600;color:var(--muted);min-width:10px;margin-left:4px;opacity:0;transition:opacity .12s}
+.wl-box:hover{background:var(--bg2,#f1ede4)}
+.wl-box:hover b{opacity:1}
+.wl-box:hover button{background-color:var(--accent-ink,var(--navy-800))}
+.wl-box:hover button:hover ~ button{background-color:var(--line-strong)}
+.wl-box button:hover{transform:scale(1.25)}
+.wl-box button:focus-visible{outline:2px solid var(--accent,#e74c3c);outline-offset:1px}
 .source svg.pic{width:100%;height:auto;stroke:none;fill:initial;stroke-width:0}
 .speed-text{font-size:16.5px;line-height:1.6;background:var(--surface-2);border:1px solid var(--line);padding:12px 16px;border-radius:10px;margin:0 0 10px;white-space:pre-line}
 .speed-q.small{font-size:20px}

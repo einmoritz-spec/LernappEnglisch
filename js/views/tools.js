@@ -27,7 +27,8 @@ export function wordListView(main){
   main.append(card);
   let hide = false;
   const deFirst = () => store.settings().wlDir === 'de';
-  const dots = n => `<span class="wl-box" title="Fach ${n} von 5">${[1, 2, 3, 4, 5].map(i => `<i${i <= n ? ' class="on"' : ''}></i>`).join('')}</span>`;
+  // Fach 1–5: Klick auf einen Punkt setzt das Fach direkt
+  const dots = (n, en) => `<span class="wl-box" data-word="${esc(en)}" aria-label="Fach ${n} von 5">${[1, 2, 3, 4, 5].map(i => `<button type="button" data-box="${i}" class="${i <= n ? 'on' : ''}" title="Fach ${i}"></button>`).join('')}<b>${n}</b></span>`;
   const draw = () => {
     const list = store.words(), rev = deFirst();
     const dirBtn = card.querySelector('[data-dir]');
@@ -45,7 +46,7 @@ export function wordListView(main){
         return `<li><button class="wl-say" data-say="${esc(w.en)}" data-tip="Vorlesen">${icon('speaker')}</button>
           <span class="wl-a${rev ? '' : ' en'}">${esc(a)}</span>
           <span class="wl-b${hide ? ' hid' : ''}${rev ? ' en' : ''}" ${hide ? 'data-reveal' : ''}>${esc(b)}</span>
-          ${dots(store.box(w.en))}
+          ${dots(store.box(w.en), w.en)}
           <button class="wl-del" data-del="${esc(w.en)}" data-tip="Entfernen">${icon('x')}</button></li>`;
       }).join('')}</ul>`
       : `<p class="empty">Noch leer. Klicke in einem englischen Text mit der rechten Maustaste auf ein Wort oder halte es gedrückt.</p>`;
@@ -61,6 +62,9 @@ export function wordListView(main){
       en.value = de.value = ''; en.focus(); draw();
     }
     const d = e.target.closest('[data-del]'); if(d){ store.removeWord(d.dataset.del); draw(); }
+    const bx = e.target.closest('[data-box]');
+    if(bx){ const wrap = bx.closest('.wl-box'), n = +bx.dataset.box; store.setBox(wrap.dataset.word, n);
+      wrap.querySelectorAll('[data-box]').forEach(b => b.classList.toggle('on', +b.dataset.box <= n)); wrap.querySelector('b').textContent = n; wrap.setAttribute('aria-label', `Fach ${n} von 5`); }
     const s = e.target.closest('[data-say]'); if(s) tts.speak(s.dataset.say, 0.9);
     const r = e.target.closest('[data-reveal]'); if(r){ r.classList.toggle('hid'); }
     if(e.target.closest('[data-hide]')){ hide = !hide; draw(); }
@@ -73,6 +77,9 @@ export function wordListView(main){
     }
   });
   de.addEventListener('keydown', e => { if(e.key === 'Enter') card.querySelector('[data-add]').click(); });
+  // beim Überfahren zeigt die Zahl das Fach, das ein Klick setzen würde
+  card.addEventListener('mouseover', e => { const bx = e.target.closest('[data-box]'); if(bx) bx.parentElement.querySelector('b').textContent = bx.dataset.box; });
+  card.addEventListener('mouseout', e => { const w = e.target.closest('.wl-box'); if(w && !w.contains(e.relatedTarget)) w.querySelector('b').textContent = store.box(w.dataset.word); });
 }
 
 // ------------------------------------------------------------------ Lernpfad: alle Inhalte einer Klasse in sinnvoller Reihenfolge
