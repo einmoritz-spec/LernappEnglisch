@@ -1,0 +1,10 @@
+{
+ "title": "Question-Tags-Trainer",
+ "type": "tagstrainer",
+ "instruction": "Immer neue Sätze – finde das passende Question Tag.",
+ "sets": [
+  {
+   "title": ""
+  }
+ ]
+}

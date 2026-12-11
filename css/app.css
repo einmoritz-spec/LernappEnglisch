@@ -818,3 +818,30 @@ body.side-rail .sidebar-open{display:none !important}
 .sidebar .side-item:first-child{padding-right:36px}
 .sidebar .side-subs{padding-left:15px}
 @media (max-width:1180px){:root{--side:164px}.main{padding-left:28px;padding-right:28px}}
+/* Sätze bauen (Trainer) */
+.ord-line{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-height:58px;padding:10px 12px;border:1.5px dashed var(--line-strong);border-radius:12px;background:var(--surface-2);margin:6px 0 14px}
+.ord-line.ok{border-style:solid;border-color:var(--ok);background:var(--ok-bg)}
+.ord-line.bad{border-style:solid;border-color:var(--bad);background:var(--bad-bg)}
+.ord-ph{color:var(--faint);font-size:14.5px}
+.ord-end{font-size:20px;font-weight:700;color:var(--muted);margin-left:-4px}
+.ord-pool{display:flex;flex-wrap:wrap;gap:8px}
+.ord-tok{border:1px solid var(--line-strong);background:var(--surface);border-radius:9px;padding:7px 13px;font-size:17px;font-family:inherit;color:var(--ink);cursor:pointer;box-shadow:0 1px 0 var(--line);transition:transform .1s,border-color .1s}
+.ord-tok:hover:not([disabled]){border-color:var(--ink);transform:translateY(-1px)}
+.ord-tok.used{opacity:.2;cursor:default}
+.ord-line .ord-tok{background:#fff}
+.ff-lead{font-size:16px;color:var(--muted);margin:4px 0 2px}
+/* Themen-Auswahl mit Suche */
+.gf-pick{display:flex;flex-direction:column;gap:6px;min-width:0}
+.gf-search{max-width:280px;padding:7px 11px;border:1px solid var(--line-strong);border-radius:8px;font:inherit;font-size:14px;background:var(--surface)}
+.gf-pick-list{max-height:320px;overflow-y:auto;scrollbar-width:thin;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.gf-pick details{border-bottom:1px solid var(--line)}
+.gf-pick details:last-child{border-bottom:0}
+.gf-pick summary{display:flex;align-items:center;gap:10px;padding:8px 12px;cursor:pointer;list-style:none;font-size:14px;font-weight:600}
+.gf-pick summary::-webkit-details-marker{display:none}
+.gf-pick summary::before{content:'';width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg);transition:transform .15s;flex:none}
+.gf-pick details[open] summary::before{transform:rotate(45deg)}
+.gf-pick summary span{flex:1}
+.gf-pick summary em{font-style:normal;font-weight:500;font-size:12px;color:var(--muted)}
+.gf-pick summary button{all:unset;cursor:pointer;font-size:12px;font-weight:600;color:var(--muted);padding:2px 8px;border-radius:6px}
+.gf-pick summary button:hover{background:var(--surface-2);color:var(--ink)}
+.gf-pick details .gf-chips{padding:2px 12px 12px}

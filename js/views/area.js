@@ -5,10 +5,10 @@ import { entries, href } from '../data.js';
 import { store } from '../store.js';
 import { renderSidebar } from '../shell.js';
 
-const TRAINER = ['generator', 'fftrainer', 'adjtrainer', 'irrtrainer'];
-const kind = e => TRAINER.includes(e.format) ? 'Trainer' : ({ topic: 'Thema', exercise: 'Übung', vocab: 'Wortschatz', text: 'Text', open: 'Schreiben',
+const isTrainer = e => /trainer$|^generator$/.test(e.format || '');
+const kind = e => isTrainer(e) ? 'Trainer' : ({ topic: 'Thema', exercise: 'Übung', vocab: 'Wortschatz', text: 'Text', open: 'Schreiben',
   verblist: 'Liste', fflist: 'Liste', guide: 'Anleitung', exam: 'Prüfung', mistakes: 'Fehler', daily: 'Tagesmix' }[e.type] || 'Übung');
-const featured = e => TRAINER.includes(e.format) || ['verblist', 'fflist', 'daily'].includes(e.type);
+const featured = e => isTrainer(e) || ['verblist', 'fflist', 'daily'].includes(e.type);
 const split = t => { const m = String(t).split(/\s[–—]\s/); return [m[0], m.slice(1).join(' – ')]; };
 
 export function areaView(tab, area, main){

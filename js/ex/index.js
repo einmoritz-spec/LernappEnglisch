@@ -14,8 +14,15 @@ import { generator } from './generator.js';
 import { fftrainer } from './fftrainer.js';
 import { adjtrainer } from './adjtrainer.js';
 import { irrtrainer } from './irrtrainer.js';
+import { satzbautrainer } from '../trainers/satzbau.js';
+import { passivtrainer } from '../trainers/passiv.js';
+import { reportedtrainer } from '../trainers/reported.js';
+import { modaltrainer } from '../trainers/modal.js';
+import { tagstrainer } from '../trainers/tags.js';
+import { praeptrainer } from '../trainers/praep.js';
+import { vokabeltrainer } from '../trainers/vokabel.js';
 
-export const FORMATS = { sentences, gaptext, mc, truefalse, mcreason, match, order, anagram, free, deen, sort, speed, dictation, minpairs, verbtable, spot, dialog, generator, fftrainer, adjtrainer, irrtrainer };
+export const FORMATS = { sentences, gaptext, mc, truefalse, mcreason, match, order, anagram, free, deen, sort, speed, dictation, minpairs, verbtable, spot, dialog, generator, fftrainer, adjtrainer, irrtrainer, satzbautrainer, passivtrainer, reportedtrainer, modaltrainer, tagstrainer, praeptrainer, vokabeltrainer };
 
 export function renderSet(format, set, ctx){
   const fn = FORMATS[format];

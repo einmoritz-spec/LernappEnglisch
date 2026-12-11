@@ -113,7 +113,29 @@ export const COMP = {
   wake: ['up early', 'up at six'],
   wear: ['a blue jacket', '{poss} new trainers', 'a costume'],
   win: ['the match', 'a prize', 'the lottery'],
-  write: ['a letter', 'a story', 'an email', 'a song']
+  write: ['a letter', 'a story', 'an email', 'a song'],
+  arise: ['early in the morning'],
+  bend: ['the wire', 'down to pick up the coin'],
+  creep: ['into the room quietly', 'up the stairs'],
+  deal: ['with the problem', 'the cards'],
+  flee: ['from the fire', 'the country'],
+  kneel: ['down in front of the dog'],
+  lead: ['the team to victory', 'the way'],
+  lean: ['against the wall', 'out of the window'],
+  leap: ['over the fence', 'into the water'],
+  overcome: ['{poss} fear of spiders', 'the problem'],
+  seek: ['help', 'shelter from the rain'],
+  sew: ['a button on {poss} shirt', 'a costume'],
+  spin: ['the wheel', 'around'],
+  spit: ['out the cherry stone'],
+  split: ['the bill', 'the pizza into eight pieces'],
+  spring: ['out of bed'],
+  stink: ['of fish'],
+  swear: ['to tell the truth'],
+  sweep: ['the floor', 'the leaves from the path'],
+  weep: ['at the end of the film'],
+  wind: ['up the old clock'],
+  withdraw: ['money from the bank']
 };
 // Grundwortschatz (Klasse 5–7): die häufigsten Verben
 export const COMMON = new Set(('be become begin break bring build buy catch choose come cost cut do draw drink drive eat fall feel find fly forget get give go grow '

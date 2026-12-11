@@ -1,0 +1,10 @@
+{
+ "title": "Passiv-Trainer",
+ "type": "passivtrainer",
+ "instruction": "Immer neue Sätze zum Passiv in allen Zeiten.",
+ "sets": [
+  {
+   "title": ""
+  }
+ ]
+}

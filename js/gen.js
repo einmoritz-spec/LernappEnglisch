@@ -12,7 +12,7 @@ const IRR = {
   build: ['built', 'built'], teach: ['taught', 'taught'], catch: ['caught', 'caught'], leave: ['left', 'left'], run: ['ran', 'run'],
   sleep: ['slept', 'slept'], fly: ['flew', 'flown'], draw: ['drew', 'drawn'], wear: ['wore', 'worn'], sell: ['sold', 'sold'],
   tell: ['told', 'told'], know: ['knew', 'known'], begin: ['began', 'begun'], bring: ['brought', 'brought'], hear: ['heard', 'heard'],
-  ring: ['rang', 'rung'], feel: ['felt', 'felt'], let: ['let', 'let'], forgive: ['forgave', 'forgiven'], hurt: ['hurt', 'hurt'],
+  ring: ['rang', 'rung'], steal: ['stole', 'stolen'], feel: ['felt', 'felt'], let: ['let', 'let'], forgive: ['forgave', 'forgiven'], hurt: ['hurt', 'hurt'],
   become: ['became', 'become'], pay: ['paid', 'paid'], travel: ['travelled', 'travelled'], come: ['came', 'come'], feed: ['fed', 'fed'], drive: ['drove', 'driven'], grow: ['grew', 'grown'],
   climb: null, throw: ['threw', 'thrown'], fall: ['fell', 'fallen'], keep: ['kept', 'kept'], put: ['put', 'put'], cut: ['cut', 'cut']
 };
@@ -26,6 +26,7 @@ const be = (p, t) => t === 'past' ? (p === 1 || p === 3 ? 'was' : 'were') : (p =
 const beNeg = (p, t) => t === 'past' ? (p === 1 || p === 3 ? "wasn't" : "weren't") : (p === 1 ? 'am not' : p === 3 ? "isn't" : "aren't");
 const have = p => p === 3 ? 'has' : 'have';
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+export { third, ing, past, pp, be, beNeg, have, cap };
 
 // ------------------------------------------------------------------ Bausteine
 // p: 1 = I, 2 = you, 3 = he/she/it, 4 = we/they
@@ -90,7 +91,19 @@ const VERBS = [
   ['catch', ['the train', 'a big fish'], 'p'],
   ['sell', ['{poss} old bike', 'lemonade'], ''],
   ['teach', ['the children a song', 'maths'], 'd'],
-  ['bring', ['a cake', 'the dog'], '']
+  ['bring', ['a cake', 'the dog'], ''],
+  ['practise', ['the piano', 'for the concert', 'penalties'], 'd'],
+  ['revise', ['for the maths test', 'the new vocabulary'], 'd'],
+  ['train', ['for the marathon', 'with the team'], 'd'],
+  ['explore', ['the old town', 'the forest'], 'd'],
+  ['hike', ['in the mountains', 'along the coast'], 'd'],
+  ['score', ['a goal', 'two points'], 'p'],
+  ['borrow', ['a book from the library', '{poss} sister\'s bike'], ''],
+  ['organise', ['a school party', 'a bake sale'], 'd'],
+  ['rehearse', ['for the school play', 'the song'], 'd'],
+  ['film', ['a video for {poss} channel', 'the concert'], 'd'],
+  ['decorate', ['the classroom', '{poss} room'], 'd'],
+  ['chat', ['with {poss} friends online', 'with the neighbours'], 'd']
 ];
 // Lebenserfahrungen (ever / never … before)
 const EXP = [['ride', 'a horse'], ['eat', 'sushi'], ['see', 'a whale'], ['fly', 'in a helicopter'], ['visit', 'New York'], ['swim', 'in the ocean'],
@@ -180,7 +193,7 @@ export const TENSES = {
   'simple-present': { name: 'Simple Present', group: 'Gegenwart', topic: 'simple-present', why: 'Gewohnheit, Regelmäßigkeit oder Fakt – Signalwörter wie every, usually, often',
     aff: ['{S} {V} {C} [every weekend].', '{S} [usually] {V} {C} after school.', '{S} {V} {C} [twice a week].', '[On Saturdays] {s} [always] {V} {C}.', '{S} [often] {V} {C} in the evening.', '[Every summer] {s} {V} {C}.', '{S} [sometimes] {V} {C} with {poss} friends.'],
     neg: ['{S} {V} {C} [on Sundays].', '{S} {V} {C} [very often].', '{S} {V} {C} [during the week].'],
-    q: ['{Q} {s} {V} {C} [every weekend]?', '{Q} {s} [often] {V} {C}?', '[How often] {Q} {s} {V} {C}?'] },
+    q: ['{Q} {s} {V} {C} [every weekend]?', '{Q} {s} [often] {V} {C}?', '[How often] {Q} {s} {V} {C}?', 'hab|Where {Q} {s} [usually] {V} {C}?', 'hab|When {Q} {s} [normally] {V} {C}?', 'hab|Why {Q} {s} [always] {V} {C} on Fridays?'] },
   'present-progressive': { name: 'Present Progressive', group: 'Gegenwart', topic: 'present-progressive', why: 'passiert genau jetzt oder gerade in dieser Zeit – Signalwörter wie now, at the moment, Look!',
     aff: ['dur|[Look!] {S} {V} {C}.', 'dur|{S} {V} {C} [at the moment].', 'dur|{S} {V} {C} [right now].', 'dur|{S} {V} {C} [now], so {pro} can\'t come to the phone.', 'dur|[This week] {s} {V} {C} every afternoon.'],
     neg: ['dur|{S} {V} {C} [at the moment].', 'dur|{S} {V} {C} [right now] – {pro} {be} busy with something else.'],
@@ -188,7 +201,7 @@ export const TENSES = {
   'simple-past': { name: 'Simple Past', group: 'Vergangenheit', topic: 'simple-past', why: 'abgeschlossen, mit Zeitpunkt in der Vergangenheit – yesterday, last …, ago, in 2019',
     aff: ['{S} {V} {C} [yesterday].', '{S} {V} {C} [last weekend].', '[Two days ago] {s} {V} {C}.', '[In 2019] {s} {V} {C}.', '[Last summer] {s} {V} {C}.', '{S} {V} {C} [the day before yesterday].'],
     neg: ['{S} {V} {C} [yesterday].', '{S} {V} {C} [last week].'],
-    q: ['{Q} {s} {V} {C} [last weekend]?', '{Q} {s} {V} {C} [yesterday]?', 'Why {Q} {s} {V} {C} [last night]?'] },
+    q: ['{Q} {s} {V} {C} [last weekend]?', '{Q} {s} {V} {C} [yesterday]?', 'Why {Q} {s} {V} {C} [last night]?', 'When {Q} {s} [last] {V} {C}?'] },
   'past-progressive': { name: 'Past Progressive', group: 'Vergangenheit', topic: 'past-progressive', why: 'war zu einem Zeitpunkt in der Vergangenheit gerade im Gange',
     aff: ['dur|[At eight o\'clock last night] {s} {V} {C}.', 'dur|[This time yesterday] {s} {V} {C}.', 'dur|[At 5 p.m. yesterday] {s} {V} {C}.'],
     neg: ['dur|[At nine o\'clock yesterday] {s} {V} {C}.'],
@@ -196,7 +209,7 @@ export const TENSES = {
   'present-perfect': { name: 'Present Perfect', group: 'Gegenwart', topic: 'present-perfect', why: 'Ergebnis oder Erfahrung bis jetzt, ohne genauen Zeitpunkt – already, just, never, ever, yet',
     aff: ['chore|{S} {A} [already] {V} {C}.', 'chore|{S} {A} [just] {V} {C}.', 'exp|{S} {A} [never] {V} {C} [before].', '{S} {V} {C} [three times this year].', 'exp|{S} {V} {C} [twice] in {poss} life.'],
     neg: ['chore|{S} {V} {C} [yet].', 'exp|{S} {V} {C} [so far].'],
-    q: ['exp|{Q} {s} [ever] {V} {C}?', 'chore|{Q} {s} {V} {C} [yet]?'] },
+    q: ['exp|{Q} {s} [ever] {V} {C}?', 'chore|{Q} {s} {V} {C} [yet]?', '[How often] {Q} {s} {V} {C} [this month]?', 'chore|Why {Q} {s} [already] {V} {C}?'] },
   'past-perfect': { name: 'Past Perfect', group: 'Vergangenheit', topic: 'past-perfect', why: 'noch früher als eine andere Handlung in der Vergangenheit',
     aff: ['chore|[By the time the guests arrived], {s} {V} {C}.', 'chore|[When Mum got home], {s} {A} [already] {V} {C}.', 'chore|[By ten o\'clock] {s} {A} [already] {V} {C}.', 'exp|{S} {A} [never] {V} {C} [before] that trip.'],
     neg: ['chore|[When the bus arrived], {s} {V} {C} [yet].', 'exp|{S} {V} {C} [before] that day.'],
@@ -204,15 +217,15 @@ export const TENSES = {
   'present-perfect-progressive': { name: 'Present Perfect Progressive', group: 'Gegenwart', topic: 'present-perfect-progressive', why: 'hat in der Vergangenheit angefangen und dauert bis jetzt – for, since, all morning',
     aff: ['dur|{S} {V} {C} [for two hours].', 'dur|{S} {V} {C} [since nine o\'clock].', 'dur|{S} {V} {C} [all morning].', 'dur|{S} {V} {C} [for ages].'],
     neg: ['dur|{S} {V} {C} [for very long].'],
-    q: ['dur|[How long] {Q} {s} {V} {C}?', 'dur|{Q} {s} {V} {C} [all afternoon]?'] },
+    q: ['dur|[How long] {Q} {s} {V} {C}?', 'dur|{Q} {s} {V} {C} [all afternoon]?', 'dur|Why {Q} {s} {V} {C} [since this morning]?'] },
   'will-future': { name: 'will-Future', group: 'Zukunft', topic: 'will-future', why: 'Vermutung oder Vorhersage – I think, maybe, probably, I\'m sure',
-    aff: ['fut|[I think] {s} {V} {C}.', 'fut|[Maybe] {s} {V} {C} [next year].', 'fut|[I\'m sure] {s} {V} {C}.', 'fut|[I hope] {s} {V} {C}.', 'fut|{S} [probably] {V} {C}.'],
+    aff: ['fut|[I think] {s} {V} {C}.', 'fut|[Maybe] {s} {V} {C} [next year].', 'fut|[I\'m sure] {s} {V} {C}.', 'fut|[I hope] {s} {V} {C}.'],
     neg: ['fut|[I\'m afraid] {s} {V} {C}.', 'fut|{S} [probably] {V} {C}.'],
     q: ['fut|{Q} {s} {V} {C}, [do you think]?', 'fut|[Do you think] {s} {V} {C}?|1'] },
   'going-to': { name: 'going to-Future', group: 'Zukunft', topic: 'going-to-future', why: 'Plan oder feste Absicht – schon entschieden',
     aff: ['{S} {V} {C} [next Saturday] – [it\'s all planned].', '[Tomorrow] {s} {V} {C} – {pro} {have} [already decided].', '[Next summer] {s} {V} {C}. [That\'s the plan.]'],
     neg: ['{S} {V} {C} [this weekend] – [{pro} {have} changed the plan].'],
-    q: ['{Q} {s} {V} {C} [this weekend]?', 'When {Q} {s} {V} {C}?'] },
+    q: ['{Q} {s} {V} {C} [this weekend]?', 'When {Q} {s} {V} {C}?', 'Why {Q} {s} {V} {C} [tomorrow]?'] },
   'future-progressive': { name: 'Future Progressive', group: 'Zukunft', topic: 'future-advanced', why: 'wird zu einem Zeitpunkt in der Zukunft gerade im Gange sein',
     aff: ['dur|[This time tomorrow] {s} {V} {C}.', 'dur|[At eight o\'clock tonight] {s} {V} {C}.', 'dur|[This time next week] {s} {V} {C}.'],
     neg: ['dur|[At ten tomorrow] {s} {V} {C} – call later.'],

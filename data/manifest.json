@@ -303,6 +303,14 @@
        "n": 16
       },
       {
+       "id": "praepositionen-trainer",
+       "title": "Präpositionen-Trainer",
+       "type": "exercise",
+       "format": "praeptrainer",
+       "file": "grammatik/satzbau/praepositionen-trainer.json",
+       "n": 1
+      },
+      {
        "id": "mengenwoerter",
        "title": "some, any, much, many – Mengenwörter",
        "grade": 5,
@@ -419,6 +427,14 @@
         "mehr": 2
        },
        "n": 14
+      },
+      {
+       "id": "question-tags-trainer",
+       "title": "Question-Tags-Trainer",
+       "type": "exercise",
+       "format": "tagstrainer",
+       "file": "grammatik/satzbau/question-tags-trainer.json",
+       "n": 1
       },
       {
        "id": "linking-words",
@@ -598,6 +614,14 @@
        "n": 16
       },
       {
+       "id": "modalverben-trainer",
+       "title": "Modalverben-Trainer",
+       "type": "exercise",
+       "format": "modaltrainer",
+       "file": "grammatik/strukturen/modalverben-trainer.json",
+       "n": 1
+      },
+      {
        "id": "modal-ersatzformen",
        "title": "Ersatzformen der Modalverben",
        "grade": 7,
@@ -652,6 +676,14 @@
         "mehr": 2
        },
        "n": 14
+      },
+      {
+       "id": "passiv-trainer",
+       "title": "Passiv-Trainer",
+       "type": "exercise",
+       "format": "passivtrainer",
+       "file": "grammatik/strukturen/passiv-trainer.json",
+       "n": 1
       },
       {
        "id": "make-let-have",
@@ -721,6 +753,14 @@
         "mehr": 2
        },
        "n": 14
+      },
+      {
+       "id": "indirekte-rede-trainer",
+       "title": "Indirekte-Rede-Trainer",
+       "type": "exercise",
+       "format": "reportedtrainer",
+       "file": "grammatik/strukturen/indirekte-rede-trainer.json",
+       "n": 1
       },
       {
        "id": "verbs-of-perception",
@@ -817,6 +857,14 @@
      "id": "themen",
      "title": "Themenwortschatz",
      "entries": [
+      {
+       "id": "vokabel-trainer",
+       "title": "Vokabel-Trainer",
+       "type": "exercise",
+       "format": "vokabeltrainer",
+       "file": "wortschatz/themen/vokabel-trainer.json",
+       "n": 1
+      },
       {
        "id": "schule-alltag",
        "title": "Schule & Alltag",
@@ -3156,6 +3204,14 @@
      "id": "saetze",
      "title": "Sätze bauen",
      "entries": [
+      {
+       "id": "satzbau-trainer",
+       "title": "Satzbau-Trainer",
+       "type": "exercise",
+       "format": "satzbautrainer",
+       "file": "training/saetze/satzbau-trainer.json",
+       "n": 1
+      },
       {
        "id": "satzstellung",
        "title": "Satzstellung",

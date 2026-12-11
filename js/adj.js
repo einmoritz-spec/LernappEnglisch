@@ -80,6 +80,33 @@ const RAW = [
   ['intelligent', 'lang', 'intelligent', ['A dolphin', 'a fish'], 'She is one of the ___ students in our year.'],
   ['colourful', 'lang', 'bunt', ['Autumn', 'winter'], 'This is the ___ market in the city.'],
   ['helpful', 'lang', 'hilfsbereit', ['The new librarian', 'the old one'], 'He is the ___ person in the office.'],
+  ['deep', 'kurz', 'tief', ['The Pacific', 'the Atlantic'], 'Lake Baikal is the ___ lake in the world.'],
+  ['bright', 'kurz', 'hell', ['The sun', 'the moon'], 'Sirius is the ___ star in the night sky.'],
+  ['dark', 'kurz', 'dunkel', ['The forest', 'the park'], 'December has the ___ evenings of the year.'],
+  ['smart', 'kurz', 'klug', ['A dolphin', 'a goldfish'], 'She is the ___ student in our class.'],
+  ['sweet', 'kurz', 'süß', ['Honey', 'sugar'], 'These are the ___ strawberries I have ever eaten.'],
+  ['quiet', 'kurz', 'ruhig, leise', ['The library', 'the canteen'], 'This is the ___ room in the house.'],
+  ['close', 'e', 'nah', ['The bakery', 'the supermarket'], 'Who is your ___ friend?'],
+  ['fine', 'e', 'fein', ['This sand', 'the sand on the other beach'], 'This is the ___ chocolate in the shop.'],
+  ['pale', 'e', 'blass', ['Tom', 'his brother'], 'She was the ___ person in the room after the boat trip.'],
+  ['sad', 'dopp', 'traurig', ['This song', 'the last one'], 'That was the ___ film I have seen this year.'],
+  ['red', 'dopp', 'rot', ['Your face', 'a tomato'], 'These are the ___ apples on the tree.'],
+  ['mad', 'dopp', 'verrückt', ['His new idea', 'the old one'], 'That was the ___ idea I have ever heard.'],
+  ['crazy', 'y', 'verrückt', ['My brother', 'my sister'], 'This is the ___ rollercoaster in the park.'],
+  ['friendly', 'y', 'freundlich', ['The new neighbours', 'the old ones'], 'She is the ___ waitress in the café.'],
+  ['ugly', 'y', 'hässlich', ['This jumper', 'that one'], 'It was the ___ building in the street.'],
+  ['sunny', 'y', 'sonnig', ['Spain', 'Scotland'], 'Yesterday was the ___ day of the month.'],
+  ['tidy', 'y', 'ordentlich', ['My desk', 'my brother\'s desk'], 'Her room is the ___ room in the house.'],
+  ['dry', 'y', 'trocken', ['The desert', 'the steppe'], 'The Atacama is one of the ___ places on Earth.'],
+  ['wealthy', 'y', 'wohlhabend', ['Her uncle', 'her aunt'], 'He is one of the ___ men in the city.'],
+  ['successful', 'lang', 'erfolgreich', ['The second album', 'the first one'], 'She is the ___ singer in the country.'],
+  ['exhausting', 'lang', 'anstrengend', ['The hike', 'the bike ride'], 'That was the ___ day of the trip.'],
+  ['peaceful', 'lang', 'friedlich', ['The village', 'the city'], 'This is the ___ place I know.'],
+  ['crowded', 'lang', 'überfüllt', ['The train', 'the bus'], 'Oxford Street is one of the ___ streets in London.'],
+  ['convenient', 'lang', 'praktisch, günstig', ['The bus', 'the tram'], 'What is the ___ time for you?'],
+  ['reliable', 'lang', 'zuverlässig', ['The new car', 'the old one'], 'He is the ___ player in the team.'],
+  ['amazing', 'lang', 'erstaunlich', ['The second show', 'the first one'], 'This is the ___ view I have ever seen.'],
+  ['generous', 'lang', 'großzügig', ['My aunt', 'my uncle'], 'She is the ___ person I know.'],
   ['good', 'unr', 'gut', ['This pizza', 'the last one'], 'This is the ___ day of the holidays.'],
   ['bad', 'unr', 'schlecht', ['The weather today', 'the weather yesterday'], 'That was the ___ film of the year.'],
   ['far', 'unr', 'weit', ['Australia', 'America'], 'Pluto is one of the ___ objects from the sun.'],
@@ -118,7 +145,7 @@ const pick = l => l[Math.floor(Math.random() * l.length)];
 const shuffle = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 const lowFirst = s => s.replace(/^(A|An|The|My|Our|Your|This|That)\b/, m => m.toLowerCase());
-const isAre = s => /^(The Netherlands|Maths|Physics)$/i.test(s) ? 'is' : /^(I|you|we|they)$/i.test(s) || / and /.test(s) || /s$/.test(s.split(' ').pop()) && !/(ss|us|is)$/.test(s.split(' ').pop()) ? 'are' : 'is';
+const isAre = s => /^(The Netherlands|Maths|Physics|The Pacific|The Atlantic|Honey|Your face|This sand)$/i.test(s) ? 'is' : /^(I|you|we|they)$/i.test(s) || / and /.test(s) || /s$/.test(s.split(' ').pop()) && !/(ss|us|is)$/.test(s.split(' ').pop()) ? 'are' : 'is';
 
 export const TASKS = [
   { id: 'formen', title: 'Formen bilden' },

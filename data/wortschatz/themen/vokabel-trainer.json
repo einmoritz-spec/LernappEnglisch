@@ -1,0 +1,10 @@
+{
+ "title": "Vokabel-Trainer",
+ "type": "vokabeltrainer",
+ "instruction": "Wörter aus allen Themen mischen – du wählst die Themen.",
+ "sets": [
+  {
+   "title": ""
+  }
+ ]
+}
