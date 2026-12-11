@@ -1,35 +1,1200 @@
 {
-  "title": "Doppelbedeutungen",
-  "type": "mc",
-  "sets": [
+ "title": "Bedeutung im Satz",
+ "type": "mc",
+ "sets": [
+  {
+   "title": "bekannte False Friends im Satz",
+   "items": [
     {
-      "title": "bekannte False Friends im Satz",
-      "items": [
-        {"question": "'He became a doctor.' — Was bedeutet 'became'?", "options": ["bekam", "wurde"], "correctIndex": 1},
-        {
-          "question": "'He is a very sympathetic listener.' — Was bedeutet 'sympathetic' hier?",
-          "options": ["sympathisch (nett)", "mitfühlend / verständnisvoll"],
-          "correctIndex": 1
-        },
-        {"question": "'This mushroom contains a dangerous poison.' — Was bedeutet 'poison'?", "options": ["Gift", "Geschenk"], "correctIndex": 0},
-        {"question": "'She is very sensitive.' — Was bedeutet 'sensitive'?", "options": ["vernünftig", "empfindlich / feinfühlig"], "correctIndex": 1},
-        {
-          "question": "'I eventually finished the project.' — Was bedeutet 'eventually'?",
-          "options": ["eventuell / vielleicht", "schließlich / letztendlich"],
-          "correctIndex": 1
-        },
-        {"question": "'He is a very sensible person.' — Was bedeutet 'sensible' hier?", "options": ["vernünftig", "sensibel / empfindsam"], "correctIndex": 0}
-      ]
+     "question": "'He became a doctor.' — Was bedeutet 'became'?",
+     "options": [
+      "bekam",
+      "wurde"
+     ],
+     "correctIndex": 1
     },
     {
-      "title": "weitere Fallen",
-      "items": [
-        {"question": "'The chef cooked a fantastic meal.' — Was bedeutet 'chef'?", "options": ["Chef / Vorgesetzter", "Koch / Köchin"], "correctIndex": 1},
-        {"question": "'The actual price was much higher.' — Was bedeutet 'actual'?", "options": ["aktuell", "tatsächlich"], "correctIndex": 1},
-        {"question": "'We sat on a huge rock by the sea.' — Was bedeutet 'rock'?", "options": ["Rock (Kleidungsstück)", "Fels"], "correctIndex": 1},
-        {"question": "'I got a gift for my birthday.' — Was bedeutet 'gift' hier?", "options": ["Gift", "Geschenk"], "correctIndex": 1},
-        {"question": "'Do you like modern art?' — Was bedeutet 'art'?", "options": ["Art / Sorte", "Kunst"], "correctIndex": 1}
-      ]
+     "question": "'He is a very sympathetic listener.' — Was bedeutet 'sympathetic' hier?",
+     "options": [
+      "sympathisch (nett)",
+      "mitfühlend / verständnisvoll"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'This mushroom contains a dangerous poison.' — Was bedeutet 'poison'?",
+     "options": [
+      "Gift",
+      "Geschenk"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'She is very sensitive.' — Was bedeutet 'sensitive'?",
+     "options": [
+      "vernünftig",
+      "empfindlich / feinfühlig"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'I eventually finished the project.' — Was bedeutet 'eventually'?",
+     "options": [
+      "eventuell / vielleicht",
+      "schließlich / letztendlich"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'He is a very sensible person.' — Was bedeutet 'sensible' hier?",
+     "options": [
+      "vernünftig",
+      "sensibel / empfindsam"
+     ],
+     "correctIndex": 0
     }
-  ]
+   ]
+  },
+  {
+   "title": "weitere Fallen",
+   "items": [
+    {
+     "question": "'The chef cooked a fantastic meal.' — Was bedeutet 'chef'?",
+     "options": [
+      "Chef / Vorgesetzter",
+      "Koch / Köchin"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'The actual price was much higher.' — Was bedeutet 'actual'?",
+     "options": [
+      "aktuell",
+      "tatsächlich"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'We sat on a huge rock by the sea.' — Was bedeutet 'rock'?",
+     "options": [
+      "Rock (Kleidungsstück)",
+      "Fels"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'I got a gift for my birthday.' — Was bedeutet 'gift' hier?",
+     "options": [
+      "Gift",
+      "Geschenk"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Do you like modern art?' — Was bedeutet 'art'?",
+     "options": [
+      "Art / Sorte",
+      "Kunst"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Grundlagen 1",
+   "items": [
+    {
+     "question": "'I like pizza, and I also like pasta.' — Was bedeutet 'also' hier?",
+     "options": [
+      "also",
+      "auch"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'We play basketball in the gymnasium.' — Was bedeutet 'gymnasium' hier?",
+     "options": [
+      "Turnhalle",
+      "Gymnasium"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The weather was really bad yesterday.' — Was bedeutet 'bad' hier?",
+     "options": [
+      "Bad",
+      "schlecht"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'The children sat on wooden stools.' — Was bedeutet 'stools' hier?",
+     "options": [
+      "Stuhl",
+      "Hocker"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Our new teacher is very stern.' — Was bedeutet 'stern' hier?",
+     "options": [
+      "Stern",
+      "streng"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'This book was a gift from my aunt.' — Was bedeutet 'gift' hier?",
+     "options": [
+      "Gift",
+      "Geschenk"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'We stayed in a small hut in the mountains.' — Was bedeutet 'hut' hier?",
+     "options": [
+      "Hut",
+      "Hütte"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'He broke his arm when he fell off his bike.' — Was bedeutet 'arm' hier?",
+     "options": [
+      "arm",
+      "Arm (Körperteil)"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Grundlagen 2",
+   "items": [
+    {
+     "question": "'Put your boots on – it's muddy outside.' — Was bedeutet 'boots' hier?",
+     "options": [
+      "Boot",
+      "Stiefel"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Cheetahs can run very fast.' — Was bedeutet 'fast' hier?",
+     "options": [
+      "fast",
+      "schnell"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'The brave firefighter saved the cat.' — Was bedeutet 'brave' hier?",
+     "options": [
+      "mutig",
+      "brav"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'Who is your best friend?' — Was bedeutet 'Who' hier?",
+     "options": [
+      "wo",
+      "wer"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'It was very kind of you to help me.' — Was bedeutet 'kind' hier?",
+     "options": [
+      "Kind",
+      "nett"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'My favourite subject at school is art.' — Was bedeutet 'art' hier?",
+     "options": [
+      "Kunst",
+      "Art"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The hills were covered in mist this morning.' — Was bedeutet 'mist' hier?",
+     "options": [
+      "Mist",
+      "Nebel"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'It will rain tomorrow.' — Was bedeutet 'will' hier?",
+     "options": [
+      "wird / werden (Zukunft)",
+      "will"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Grundlagen 3",
+   "items": [
+    {
+     "question": "'I left a note on the fridge for Mum.' — Was bedeutet 'note' hier?",
+     "options": [
+      "Note",
+      "Notiz"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'The film was about a journey through hell.' — Was bedeutet 'hell' hier?",
+     "options": [
+      "hell",
+      "Hölle"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'We spend every summer at the coast.' — Was bedeutet 'spend' hier?",
+     "options": [
+      "spenden",
+      "ausgeben (Geld)"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'The wizard waved his wand.' — Was bedeutet 'wand' hier?",
+     "options": [
+      "Zauberstab",
+      "Wand"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'Ugh, this soup tastes gross!' — Was bedeutet 'gross' hier?",
+     "options": [
+      "eklig",
+      "groß"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'My grandpa is completely bald.' — Was bedeutet 'bald' hier?",
+     "options": [
+      "bald",
+      "kahl"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'An eagle was flying high above the mountains.' — Was bedeutet 'eagle' hier?",
+     "options": [
+      "Igel",
+      "Adler"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'We sat on a big rock by the sea.' — Was bedeutet 'rock' hier?",
+     "options": [
+      "Fels",
+      "Rock"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Grundlagen 4",
+   "items": [
+    {
+     "question": "'Let's look at the map to find the station.' — Was bedeutet 'map' hier?",
+     "options": [
+      "Landkarte",
+      "Mappe"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'Can you see the castle on the hill?' — Was bedeutet 'see' hier?",
+     "options": [
+      "See",
+      "sehen"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Dad watered the garden with the hose.' — Was bedeutet 'hose' hier?",
+     "options": [
+      "Hose",
+      "Schlauch"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'There was a rat in the cellar!' — Was bedeutet 'rat' hier?",
+     "options": [
+      "Ratte",
+      "Rat"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'A pocket knife is very handy on a camping trip.' — Was bedeutet 'handy' hier?",
+     "options": [
+      "praktisch",
+      "Handy"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'She wants to become a vet.' — Was bedeutet 'become' hier?",
+     "options": [
+      "bekommen",
+      "werden"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'The chef cooked a wonderful dinner.' — Was bedeutet 'chef' hier?",
+     "options": [
+      "Chef",
+      "Koch"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Breakfast is the most important meal of the day.' — Was bedeutet 'meal' hier?",
+     "options": [
+      "Mahlzeit",
+      "Mehl"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 1",
+   "items": [
+    {
+     "question": "'Seals use their flippers to swim.' — Was bedeutet 'flippers' hier?",
+     "options": [
+      "Flosse",
+      "Flipper"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'I like toast with orange marmalade.' — Was bedeutet 'marmalade' hier?",
+     "options": [
+      "Marmelade",
+      "Orangenmarmelade"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'My grandma lives on a small pension.' — Was bedeutet 'pension' hier?",
+     "options": [
+      "Pension",
+      "Rente"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'She was irritated because the bus was late again.' — Was bedeutet 'irritated' hier?",
+     "options": [
+      "irritiert",
+      "verärgert"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Her face looks familiar – have we met before?' — Was bedeutet 'familiar' hier?",
+     "options": [
+      "familiär",
+      "vertraut"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Please drive with caution – the road is icy.' — Was bedeutet 'caution' hier?",
+     "options": [
+      "Kaution",
+      "Vorsicht"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'We had fish and chips by the sea.' — Was bedeutet 'chips' hier?",
+     "options": [
+      "Pommes frites (BE)",
+      "Chips"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The head teacher gave a brief speech.' — Was bedeutet 'brief' hier?",
+     "options": [
+      "kurz",
+      "Brief"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 2",
+   "items": [
+    {
+     "question": "'This shirt is made of a soft fabric.' — Was bedeutet 'fabric' hier?",
+     "options": [
+      "Fabrik",
+      "Stoff"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'My little brother is such a pest!' — Was bedeutet 'pest' hier?",
+     "options": [
+      "Schädling",
+      "Pest"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'Take one dose of this medicine every morning.' — Was bedeutet 'dose' hier?",
+     "options": [
+      "Dosis",
+      "Dose"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The singer was hurt in the mobbing by fans.' — Was bedeutet 'mobbing' hier?",
+     "options": [
+      "Mobbing",
+      "Bedrängen (durch eine Menge)"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Keep the receipt in case you want to return it.' — Was bedeutet 'receipt' hier?",
+     "options": [
+      "Quittung",
+      "Rezept"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'Have you got a spare pen?' — Was bedeutet 'spare' hier?",
+     "options": [
+      "sparen",
+      "übrig"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Smoking is bad for your health.' — Was bedeutet 'Smoking' hier?",
+     "options": [
+      "Rauchen",
+      "Smoking"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'Wearing a helmet is a sensible thing to do.' — Was bedeutet 'sensible' hier?",
+     "options": [
+      "sensibel",
+      "vernünftig"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 3",
+   "items": [
+    {
+     "question": "'He ordered a lager at the pub.' — Was bedeutet 'lager' hier?",
+     "options": [
+      "Lager",
+      "helles Bier (Lagerbier)"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'The dome of St Paul's is famous.' — Was bedeutet 'dome' hier?",
+     "options": [
+      "Kuppel",
+      "Dom"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The film critic gave it five stars.' — Was bedeutet 'critic' hier?",
+     "options": [
+      "Kritik",
+      "Kritiker"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Don't blame me – it wasn't my fault!' — Was bedeutet 'blame' hier?",
+     "options": [
+      "sich blamieren",
+      "beschuldigen"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'The film lasts two hours.' — Was bedeutet 'lasts' hier?",
+     "options": [
+      "Last",
+      "letzte(r)"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'He's an oldtimer in this club – he's been here for 40 years.' — Was bedeutet 'oldtimer' hier?",
+     "options": [
+      "alter Hase",
+      "Oldtimer"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'I thought it was easy, but it's actually quite hard.' — Was bedeutet 'actually' hier?",
+     "options": [
+      "eigentlich",
+      "aktuell"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'Be careful not to slip on the ice.' — Was bedeutet 'slip' hier?",
+     "options": [
+      "Slip",
+      "ausrutschen"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 4",
+   "items": [
+    {
+     "question": "'Which brand of trainers do you like best?' — Was bedeutet 'brand' hier?",
+     "options": [
+      "Brand",
+      "Marke"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'My friend was very sympathetic when my cat died.' — Was bedeutet 'sympathetic' hier?",
+     "options": [
+      "mitfühlend",
+      "sympathisch"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'About eight billion people live on Earth.' — Was bedeutet 'billion' hier?",
+     "options": [
+      "Billion",
+      "Milliarde"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'We waited for hours, but eventually the bus came.' — Was bedeutet 'eventually' hier?",
+     "options": [
+      "eventuell",
+      "schließlich"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'He muttered something and left the room.' — Was bedeutet 'muttered' hier?",
+     "options": [
+      "Mutter",
+      "murmeln"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'The actual cost was much higher than we thought.' — Was bedeutet 'actual' hier?",
+     "options": [
+      "aktuell",
+      "tatsächlich"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'There's a lot of stuff in my bag.' — Was bedeutet 'stuff' hier?",
+     "options": [
+      "Stoff",
+      "Zeug"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'The prospect of a holiday made us happy.' — Was bedeutet 'prospect' hier?",
+     "options": [
+      "Aussicht",
+      "Prospekt"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 5",
+   "items": [
+    {
+     "question": "'She took a photograph of the sunset.' — Was bedeutet 'photograph' hier?",
+     "options": [
+      "Foto",
+      "Fotograf"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The plants died because of a lack of water.' — Was bedeutet 'lack' hier?",
+     "options": [
+      "Mangel",
+      "Lack"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The king wore a red mantle.' — Was bedeutet 'mantle' hier?",
+     "options": [
+      "Umhang",
+      "Mantel"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'I wonder where my keys are.' — Was bedeutet 'wonder' hier?",
+     "options": [
+      "sich fragen",
+      "sich wundern"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'We visited an old Roman bath in England.' — Was bedeutet 'Roman' hier?",
+     "options": [
+      "Roman",
+      "römisch"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'He winked at me to show it was a joke.' — Was bedeutet 'winked' hier?",
+     "options": [
+      "winken",
+      "zwinkern"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Learn this formula for the maths test.' — Was bedeutet 'formula' hier?",
+     "options": [
+      "Formel",
+      "Formular"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The rent for our flat is very high.' — Was bedeutet 'rent' hier?",
+     "options": [
+      "Miete",
+      "Rente"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 6",
+   "items": [
+    {
+     "question": "'This cake tastes delicious.' — Was bedeutet 'tastes' hier?",
+     "options": [
+      "Taste",
+      "schmecken"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Basil is my favourite herb.' — Was bedeutet 'herb' hier?",
+     "options": [
+      "Kraut",
+      "herb"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The shop has a big stock of games.' — Was bedeutet 'stock' hier?",
+     "options": [
+      "Stock",
+      "Vorrat"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Are you still hungry?' — Was bedeutet 'still' hier?",
+     "options": [
+      "still",
+      "noch (immer)"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Write a shopping list before you go.' — Was bedeutet 'list' hier?",
+     "options": [
+      "List",
+      "Liste"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'Could we see the menu, please?' — Was bedeutet 'menu' hier?",
+     "options": [
+      "Speisekarte",
+      "Menü"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Profi 1",
+   "items": [
+    {
+     "question": "'His lust for power was dangerous.' — Was bedeutet 'lust' hier?",
+     "options": [
+      "Lust",
+      "(starke) Begierde"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'You should see a physician about that cough.' — Was bedeutet 'physician' hier?",
+     "options": [
+      "Physiker",
+      "Arzt"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'He earns a decent salary.' — Was bedeutet 'decent' hier?",
+     "options": [
+      "dezent",
+      "anständig"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'There is a stark difference between the two cities.' — Was bedeutet 'stark' hier?",
+     "options": [
+      "krass",
+      "stark"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The storm and the consequent floods destroyed many homes.' — Was bedeutet 'consequent' hier?",
+     "options": [
+      "sich ergebend",
+      "konsequent"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The professor gave a lecture on climate change.' — Was bedeutet 'lecture' hier?",
+     "options": [
+      "Vorlesung",
+      "Lektüre"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'I overheard my parents talking about my birthday.' — Was bedeutet 'overheard' hier?",
+     "options": [
+      "überhören",
+      "zufällig mithören"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'We had corn on the cob at the barbecue.' — Was bedeutet 'corn' hier?",
+     "options": [
+      "Mais (AE)",
+      "Korn"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Profi 2",
+   "items": [
+    {
+     "question": "'The thief made a full confession.' — Was bedeutet 'confession' hier?",
+     "options": [
+      "Geständnis",
+      "Konfession"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'Are you serious? That's amazing!' — Was bedeutet 'serious' hier?",
+     "options": [
+      "ernst",
+      "seriös"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The goods are stored in a huge warehouse.' — Was bedeutet 'warehouse' hier?",
+     "options": [
+      "Warenhaus",
+      "Lagerhaus"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'The Home Office is responsible for immigration in the UK.' — Was bedeutet 'Home Office' hier?",
+     "options": [
+      "Homeoffice",
+      "Innenministerium (GB)"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'She oversees the whole project.' — Was bedeutet 'oversees' hier?",
+     "options": [
+      "beaufsichtigen",
+      "übersehen"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The undertaker organised the funeral.' — Was bedeutet 'undertaker' hier?",
+     "options": [
+      "Bestattungsunternehmer",
+      "Unternehmer"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The unemployment rate has fallen.' — Was bedeutet 'rate' hier?",
+     "options": [
+      "Rate (Quote)",
+      "Rate"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'That was a pathetic excuse!' — Was bedeutet 'pathetic' hier?",
+     "options": [
+      "erbärmlich",
+      "pathetisch"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Profi 3",
+   "items": [
+    {
+     "question": "'Our host was a genial old man.' — Was bedeutet 'genial' hier?",
+     "options": [
+      "freundlich",
+      "genial"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'Start a new paragraph for each idea.' — Was bedeutet 'paragraph' hier?",
+     "options": [
+      "Absatz",
+      "Paragraph"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'The provision of free meals helps many families.' — Was bedeutet 'provision' hier?",
+     "options": [
+      "Provision",
+      "Bereitstellung"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "'There was general concurrence on the plan.' — Was bedeutet 'concurrence' hier?",
+     "options": [
+      "Übereinstimmung",
+      "Konkurrenz"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'It was just an ordinary day.' — Was bedeutet 'ordinary' hier?",
+     "options": [
+      "gewöhnlich",
+      "ordinär"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'Scientists are looking for a cure for the disease.' — Was bedeutet 'cure' hier?",
+     "options": [
+      "Heilung",
+      "Kur"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'My sister got engaged last week.' — Was bedeutet 'engaged' hier?",
+     "options": [
+      "verlobt",
+      "engagiert"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "'A quark is smaller than a proton.' — Was bedeutet 'quark' hier?",
+     "options": [
+      "Quark",
+      "Quark (Elementarteilchen)"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Scheinanglizismen 1",
+   "items": [
+    {
+     "question": "Wie sagt man „Basecap“ auf Englisch?",
+     "options": [
+      "baseball cap",
+      "projector",
+      "working from home",
+      "basecap"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Wie sagt man „Peeling“ auf Englisch?",
+     "options": [
+      "face scrub",
+      "open-air screening",
+      "sleeveless jumper",
+      "peeling"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Wie sagt man „Castingshow“ auf Englisch?",
+     "options": [
+      "castingshow",
+      "male model",
+      "talent show",
+      "projector"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Wie sagt man „Beamer“ auf Englisch?",
+     "options": [
+      "open-air screening",
+      "exercise bike",
+      "beamer",
+      "projector"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Wie sagt man „Dressman“ auf Englisch?",
+     "options": [
+      "voicemail",
+      "male model",
+      "dressman",
+      "spa"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Wie sagt man „Handy“ auf Englisch?",
+     "options": [
+      "voicemail",
+      "handy",
+      "mobile phone",
+      "talent show"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Wie sagt man „Mailbox“ auf Englisch?",
+     "options": [
+      "mailbox",
+      "messenger bag",
+      "last-minute holiday",
+      "voicemail"
+     ],
+     "correctIndex": 3
+    }
+   ]
+  },
+  {
+   "title": "Scheinanglizismen 2",
+   "items": [
+    {
+     "question": "Wie sagt man „Smoking“ auf Englisch?",
+     "options": [
+      "dinner jacket",
+      "working from home",
+      "smoking",
+      "talent show"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Wie sagt man „Pullunder“ auf Englisch?",
+     "options": [
+      "mobile phone",
+      "pullunder",
+      "male model",
+      "sleeveless jumper"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Wie sagt man „Partnerlook“ auf Englisch?",
+     "options": [
+      "talk show host",
+      "projector",
+      "partnerlook",
+      "matching outfits"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Wie sagt man „Public Viewing“ auf Englisch?",
+     "options": [
+      "public viewing",
+      "open-air screening",
+      "photo shoot",
+      "vintage car"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Wie sagt man „Last-Minute-Reise“ auf Englisch?",
+     "options": [
+      "open-air screening",
+      "host",
+      "last-minute-reise",
+      "last-minute holiday"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Wie sagt man „Homeoffice“ auf Englisch?",
+     "options": [
+      "homeoffice",
+      "male model",
+      "spa",
+      "working from home"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Wie sagt man „Oldtimer“ auf Englisch?",
+     "options": [
+      "vintage car",
+      "mobile phone",
+      "oldtimer",
+      "sleeveless jumper"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Scheinanglizismen 3",
+   "items": [
+    {
+     "question": "Wie sagt man „Showmaster“ auf Englisch?",
+     "options": [
+      "showmaster",
+      "working from home",
+      "matching outfits",
+      "host"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Wie sagt man „Shooting“ auf Englisch?",
+     "options": [
+      "talent show",
+      "shooting",
+      "voicemail",
+      "photo shoot"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Wie sagt man „Hometrainer“ auf Englisch?",
+     "options": [
+      "vintage car",
+      "baseball cap",
+      "exercise bike",
+      "hometrainer"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Wie sagt man „Wellness“ auf Englisch?",
+     "options": [
+      "open-air screening",
+      "spa",
+      "voicemail",
+      "wellness"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Wie sagt man „Talkmaster“ auf Englisch?",
+     "options": [
+      "talkmaster",
+      "spa",
+      "matching outfits",
+      "talk show host"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Wie sagt man „Bodybag“ auf Englisch?",
+     "options": [
+      "photo shoot",
+      "vintage car",
+      "messenger bag",
+      "bodybag"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  }
+ ]
 }

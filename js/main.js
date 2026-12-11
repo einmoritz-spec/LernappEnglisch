@@ -1,4 +1,5 @@
 // Start der App und Navigation über die Adresse (#/bereich/unterbereich/eintrag/…)
+import { ffListView } from './views/ff.js';
 import { $ } from './util.js';
 import { init, manifest, entries, tabById, areaById, href } from './data.js';
 import { store } from './store.js';
@@ -65,6 +66,7 @@ async function route(){
     else if(entry.type === 'text') await textView(entry, main);
     else if(entry.type === 'open') await openView(entry, main);
     else if(entry.type === 'verblist') await verbListView(entry, main);
+    else if(entry.type === 'fflist') await ffListView(entry, main);
     else if(entry.type === 'guide') await guideView(entry, main);
     else if(entry.type === 'exam') await examView(entry, main);
     else if(entry.type === 'mistakes') mistakesView(entry, main);

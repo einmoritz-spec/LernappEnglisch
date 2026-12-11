@@ -1,19 +1,514 @@
 {
-  "title": "Stimmt das?",
-  "type": "truefalse",
-  "sets": [
+ "title": "Stimmt das?",
+ "type": "truefalse",
+ "sets": [
+  {
+   "title": "False Friends",
+   "items": [
     {
-      "title": "False Friends",
-      "items": [
-        {"statement": "'become' means 'bekommen'.", "true": false},
-        {"statement": "'gift' means 'Geschenk'.", "true": true},
-        {"statement": "'chef' means 'Chef' (boss).", "true": false},
-        {"statement": "'actual' means 'tatsächlich'.", "true": true},
-        {"statement": "'sensible' means 'sensibel'.", "true": false},
-        {"statement": "'kind' means 'nett'.", "true": true},
-        {"statement": "'hell' means 'hell' (bright).", "true": false},
-        {"statement": "'bad' means 'Bad' (bathroom).", "true": false}
-      ]
+     "statement": "'become' means 'bekommen'.",
+     "true": false
+    },
+    {
+     "statement": "'gift' means 'Geschenk'.",
+     "true": true
+    },
+    {
+     "statement": "'chef' means 'Chef' (boss).",
+     "true": false
+    },
+    {
+     "statement": "'actual' means 'tatsächlich'.",
+     "true": true
+    },
+    {
+     "statement": "'sensible' means 'sensibel'.",
+     "true": false
+    },
+    {
+     "statement": "'kind' means 'nett'.",
+     "true": true
+    },
+    {
+     "statement": "'hell' means 'hell' (bright).",
+     "true": false
+    },
+    {
+     "statement": "'bad' means 'Bad' (bathroom).",
+     "true": false
     }
-  ]
+   ]
+  },
+  {
+   "title": "Grundlagen 1",
+   "items": [
+    {
+     "statement": "'gross' means 'eklig'.",
+     "true": true
+    },
+    {
+     "statement": "'hose' means 'Hose'.",
+     "true": false
+    },
+    {
+     "statement": "'will' means 'wird / werden (Zukunft)'.",
+     "true": true
+    },
+    {
+     "statement": "'spend' means 'spenden'.",
+     "true": false
+    },
+    {
+     "statement": "'fast' means 'fast'.",
+     "true": false
+    },
+    {
+     "statement": "'kind' means 'nett'.",
+     "true": true
+    },
+    {
+     "statement": "'rock' means 'Rock'.",
+     "true": false
+    },
+    {
+     "statement": "'rat' means 'Rat'.",
+     "true": false
+    },
+    {
+     "statement": "'arm' means 'arm'.",
+     "true": false
+    },
+    {
+     "statement": "'brave' means 'brav'.",
+     "true": false
+    }
+   ]
+  },
+  {
+   "title": "Grundlagen 2",
+   "items": [
+    {
+     "statement": "'become' means 'bekommen'.",
+     "true": false
+    },
+    {
+     "statement": "'note' means 'Notiz'.",
+     "true": true
+    },
+    {
+     "statement": "'chef' means 'Koch'.",
+     "true": true
+    },
+    {
+     "statement": "'gift' means 'Gift'.",
+     "true": false
+    },
+    {
+     "statement": "'bad' means 'Bad'.",
+     "true": false
+    },
+    {
+     "statement": "'who' means 'wer'.",
+     "true": true
+    },
+    {
+     "statement": "'see' means 'sehen'.",
+     "true": true
+    },
+    {
+     "statement": "'meal' means 'Mahlzeit'.",
+     "true": true
+    },
+    {
+     "statement": "'also' means 'also'.",
+     "true": false
+    },
+    {
+     "statement": "'handy' means 'Handy'.",
+     "true": false
+    }
+   ]
+  },
+  {
+   "title": "Grundlagen 3",
+   "items": [
+    {
+     "statement": "'mist' means 'Nebel'.",
+     "true": true
+    },
+    {
+     "statement": "'bald' means 'bald'.",
+     "true": false
+    },
+    {
+     "statement": "'stool' means 'Stuhl'.",
+     "true": false
+    },
+    {
+     "statement": "'wand' means 'Zauberstab'.",
+     "true": true
+    },
+    {
+     "statement": "'art' means 'Art'.",
+     "true": false
+    },
+    {
+     "statement": "'stern' means 'streng'.",
+     "true": true
+    },
+    {
+     "statement": "'boot' means 'Stiefel'.",
+     "true": true
+    },
+    {
+     "statement": "'eagle' means 'Adler'.",
+     "true": true
+    },
+    {
+     "statement": "'hut' means 'Hut'.",
+     "true": false
+    },
+    {
+     "statement": "'gymnasium' means 'Gymnasium'.",
+     "true": false
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 1",
+   "items": [
+    {
+     "statement": "'smoking' means 'Rauchen'.",
+     "true": true
+    },
+    {
+     "statement": "'list' means 'Liste'.",
+     "true": true
+    },
+    {
+     "statement": "'sympathetic' means 'sympathisch'.",
+     "true": false
+    },
+    {
+     "statement": "'photograph' means 'Fotograf'.",
+     "true": false
+    },
+    {
+     "statement": "'wink' means 'zwinkern'.",
+     "true": true
+    },
+    {
+     "statement": "'wonder' means 'sich fragen'.",
+     "true": true
+    },
+    {
+     "statement": "'brief' means 'kurz'.",
+     "true": true
+    },
+    {
+     "statement": "'taste' means 'Taste'.",
+     "true": false
+    },
+    {
+     "statement": "'familiar' means 'vertraut'.",
+     "true": true
+    },
+    {
+     "statement": "'eventually' means 'schließlich'.",
+     "true": true
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 2",
+   "items": [
+    {
+     "statement": "'blame' means 'sich blamieren'.",
+     "true": false
+    },
+    {
+     "statement": "'menu' means 'Speisekarte'.",
+     "true": true
+    },
+    {
+     "statement": "'oldtimer' means 'Oldtimer'.",
+     "true": false
+    },
+    {
+     "statement": "'mutter' means 'Mutter'.",
+     "true": false
+    },
+    {
+     "statement": "'mantle' means 'Umhang'.",
+     "true": true
+    },
+    {
+     "statement": "'lager' means 'helles Bier (Lagerbier)'.",
+     "true": true
+    },
+    {
+     "statement": "'pest' means 'Schädling'.",
+     "true": true
+    },
+    {
+     "statement": "'fabric' means 'Stoff'.",
+     "true": true
+    },
+    {
+     "statement": "'dose' means 'Dose'.",
+     "true": false
+    },
+    {
+     "statement": "'caution' means 'Kaution'.",
+     "true": false
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 3",
+   "items": [
+    {
+     "statement": "'irritated' means 'verärgert'.",
+     "true": true
+    },
+    {
+     "statement": "'formula' means 'Formular'.",
+     "true": false
+    },
+    {
+     "statement": "'marmalade' means 'Marmelade'.",
+     "true": false
+    },
+    {
+     "statement": "'chips' means 'Pommes frites (BE)'.",
+     "true": true
+    },
+    {
+     "statement": "'herb' means 'Kraut'.",
+     "true": true
+    },
+    {
+     "statement": "'still' means 'still'.",
+     "true": false
+    },
+    {
+     "statement": "'actual' means 'tatsächlich'.",
+     "true": true
+    },
+    {
+     "statement": "'brand' means 'Marke'.",
+     "true": true
+    },
+    {
+     "statement": "'pension' means 'Rente'.",
+     "true": true
+    },
+    {
+     "statement": "'flipper' means 'Flipper'.",
+     "true": false
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 4",
+   "items": [
+    {
+     "statement": "'sensible' means 'sensibel'.",
+     "true": false
+    },
+    {
+     "statement": "'mobbing' means 'Bedrängen (durch eine Menge)'.",
+     "true": true
+    },
+    {
+     "statement": "'stock' means 'Stock'.",
+     "true": false
+    },
+    {
+     "statement": "'last' means 'letzte(r)'.",
+     "true": true
+    },
+    {
+     "statement": "'lack' means 'Mangel'.",
+     "true": true
+    },
+    {
+     "statement": "'spare' means 'übrig'.",
+     "true": true
+    },
+    {
+     "statement": "'critic' means 'Kritiker'.",
+     "true": true
+    },
+    {
+     "statement": "'prospect' means 'Aussicht'.",
+     "true": true
+    },
+    {
+     "statement": "'receipt' means 'Quittung'.",
+     "true": true
+    },
+    {
+     "statement": "'actually' means 'eigentlich'.",
+     "true": true
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 5",
+   "items": [
+    {
+     "statement": "'stuff' means 'Zeug'.",
+     "true": true
+    },
+    {
+     "statement": "'roman' means 'Roman'.",
+     "true": false
+    },
+    {
+     "statement": "'rent' means 'Rente'.",
+     "true": false
+    },
+    {
+     "statement": "'billion' means 'Billion'.",
+     "true": false
+    },
+    {
+     "statement": "'dome' means 'Kuppel'.",
+     "true": true
+    },
+    {
+     "statement": "'slip' means 'Slip'.",
+     "true": false
+    }
+   ]
+  },
+  {
+   "title": "Profi 1",
+   "items": [
+    {
+     "statement": "'public viewing' means 'Aufbahrung (eines Toten)'.",
+     "true": true
+    },
+    {
+     "statement": "'quark' means 'Quark (Elementarteilchen)'.",
+     "true": true
+    },
+    {
+     "statement": "'consequent' means 'konsequent'.",
+     "true": false
+    },
+    {
+     "statement": "'provision' means 'Bereitstellung'.",
+     "true": true
+    },
+    {
+     "statement": "'corn' means 'Korn'.",
+     "true": false
+    },
+    {
+     "statement": "'oversee' means 'übersehen'.",
+     "true": false
+    },
+    {
+     "statement": "'paragraph' means 'Paragraph'.",
+     "true": false
+    },
+    {
+     "statement": "'decent' means 'dezent'.",
+     "true": false
+    },
+    {
+     "statement": "'cure' means 'Kur'.",
+     "true": false
+    },
+    {
+     "statement": "'engaged' means 'verlobt'.",
+     "true": true
+    }
+   ]
+  },
+  {
+   "title": "Profi 2",
+   "items": [
+    {
+     "statement": "'confession' means 'Konfession'.",
+     "true": false
+    },
+    {
+     "statement": "'infusion' means 'Infusion'.",
+     "true": false
+    },
+    {
+     "statement": "'concurrence' means 'Konkurrenz'.",
+     "true": false
+    },
+    {
+     "statement": "'home office' means 'Innenministerium (GB)'.",
+     "true": true
+    },
+    {
+     "statement": "'serious' means 'seriös'.",
+     "true": false
+    },
+    {
+     "statement": "'genial' means 'freundlich'.",
+     "true": true
+    },
+    {
+     "statement": "'lecture' means 'Vorlesung'.",
+     "true": true
+    },
+    {
+     "statement": "'stark' means 'krass'.",
+     "true": true
+    },
+    {
+     "statement": "'warehouse' means 'Warenhaus'.",
+     "true": false
+    },
+    {
+     "statement": "'closet' means '(Wand-)Schrank (AE)'.",
+     "true": true
+    }
+   ]
+  },
+  {
+   "title": "Profi 3",
+   "items": [
+    {
+     "statement": "'ordinary' means 'ordinär'.",
+     "true": false
+    },
+    {
+     "statement": "'rate' means 'Rate'.",
+     "true": false
+    },
+    {
+     "statement": "'lust' means '(starke) Begierde'.",
+     "true": true
+    },
+    {
+     "statement": "'undertaker' means 'Unternehmer'.",
+     "true": false
+    },
+    {
+     "statement": "'pathetic' means 'pathetisch'.",
+     "true": false
+    },
+    {
+     "statement": "'blank' means 'leer'.",
+     "true": true
+    },
+    {
+     "statement": "'physician' means 'Arzt'.",
+     "true": true
+    },
+    {
+     "statement": "'overhear' means 'überhören'.",
+     "true": false
+    }
+   ]
+  }
+ ]
 }

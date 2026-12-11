@@ -1352,6 +1352,20 @@
      "title": "False Friends",
      "entries": [
       {
+       "id": "ff-liste",
+       "title": "False-Friends-Liste",
+       "type": "fflist",
+       "file": "wortschatz/false-friends/liste.json"
+      },
+      {
+       "id": "ff-trainer",
+       "title": "False-Friends-Trainer",
+       "type": "exercise",
+       "format": "fftrainer",
+       "file": "wortschatz/false-friends/trainer.json",
+       "n": 1
+      },
+      {
        "id": "ff-uebersicht",
        "title": "Die wichtigsten False Friends",
        "grade": 6,
@@ -1396,7 +1410,7 @@
        "type": "exercise",
        "format": "match",
        "file": "wortschatz/false-friends/zuordnen.json",
-       "n": 1
+       "n": 14
       },
       {
        "id": "richtig-falsch",
@@ -1404,15 +1418,15 @@
        "type": "exercise",
        "format": "truefalse",
        "file": "wortschatz/false-friends/richtig-falsch.json",
-       "n": 1
+       "n": 12
       },
       {
        "id": "doppelbedeutung",
-       "title": "Doppelbedeutungen",
+       "title": "Bedeutung im Satz",
        "type": "exercise",
        "format": "mc",
        "file": "wortschatz/false-friends/doppelbedeutung.json",
-       "n": 2
+       "n": 18
       },
       {
        "id": "fehler",
@@ -1420,7 +1434,7 @@
        "type": "exercise",
        "format": "free",
        "file": "wortschatz/false-friends/fehler.json",
-       "n": 3
+       "n": 6
       }
      ]
     },

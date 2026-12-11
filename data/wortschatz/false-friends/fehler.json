@@ -128,6 +128,271 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Grundlagen (Sätze)",
+   "items": [
+    {
+     "task": "I will become a new bike for my birthday.",
+     "answers": [
+      "I will get a new bike for my birthday.",
+      "I will receive a new bike for my birthday."
+     ]
+    },
+    {
+     "task": "Can you send me a message on my handy?",
+     "answers": [
+      "Can you send me a message on my mobile?",
+      "Can you send me a message on my mobile phone?",
+      "Can you send me a message on my phone?"
+     ]
+    },
+    {
+     "task": "My little sister is a very brave girl – she always does what Mum says.",
+     "answers": [
+      "My little sister is a very good girl – she always does what Mum says.",
+      "My little sister is a very well-behaved girl – she always does what Mum says."
+     ]
+    },
+    {
+     "task": "It is already hell outside, so we can switch off the lights.",
+     "answers": [
+      "It is already bright outside, so we can switch off the lights.",
+      "It is already light outside, so we can switch off the lights."
+     ]
+    },
+    {
+     "task": "I need a new hose – these jeans are too small.",
+     "answers": [
+      "I need new trousers – these jeans are too small.",
+      "I need a new pair of trousers – these jeans are too small."
+     ]
+    },
+    {
+     "task": "Who do you live? – I live in Erfurt.",
+     "answers": [
+      "Where do you live? – I live in Erfurt."
+     ]
+    },
+    {
+     "task": "I will a new phone for Christmas.",
+     "answers": [
+      "I want a new phone for Christmas."
+     ]
+    },
+    {
+     "task": "We swam in the see near our village.",
+     "answers": [
+      "We swam in the lake near our village."
+     ]
+    },
+    {
+     "task": "My father wears a hut when it is sunny.",
+     "answers": [
+      "My father wears a hat when it is sunny."
+     ]
+    },
+    {
+     "task": "Put your books into your map.",
+     "answers": [
+      "Put your books into your folder."
+     ]
+    },
+    {
+     "task": "I got a bad note in the maths test.",
+     "answers": [
+      "I got a bad mark in the maths test.",
+      "I got a bad grade in the maths test."
+     ]
+    },
+    {
+     "task": "Mum hung the pictures on the wand.",
+     "answers": [
+      "Mum hung the pictures on the wall."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten (Sätze)",
+   "items": [
+    {
+     "task": "We will eventually go to the beach tomorrow – it depends on the weather.",
+     "answers": [
+      "We will possibly go to the beach tomorrow – it depends on the weather.",
+      "We will perhaps go to the beach tomorrow – it depends on the weather.",
+      "We will maybe go to the beach tomorrow – it depends on the weather."
+     ]
+    },
+    {
+     "task": "Have you heard the actual news about the election?",
+     "answers": [
+      "Have you heard the latest news about the election?",
+      "Have you heard the current news about the election?"
+     ]
+    },
+    {
+     "task": "My new teacher is very sympathetic – everybody likes her.",
+     "answers": [
+      "My new teacher is very nice – everybody likes her.",
+      "My new teacher is very likeable – everybody likes her."
+     ]
+    },
+    {
+     "task": "Tom is very sensible – he cries at every sad film.",
+     "answers": [
+      "Tom is very sensitive – he cries at every sad film."
+     ]
+    },
+    {
+     "task": "I want to spend some money to the animal shelter.",
+     "answers": [
+      "I want to donate some money to the animal shelter."
+     ]
+    },
+    {
+     "task": "Please fill in this formula and sign it.",
+     "answers": [
+      "Please fill in this form and sign it."
+     ]
+    },
+    {
+     "task": "Can you give me the recept for this cake?",
+     "answers": [
+      "Can you give me the recipe for this cake?"
+     ]
+    },
+    {
+     "task": "I wrote a long brief to my pen friend.",
+     "answers": [
+      "I wrote a long letter to my pen friend."
+     ]
+    },
+    {
+     "task": "My grandpa gets a good rent now that he has stopped working.",
+     "answers": [
+      "My grandpa gets a good pension now that he has stopped working."
+     ]
+    },
+    {
+     "task": "We bought a bag of chips for the film.",
+     "answers": [
+      "We bought a bag of crisps for the film."
+     ]
+    },
+    {
+     "task": "I like bread with strawberry marmalade.",
+     "answers": [
+      "I like bread with strawberry jam."
+     ]
+    },
+    {
+     "task": "We stayed in a nice pension near the beach.",
+     "answers": [
+      "We stayed in a nice guesthouse near the beach.",
+      "We stayed in a nice B&B near the beach."
+     ]
+    },
+    {
+     "task": "The teacher wrote a long critic of my essay.",
+     "answers": [
+      "The teacher wrote a long criticism of my essay.",
+      "The teacher wrote a long review of my essay."
+     ]
+    },
+    {
+     "task": "I wonder myself why he is late.",
+     "answers": [
+      "I wonder why he is late."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Profi (Sätze)",
+   "items": [
+    {
+     "task": "She is very engaged in environmental projects.",
+     "answers": [
+      "She is very committed to environmental projects.",
+      "She is very dedicated to environmental projects."
+     ]
+    },
+    {
+     "task": "Our teacher was very consequent – she never let anyone break the rules.",
+     "answers": [
+      "Our teacher was very consistent – she never let anyone break the rules."
+     ]
+    },
+    {
+     "task": "He is a physician and works at a research lab on atoms.",
+     "answers": [
+      "He is a physicist and works at a research lab on atoms."
+     ]
+    },
+    {
+     "task": "We watched the final at a public viewing in the city centre.",
+     "answers": [
+      "We watched the final at an open-air screening in the city centre.",
+      "We watched the final at a public screening in the city centre."
+     ]
+    },
+    {
+     "task": "My uncle is an undertaker – he owns three software companies.",
+     "answers": [
+      "My uncle is an entrepreneur – he owns three software companies.",
+      "My uncle is a businessman – he owns three software companies."
+     ]
+    },
+    {
+     "task": "The lecture for our English class is a short novel.",
+     "answers": [
+      "The reading for our English class is a short novel.",
+      "The reading material for our English class is a short novel."
+     ]
+    },
+    {
+     "task": "I have no lust to go out tonight.",
+     "answers": [
+      "I don't feel like going out tonight.",
+      "I do not feel like going out tonight."
+     ]
+    },
+    {
+     "task": "This company is very serious – you can trust it.",
+     "answers": [
+      "This company is very reputable – you can trust it.",
+      "This company is very respectable – you can trust it."
+     ]
+    },
+    {
+     "task": "He wore a very decent tie that nobody noticed.",
+     "answers": [
+      "He wore a very discreet tie that nobody noticed.",
+      "He wore a very subtle tie that nobody noticed."
+     ]
+    },
+    {
+     "task": "I am working in home office today.",
+     "answers": [
+      "I am working from home today.",
+      "I'm working from home today."
+     ]
+    },
+    {
+     "task": "She bought a new dress at the warehouse in town.",
+     "answers": [
+      "She bought a new dress at the department store in town."
+     ]
+    },
+    {
+     "task": "I oversaw the mistake in the text, sorry.",
+     "answers": [
+      "I overlooked the mistake in the text, sorry.",
+      "I missed the mistake in the text, sorry."
+     ]
+    }
+   ]
   }
  ]
 }

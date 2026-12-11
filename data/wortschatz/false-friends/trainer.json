@@ -1,0 +1,11 @@
+{
+ "title": "False-Friends-Trainer",
+ "type": "fftrainer",
+ "instruction": "Immer neue Aufgaben aus der ganzen False-Friends-Liste.",
+ "sets": [
+  {
+   "title": "",
+   "source": "wortschatz/false-friends/liste.json"
+  }
+ ]
+}

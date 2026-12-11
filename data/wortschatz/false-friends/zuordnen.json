@@ -1,21 +1,524 @@
 {
-  "title": "Bedeutungen zuordnen",
-  "type": "match",
-  "sets": [
+ "title": "Bedeutungen zuordnen",
+ "type": "match",
+ "sets": [
+  {
+   "title": "False Friends richtig zuordnen",
+   "pairs": [
     {
-      "title": "False Friends richtig zuordnen",
-      "pairs": [
-        {"left": "become", "right": "werden"},
-        {"left": "gift", "right": "Geschenk"},
-        {"left": "chef", "right": "Koch/Köchin"},
-        {"left": "actual", "right": "tatsächlich"},
-        {"left": "eventually", "right": "schließlich"},
-        {"left": "sensible", "right": "vernünftig"},
-        {"left": "art", "right": "Kunst"},
-        {"left": "brave", "right": "mutig"},
-        {"left": "mist", "right": "Nebel"},
-        {"left": "rock", "right": "Fels"}
-      ]
+     "left": "become",
+     "right": "werden"
+    },
+    {
+     "left": "gift",
+     "right": "Geschenk"
+    },
+    {
+     "left": "chef",
+     "right": "Koch/Köchin"
+    },
+    {
+     "left": "actual",
+     "right": "tatsächlich"
+    },
+    {
+     "left": "eventually",
+     "right": "schließlich"
+    },
+    {
+     "left": "sensible",
+     "right": "vernünftig"
+    },
+    {
+     "left": "art",
+     "right": "Kunst"
+    },
+    {
+     "left": "brave",
+     "right": "mutig"
+    },
+    {
+     "left": "mist",
+     "right": "Nebel"
+    },
+    {
+     "left": "rock",
+     "right": "Fels"
     }
-  ]
+   ]
+  },
+  {
+   "title": "Grundlagen 1",
+   "pairs": [
+    {
+     "left": "also",
+     "right": "auch"
+    },
+    {
+     "left": "hut",
+     "right": "Hütte"
+    },
+    {
+     "left": "note",
+     "right": "Notiz"
+    },
+    {
+     "left": "bad",
+     "right": "schlecht"
+    },
+    {
+     "left": "gymnasium",
+     "right": "Turnhalle"
+    },
+    {
+     "left": "art",
+     "right": "Kunst"
+    },
+    {
+     "left": "boot",
+     "right": "Stiefel"
+    },
+    {
+     "left": "will",
+     "right": "wird / werden (Zukunft)"
+    }
+   ]
+  },
+  {
+   "title": "Grundlagen 2",
+   "pairs": [
+    {
+     "left": "who",
+     "right": "wer"
+    },
+    {
+     "left": "handy",
+     "right": "praktisch"
+    },
+    {
+     "left": "map",
+     "right": "Landkarte"
+    },
+    {
+     "left": "rat",
+     "right": "Ratte"
+    },
+    {
+     "left": "become",
+     "right": "werden"
+    },
+    {
+     "left": "eagle",
+     "right": "Adler"
+    },
+    {
+     "left": "stern",
+     "right": "streng"
+    },
+    {
+     "left": "gift",
+     "right": "Geschenk"
+    }
+   ]
+  },
+  {
+   "title": "Grundlagen 3",
+   "pairs": [
+    {
+     "left": "spend",
+     "right": "ausgeben (Geld)"
+    },
+    {
+     "left": "kind",
+     "right": "nett"
+    },
+    {
+     "left": "fast",
+     "right": "schnell"
+    },
+    {
+     "left": "see",
+     "right": "sehen"
+    },
+    {
+     "left": "hose",
+     "right": "Schlauch"
+    },
+    {
+     "left": "hell",
+     "right": "Hölle"
+    },
+    {
+     "left": "bald",
+     "right": "kahl"
+    },
+    {
+     "left": "brave",
+     "right": "mutig"
+    }
+   ]
+  },
+  {
+   "title": "Grundlagen 4",
+   "pairs": [
+    {
+     "left": "chef",
+     "right": "Koch"
+    },
+    {
+     "left": "mist",
+     "right": "Nebel"
+    },
+    {
+     "left": "gross",
+     "right": "eklig"
+    },
+    {
+     "left": "wand",
+     "right": "Zauberstab"
+    },
+    {
+     "left": "stool",
+     "right": "Hocker"
+    },
+    {
+     "left": "arm",
+     "right": "Arm (Körperteil)"
+    },
+    {
+     "left": "meal",
+     "right": "Mahlzeit"
+    },
+    {
+     "left": "rock",
+     "right": "Fels"
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 1",
+   "pairs": [
+    {
+     "left": "irritated",
+     "right": "verärgert"
+    },
+    {
+     "left": "dose",
+     "right": "Dosis"
+    },
+    {
+     "left": "billion",
+     "right": "Milliarde"
+    },
+    {
+     "left": "marmalade",
+     "right": "Orangenmarmelade"
+    },
+    {
+     "left": "formula",
+     "right": "Formel"
+    },
+    {
+     "left": "prospect",
+     "right": "Aussicht"
+    },
+    {
+     "left": "taste",
+     "right": "schmecken"
+    },
+    {
+     "left": "eventually",
+     "right": "schließlich"
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 2",
+   "pairs": [
+    {
+     "left": "mobbing",
+     "right": "Bedrängen (durch eine Menge)"
+    },
+    {
+     "left": "brief",
+     "right": "kurz"
+    },
+    {
+     "left": "blame",
+     "right": "beschuldigen"
+    },
+    {
+     "left": "actually",
+     "right": "eigentlich"
+    },
+    {
+     "left": "pension",
+     "right": "Rente"
+    },
+    {
+     "left": "lager",
+     "right": "helles Bier (Lagerbier)"
+    },
+    {
+     "left": "wonder",
+     "right": "sich fragen"
+    },
+    {
+     "left": "mutter",
+     "right": "murmeln"
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 3",
+   "pairs": [
+    {
+     "left": "lack",
+     "right": "Mangel"
+    },
+    {
+     "left": "stuff",
+     "right": "Zeug"
+    },
+    {
+     "left": "menu",
+     "right": "Speisekarte"
+    },
+    {
+     "left": "flipper",
+     "right": "Flosse"
+    },
+    {
+     "left": "oldtimer",
+     "right": "alter Hase"
+    },
+    {
+     "left": "brand",
+     "right": "Marke"
+    },
+    {
+     "left": "rent",
+     "right": "Miete"
+    },
+    {
+     "left": "spare",
+     "right": "übrig"
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 4",
+   "pairs": [
+    {
+     "left": "familiar",
+     "right": "vertraut"
+    },
+    {
+     "left": "mantle",
+     "right": "Umhang"
+    },
+    {
+     "left": "smoking",
+     "right": "Rauchen"
+    },
+    {
+     "left": "pest",
+     "right": "Schädling"
+    },
+    {
+     "left": "chips",
+     "right": "Pommes frites (BE)"
+    },
+    {
+     "left": "fabric",
+     "right": "Stoff"
+    },
+    {
+     "left": "wink",
+     "right": "zwinkern"
+    },
+    {
+     "left": "photograph",
+     "right": "Foto"
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 5",
+   "pairs": [
+    {
+     "left": "slip",
+     "right": "ausrutschen"
+    },
+    {
+     "left": "sensible",
+     "right": "vernünftig"
+    },
+    {
+     "left": "last",
+     "right": "letzte(r)"
+    },
+    {
+     "left": "still",
+     "right": "noch (immer)"
+    },
+    {
+     "left": "sympathetic",
+     "right": "mitfühlend"
+    },
+    {
+     "left": "critic",
+     "right": "Kritiker"
+    },
+    {
+     "left": "actual",
+     "right": "tatsächlich"
+    },
+    {
+     "left": "roman",
+     "right": "römisch"
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 6",
+   "pairs": [
+    {
+     "left": "dome",
+     "right": "Kuppel"
+    },
+    {
+     "left": "receipt",
+     "right": "Quittung"
+    },
+    {
+     "left": "herb",
+     "right": "Kraut"
+    },
+    {
+     "left": "list",
+     "right": "Liste"
+    },
+    {
+     "left": "caution",
+     "right": "Vorsicht"
+    },
+    {
+     "left": "stock",
+     "right": "Vorrat"
+    }
+   ]
+  },
+  {
+   "title": "Profi 1",
+   "pairs": [
+    {
+     "left": "warehouse",
+     "right": "Lagerhaus"
+    },
+    {
+     "left": "serious",
+     "right": "ernst"
+    },
+    {
+     "left": "undertaker",
+     "right": "Bestattungsunternehmer"
+    },
+    {
+     "left": "cure",
+     "right": "Heilung"
+    },
+    {
+     "left": "genial",
+     "right": "freundlich"
+    },
+    {
+     "left": "consequent",
+     "right": "sich ergebend"
+    },
+    {
+     "left": "oversee",
+     "right": "beaufsichtigen"
+    },
+    {
+     "left": "lust",
+     "right": "(starke) Begierde"
+    }
+   ]
+  },
+  {
+   "title": "Profi 2",
+   "pairs": [
+    {
+     "left": "engaged",
+     "right": "verlobt"
+    },
+    {
+     "left": "infusion",
+     "right": "Aufguss"
+    },
+    {
+     "left": "stark",
+     "right": "krass"
+    },
+    {
+     "left": "rate",
+     "right": "Rate (Quote)"
+    },
+    {
+     "left": "blank",
+     "right": "leer"
+    },
+    {
+     "left": "closet",
+     "right": "(Wand-)Schrank (AE)"
+    },
+    {
+     "left": "decent",
+     "right": "anständig"
+    },
+    {
+     "left": "ordinary",
+     "right": "gewöhnlich"
+    }
+   ]
+  },
+  {
+   "title": "Profi 3",
+   "pairs": [
+    {
+     "left": "overhear",
+     "right": "zufällig mithören"
+    },
+    {
+     "left": "lecture",
+     "right": "Vorlesung"
+    },
+    {
+     "left": "quark",
+     "right": "Quark (Elementarteilchen)"
+    },
+    {
+     "left": "concurrence",
+     "right": "Übereinstimmung"
+    },
+    {
+     "left": "corn",
+     "right": "Mais (AE)"
+    },
+    {
+     "left": "confession",
+     "right": "Geständnis"
+    },
+    {
+     "left": "pathetic",
+     "right": "erbärmlich"
+    },
+    {
+     "left": "provision",
+     "right": "Bereitstellung"
+    }
+   ]
+  }
+ ]
 }

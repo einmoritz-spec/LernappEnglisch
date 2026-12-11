@@ -11,8 +11,9 @@ import { verbtable } from './verbtable.js';
 import { spot } from './spot.js';
 import { dialog } from './dialog.js';
 import { generator } from './generator.js';
+import { fftrainer } from './fftrainer.js';
 
-export const FORMATS = { sentences, gaptext, mc, truefalse, mcreason, match, order, anagram, free, deen, sort, speed, dictation, minpairs, verbtable, spot, dialog, generator };
+export const FORMATS = { sentences, gaptext, mc, truefalse, mcreason, match, order, anagram, free, deen, sort, speed, dictation, minpairs, verbtable, spot, dialog, generator, fftrainer };
 
 export function renderSet(format, set, ctx){
   const fn = FORMATS[format];
