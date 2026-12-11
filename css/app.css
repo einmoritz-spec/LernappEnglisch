@@ -716,17 +716,31 @@ body.no-sub{--sub:0px}
 .lp-back small{color:var(--muted);font-weight:500;margin-left:4px}
 .lp-back:hover{border-color:var(--line-strong)}
 .lp-back:hover svg{transform:translateX(-3px)}
-/* Meine Klasse in der Kopfzeile */
-.tool-klasse{width:auto;min-width:38px;padding:0 8px;grid-auto-flow:column;gap:5px}
-.tool-klasse b{font-size:14px;font-weight:700;color:#fff}
-.tool-klasse:not(.set) b{display:none}
-.klasse-menu{position:fixed;z-index:60;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgba(15,27,51,.18);padding:10px 12px 12px;min-width:200px}
-.klasse-menu small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 8px 2px}
-.klasse-menu div{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
-.klasse-menu button{all:unset;cursor:pointer;text-align:center;padding:7px 0;border-radius:8px;border:1px solid var(--line);font-weight:700;font-size:15px;color:var(--ink)}
-.klasse-menu button:hover{border-color:var(--ink)}
-.klasse-menu button.on{background:var(--navy-800);border-color:var(--navy-800);color:#fff}
-.klasse-menu button.none{display:block;width:100%;margin-top:8px;border:0;font-size:13px;font-weight:500;color:var(--muted);padding:4px 0}
+/* Menü oben rechts */
+.tool-menu{width:auto;min-width:42px;padding:0 10px;grid-auto-flow:column;gap:8px;border:1px solid rgba(255,255,255,.16)}
+.tool-menu:hover,.tool-menu[aria-expanded="true"]{background:rgba(255,255,255,.1)}
+.tool-menu svg{width:20px;height:20px}
+.menu-kl{font-size:12.5px;font-weight:700;color:var(--accent,#ffc845)}
+.top-menu{position:fixed;z-index:60;width:290px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(15,27,51,.22);padding:8px;animation:tm-in .14s ease-out}
+@keyframes tm-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.tm-items{display:flex;flex-direction:column;gap:2px}
+.tm-item{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:12px;width:100%;padding:8px 10px;border-radius:9px;cursor:pointer;color:var(--ink);text-decoration:none}
+.tm-item:hover,.tm-item:focus-visible{background:var(--surface-2)}
+.tm-item.on{background:var(--surface-2)}
+.tm-ic{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--surface-2);color:var(--navy-800);flex:none}
+.tm-item:hover .tm-ic{background:var(--surface)}
+.tm-ic svg{width:18px;height:18px}
+.tm-t{flex:1;font-weight:600;font-size:15px;line-height:1.2}
+.tm-t small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+.tm-item kbd{font-family:inherit;font-size:11px;color:var(--muted);border:1px solid var(--line-strong);border-radius:5px;padding:1px 6px}
+.tm-item em{font-style:normal;font-size:12px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:1px 8px}
+.tm-kl{border-top:1px solid var(--line);margin-top:6px;padding:10px 6px 4px}
+.tm-kl small{display:block;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 0 8px 2px}
+.tm-kl div{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}
+.tm-kl button{all:unset;cursor:pointer;text-align:center;padding:6px 0;border-radius:7px;border:1px solid var(--line);font-weight:700;font-size:13.5px;color:var(--ink)}
+.tm-kl button:hover{border-color:var(--ink)}
+.tm-kl button.on{background:var(--navy-800);border-color:var(--navy-800);color:#fff}
+
 /* vom Lernpfad aus: ohne Unterleiste */
 body.from-lp{--sub:0px}
 body.from-lp .subbar{display:none}
@@ -770,3 +784,19 @@ body.side-rail .sidebar-open{display:none !important}
 .ov-sec{margin:0 0 24px}
 .ov-sec h2{font-size:13px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;display:flex;gap:10px;align-items:center}
 .ov-sec h2 span{text-transform:none;letter-spacing:0;font-weight:600;background:var(--mark);color:var(--ink);border-radius:5px;padding:1px 7px;font-size:12px}
+/* Trainer-Übersicht */
+.tr{max-width:1180px}
+.tr-sec{margin:0 0 28px}
+.tr-sec h2{font-size:13px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.tr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+.tr-card{display:flex;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden;color:var(--ink);text-decoration:none;transition:transform .15s,box-shadow .15s,border-color .15s}
+.tr-card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(15,27,51,.1);border-color:var(--line-strong)}
+.tr-art{flex:none;width:118px;display:grid;place-items:center;padding:10px;text-align:center}
+.tr-art b{font-family:var(--display);font-size:21px;line-height:1.1;transform:rotate(-4deg)}
+.tr-body{padding:14px 16px 14px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.tr-body small{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+.tr-body h3{margin:0;font-size:18px}
+.tr-body p{margin:0;font-size:14px;color:var(--muted);line-height:1.45}
+.tr-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.tr-tags i{font-style:normal;font-size:12px;background:var(--surface-2);border-radius:6px;padding:2px 8px;color:var(--ink)}
+.tr-last{font-size:12.5px;color:var(--ok);margin-top:4px}

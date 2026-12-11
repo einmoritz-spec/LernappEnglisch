@@ -1,4 +1,5 @@
 // Start der App und Navigation über die Adresse (#/bereich/unterbereich/eintrag/…)
+import { trainerView } from './views/trainer.js';
 import { areaView } from './views/area.js';
 import { ffListView } from './views/ff.js';
 import { $ } from './util.js';
@@ -48,6 +49,7 @@ async function route(){
     if(a === 'uebertragen' && b){ setNav({ page: a }); document.title = 'Lernstand übernehmen · Englisch'; return transferView(main, parts.slice(1).join('/')); }
     if(a === 'lernpfad'){ setNav({ page: a }); document.title = 'Lernpfad · Englisch'; return learnPathView(main, b); }
     if(a === 'vokabeltest'){ setNav({ page: 'wortliste' }); return vocabTestView(main); }
+    if(a === 'trainer'){ setNav({ page: a }); document.title = 'Trainer · Englisch'; return trainerView(main); }
     if(a === 'statistik'){ setNav({ page: a }); return statsView(main); }
 
     const tab = tabById(a);

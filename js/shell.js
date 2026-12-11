@@ -77,7 +77,7 @@ function step(list, current, dir){
 }
 function onKey(e){
   if(e.key === 'Escape'){
-    if($('.klasse-menu')){ $('.klasse-menu').remove(); return; }
+    if($('.top-menu')){ closeMenu(); return; }
     if(!$('#popover').hidden){ $('#popover').hidden = true; return; }
     if(!$('#overlay').hidden){ closeOverlay(); return; }
     if(typing(e)){ e.target.blur(); return; }
@@ -310,37 +310,51 @@ function lookupAt(x, y){
   return true;
 }
 
-// ------------------------------------------------------------------ Meine Klasse (Kopfzeile)
+// ------------------------------------------------------------------ Menü oben rechts (alle Werkzeuge)
 export function showKlasse(){
-  const k = store.settings().klasse, b = $('.tool-klasse b');
-  if(b) b.textContent = k || '';
-  $('.tool-klasse')?.classList.toggle('set', !!k);
+  const k = store.settings().klasse, b = $('.menu-kl');
+  if(b){ b.textContent = k ? `Kl. ${k}` : ''; b.hidden = !k; }
 }
-function openKlasse(){
-  if($('.klasse-menu')){ $('.klasse-menu').remove(); return; }
-  const k = store.settings().klasse, btn = $('.tool-klasse'), r = btn.getBoundingClientRect();
+const MENU = [
+  { act: 'search', icon: 'search', title: 'Suchen', key: 'F' },
+  { href: '#/trainer', icon: 'spark', title: 'Trainer', sub: 'immer neue Aufgaben' },
+  { href: '#/wortliste', icon: 'list', title: 'Wortliste', count: () => store.words().length },
+  { href: '#/karteikarten', icon: 'cards', title: 'Karteikarten' },
+  { href: '#/statistik', icon: 'chart', title: 'Fortschritt' },
+  { act: 'settings', icon: 'gear', title: 'Einstellungen' }
+];
+function closeMenu(){ $('.top-menu')?.remove(); $('.tool-menu')?.setAttribute('aria-expanded', 'false'); }
+function openMenu(){
+  if($('.top-menu')){ closeMenu(); return; }
+  const k = store.settings().klasse, btn = $('.tool-menu'), r = btn.getBoundingClientRect();
   const m = document.createElement('div');
-  m.className = 'klasse-menu';
-  m.innerHTML = `<small>Meine Klasse</small><div>${[5, 6, 7, 8, 9, 10, 11, 12].map(n => `<button data-k="${n}" class="${n === k ? 'on' : ''}">${n}</button>`).join('')}</div>${k ? '<button data-k="0" class="none">keine Auswahl</button>' : ''}`;
-  m.style.top = (r.bottom + 8) + 'px'; m.style.right = (document.documentElement.clientWidth - r.right) + 'px';
+  m.className = 'top-menu';
+  m.innerHTML = `<div class="tm-items">${MENU.map(it => {
+      const inner = `<span class="tm-ic">${icon(it.icon)}</span><span class="tm-t">${esc(it.title)}${it.sub ? `<small>${esc(it.sub)}</small>` : ''}</span>${it.key ? `<kbd>${it.key}</kbd>` : it.count ? `<em>${it.count()}</em>` : ''}`;
+      return it.href ? `<a class="tm-item${location.hash.startsWith(it.href) ? ' on' : ''}" href="${it.href}">${inner}</a>` : `<button class="tm-item" data-act="${it.act}">${inner}</button>`;
+    }).join('')}</div>
+    <div class="tm-kl"><small>Meine Klasse</small><div>${[5, 6, 7, 8, 9, 10, 11, 12].map(n => `<button data-k="${n}" class="${n === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>`;
+  m.style.top = (r.bottom + 8) + 'px'; m.style.right = Math.max(8, document.documentElement.clientWidth - r.right) + 'px';
   m.addEventListener('click', e => {
-    const b = e.target.closest('[data-k]'); if(!b) return;
-    store.set('klasse', +b.dataset.k || null); m.remove(); showKlasse();
-    window.dispatchEvent(new HashChangeEvent('hashchange'));
+    const b = e.target.closest('[data-k]');
+    if(b){ store.set('klasse', store.settings().klasse === +b.dataset.k ? null : +b.dataset.k); showKlasse(); closeMenu(); window.dispatchEvent(new HashChangeEvent('hashchange')); return; }
+    const a = e.target.closest('[data-act]');
+    if(a){ closeMenu(); a.dataset.act === 'search' ? openSearch() : openSettings(); return; }
+    if(e.target.closest('a')) closeMenu();
   });
   document.body.append(m);
+  btn.setAttribute('aria-expanded', 'true');
 }
 
 // ------------------------------------------------------------------ Start
 export function initShell(){
   applyCollapse();
+  window.addEventListener('hashchange', closeMenu);
   showKlasse();
   document.addEventListener('keydown', onKey);
   document.addEventListener('click', e => {
-    if(e.target.closest('[data-tool="search"]')) openSearch();
-    if(e.target.closest('[data-tool="settings"]')) openSettings();
-    if(e.target.closest('[data-tool="klasse"]')){ openKlasse(); return; }
-    if(!e.target.closest('.klasse-menu')) $('.klasse-menu')?.remove();
+    if(e.target.closest('[data-tool="menu"]')){ openMenu(); return; }
+    if(!e.target.closest('.top-menu')) closeMenu();
     if(e.target.closest('.side-collapse')){ store.set('sideCollapsed', true); applyCollapse(); }
     if(e.target.closest('#sidebar-open')){ store.set('sideCollapsed', false); applyCollapse(); }
     const a = e.target.closest('.side-sub[data-anchor]');
