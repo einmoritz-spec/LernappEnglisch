@@ -311,7 +311,7 @@ export function initShell(){
     if(e.target.closest('.side-collapse')){ store.set('sideCollapsed', true); applyCollapse(); }
     if(e.target.closest('#sidebar-open')){ store.set('sideCollapsed', false); applyCollapse(); }
     const a = e.target.closest('.side-sub[data-anchor]');
-    if(a){ e.preventDefault(); document.getElementById(a.dataset.anchor)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if(a){ e.preventDefault(); document.getElementById(a.dataset.anchor)?.classList.remove('collapsed'); document.getElementById(a.dataset.anchor)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
       $$('.side-sub').forEach(x => x.classList.toggle('active', x === a)); }
     if(!e.target.closest('#popover')) $('#popover').hidden = true;
   });

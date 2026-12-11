@@ -3,7 +3,7 @@ import { $, el, esc } from '../util.js';
 import { load, href } from '../data.js';
 import { store } from '../store.js';
 import { renderSet } from '../ex/index.js';
-import { pageHead, levelSwitch, metaLine, sidebarFor, setTotals, LEVELS } from './common.js';
+import { pageHead, levelSwitch, metaLine, sidebarFor, setTotals, LEVELS, collapseRounds } from './common.js';
 
 const MODES = [['erklaerung', 'Erklärung'], ['uebungen', 'Sätze ergänzen'], ['lueckentexte', 'Lückentexte'], ['multiple-choice', 'Multiple Choice'], ['mehr', 'Mehr Übungen']];
 
@@ -26,7 +26,7 @@ function roundStrip(main, rounds){
   if(rounds.length < 2) return;
   const nav = el(`<nav class="rounds">${rounds.map((r, i) => `<a href="#" data-to="${r.anchor}" data-id="${esc(r.id)}"><b>${i + 1}</b>${esc(r.name)}</a>`).join('')}</nav>`);
   nav.addEventListener('click', e => { const a = e.target.closest('[data-to]'); if(!a) return; e.preventDefault();
-    const t = document.getElementById(a.dataset.to); if(t) window.scrollTo({ top: t.getBoundingClientRect().top + scrollY - 120, behavior: 'smooth' }); });
+    const t = document.getElementById(a.dataset.to); t?.classList.remove('collapsed'); if(t) window.scrollTo({ top: t.getBoundingClientRect().top + scrollY - 120, behavior: 'smooth' }); });
   const upd = () => { if(!nav.isConnected) return window.removeEventListener('progress', upd);
     nav.querySelectorAll('[data-id]').forEach(a => a.classList.toggle('done', store.isDone(a.dataset.id))); };
   window.addEventListener('progress', upd); upd();
@@ -75,6 +75,7 @@ export async function topicView(entry, mode, level, main){
   const modeTitle = mode === 'mehr' ? kinds.find(([k]) => k === level)[1] : MODES.find(([m]) => m === mode)[1];
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry, mode === 'erklaerung' ? '' : modeTitle), levels: levelsHtml });
 
+  let R = null;
   if(mode === 'erklaerung'){
     const html = await load(entry.file.replace(/[^/]+$/, data.explanation));
     main.append(el(`<article class="card explain">${html}</article>`));
@@ -88,7 +89,7 @@ export async function topicView(entry, mode, level, main){
     const sets = data.exercises[level];
     const names = roundNames(sets.map((_, i) => (data.exerciseTitles?.[level] || [])[i]));
     const rounds = sets.map((_, i) => ({ id: `${entry.key}/uebungen/${level}/${i}`, anchor: `r${i + 1}`, name: names[i] }));
-    roundStrip(main, rounds);
+    roundStrip(main, rounds); R = rounds;
     sets.forEach((items, i) => main.append(renderSet('sentences', { items }, {
       id: rounds[i].id, anchor: rounds[i].anchor, rule: entry.key, src: entry.key, title: names[i]
     })));
@@ -96,14 +97,14 @@ export async function topicView(entry, mode, level, main){
   if(mode === 'lueckentexte'){
     const list = data.gapTexts[level];
     const rounds = list.map((gt, i) => ({ id: `${entry.key}/lueckentexte/${level}/${i}`, anchor: `r${i + 1}`, name: gt.title }));
-    roundStrip(main, rounds);
+    roundStrip(main, rounds); R = rounds;
     list.forEach((gt, i) => main.append(renderSet('gaptext', gt, { id: rounds[i].id, anchor: rounds[i].anchor, rule: entry.key, src: entry.key })));
   }
   if(mode === 'mehr'){
     const list = more.filter(m => m.kind === level);
     const names = roundNames(list.map(m => m.set.subtitle));
     const rounds = list.map((m, j) => ({ id: m.id, anchor: `r${j + 1}`, name: names[j] }));
-    roundStrip(main, rounds);
+    roundStrip(main, rounds); R = rounds;
     const instr = list.find(m => m.set.instruction)?.set.instruction;
     if(instr) main.append(el(`<p class="instruction">${esc(instr)}</p>`));
     list.forEach((m, j) => main.append(renderSet(m.set.format, m.set, { id: m.id, anchor: rounds[j].anchor, title: names[j], rule: entry.key, src: entry.key })));
@@ -112,7 +113,8 @@ export async function topicView(entry, mode, level, main){
     const sets = data.multipleChoice;
     const names = roundNames(sets.map(s => /^Runde \d+$/.test(s.title || '') ? '' : s.title));
     const rounds = sets.map((_, i) => ({ id: `${entry.key}/multiple-choice/${i}`, anchor: `r${i + 1}`, name: names[i] }));
-    roundStrip(main, rounds);
+    roundStrip(main, rounds); R = rounds;
     sets.forEach((set, i) => main.append(renderSet('mc', set, { id: rounds[i].id, anchor: rounds[i].anchor, rule: entry.key, src: entry.key, title: names[i] })));
   }
+  if(R) collapseRounds(R.map(r => document.getElementById(r.anchor)).filter(Boolean), R.map(r => r.id));
 }

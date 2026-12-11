@@ -76,7 +76,32 @@ async function route(){
     main.innerHTML = errorBox(err.message);
   } finally {
     if(!a) document.title = 'Englisch';
+    fromPath();
   }
+}
+
+// Vom Lernpfad aus geöffnet: Seitenleiste eingeklappt, oben ein Pfeil zurück zum Lernpfad
+document.addEventListener('click', e => {
+  const link = e.target.closest('a[href^="#/"]');
+  if(!link || !location.hash.startsWith('#/lernpfad')) return;
+  const to = link.getAttribute('href');
+  if(to.startsWith('#/lernpfad')) return;
+  sessionStorage.setItem('lpFrom', JSON.stringify({ back: location.hash, to: to.split('/').slice(0, 4).join('/') }));
+}, true);
+function fromPath(){
+  let lp = null;
+  try { lp = JSON.parse(sessionStorage.getItem('lpFrom') || 'null'); } catch {}
+  const here = location.hash;
+  if(!lp || here.startsWith('#/lernpfad') || !(here === lp.to || here.startsWith(lp.to + '/'))){
+    if(lp && !here.startsWith(lp.to)) sessionStorage.removeItem('lpFrom');
+    if(document.body.classList.contains('from-lp')) document.body.classList.toggle('side-collapsed', !!store.settings().sideCollapsed);
+    document.body.classList.remove('from-lp');
+    return;
+  }
+  document.body.classList.add('from-lp', 'side-collapsed');
+  const k = (lp.back.match(/lernpfad\/(\d+)/) || [])[1];
+  main.querySelector('.lp-back')?.remove();
+  main.prepend(el(`<a class="lp-back" href="${lp.back}"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>Lernpfad${k ? ` <small>Klasse ${k}</small>` : ''}</span></a>`));
 }
 
 // Häkchen in der Seitenleiste aktuell halten

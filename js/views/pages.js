@@ -4,7 +4,7 @@ import { load, href } from '../data.js';
 import { store } from '../store.js';
 import { vocabTest } from '../ex/vocabtest.js';
 import { renderSet } from '../ex/index.js';
-import { pageHead, metaLine, sidebarFor, setTotals } from './common.js';
+import { pageHead, metaLine, sidebarFor, setTotals, collapseRounds } from './common.js';
 
 // ------------------------------------------------------------------ Übungssammlung (eine Datei, mehrere Sets)
 export async function exerciseView(entry, main){
@@ -14,7 +14,8 @@ export async function exerciseView(entry, main){
   sidebarFor(entry, data.sets.length > 1 ? data.sets.map((s, i) => ({ title: s.title || `Teil ${i + 1}`, href: href(entry), anchor: `set-${i}`, done: store.isDone(ids[i]) })) : null);
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry) });
   if(data.instruction) main.append(el(`<p class="instruction">${esc(data.instruction)}</p>`));
-  data.sets.forEach((set, i) => main.append(renderSet(data.type, set, { id: ids[i], anchor: `set-${i}`, title: set.title || null, src: entry.key })));
+  const cards = data.sets.map((set, i) => main.appendChild(renderSet(data.type, set, { id: ids[i], anchor: `set-${i}`, title: set.title || (data.sets.length > 1 ? `Teil ${i + 1}` : null), src: entry.key })));
+  if(cards.every(c => c.querySelector('.ex-head:not([hidden])'))) collapseRounds(cards, ids);
 }
 
 // ------------------------------------------------------------------ Themenwortschatz

@@ -37,3 +37,20 @@ export function setTotals(entryKey, ids){
 export function errorBox(msg){
   return `<div class="card"><h3>Hier ist etwas schiefgelaufen</h3><p class="instruction" style="margin:8px 0 0">${esc(msg)}</p></div>`;
 }
+
+// Runden einklappen: nur die erste offene (nicht erledigte) Runde ist aufgedeckt, die anderen per Klick
+export function collapseRounds(cards, ids){
+  if(cards.length < 2) return;
+  let open = ids.findIndex(id => !store.isDone(id)); if(open < 0) open = 0;
+  const done = ids.map(id => store.isDone(id));
+  cards.forEach((c, i) => {
+    c.classList.add('collapsible'); c.classList.toggle('collapsed', i !== open);
+    c.querySelector('.ex-head')?.addEventListener('click', e => { if(e.target.closest('a, button')) return; c.classList.toggle('collapsed'); });
+  });
+  // fertige Runde → nächste aufdecken
+  const upd = () => {
+    if(!cards[0].isConnected) return window.removeEventListener('progress', upd);
+    ids.forEach((id, i) => { const d = store.isDone(id); if(d && !done[i]){ const n = cards[i + 1]; if(n && n.classList.contains('collapsed')) n.classList.remove('collapsed'); } done[i] = d; });
+  };
+  window.addEventListener('progress', upd);
+}
