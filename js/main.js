@@ -75,7 +75,8 @@ async function route(){
     else if(entry.type === 'exam') await examView(entry, main);
     else if(entry.type === 'mistakes') mistakesView(entry, main);
     else if(entry.type === 'daily') await dailyView(entry, main);
-    if(!['daily', 'mistakes', 'fflist', 'verblist'].includes(entry.type)) markEntry(entry);
+    const trainer = /^generator$|trainer$/.test(entry.format || '');
+    if(!trainer && !['daily', 'mistakes', 'fflist', 'verblist'].includes(entry.type)) markEntry(entry);
     backToArea(entry);
   } catch(err){
     console.error(err);
@@ -94,16 +95,16 @@ function backToArea(entry){
 
 // Ganzen Eintrag selbst als erledigt abhaken (Knopf im Seitenkopf)
 function markEntry(entry){
-  const head = main.querySelector('.page-head'); if(!head) return;
-  const btn = el(`<button type="button" class="mark-entry"></button>`);
+  const h1 = main.querySelector('.page-head h1'); if(!h1) return;
+  const btn = el(`<button type="button" class="mark-entry"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>`);
   const draw = () => { const done = store.prefixDone(entry.key);
     btn.classList.toggle('on', done);
-    btn.innerHTML = `<svg><use href="#i-check"/></svg><span>${done ? 'Erledigt' : 'Als erledigt abhaken'}</span>`;
-    btn.title = done ? (store.isManual(entry.key) ? 'Klicken zum Zurücknehmen' : 'Alle Übungen geschafft') : ''; };
+    const tip = done ? (store.isManual(entry.key) ? 'Erledigt – klicken zum Zurücknehmen' : 'Erledigt – alle Übungen geschafft') : 'Als erledigt abhaken';
+    btn.dataset.tip = tip; btn.setAttribute('aria-label', tip); };
   btn.addEventListener('click', () => store.setManual(entry.key, !store.isManual(entry.key)));
   const upd = () => { if(!btn.isConnected) return window.removeEventListener('progress', upd); draw(); };
   window.addEventListener('progress', upd);
-  head.append(btn); draw();
+  h1.append(btn); draw();
 }
 
 // Vom Lernpfad aus geöffnet: Seitenleiste eingeklappt, oben ein Pfeil zurück zum Lernpfad

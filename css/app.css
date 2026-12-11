@@ -806,12 +806,13 @@ body.side-rail .sidebar-open{display:none !important}
 .mark-done:hover{border-color:var(--ok);color:var(--ok)}
 .mark-done.on{background:var(--ok);border-color:var(--ok);color:#fff}
 .ex-head .score{margin-left:auto}
-.mark-entry{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 10px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface);font-weight:600;font-size:14px;color:var(--ink);align-self:center;white-space:nowrap;margin-left:12px}
-.mark-entry svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.6;padding:2px;border-radius:50%;border:1.5px solid var(--line-strong);box-sizing:border-box;color:transparent}
-.mark-entry:hover{border-color:var(--ok)}
-.mark-entry:hover svg{color:var(--ok);border-color:var(--ok)}
-.mark-entry.on{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
-.mark-entry.on svg{background:var(--ok);border-color:var(--ok);color:#fff}
+.mark-entry{all:unset;cursor:pointer;position:relative;display:inline-grid;place-items:center;width:22px;height:22px;margin-left:10px;vertical-align:.18em;border-radius:50%;border:1.5px solid var(--line-strong);color:transparent;box-sizing:border-box;transition:background .12s,border-color .12s,color .12s}
+.mark-entry svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.mark-entry:hover{border-color:var(--ok);color:var(--ok)}
+.mark-entry.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.mark-entry.on:hover{filter:brightness(.92)}
+.mark-entry[data-tip]:hover::after{top:50%;left:calc(100% + 8px);right:auto;transform:translateY(-50%);font-family:var(--font);font-weight:400;letter-spacing:0}
+.mark-entry:focus-visible{outline:2px solid var(--ok);outline-offset:2px}
 .mark-done[data-tip]:hover::after{right:-6px;left:auto;transform:none}
 /* schmalere Seitenleiste (Tablet) */
 .sidebar .side-item{padding-left:14px;font-size:14px}
