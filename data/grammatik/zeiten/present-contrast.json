@@ -1538,6 +1538,322 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Zustand oder Handlung?",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I don't understand this word.",
+    "She is thinking about her holiday.",
+    "He thinks the test was easy.",
+    "We are having lunch in the canteen.",
+    "They have two cats and a rabbit."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Normalerweise – aber heute",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "My dad works in a bank, but today he is working from home.",
+    "Do you usually take the bus?",
+    "Why are you taking a taxi today?",
+    "The baby usually sleeps after lunch.",
+    "Listen, the neighbours are arguing again."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Nachrichten aus dem Zug",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I'm sitting on the train right now.",
+    "The train usually arrives at five.",
+    "It's moving very slowly today.",
+    "Are you waiting at the station?",
+    "I don't see you anywhere."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Fragen: Gewohnheit oder gerade jetzt?",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Frage nach jetzt (What … now): Paul / do",
+     "answers": [
+      "What is Paul doing now?"
+     ]
+    },
+    {
+     "task": "Frage nach Gewohnheit (What … every evening): Paul / do",
+     "answers": [
+      "What does Paul do every evening?"
+     ]
+    },
+    {
+     "task": "Frage mit usually: your teacher / give / much homework",
+     "answers": [
+      "Does your teacher usually give much homework?"
+     ]
+    },
+    {
+     "task": "Frage mit at the moment: it / rain / in Leipzig",
+     "answers": [
+      "Is it raining in Leipzig at the moment?"
+     ]
+    },
+    {
+     "task": "Frage mit How often: you / clean / your room",
+     "answers": [
+      "How often do you clean your room?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Urlaubskarte schreiben",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Jetzt: I / sit / on the balcony / now",
+     "answers": [
+      "I am sitting on the balcony now."
+     ]
+    },
+    {
+     "task": "Gewohnheit: we / usually / have / breakfast at nine",
+     "answers": [
+      "We usually have breakfast at nine."
+     ]
+    },
+    {
+     "task": "Heute: Dad / cook / fish / today",
+     "answers": [
+      "Dad is cooking fish today.",
+      "Today Dad is cooking fish."
+     ]
+    },
+    {
+     "task": "Immer: the sun / shine / every day here",
+     "answers": [
+      "The sun shines every day here."
+     ]
+    },
+    {
+     "task": "Verneinung heute: my sister / not / swim / today",
+     "answers": [
+      "My sister isn't swimming today."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Signalwörter beachten",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "He is playing tennis every Tuesday.",
+     "answers": [
+      "He plays tennis every Tuesday."
+     ]
+    },
+    {
+     "task": "Look! The cat climbs onto the roof.",
+     "answers": [
+      "Look! The cat is climbing onto the roof."
+     ]
+    },
+    {
+     "task": "We usually are eating at seven.",
+     "answers": [
+      "We usually eat at seven."
+     ]
+    },
+    {
+     "task": "Hurry up! Everyone waits for you.",
+     "answers": [
+      "Hurry up! Everyone is waiting for you."
+     ]
+    },
+    {
+     "task": "Be quiet! The baby sleeps.",
+     "answers": [
+      "Be quiet! The baby is sleeping."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Fragen und Verneinung gemischt",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "Is she usually walking to school?",
+     "answers": [
+      "Does she usually walk to school?"
+     ]
+    },
+    {
+     "task": "What do you do right now?",
+     "answers": [
+      "What are you doing right now?"
+     ]
+    },
+    {
+     "task": "I'm not liking this weather.",
+     "answers": [
+      "I don't like this weather."
+     ]
+    },
+    {
+     "task": "Does he wearing a hat today?",
+     "answers": [
+      "Is he wearing a hat today?"
+     ]
+    },
+    {
+     "task": "They don't play outside now because it's raining.",
+     "answers": [
+      "They aren't playing outside now because it's raining."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Zuordnen",
+   "subtitle": "Satzhälften: immer oder gerade?",
+   "instruction": "Verbinde, was zusammengehört.",
+   "pairs": [
+    {
+     "left": "Every morning my dad",
+     "right": "drinks two cups of coffee."
+    },
+    {
+     "left": "Be quiet, the baby",
+     "right": "is sleeping."
+    },
+    {
+     "left": "Water",
+     "right": "boils at 100 degrees."
+    },
+    {
+     "left": "This week my aunt",
+     "right": "is staying with us."
+    },
+    {
+     "left": "Look, the bus",
+     "right": "is coming."
+    },
+    {
+     "left": "On Sundays we",
+     "right": "visit our grandparents."
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Zustandsverb oder Tätigkeit?",
+   "instruction": "Ordne jede Karte der richtigen Gruppe zu.",
+   "categories": [
+    "Zustandsverb (ohne -ing)",
+    "Tätigkeit (mit -ing möglich)"
+   ],
+   "items": [
+    {
+     "text": "know",
+     "cat": 0
+    },
+    {
+     "text": "believe",
+     "cat": 0
+    },
+    {
+     "text": "own",
+     "cat": 0
+    },
+    {
+     "text": "want",
+     "cat": 0
+    },
+    {
+     "text": "belong",
+     "cat": 0
+    },
+    {
+     "text": "prefer",
+     "cat": 0
+    },
+    {
+     "text": "run",
+     "cat": 1
+    },
+    {
+     "text": "cook",
+     "cat": 1
+    },
+    {
+     "text": "write",
+     "cat": 1
+    },
+    {
+     "text": "swim",
+     "cat": 1
+    },
+    {
+     "text": "build",
+     "cat": 1
+    },
+    {
+     "text": "dance",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Zuordnen",
+   "subtitle": "Frage und Antwort",
+   "instruction": "Verbinde, was zusammengehört.",
+   "pairs": [
+    {
+     "left": "What does your mum do?",
+     "right": "She's a nurse."
+    },
+    {
+     "left": "What is your mum doing?",
+     "right": "She's cooking dinner."
+    },
+    {
+     "left": "Do you like football?",
+     "right": "Yes, I love it."
+    },
+    {
+     "left": "Are you watching the match?",
+     "right": "No, I'm doing my homework."
+    },
+    {
+     "left": "How often do you go swimming?",
+     "right": "Twice a week."
+    },
+    {
+     "left": "Where are you going?",
+     "right": "To the bakery."
+    }
+   ]
   }
  ],
  "gapTexts": {

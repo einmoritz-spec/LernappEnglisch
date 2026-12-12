@@ -1669,6 +1669,184 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Anzeichen: gleich passiert etwas",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Watch out, you are going to fall!",
+    "The sky is black – there is going to be a storm.",
+    "She looks pale. I think she is going to faint.",
+    "The ice is very thin. It is going to break.",
+    "Hurry up, we are going to miss the train!"
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Vorsätze fürs neue Jahr",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I am going to eat less chocolate.",
+    "My dad is going to stop smoking.",
+    "Are you going to learn a new instrument?",
+    "We aren't going to waste so much food.",
+    "My sister is going to read more books."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Was wird gleich passieren?",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Anzeichen: The baby is tired. (cry)",
+     "answers": [
+      "The baby is going to cry."
+     ]
+    },
+    {
+     "task": "Anzeichen: Look at that car! It drives too fast. (crash)",
+     "answers": [
+      "It is going to crash."
+     ]
+    },
+    {
+     "task": "Anzeichen: The glass is at the edge of the table. (fall)",
+     "answers": [
+      "It is going to fall."
+     ]
+    },
+    {
+     "task": "Anzeichen: The team is 4:0 ahead. (win)",
+     "answers": [
+      "They are going to win."
+     ]
+    },
+    {
+     "task": "Anzeichen: I feel sick. (be sick)",
+     "answers": [
+      "I am going to be sick."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Nach Plänen fragen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Frage (What): you / study / after school",
+     "answers": [
+      "What are you going to study after school?"
+     ]
+    },
+    {
+     "task": "Frage (Where): they / spend / their holidays",
+     "answers": [
+      "Where are they going to spend their holidays?"
+     ]
+    },
+    {
+     "task": "Frage (How long): she / stay / in Canada",
+     "answers": [
+      "How long is she going to stay in Canada?"
+     ]
+    },
+    {
+     "task": "Frage (Who): you / invite / to your party",
+     "answers": [
+      "Who are you going to invite to your party?"
+     ]
+    },
+    {
+     "task": "Frage (When): he / tell / his parents",
+     "answers": [
+      "When is he going to tell his parents?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Formen von be",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "My parents is going to buy a new car.",
+     "answers": [
+      "My parents are going to buy a new car."
+     ]
+    },
+    {
+     "task": "I are going to call you later.",
+     "answers": [
+      "I am going to call you later."
+     ]
+    },
+    {
+     "task": "Are she going to come?",
+     "answers": [
+      "Is she going to come?"
+     ]
+    },
+    {
+     "task": "We isn't going to stay long.",
+     "answers": [
+      "We aren't going to stay long."
+     ]
+    },
+    {
+     "task": "The weather are going to change.",
+     "answers": [
+      "The weather is going to change."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Formfehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I'm going to to visit Rome.",
+     "answers": [
+      "I'm going to visit Rome."
+     ]
+    },
+    {
+     "task": "She going to start a new job.",
+     "answers": [
+      "She is going to start a new job."
+     ]
+    },
+    {
+     "task": "They are going to visiting us.",
+     "answers": [
+      "They are going to visit us."
+     ]
+    },
+    {
+     "task": "Are you going buy that dress?",
+     "answers": [
+      "Are you going to buy that dress?"
+     ]
+    },
+    {
+     "task": "He is go to sell his bike.",
+     "answers": [
+      "He is going to sell his bike."
+     ]
+    }
+   ]
   }
  ]
 }

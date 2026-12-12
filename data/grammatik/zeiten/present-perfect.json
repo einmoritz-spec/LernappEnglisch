@@ -1699,6 +1699,184 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Erfahrungen im Leben",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I have never ridden a horse.",
+    "Have you ever eaten sushi?",
+    "My grandparents have been to Australia twice.",
+    "She has never failed a test.",
+    "How many countries have you visited?"
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Neuigkeiten in der Klasse",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Our teacher has just announced a trip.",
+    "Somebody has broken the window.",
+    "Have you heard the news?",
+    "The new student has already made friends.",
+    "We haven't got our test results yet."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Ergebnis in der Gegenwart",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Ergebnis: I / lose / my keys (now I can't get in)",
+     "answers": [
+      "I have lost my keys."
+     ]
+    },
+    {
+     "task": "Ergebnis: She / break / her arm (now she can't write)",
+     "answers": [
+      "She has broken her arm."
+     ]
+    },
+    {
+     "task": "Ergebnis: They / paint / the kitchen (it looks great now)",
+     "answers": [
+      "They have painted the kitchen."
+     ]
+    },
+    {
+     "task": "Ergebnis: Somebody / eat / my sandwich (it's gone)",
+     "answers": [
+      "Somebody has eaten my sandwich."
+     ]
+    },
+    {
+     "task": "Ergebnis: We / miss / the bus (now we have to walk)",
+     "answers": [
+      "We have missed the bus."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "since oder for?",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Mit since 2020: We have lived here.",
+     "answers": [
+      "We have lived here since 2020."
+     ]
+    },
+    {
+     "task": "Mit for three years: She has had her dog.",
+     "answers": [
+      "She has had her dog for three years."
+     ]
+    },
+    {
+     "task": "Mit since Monday: I haven't seen him.",
+     "answers": [
+      "I haven't seen him since Monday."
+     ]
+    },
+    {
+     "task": "Mit for ages: They have known each other.",
+     "answers": [
+      "They have known each other for ages."
+     ]
+    },
+    {
+     "task": "Mit since he was five: He has played the piano.",
+     "answers": [
+      "He has played the piano since he was five."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Unregelmäßige Partizipien",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I have wrote three emails today.",
+     "answers": [
+      "I have written three emails today."
+     ]
+    },
+    {
+     "task": "She has took my pen.",
+     "answers": [
+      "She has taken my pen."
+     ]
+    },
+    {
+     "task": "We have drank all the juice.",
+     "answers": [
+      "We have drunk all the juice."
+     ]
+    },
+    {
+     "task": "Have you ever flew in a helicopter?",
+     "answers": [
+      "Have you ever flown in a helicopter?"
+     ]
+    },
+    {
+     "task": "He has forgot his homework again.",
+     "answers": [
+      "He has forgotten his homework again."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "since und for",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "She has worked here since ten years.",
+     "answers": [
+      "She has worked here for ten years."
+     ]
+    },
+    {
+     "task": "I have known him for 2018.",
+     "answers": [
+      "I have known him since 2018."
+     ]
+    },
+    {
+     "task": "We have waited since two hours.",
+     "answers": [
+      "We have waited for two hours."
+     ]
+    },
+    {
+     "task": "They have been friends for primary school.",
+     "answers": [
+      "They have been friends since primary school."
+     ]
+    },
+    {
+     "task": "He has had this car since a long time.",
+     "answers": [
+      "He has had this car for a long time."
+     ]
+    }
+   ]
   }
  ]
 }

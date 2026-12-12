@@ -1545,6 +1545,275 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Pläne fürs Wochenende",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I'm meeting my friends at the skatepark on Saturday.",
+    "We're going to build a ramp.",
+    "The shop opens at nine, so we'll buy the wood first.",
+    "I think it will be a lot of fun.",
+    "Shall I call you when we've finished?"
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Eine Reise nach Irland",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Our plane leaves at 6:40 tomorrow morning.",
+    "We're staying with a family in Galway.",
+    "I'm going to improve my English there.",
+    "I hope it won't rain all the time.",
+    "This time next week I'll be walking along the cliffs."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Gespräch an der Bushaltestelle",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "When does the next bus to the city centre leave?",
+    "It leaves in ten minutes.",
+    "Oh no, I think I'm going to be late.",
+    "Don't worry, I'll lend you my bike.",
+    "Will you be at home this evening?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Fahrplan oder Programm",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Fahrplan: The ferry / leave / at 8:30",
+     "answers": [
+      "The ferry leaves at 8:30."
+     ]
+    },
+    {
+     "task": "Programm: The concert / start / at seven",
+     "answers": [
+      "The concert starts at seven."
+     ]
+    },
+    {
+     "task": "Frage zum Fahrplan (When): the train / arrive / in York",
+     "answers": [
+      "When does the train arrive in York?"
+     ]
+    },
+    {
+     "task": "Programm (Verneinung): The museum / not / open / on Mondays",
+     "answers": [
+      "The museum doesn't open on Mondays."
+     ]
+    },
+    {
+     "task": "Stundenplan: Our first lesson / begin / at 7:45 tomorrow",
+     "answers": [
+      "Our first lesson begins at 7:45 tomorrow."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Entscheidung oder schon geplant?",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Spontan (will): Oh, the milk is empty. I / buy / some",
+     "answers": [
+      "I'll buy some."
+     ]
+    },
+    {
+     "task": "Schon geplant (going to): I / buy / some milk – it's on my list",
+     "answers": [
+      "I'm going to buy some milk."
+     ]
+    },
+    {
+     "task": "Spontan (will): Wait, I / open / the door for you",
+     "answers": [
+      "Wait, I'll open the door for you."
+     ]
+    },
+    {
+     "task": "Schon geplant (going to): We / paint / the kitchen at the weekend",
+     "answers": [
+      "We're going to paint the kitchen at the weekend."
+     ]
+    },
+    {
+     "task": "Verabredung (Present Progressive): She / see / the dentist on Monday",
+     "answers": [
+      "She is seeing the dentist on Monday."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Zukunft im Verlauf oder vollendet",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Im Verlauf (this time tomorrow): I / fly / to New York",
+     "answers": [
+      "This time tomorrow I will be flying to New York."
+     ]
+    },
+    {
+     "task": "Vollendet (by Friday): She / finish / the project",
+     "answers": [
+      "She will have finished the project by Friday."
+     ]
+    },
+    {
+     "task": "Im Verlauf (at eight tonight): We / watch / the match",
+     "answers": [
+      "At eight tonight we will be watching the match."
+     ]
+    },
+    {
+     "task": "Vollendet (by 2030): They / build / the new stadium",
+     "answers": [
+      "They will have built the new stadium by 2030."
+     ]
+    },
+    {
+     "task": "Frage im Verlauf: you / use / the laptop later",
+     "answers": [
+      "Will you be using the laptop later?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Fahrpläne und Abmachungen",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "The train is going to leave at 9:15 according to the timetable.",
+     "answers": [
+      "The train leaves at 9:15 according to the timetable."
+     ]
+    },
+    {
+     "task": "I will meet Lisa at six – we arranged it yesterday.",
+     "answers": [
+      "I am meeting Lisa at six – we arranged it yesterday."
+     ]
+    },
+    {
+     "task": "What time is the film going to start tonight according to the programme?",
+     "answers": [
+      "What time does the film start tonight according to the programme?"
+     ]
+    },
+    {
+     "task": "We're go to the dentist tomorrow at ten.",
+     "answers": [
+      "We're going to the dentist tomorrow at ten."
+     ]
+    },
+    {
+     "task": "The shop will close at 8 pm every day.",
+     "answers": [
+      "The shop closes at 8 pm every day."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Anzeichen oder Meinung?",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I think the Greens are going to win the election, but who knows.",
+     "answers": [
+      "I think the Greens will win the election, but who knows."
+     ]
+    },
+    {
+     "task": "Look out! That ladder will fall!",
+     "answers": [
+      "Look out! That ladder is going to fall!"
+     ]
+    },
+    {
+     "task": "She is pregnant. She will have a baby in May.",
+     "answers": [
+      "She is pregnant. She is going to have a baby in May."
+     ]
+    },
+    {
+     "task": "Maybe it is going to be sunny next month.",
+     "answers": [
+      "Maybe it will be sunny next month."
+     ]
+    },
+    {
+     "task": "Look at the score – we will lose this match!",
+     "answers": [
+      "Look at the score – we are going to lose this match!"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Gemischte Zukunftsfehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I promise I am going to tell nobody.",
+     "answers": [
+      "I promise I won't tell anybody.",
+      "I promise I will tell nobody.",
+      "I promise I won't tell anyone."
+     ]
+    },
+    {
+     "task": "Do you come to my party on Saturday?",
+     "answers": [
+      "Are you coming to my party on Saturday?"
+     ]
+    },
+    {
+     "task": "I'll phone you when I will get home.",
+     "answers": [
+      "I'll phone you when I get home."
+     ]
+    },
+    {
+     "task": "By next year I will finish school.",
+     "answers": [
+      "By next year I will have finished school."
+     ]
+    },
+    {
+     "task": "Shall you open the window, please?",
+     "answers": [
+      "Will you open the window, please?"
+     ]
+    }
+   ]
   }
  ]
 }

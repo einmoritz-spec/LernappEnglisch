@@ -1439,6 +1439,184 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ganz außer Atem",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Why are you so out of breath?",
+    "I have been running for the bus.",
+    "Your eyes are red – have you been crying?",
+    "No, I have been chopping onions.",
+    "We have been cleaning the house all morning."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Projekt dauert schon lange",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Our class has been working on the project since September.",
+    "How long have you been collecting the data?",
+    "We haven't been sleeping much this week.",
+    "The teacher has been helping us a lot.",
+    "Have you been writing the report all day?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Spuren der Tätigkeit erklären",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Erkläre (I / play football): Why are your clothes so dirty?",
+     "answers": [
+      "I have been playing football."
+     ]
+    },
+    {
+     "task": "Erkläre (she / swim): Why is her hair wet?",
+     "answers": [
+      "She has been swimming."
+     ]
+    },
+    {
+     "task": "Erkläre (they / argue): Why are they so angry?",
+     "answers": [
+      "They have been arguing."
+     ]
+    },
+    {
+     "task": "Erkläre (he / paint / the fence): Why are his hands green?",
+     "answers": [
+      "He has been painting the fence."
+     ]
+    },
+    {
+     "task": "Erkläre (we / walk / all day): Why are your feet sore?",
+     "answers": [
+      "We have been walking all day."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Wie lange schon?",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Wie lange (since 8 am): The baby / cry",
+     "answers": [
+      "The baby has been crying since 8 am."
+     ]
+    },
+    {
+     "task": "Wie lange (for three years): My sister / learn / Japanese",
+     "answers": [
+      "My sister has been learning Japanese for three years."
+     ]
+    },
+    {
+     "task": "Frage (How long): you / wait / for the bus",
+     "answers": [
+      "How long have you been waiting for the bus?"
+     ]
+    },
+    {
+     "task": "Wie lange (all afternoon): It / snow",
+     "answers": [
+      "It has been snowing all afternoon."
+     ]
+    },
+    {
+     "task": "Verneinung (lately): I / not / feel / well",
+     "answers": [
+      "I haven't been feeling well lately."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Simple oder Progressive?",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I have been reading three books this month.",
+     "answers": [
+      "I have read three books this month."
+     ]
+    },
+    {
+     "task": "She has written emails for two hours.",
+     "answers": [
+      "She has been writing emails for two hours."
+     ]
+    },
+    {
+     "task": "We have been visiting Paris twice.",
+     "answers": [
+      "We have visited Paris twice."
+     ]
+    },
+    {
+     "task": "How many cups of coffee have you been drinking today?",
+     "answers": [
+      "How many cups of coffee have you drunk today?"
+     ]
+    },
+    {
+     "task": "They have played computer games since lunch, and they still aren't tired.",
+     "answers": [
+      "They have been playing computer games since lunch, and they still aren't tired."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Formen richtig bilden",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "She have been working all night.",
+     "answers": [
+      "She has been working all night."
+     ]
+    },
+    {
+     "task": "I have been wait for you for ages.",
+     "answers": [
+      "I have been waiting for you for ages."
+     ]
+    },
+    {
+     "task": "Have you be learning English for long?",
+     "answers": [
+      "Have you been learning English for long?"
+     ]
+    },
+    {
+     "task": "It has raining all day.",
+     "answers": [
+      "It has been raining all day."
+     ]
+    },
+    {
+     "task": "They has been travelling since May.",
+     "answers": [
+      "They have been travelling since May."
+     ]
+    }
+   ]
   }
  ],
  "gapTexts": {

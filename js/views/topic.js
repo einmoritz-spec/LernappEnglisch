@@ -59,7 +59,7 @@ export async function topicView(entry, mode, level, main){
     f.total ? `<i class="fmt-p"><b style="width:${f.done / f.total * 100}%"></b></i>` : ''}</a>`).join('');
   count();
   sidebarFor(entry, null);
-  const fmtBar = el(`<nav class="fmt-bar" style="--half:${100 / Math.ceil(fmts.length / 2)}%">${barHtml()}</nav>`);
+  const fmtBar = el(`<nav class="fmt-bar${fmts.length > 7 ? " many" : ""}" style="--half:${100 / Math.ceil(fmts.length / 2)}%">${barHtml()}</nav>`);
   const updBar = () => { if(!fmtBar.isConnected) return window.removeEventListener('progress', updBar); count(); fmtBar.innerHTML = barHtml(); };
   window.addEventListener('progress', updBar);
 

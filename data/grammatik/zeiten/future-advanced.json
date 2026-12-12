@@ -1406,6 +1406,184 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Tag im Leben einer Astronautin",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "This time next week she will be orbiting the Earth.",
+    "By then she will have trained for five years.",
+    "She will be sleeping in a tiny cabin.",
+    "Will she be doing experiments every day?",
+    "By the end of the mission she will have spent six months in space."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Die Hochzeit am Samstag",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "At three o'clock the guests will be arriving.",
+    "By six the bride and groom will have said yes.",
+    "Who will be making the speeches?",
+    "We won't have finished the cake by then.",
+    "At midnight everyone will still be dancing."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Höfliche Fragen nach Plänen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Höfliche Frage: Will you use the printer later?",
+     "answers": [
+      "Will you be using the printer later?"
+     ]
+    },
+    {
+     "task": "Höfliche Frage: Will you come to the meeting?",
+     "answers": [
+      "Will you be coming to the meeting?"
+     ]
+    },
+    {
+     "task": "Höfliche Frage: Will you stay for dinner?",
+     "answers": [
+      "Will you be staying for dinner?"
+     ]
+    },
+    {
+     "task": "Höfliche Frage: Will you pass the post office?",
+     "answers": [
+      "Will you be passing the post office?"
+     ]
+    },
+    {
+     "task": "Höfliche Frage: Will you need the car tomorrow?",
+     "answers": [
+      "Will you be needing the car tomorrow?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Bilanz ziehen mit by",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Bilanz (by the end of the year): I / read / 30 books",
+     "answers": [
+      "By the end of the year I will have read 30 books."
+     ]
+    },
+    {
+     "task": "Bilanz (by 2030): Scientists / find / a cure",
+     "answers": [
+      "By 2030 scientists will have found a cure."
+     ]
+    },
+    {
+     "task": "Bilanz (by the time you arrive): We / clean / the flat",
+     "answers": [
+      "By the time you arrive, we will have cleaned the flat."
+     ]
+    },
+    {
+     "task": "Verneinung (by Friday): They / not / finish / the bridge",
+     "answers": [
+      "They won't have finished the bridge by Friday."
+     ]
+    },
+    {
+     "task": "Frage (by next summer): you / save / enough money",
+     "answers": [
+      "Will you have saved enough money by next summer?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "by oder until?",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I will have finished the essay until Monday.",
+     "answers": [
+      "I will have finished the essay by Monday."
+     ]
+    },
+    {
+     "task": "I'll stay at the office by six.",
+     "answers": [
+      "I'll stay at the office until six."
+     ]
+    },
+    {
+     "task": "By the time you come, I will cook dinner.",
+     "answers": [
+      "By the time you come, I will have cooked dinner."
+     ]
+    },
+    {
+     "task": "We will be waiting by you arrive.",
+     "answers": [
+      "We will be waiting until you arrive."
+     ]
+    },
+    {
+     "task": "They will have left until eight.",
+     "answers": [
+      "They will have left by eight."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Verlaufsform oder vollendet?",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "This time tomorrow I will have sat in the exam.",
+     "answers": [
+      "This time tomorrow I will be sitting in the exam."
+     ]
+    },
+    {
+     "task": "By June she will be finishing her studies.",
+     "answers": [
+      "By June she will have finished her studies."
+     ]
+    },
+    {
+     "task": "At ten tonight we will have watched the match.",
+     "answers": [
+      "At ten tonight we will be watching the match."
+     ]
+    },
+    {
+     "task": "By the time he retires, he will be working here for 40 years.",
+     "answers": [
+      "By the time he retires, he will have worked here for 40 years."
+     ]
+    },
+    {
+     "task": "Don't call at seven – we will have had dinner then.",
+     "answers": [
+      "Don't call at seven – we will be having dinner then."
+     ]
+    }
+   ]
   }
  ],
  "gapTexts": {

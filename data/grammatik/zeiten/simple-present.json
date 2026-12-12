@@ -1721,6 +1721,184 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Fahrpläne und Öffnungszeiten",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The next bus leaves at ten past four.",
+    "The museum doesn't open on Mondays.",
+    "When does the concert start tonight?",
+    "The swimming pool closes at eight in winter.",
+    "Our train arrives in Berlin at half past six."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Fakten über die Natur",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Water freezes at zero degrees.",
+    "The sun rises in the east.",
+    "Most cats don't like cold water.",
+    "Penguins live in the Southern Hemisphere.",
+    "How many legs does a spider have?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Häufigkeitswörter einbauen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Mit always: My grandma bakes a cake on Sundays.",
+     "answers": [
+      "My grandma always bakes a cake on Sundays."
+     ]
+    },
+    {
+     "task": "Mit never: He is late for school.",
+     "answers": [
+      "He is never late for school."
+     ]
+    },
+    {
+     "task": "Mit often: Do you visit your cousins?",
+     "answers": [
+      "Do you often visit your cousins?"
+     ]
+    },
+    {
+     "task": "Mit usually: The bus is full in the morning.",
+     "answers": [
+      "The bus is usually full in the morning."
+     ]
+    },
+    {
+     "task": "Mit hardly ever: I watch the news.",
+     "answers": [
+      "I hardly ever watch the news."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Nach Details fragen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Frage nach dem Ort (Where): Tom works in a car factory.",
+     "answers": [
+      "Where does Tom work?"
+     ]
+    },
+    {
+     "task": "Frage nach der Zeit (When): The lesson starts at eight.",
+     "answers": [
+      "When does the lesson start?"
+     ]
+    },
+    {
+     "task": "Frage nach dem Grund (Why): Lisa takes the bus because it rains.",
+     "answers": [
+      "Why does Lisa take the bus?"
+     ]
+    },
+    {
+     "task": "Frage nach der Häufigkeit (How often): They go swimming twice a week.",
+     "answers": [
+      "How often do they go swimming?"
+     ]
+    },
+    {
+     "task": "Frage nach der Person (Who): Anna plays the drums.",
+     "answers": [
+      "Who plays the drums?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Schreibweise der s-Form",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "He washs the dishes after dinner.",
+     "answers": [
+      "He washes the dishes after dinner."
+     ]
+    },
+    {
+     "task": "My sister studys every evening.",
+     "answers": [
+      "My sister studies every evening."
+     ]
+    },
+    {
+     "task": "The teacher gos home at four.",
+     "answers": [
+      "The teacher goes home at four."
+     ]
+    },
+    {
+     "task": "Our dog plaies in the garden all day.",
+     "answers": [
+      "Our dog plays in the garden all day."
+     ]
+    },
+    {
+     "task": "She fixs old bikes in her free time.",
+     "answers": [
+      "She fixes old bikes in her free time."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Fragen mit Fragewort",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "Where your parents live?",
+     "answers": [
+      "Where do your parents live?"
+     ]
+    },
+    {
+     "task": "What time does the film starts?",
+     "answers": [
+      "What time does the film start?"
+     ]
+    },
+    {
+     "task": "How often you go to the gym?",
+     "answers": [
+      "How often do you go to the gym?"
+     ]
+    },
+    {
+     "task": "Who play the drums in your band?",
+     "answers": [
+      "Who plays the drums in your band?"
+     ]
+    },
+    {
+     "task": "Why does he always looks so tired?",
+     "answers": [
+      "Why does he always look so tired?"
+     ]
+    }
+   ]
   }
  ]
 }

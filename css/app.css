@@ -1139,6 +1139,7 @@ body.side-rail .sidebar-open{display:none !important}
 .nc-t span{font-size:13.5px;color:rgba(255,255,255,.7)}
 .next-card>svg{width:26px;height:26px;color:var(--accent);transition:transform .15s}
 .next-card:hover>svg{transform:translateX(4px)}
+.fmt-bar.many .fmt{flex:1 0 var(--half);min-width:0}
 @media (max-width:1180px){.fmt,.fmt.learn{flex:1 0 var(--half);min-width:0}}
 @media (max-width:900px){
   .topbar{gap:14px;padding:0 12px 0 16px}
@@ -1155,3 +1156,4 @@ body.side-rail .sidebar-open{display:none !important}
   .hero h1{font-size:54px}
 }
 @media (max-width:900px){.explain th{padding:8px 7px;letter-spacing:.02em}.explain td{padding:9px 7px}}
+body.home .tabs{visibility:hidden}

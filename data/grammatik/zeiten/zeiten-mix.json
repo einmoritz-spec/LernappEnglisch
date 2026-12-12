@@ -1762,6 +1762,305 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Lebenslauf",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "My grandfather was born in Leipzig in 1950.",
+    "He had worked as a teacher before he became a writer.",
+    "He has written more than twenty books.",
+    "At the moment he is writing his memoirs.",
+    "He is going to publish them next year."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Nachrichten aus der Schule",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The school has just opened a new library.",
+    "Last year the old library was flooded.",
+    "Students had been asking for more space for years.",
+    "Now everyone is enjoying the comfortable chairs.",
+    "Next month a famous author will visit us."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Interview mit einer Sportlerin",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "How long have you been playing tennis?",
+    "I started when I was six.",
+    "I had never won a tournament before last year.",
+    "I'm training six days a week at the moment.",
+    "I will be competing in Australia next spring."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Verben in die richtige Zeit setzen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Richtige Zeit: Last summer we (fly) to Canada.",
+     "answers": [
+      "Last summer we flew to Canada."
+     ]
+    },
+    {
+     "task": "Richtige Zeit: Look! The children (build) a snowman.",
+     "answers": [
+      "Look! The children are building a snowman."
+     ]
+    },
+    {
+     "task": "Richtige Zeit: I (know) her since we were five.",
+     "answers": [
+      "I have known her since we were five."
+     ]
+    },
+    {
+     "task": "Richtige Zeit: When I got home, my sister (already / eat) all the biscuits.",
+     "answers": [
+      "When I got home, my sister had already eaten all the biscuits."
+     ]
+    },
+    {
+     "task": "Richtige Zeit: Water (boil) at 100 degrees.",
+     "answers": [
+      "Water boils at 100 degrees."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Eine Geschichte in die Vergangenheit setzen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Vergangenheit: It is raining when Sam leaves the house.",
+     "answers": [
+      "It was raining when Sam left the house."
+     ]
+    },
+    {
+     "task": "Vergangenheit: He realises that he has forgotten his umbrella.",
+     "answers": [
+      "He realised that he had forgotten his umbrella."
+     ]
+    },
+    {
+     "task": "Vergangenheit: While he is waiting for the bus, he meets Anna.",
+     "answers": [
+      "While he was waiting for the bus, he met Anna."
+     ]
+    },
+    {
+     "task": "Vergangenheit: They haven't seen each other for years.",
+     "answers": [
+      "They hadn't seen each other for years."
+     ]
+    },
+    {
+     "task": "Vergangenheit: She says she is going to move to Ireland.",
+     "answers": [
+      "She said she was going to move to Ireland."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Signalwörter und Zeit",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I have bought this jacket two weeks ago.",
+     "answers": [
+      "I bought this jacket two weeks ago."
+     ]
+    },
+    {
+     "task": "She is living in this town since 2015.",
+     "answers": [
+      "She has lived in this town since 2015."
+     ]
+    },
+    {
+     "task": "By the time we arrived, the film started.",
+     "answers": [
+      "By the time we arrived, the film had started."
+     ]
+    },
+    {
+     "task": "Every Sunday we are visiting our grandparents.",
+     "answers": [
+      "Every Sunday we visit our grandparents."
+     ]
+    },
+    {
+     "task": "This time tomorrow I will lie on the beach.",
+     "answers": [
+      "This time tomorrow I will be lying on the beach."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Fragen in allen Zeiten",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "How long you have lived here?",
+     "answers": [
+      "How long have you lived here?"
+     ]
+    },
+    {
+     "task": "What did you doing at nine last night?",
+     "answers": [
+      "What were you doing at nine last night?"
+     ]
+    },
+    {
+     "task": "Where does your parents work?",
+     "answers": [
+      "Where do your parents work?"
+     ]
+    },
+    {
+     "task": "When have you finished school?",
+     "answers": [
+      "When did you finish school?"
+     ]
+    },
+    {
+     "task": "What you are going to do after school?",
+     "answers": [
+      "What are you going to do after school?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Zuordnen",
+   "subtitle": "Signalwort und Zeitform",
+   "instruction": "Verbinde, was zusammengehört.",
+   "pairs": [
+    {
+     "left": "every Saturday",
+     "right": "Simple Present"
+    },
+    {
+     "left": "right now",
+     "right": "Present Progressive"
+    },
+    {
+     "left": "two years ago",
+     "right": "Simple Past"
+    },
+    {
+     "left": "since 2019",
+     "right": "Present Perfect"
+    },
+    {
+     "left": "by the time we arrived",
+     "right": "Past Perfect"
+    },
+    {
+     "left": "this time tomorrow",
+     "right": "Future Progressive"
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Abgeschlossen oder noch nicht?",
+   "instruction": "Ordne jede Karte der richtigen Gruppe zu.",
+   "categories": [
+    "Abgeschlossen (Simple Past)",
+    "Bezug zur Gegenwart (Present Perfect)"
+   ],
+   "items": [
+    {
+     "text": "We went to Rome in 2018.",
+     "cat": 0
+    },
+    {
+     "text": "I have lost my keys – I can't get in.",
+     "cat": 1
+    },
+    {
+     "text": "She has lived here since 2010.",
+     "cat": 1
+    },
+    {
+     "text": "They met at a party last year.",
+     "cat": 0
+    },
+    {
+     "text": "Have you ever seen a whale?",
+     "cat": 1
+    },
+    {
+     "text": "Shakespeare wrote many plays.",
+     "cat": 0
+    },
+    {
+     "text": "I have just finished my homework.",
+     "cat": 1
+    },
+    {
+     "text": "He broke his arm two weeks ago.",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Zuordnen",
+   "subtitle": "Situation und passende Zeit",
+   "instruction": "Verbinde, was zusammengehört.",
+   "pairs": [
+    {
+     "left": "A plan you have already decided on",
+     "right": "We are going to paint the house."
+    },
+    {
+     "left": "A timetable",
+     "right": "The train leaves at 7:15."
+    },
+    {
+     "left": "An offer you make right now",
+     "right": "I'll carry that for you."
+    },
+    {
+     "left": "An arrangement with a time and place",
+     "right": "I'm meeting Lisa at six."
+    },
+    {
+     "left": "A prediction based on evidence",
+     "right": "Look at those clouds – it's going to rain."
+    },
+    {
+     "left": "A general prediction",
+     "right": "I think robots will do our jobs."
+    }
+   ]
   }
  ]
 }

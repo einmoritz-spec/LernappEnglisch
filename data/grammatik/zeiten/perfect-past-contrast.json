@@ -1478,6 +1478,325 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Urlaubserinnerungen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I have been to Italy three times.",
+    "The last time I went there was in 2022.",
+    "We stayed in a tiny hotel in Florence.",
+    "Have you ever tried real Italian pizza?",
+    "I ate it every day when I was there."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Bewerbungsgespräch",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "How long have you worked as a waiter?",
+    "I have worked in restaurants for five years.",
+    "Where did you work before that?",
+    "I worked in a hotel in London.",
+    "Why did you leave that job?"
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Gespräch über Filme",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Have you seen the new Batman film yet?",
+    "Yes, I saw it last weekend.",
+    "I've never liked superhero films.",
+    "Did you go to the cinema with your brother?",
+    "He has already seen it twice."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Nachfragen: Wann genau?",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Nachfrage (When): I have been to Japan.",
+     "answers": [
+      "When did you go to Japan?"
+     ]
+    },
+    {
+     "task": "Nachfrage (Where): She has bought a new dress.",
+     "answers": [
+      "Where did she buy it?"
+     ]
+    },
+    {
+     "task": "Nachfrage (How): He has broken his leg.",
+     "answers": [
+      "How did he break it?"
+     ]
+    },
+    {
+     "task": "Nachfrage (Who … with): We have seen that film.",
+     "answers": [
+      "Who did you see it with?"
+     ]
+    },
+    {
+     "task": "Nachfrage (What … like): They have met the new teacher.",
+     "answers": [
+      "What was the new teacher like?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Erfahrung oder bestimmter Zeitpunkt",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Erfahrung (ever): You / climb / a mountain?",
+     "answers": [
+      "Have you ever climbed a mountain?"
+     ]
+    },
+    {
+     "task": "Zeitpunkt (last year): I / climb / Mount Snowdon",
+     "answers": [
+      "I climbed Mount Snowdon last year."
+     ]
+    },
+    {
+     "task": "Erfahrung (never): She / try / sushi",
+     "answers": [
+      "She has never tried sushi."
+     ]
+    },
+    {
+     "task": "Zeitpunkt (on Friday): She / try / sushi / for the first time",
+     "answers": [
+      "She tried sushi for the first time on Friday."
+     ]
+    },
+    {
+     "task": "Erfahrung (three times): We / be / to London",
+     "answers": [
+      "We have been to London three times."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Bestimmte Zeitangaben",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I have finished school in 2021.",
+     "answers": [
+      "I finished school in 2021."
+     ]
+    },
+    {
+     "task": "Did you ever play golf?",
+     "answers": [
+      "Have you ever played golf?"
+     ]
+    },
+    {
+     "task": "He has gone to the doctor yesterday.",
+     "answers": [
+      "He went to the doctor yesterday."
+     ]
+    },
+    {
+     "task": "When have you met your wife?",
+     "answers": [
+      "When did you meet your wife?"
+     ]
+    },
+    {
+     "task": "I didn't see him since last week.",
+     "answers": [
+      "I haven't seen him since last week."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Nachrichten und Neuigkeiten",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "Have you heard? Lisa has won the lottery! She has bought a car yesterday.",
+     "answers": [
+      "Have you heard? Lisa has won the lottery! She bought a car yesterday."
+     ]
+    },
+    {
+     "task": "The Prime Minister has arrived in Berlin two hours ago.",
+     "answers": [
+      "The Prime Minister arrived in Berlin two hours ago."
+     ]
+    },
+    {
+     "task": "I can't believe it – I have passed my driving test last week!",
+     "answers": [
+      "I can't believe it – I passed my driving test last week!"
+     ]
+    },
+    {
+     "task": "Neptune has been discovered in 1846.",
+     "answers": [
+      "Neptune was discovered in 1846."
+     ]
+    },
+    {
+     "task": "My uncle has visited us last Christmas.",
+     "answers": [
+      "My uncle visited us last Christmas."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Zeitangabe und Zeitform",
+   "instruction": "Ordne jede Karte der richtigen Gruppe zu.",
+   "categories": [
+    "Simple Past",
+    "Present Perfect"
+   ],
+   "items": [
+    {
+     "text": "yesterday",
+     "cat": 0
+    },
+    {
+     "text": "in 1999",
+     "cat": 0
+    },
+    {
+     "text": "last Christmas",
+     "cat": 0
+    },
+    {
+     "text": "two days ago",
+     "cat": 0
+    },
+    {
+     "text": "when I was a child",
+     "cat": 0
+    },
+    {
+     "text": "ever",
+     "cat": 1
+    },
+    {
+     "text": "so far",
+     "cat": 1
+    },
+    {
+     "text": "not … yet",
+     "cat": 1
+    },
+    {
+     "text": "since Monday",
+     "cat": 1
+    },
+    {
+     "text": "just",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Gilt es noch?",
+   "instruction": "Ordne jede Karte der richtigen Gruppe zu.",
+   "categories": [
+    "Gilt nicht mehr (Simple Past)",
+    "Gilt noch (Present Perfect)"
+   ],
+   "items": [
+    {
+     "text": "I lived in Hamburg for five years, then I moved.",
+     "cat": 0
+    },
+    {
+     "text": "I have lived in Hamburg for five years.",
+     "cat": 1
+    },
+    {
+     "text": "She worked at the bank until 2019.",
+     "cat": 0
+    },
+    {
+     "text": "She has worked at the bank since 2019.",
+     "cat": 1
+    },
+    {
+     "text": "We were friends at primary school.",
+     "cat": 0
+    },
+    {
+     "text": "We have been friends since primary school.",
+     "cat": 1
+    },
+    {
+     "text": "He had a beard when he was young.",
+     "cat": 0
+    },
+    {
+     "text": "He has had a beard for ages.",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Zuordnen",
+   "subtitle": "Frage und Antwort",
+   "instruction": "Verbinde, was zusammengehört.",
+   "pairs": [
+    {
+     "left": "Have you ever been to Scotland?",
+     "right": "Yes, I went there last year."
+    },
+    {
+     "left": "When did you go there?",
+     "right": "In August."
+    },
+    {
+     "left": "How long have you known Tom?",
+     "right": "Since we were ten."
+    },
+    {
+     "left": "Did you enjoy the party?",
+     "right": "Yes, it was great."
+    },
+    {
+     "left": "Have you finished your homework?",
+     "right": "Not yet."
+    },
+    {
+     "left": "What did you do last weekend?",
+     "right": "I visited my grandma."
+    }
+   ]
   }
  ],
  "gapTexts": {

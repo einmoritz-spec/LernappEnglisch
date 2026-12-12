@@ -1680,6 +1680,187 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Gerade im Park",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "A man is walking his dog by the lake.",
+    "Two girls are feeding the ducks.",
+    "Why is that boy climbing the tree?",
+    "The children aren't wearing their jackets.",
+    "Somebody is playing the guitar under a tree."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Pläne für nächste Woche",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "We are having a party on Saturday.",
+    "What are you doing tomorrow evening?",
+    "My cousins are staying with us next week.",
+    "I'm not coming to training on Friday.",
+    "Is your sister flying to London on Monday?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Vorübergehend: diese Woche, zurzeit",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Mit this week: My mum works from home.",
+     "answers": [
+      "My mum is working from home this week.",
+      "This week my mum is working from home."
+     ]
+    },
+    {
+     "task": "Mit at the moment: We live with our grandparents.",
+     "answers": [
+      "We are living with our grandparents at the moment."
+     ]
+    },
+    {
+     "task": "Mit these days: He reads a lot of comics.",
+     "answers": [
+      "He is reading a lot of comics these days.",
+      "These days he is reading a lot of comics."
+     ]
+    },
+    {
+     "task": "Mit today: I wear my brother's jacket.",
+     "answers": [
+      "I am wearing my brother's jacket today."
+     ]
+    },
+    {
+     "task": "Mit this month: They learn to swim.",
+     "answers": [
+      "They are learning to swim this month.",
+      "This month they are learning to swim."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Verabredungen und feste Pläne",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Plan: we / fly / to Rome / next Friday",
+     "answers": [
+      "We are flying to Rome next Friday."
+     ]
+    },
+    {
+     "task": "Frage nach Plänen (What): you / do / on Saturday",
+     "answers": [
+      "What are you doing on Saturday?"
+     ]
+    },
+    {
+     "task": "Absage: I / not / play / football / tomorrow",
+     "answers": [
+      "I am not playing football tomorrow."
+     ]
+    },
+    {
+     "task": "Frage: your parents / come / to the concert / tonight",
+     "answers": [
+      "Are your parents coming to the concert tonight?"
+     ]
+    },
+    {
+     "task": "Plan: my brother / start / his new job / on Monday",
+     "answers": [
+      "My brother is starting his new job on Monday."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Zustandsverben ohne -ing",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I am wanting a new phone.",
+     "answers": [
+      "I want a new phone."
+     ]
+    },
+    {
+     "task": "This soup is tasting strange.",
+     "answers": [
+      "This soup tastes strange."
+     ]
+    },
+    {
+     "task": "Are you believing in ghosts?",
+     "answers": [
+      "Do you believe in ghosts?"
+     ]
+    },
+    {
+     "task": "She is owning three horses.",
+     "answers": [
+      "She owns three horses."
+     ]
+    },
+    {
+     "task": "We are needing more chairs for the party.",
+     "answers": [
+      "We need more chairs for the party."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Schreibweise der -ing-Form",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "The kids are runing to the bus.",
+     "answers": [
+      "The kids are running to the bus."
+     ]
+    },
+    {
+     "task": "Grandpa is lieing on the sofa.",
+     "answers": [
+      "Grandpa is lying on the sofa."
+     ]
+    },
+    {
+     "task": "Why are you smileing?",
+     "answers": [
+      "Why are you smiling?"
+     ]
+    },
+    {
+     "task": "We are planing a trip to Wales.",
+     "answers": [
+      "We are planning a trip to Wales."
+     ]
+    },
+    {
+     "task": "She is studing for her maths test.",
+     "answers": [
+      "She is studying for her maths test."
+     ]
+    }
+   ]
   }
  ]
 }

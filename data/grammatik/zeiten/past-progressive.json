@@ -1688,6 +1688,184 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Als der Strom ausfiel",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I was taking a shower when the lights went out.",
+    "My parents were watching a quiz show.",
+    "What were you doing at that moment?",
+    "The dog was sleeping under the table.",
+    "Nobody was using the computer."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Krimi: die Zeugen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "At nine o'clock Mr Brown was walking his dog.",
+    "Were you sitting in the café at that time?",
+    "Two men were waiting in a black car.",
+    "The waiter wasn't looking at the door.",
+    "Somebody was running towards the bank."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Hintergrund einer Geschichte",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Hintergrund: The sun / shine / and the birds / sing",
+     "answers": [
+      "The sun was shining and the birds were singing."
+     ]
+    },
+    {
+     "task": "Hintergrund: People / hurry / home from work",
+     "answers": [
+      "People were hurrying home from work."
+     ]
+    },
+    {
+     "task": "Hintergrund: It / snow / heavily",
+     "answers": [
+      "It was snowing heavily."
+     ]
+    },
+    {
+     "task": "Hintergrund: Nobody / pay / attention to the old man",
+     "answers": [
+      "Nobody was paying attention to the old man."
+     ]
+    },
+    {
+     "task": "Hintergrund: A cold wind / blow / through the streets",
+     "answers": [
+      "A cold wind was blowing through the streets."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Alibi: Was hast du gemacht?",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Frage (at 8 pm): you / do / what",
+     "answers": [
+      "What were you doing at 8 pm?"
+     ]
+    },
+    {
+     "task": "Antwort: I / watch / a film / with my sister",
+     "answers": [
+      "I was watching a film with my sister."
+     ]
+    },
+    {
+     "task": "Frage: your sister / sit / next to you",
+     "answers": [
+      "Was your sister sitting next to you?"
+     ]
+    },
+    {
+     "task": "Verneinung: we / not / talk / on the phone",
+     "answers": [
+      "We weren't talking on the phone."
+     ]
+    },
+    {
+     "task": "Frage (Who): you / talk to",
+     "answers": [
+      "Who were you talking to?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Schreibweise und Form",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "She was writeing an email.",
+     "answers": [
+      "She was writing an email."
+     ]
+    },
+    {
+     "task": "They were swiming in the lake.",
+     "answers": [
+      "They were swimming in the lake."
+     ]
+    },
+    {
+     "task": "Was you listening to me?",
+     "answers": [
+      "Were you listening to me?"
+     ]
+    },
+    {
+     "task": "I wasn't knowing his name.",
+     "answers": [
+      "I didn't know his name."
+     ]
+    },
+    {
+     "task": "The kids was laughing loudly.",
+     "answers": [
+      "The kids were laughing loudly."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Fragen in der Verlaufsform",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "What you were doing last night?",
+     "answers": [
+      "What were you doing last night?"
+     ]
+    },
+    {
+     "task": "Where were they go when you saw them?",
+     "answers": [
+      "Where were they going when you saw them?"
+     ]
+    },
+    {
+     "task": "Was he wear a hat?",
+     "answers": [
+      "Was he wearing a hat?"
+     ]
+    },
+    {
+     "task": "Why was she cried?",
+     "answers": [
+      "Why was she crying?"
+     ]
+    },
+    {
+     "task": "Were they played cards?",
+     "answers": [
+      "Were they playing cards?"
+     ]
+    }
+   ]
   }
  ]
 }

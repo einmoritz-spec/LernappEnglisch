@@ -1737,6 +1737,184 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Eine Reise nach Schottland",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Last summer we travelled to Scotland by train.",
+    "We stayed in a small hotel in Edinburgh.",
+    "On the second day it rained all afternoon.",
+    "Did you visit the castle on the hill?",
+    "We didn't see the famous monster in the lake."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Abend voller Pannen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The power went out during dinner.",
+    "My brother dropped the candles on the floor.",
+    "Why didn't anybody call the landlord?",
+    "We ate cold pizza in the dark.",
+    "Finally, the lights came back at midnight."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Unregelmäßige Verben",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Vergangenheit: We take the bus to the airport.",
+     "answers": [
+      "We took the bus to the airport."
+     ]
+    },
+    {
+     "task": "Vergangenheit: She teaches us French.",
+     "answers": [
+      "She taught us French."
+     ]
+    },
+    {
+     "task": "Vergangenheit: I think about you.",
+     "answers": [
+      "I thought about you."
+     ]
+    },
+    {
+     "task": "Vergangenheit: They catch three fish.",
+     "answers": [
+      "They caught three fish."
+     ]
+    },
+    {
+     "task": "Vergangenheit: He forgets his umbrella.",
+     "answers": [
+      "He forgot his umbrella."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Nach der Vergangenheit fragen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Frage nach dem Ort (Where): She lost her keys at the station.",
+     "answers": [
+      "Where did she lose her keys?"
+     ]
+    },
+    {
+     "task": "Frage nach der Zeit (When): They moved to Dresden in 2019.",
+     "answers": [
+      "When did they move to Dresden?"
+     ]
+    },
+    {
+     "task": "Frage nach dem Grund (Why): He left early because he was ill.",
+     "answers": [
+      "Why did he leave early?"
+     ]
+    },
+    {
+     "task": "Frage nach dem Preis (How much): The jacket cost 40 euros.",
+     "answers": [
+      "How much did the jacket cost?"
+     ]
+    },
+    {
+     "task": "Frage nach der Person (Who): Mia broke the window.",
+     "answers": [
+      "Who broke the window?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Schreibweise mit -ed",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "We planed the trip for weeks.",
+     "answers": [
+      "We planned the trip for weeks."
+     ]
+    },
+    {
+     "task": "She studyed in London for a year.",
+     "answers": [
+      "She studied in London for a year."
+     ]
+    },
+    {
+     "task": "The baby cryed all night.",
+     "answers": [
+      "The baby cried all night."
+     ]
+    },
+    {
+     "task": "They stoped the car at the border.",
+     "answers": [
+      "They stopped the car at the border."
+     ]
+    },
+    {
+     "task": "He enjoied the concert a lot.",
+     "answers": [
+      "He enjoyed the concert a lot."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "was oder were?",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "The shops was closed on Sunday.",
+     "answers": [
+      "The shops were closed on Sunday."
+     ]
+    },
+    {
+     "task": "You was right about the weather.",
+     "answers": [
+      "You were right about the weather."
+     ]
+    },
+    {
+     "task": "Where were he yesterday?",
+     "answers": [
+      "Where was he yesterday?"
+     ]
+    },
+    {
+     "task": "There was a lot of people at the beach.",
+     "answers": [
+      "There were a lot of people at the beach."
+     ]
+    },
+    {
+     "task": "The film weren't very good.",
+     "answers": [
+      "The film wasn't very good."
+     ]
+    }
+   ]
   }
  ]
 }

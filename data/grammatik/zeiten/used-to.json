@@ -1602,6 +1602,184 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wie Oma früher lebte",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "My grandma used to walk five kilometres to school.",
+    "There didn't use to be any supermarkets in her village.",
+    "Her family used to keep chickens and goats.",
+    "Did she use to have a television?",
+    "She would read books by candlelight."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein neues Leben in der Stadt",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "At first she wasn't used to the noise.",
+    "Now she is used to taking the tram.",
+    "He is getting used to the long winters.",
+    "I'll never get used to getting up at five.",
+    "Are you used to eating spicy food?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Früher – heute",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Früher (used to): Now I like vegetables. As a child I / hate / them",
+     "answers": [
+      "As a child I used to hate them."
+     ]
+    },
+    {
+     "task": "Früher (didn't use to): Now he plays tennis. He / not / play / any sport",
+     "answers": [
+      "He didn't use to play any sport."
+     ]
+    },
+    {
+     "task": "Frage (use to): you / have / a pet / when you were little",
+     "answers": [
+      "Did you use to have a pet when you were little?"
+     ]
+    },
+    {
+     "task": "Früher (there used to): Now there is a supermarket here. A small bakery / be / here",
+     "answers": [
+      "There used to be a small bakery here."
+     ]
+    },
+    {
+     "task": "Früher (would): Every summer we / swim / in the lake",
+     "answers": [
+      "Every summer we would swim in the lake."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "be used to oder get used to?",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Gewohnt sein: I / work / at night (be used to)",
+     "answers": [
+      "I am used to working at night."
+     ]
+    },
+    {
+     "task": "Sich gewöhnen: She / live / alone (get used to, is getting)",
+     "answers": [
+      "She is getting used to living alone."
+     ]
+    },
+    {
+     "task": "Nicht gewohnt: They / not / eat / so late (be used to)",
+     "answers": [
+      "They aren't used to eating so late."
+     ]
+    },
+    {
+     "task": "Sich gewöhnt haben: We / speak / English all day (get used to, Present Perfect)",
+     "answers": [
+      "We have got used to speaking English all day."
+     ]
+    },
+    {
+     "task": "Frage: you / drive / on the left (be used to)",
+     "answers": [
+      "Are you used to driving on the left?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "used to mit Zustandsverben",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "When I was young, I would have a cat.",
+     "answers": [
+      "When I was young, I used to have a cat."
+     ]
+    },
+    {
+     "task": "We would live in Spain.",
+     "answers": [
+      "We used to live in Spain."
+     ]
+    },
+    {
+     "task": "She would be very shy as a child.",
+     "answers": [
+      "She used to be very shy as a child."
+     ]
+    },
+    {
+     "task": "He would know all the answers.",
+     "answers": [
+      "He used to know all the answers."
+     ]
+    },
+    {
+     "task": "They would own a small farm.",
+     "answers": [
+      "They used to own a small farm."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Formen nach be/get used to",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I'm used to work long hours.",
+     "answers": [
+      "I'm used to working long hours."
+     ]
+    },
+    {
+     "task": "She can't get used to live in the city.",
+     "answers": [
+      "She can't get used to living in the city."
+     ]
+    },
+    {
+     "task": "We are use to cold weather.",
+     "answers": [
+      "We are used to cold weather."
+     ]
+    },
+    {
+     "task": "He got used to speak German quickly.",
+     "answers": [
+      "He got used to speaking German quickly."
+     ]
+    },
+    {
+     "task": "Are you used to wear a uniform?",
+     "answers": [
+      "Are you used to wearing a uniform?"
+     ]
+    }
+   ]
   }
  ]
 }

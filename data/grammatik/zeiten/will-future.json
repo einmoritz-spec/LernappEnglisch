@@ -1644,6 +1644,184 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wie sieht die Welt 2050 aus?",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Cars will drive without a driver.",
+    "Will people still go to the office?",
+    "Most shops won't take cash anymore.",
+    "Robots will look after old people.",
+    "Our cities will be much greener."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Spontane Entscheidungen im Laden",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I'll take the blue one, please.",
+    "These shoes are too small – I'll try a bigger size.",
+    "Don't worry, I'll pay for the drinks.",
+    "Shall I hold your bag for a moment?",
+    "I think I'll have the chocolate cake."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Spontan reagieren",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Reaktion: It's cold in here. (I / close the window)",
+     "answers": [
+      "I'll close the window."
+     ]
+    },
+    {
+     "task": "Reaktion: I'm thirsty. (I / get you some water)",
+     "answers": [
+      "I'll get you some water."
+     ]
+    },
+    {
+     "task": "Reaktion: The phone is ringing. (I / answer it)",
+     "answers": [
+      "I'll answer it."
+     ]
+    },
+    {
+     "task": "Reaktion: This box is heavy. (I / help you)",
+     "answers": [
+      "I'll help you."
+     ]
+    },
+    {
+     "task": "Reaktion: I can't do this exercise. (I / explain it to you)",
+     "answers": [
+      "I'll explain it to you."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Vermutungen mit probably, I'm sure, maybe",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Mit probably: She will pass the exam.",
+     "answers": [
+      "She will probably pass the exam."
+     ]
+    },
+    {
+     "task": "Mit I'm sure: You will love this film.",
+     "answers": [
+      "I'm sure you will love this film."
+     ]
+    },
+    {
+     "task": "Mit maybe: It will snow tomorrow.",
+     "answers": [
+      "Maybe it will snow tomorrow."
+     ]
+    },
+    {
+     "task": "Mit probably (Verneinung): They won't come.",
+     "answers": [
+      "They probably won't come."
+     ]
+    },
+    {
+     "task": "Mit I don't think: He will win.",
+     "answers": [
+      "I don't think he will win."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Zeitsätze nach when, as soon as, before",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I'll call you as soon as I will arrive.",
+     "answers": [
+      "I'll call you as soon as I arrive."
+     ]
+    },
+    {
+     "task": "When she will finish school, she will travel.",
+     "answers": [
+      "When she finishes school, she will travel."
+     ]
+    },
+    {
+     "task": "We'll eat before the film will start.",
+     "answers": [
+      "We'll eat before the film starts."
+     ]
+    },
+    {
+     "task": "Tell me when you will be ready.",
+     "answers": [
+      "Tell me when you are ready."
+     ]
+    },
+    {
+     "task": "I'll wait here until you will come back.",
+     "answers": [
+      "I'll wait here until you come back."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "will oder shall?",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "Will I carry your shopping?",
+     "answers": [
+      "Shall I carry your shopping?"
+     ]
+    },
+    {
+     "task": "Shall it rain tomorrow?",
+     "answers": [
+      "Will it rain tomorrow?"
+     ]
+    },
+    {
+     "task": "Will we go to the cinema tonight?",
+     "answers": [
+      "Shall we go to the cinema tonight?"
+     ]
+    },
+    {
+     "task": "Shall you help me, please?",
+     "answers": [
+      "Will you help me, please?"
+     ]
+    },
+    {
+     "task": "Will I make you a cup of tea?",
+     "answers": [
+      "Shall I make you a cup of tea?"
+     ]
+    }
+   ]
   }
  ]
 }

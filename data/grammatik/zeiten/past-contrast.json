@@ -1639,6 +1639,314 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Unfall auf dem Schulweg",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I was riding my bike to school when a cat ran onto the road.",
+    "I braked hard and fell off.",
+    "A woman was waiting at the bus stop.",
+    "She helped me and called my mum.",
+    "Luckily, I didn't break anything."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Stromausfall im Kino",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "We were watching a horror film when the screen went black.",
+    "Everybody in the cinema screamed.",
+    "What was happening outside?",
+    "A storm was blowing over the town.",
+    "After ten minutes the film started again."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Interview mit einer Zeugin",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "What were you doing when the fire started?",
+    "I was reading in the kitchen.",
+    "Did you see anyone near the house?",
+    "A man was standing by the gate.",
+    "He ran away when I opened the window."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Geschichte weiterschreiben",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Mit when: I / walk / home – my phone / ring",
+     "answers": [
+      "I was walking home when my phone rang."
+     ]
+    },
+    {
+     "task": "Mit while: She / cook – she / burn / her hand",
+     "answers": [
+      "She burned her hand while she was cooking.",
+      "While she was cooking, she burned her hand."
+     ]
+    },
+    {
+     "task": "Mit when: We / have / lunch – the fire alarm / go off",
+     "answers": [
+      "We were having lunch when the fire alarm went off."
+     ]
+    },
+    {
+     "task": "Mit while: The thief / steal / the bag – the owner / sleep",
+     "answers": [
+      "The thief stole the bag while the owner was sleeping."
+     ]
+    },
+    {
+     "task": "Mit as: As / I / leave / the house – it / start / to snow",
+     "answers": [
+      "As I was leaving the house, it started to snow."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Fragen zum Ereignis",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Frage (What … when): you / do / the phone rang",
+     "answers": [
+      "What were you doing when the phone rang?"
+     ]
+    },
+    {
+     "task": "Frage (Where … when): you / be / the accident happened",
+     "answers": [
+      "Where were you when the accident happened?"
+     ]
+    },
+    {
+     "task": "Frage (Who): you / talk to / when I saw you",
+     "answers": [
+      "Who were you talking to when I saw you?"
+     ]
+    },
+    {
+     "task": "Frage (Why … while): you / laugh / the teacher was talking",
+     "answers": [
+      "Why were you laughing while the teacher was talking?"
+     ]
+    },
+    {
+     "task": "Frage (Did … while): you / hear / anything / you were sleeping",
+     "answers": [
+      "Did you hear anything while you were sleeping?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Unterbrechung oder Hintergrund?",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I read a book when the lights were going out.",
+     "answers": [
+      "I was reading a book when the lights went out."
+     ]
+    },
+    {
+     "task": "While we were swimming, a shark was appearing.",
+     "answers": [
+      "While we were swimming, a shark appeared."
+     ]
+    },
+    {
+     "task": "She was falling asleep while she watched TV.",
+     "answers": [
+      "She fell asleep while she was watching TV."
+     ]
+    },
+    {
+     "task": "When I came home, my parents cooked.",
+     "answers": [
+      "When I came home, my parents were cooking."
+     ]
+    },
+    {
+     "task": "He was breaking his leg while he was skiing.",
+     "answers": [
+      "He broke his leg while he was skiing."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Formen in Geschichten",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "The children was playing when it started to rain.",
+     "answers": [
+      "The children were playing when it started to rain."
+     ]
+    },
+    {
+     "task": "While I walked to school, I was seeing a fox.",
+     "answers": [
+      "While I was walking to school, I saw a fox."
+     ]
+    },
+    {
+     "task": "We was sitting in the garden when the storm came.",
+     "answers": [
+      "We were sitting in the garden when the storm came."
+     ]
+    },
+    {
+     "task": "What did you doing when I called?",
+     "answers": [
+      "What were you doing when I called?"
+     ]
+    },
+    {
+     "task": "I was hearing a noise while I was reading.",
+     "answers": [
+      "I heard a noise while I was reading."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Zuordnen",
+   "subtitle": "Satzanfang und Unterbrechung",
+   "instruction": "Verbinde, was zusammengehört.",
+   "pairs": [
+    {
+     "left": "I was taking a shower",
+     "right": "when the doorbell rang."
+    },
+    {
+     "left": "While Dad was driving home,",
+     "right": "he saw a deer on the road."
+    },
+    {
+     "left": "The students were writing a test",
+     "right": "when the fire alarm went off."
+    },
+    {
+     "left": "While we were walking along the beach,",
+     "right": "we found a message in a bottle."
+    },
+    {
+     "left": "She was making a cake",
+     "right": "when she noticed there was no sugar."
+    },
+    {
+     "left": "While the band was playing,",
+     "right": "the stage collapsed."
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Hintergrund oder Ereignis?",
+   "instruction": "Ordne jede Karte der richtigen Gruppe zu.",
+   "categories": [
+    "Hintergrund (was … -ing)",
+    "Ereignis (Simple Past)"
+   ],
+   "items": [
+    {
+     "text": "the wind was blowing",
+     "cat": 0
+    },
+    {
+     "text": "everyone was laughing",
+     "cat": 0
+    },
+    {
+     "text": "it was getting dark",
+     "cat": 0
+    },
+    {
+     "text": "people were dancing",
+     "cat": 0
+    },
+    {
+     "text": "the birds were singing",
+     "cat": 0
+    },
+    {
+     "text": "the phone rang",
+     "cat": 1
+    },
+    {
+     "text": "he dropped the glass",
+     "cat": 1
+    },
+    {
+     "text": "a dog barked",
+     "cat": 1
+    },
+    {
+     "text": "she opened the door",
+     "cat": 1
+    },
+    {
+     "text": "the lights went out",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Zuordnen",
+   "subtitle": "Wer tat was, als …",
+   "instruction": "Verbinde, was zusammengehört.",
+   "pairs": [
+    {
+     "left": "When the guests arrived, Mum",
+     "right": "was still cooking."
+    },
+    {
+     "left": "When the guests arrived, Mum quickly",
+     "right": "put on a dress."
+    },
+    {
+     "left": "When I saw the spider, I",
+     "right": "screamed."
+    },
+    {
+     "left": "When I saw the spider, it",
+     "right": "was climbing up the wall."
+    },
+    {
+     "left": "When the bell rang, we",
+     "right": "were still working."
+    },
+    {
+     "left": "As soon as the bell rang, we",
+     "right": "packed our bags."
+    }
+   ]
   }
  ],
  "gapTexts": {

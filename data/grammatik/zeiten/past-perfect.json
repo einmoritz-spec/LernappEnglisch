@@ -1373,6 +1373,184 @@
      ]
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Zu spät zum Bahnhof",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "When we got to the station, the train had already left.",
+    "We had forgotten to check the timetable.",
+    "My dad had parked the car in the wrong place.",
+    "Had anyone bought the tickets?",
+    "Nobody had thought of that."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Eine Detektivgeschichte",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The thief had escaped through the window.",
+    "The police found out that he had worn gloves.",
+    "Had the guard locked the door?",
+    "Someone had switched off the alarm.",
+    "The painting had disappeared before midnight."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Was war vorher passiert?",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Vorher (already): When I arrived, the shop / close",
+     "answers": [
+      "When I arrived, the shop had already closed."
+     ]
+    },
+    {
+     "task": "Vorher (never … before): She was nervous. She / fly / before",
+     "answers": [
+      "She had never flown before."
+     ]
+    },
+    {
+     "task": "Vorher (because): He was hungry because he / not / eat / all day",
+     "answers": [
+      "He was hungry because he hadn't eaten all day."
+     ]
+    },
+    {
+     "task": "Vorher (after): After we / finish / dinner, we watched a film",
+     "answers": [
+      "After we had finished dinner, we watched a film."
+     ]
+    },
+    {
+     "task": "Vorher (by the time): By the time the police came, the thief / run away",
+     "answers": [
+      "By the time the police came, the thief had run away."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Fragen zur Vorgeschichte",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Frage (Had … before): you / see / the film / before",
+     "answers": [
+      "Had you seen the film before?"
+     ]
+    },
+    {
+     "task": "Frage (Why): she / leave / so early",
+     "answers": [
+      "Why had she left so early?"
+     ]
+    },
+    {
+     "task": "Frage (How long … before): they / know / each other / before they married",
+     "answers": [
+      "How long had they known each other before they married?"
+     ]
+    },
+    {
+     "task": "Frage (What): he / do / to make her so angry",
+     "answers": [
+      "What had he done to make her so angry?"
+     ]
+    },
+    {
+     "task": "Frage (Where): you / put / the keys",
+     "answers": [
+      "Where had you put the keys?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Reihenfolge der Ereignisse",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "After she cleaned the kitchen, she had gone to bed.",
+     "answers": [
+      "After she had cleaned the kitchen, she went to bed."
+     ]
+    },
+    {
+     "task": "When I had arrived, they ate dinner already.",
+     "answers": [
+      "When I arrived, they had already eaten dinner."
+     ]
+    },
+    {
+     "task": "I was tired because I didn't sleep the night before.",
+     "answers": [
+      "I was tired because I hadn't slept the night before."
+     ]
+    },
+    {
+     "task": "He had told me the story after he heard it.",
+     "answers": [
+      "He told me the story after he had heard it."
+     ]
+    },
+    {
+     "task": "When we got to the cinema, the film already started.",
+     "answers": [
+      "When we got to the cinema, the film had already started."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Partizipien im Past Perfect",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "They had already ate when we came.",
+     "answers": [
+      "They had already eaten when we came."
+     ]
+    },
+    {
+     "task": "She had never rode a horse before.",
+     "answers": [
+      "She had never ridden a horse before."
+     ]
+    },
+    {
+     "task": "I had forgot my password.",
+     "answers": [
+      "I had forgotten my password."
+     ]
+    },
+    {
+     "task": "We had spoke to him the day before.",
+     "answers": [
+      "We had spoken to him the day before."
+     ]
+    },
+    {
+     "task": "He had broke his glasses.",
+     "answers": [
+      "He had broken his glasses."
+     ]
+    }
+   ]
   }
  ],
  "gapTexts": {

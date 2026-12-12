@@ -26,9 +26,9 @@
         "uebungen": 21,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 12
        },
-       "n": 41
+       "n": 47
       },
       {
        "id": "present-progressive",
@@ -40,9 +40,9 @@
         "uebungen": 20,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 12
        },
-       "n": 40
+       "n": 46
       },
       {
        "id": "present-contrast",
@@ -54,9 +54,9 @@
         "uebungen": 19,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 16
        },
-       "n": 39
+       "n": 49
       },
       {
        "id": "simple-past",
@@ -68,9 +68,9 @@
         "uebungen": 21,
         "lueckentexte": 9,
         "multiple-choice": 6,
-        "mehr": 6
+        "mehr": 12
        },
-       "n": 42
+       "n": 48
       },
       {
        "id": "past-progressive",
@@ -82,9 +82,9 @@
         "uebungen": 20,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 12
        },
-       "n": 40
+       "n": 46
       },
       {
        "id": "past-contrast",
@@ -96,9 +96,9 @@
         "uebungen": 18,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 16
        },
-       "n": 38
+       "n": 48
       },
       {
        "id": "present-perfect",
@@ -110,9 +110,9 @@
         "uebungen": 18,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 12
        },
-       "n": 38
+       "n": 44
       },
       {
        "id": "going-to-future",
@@ -124,9 +124,9 @@
         "uebungen": 19,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 12
        },
-       "n": 39
+       "n": 45
       },
       {
        "id": "will-future",
@@ -138,9 +138,9 @@
         "uebungen": 18,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 12
        },
-       "n": 38
+       "n": 44
       },
       {
        "id": "perfect-past-contrast",
@@ -152,9 +152,9 @@
         "uebungen": 18,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 16
        },
-       "n": 38
+       "n": 48
       },
       {
        "id": "zeiten-mix",
@@ -166,9 +166,9 @@
         "uebungen": 21,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 16
        },
-       "n": 41
+       "n": 51
       },
       {
        "id": "present-perfect-progressive",
@@ -180,9 +180,9 @@
         "uebungen": 18,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 12
        },
-       "n": 38
+       "n": 44
       },
       {
        "id": "past-perfect",
@@ -194,9 +194,9 @@
         "uebungen": 18,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 12
        },
-       "n": 38
+       "n": 44
       },
       {
        "id": "used-to",
@@ -208,9 +208,9 @@
         "uebungen": 18,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 12
        },
-       "n": 38
+       "n": 44
       },
       {
        "id": "future-advanced",
@@ -222,9 +222,9 @@
         "uebungen": 19,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 6
+        "mehr": 12
        },
-       "n": 39
+       "n": 45
       },
       {
        "id": "zukunft-vergleich",
@@ -236,9 +236,9 @@
         "uebungen": 18,
         "lueckentexte": 9,
         "multiple-choice": 5,
-        "mehr": 3
+        "mehr": 12
        },
-       "n": 35
+       "n": 44
       }
      ]
     },
