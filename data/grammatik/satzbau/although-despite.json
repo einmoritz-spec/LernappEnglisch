@@ -520,5 +520,192 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Gegensätze verbinden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Although the rain, we went for a walk.",
+     "wrong": 0,
+     "answers": [
+      "Despite",
+      "In spite of"
+     ]
+    },
+    {
+     "sentence": "Despite it was cold, he didn't wear a coat.",
+     "wrong": 0,
+     "answers": [
+      "Although",
+      "Even though"
+     ]
+    },
+    {
+     "sentence": "She passed the test, despite she didn't study.",
+     "wrong": 4,
+     "answers": [
+      "although",
+      "even though"
+     ]
+    },
+    {
+     "sentence": "In spite the traffic, we arrived on time.",
+     "wrong": 2,
+     "answers": [
+      "of"
+     ]
+    },
+    {
+     "sentence": "Despite of being tired, she kept running.",
+     "wrong": [
+      0,
+      1
+     ],
+     "answers": [
+      "Despite",
+      "In spite of"
+     ]
+    },
+    {
+     "sentence": "I like him. Although, he can be annoying.",
+     "wrong": 3,
+     "answers": [
+      "However"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "Although it was raining,",
+     "right": "we played football."
+    },
+    {
+     "left": "Despite the noise,",
+     "right": "I fell asleep quickly."
+    },
+    {
+     "left": "In spite of being ill,",
+     "right": "she went to work."
+    },
+    {
+     "left": "The hotel was expensive.",
+     "right": "However, the rooms were small."
+    },
+    {
+     "left": "Even though he is rich,",
+     "right": "he lives in a small flat."
+    },
+    {
+     "left": "Despite feeling nervous,",
+     "right": "he gave a great speech."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wortstellung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Although it was late, we kept working.",
+    "Despite the bad weather, the match went on.",
+    "In spite of his injury, he finished the race.",
+    "She was tired. However, she went to the party.",
+    "Even though I was hungry, I didn't eat anything.",
+    "Despite having little money, they travelled a lot."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Was passt?",
+   "instruction": "Folgt ein ganzer Satz, ein Nomen/-ing oder ein neuer Satz?",
+   "categories": [
+    "although / even though",
+    "despite / in spite of",
+    "however"
+   ],
+   "items": [
+    {
+     "text": "___ the snow, the bus came on time.",
+     "cat": 1
+    },
+    {
+     "text": "___ I studied hard, I failed.",
+     "cat": 0
+    },
+    {
+     "text": "It was cheap. ___, it broke after a week.",
+     "cat": 2
+    },
+    {
+     "text": "___ feeling sick, she went to school.",
+     "cat": 1
+    },
+    {
+     "text": "___ she is only 12, she speaks four languages.",
+     "cat": 0
+    },
+    {
+     "text": "We were late. ___, they waited for us.",
+     "cat": 2
+    },
+    {
+     "text": "___ the high prices, the shop is always full.",
+     "cat": 1
+    },
+    {
+     "text": "___ he was tired, he helped me.",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Sätze verbinden",
+   "instruction": "Verbinde die Sätze mit dem Wort in Klammern und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "It was cold. We went swimming. (although)",
+     "answers": [
+      "Although it was cold, we went swimming.",
+      "We went swimming although it was cold."
+     ]
+    },
+    {
+     "task": "It was cold. We went swimming. (despite)",
+     "answers": [
+      "Despite the cold, we went swimming.",
+      "We went swimming despite the cold.",
+      "Despite the cold weather, we went swimming."
+     ]
+    },
+    {
+     "task": "She was ill. She went to school. (in spite of)",
+     "answers": [
+      "In spite of being ill, she went to school.",
+      "In spite of her illness, she went to school.",
+      "She went to school in spite of being ill."
+     ]
+    },
+    {
+     "task": "The film was long. It was exciting. (however)",
+     "answers": [
+      "The film was long. However, it was exciting."
+     ]
+    }
+   ]
+  }
  ]
 }

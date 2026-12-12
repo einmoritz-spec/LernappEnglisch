@@ -514,5 +514,192 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "wish und if only",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I wish I have more free time.",
+     "wrong": 3,
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "If only I didn't eat so much cake yesterday!",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "hadn't eaten"
+     ]
+    },
+    {
+     "sentence": "I wish you will stop talking.",
+     "wrong": 3,
+     "answers": [
+      "would"
+     ]
+    },
+    {
+     "sentence": "She wishes she can speak Spanish.",
+     "wrong": 3,
+     "answers": [
+      "could"
+     ]
+    },
+    {
+     "sentence": "I wish I was studied harder for the exam.",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "had studied"
+     ]
+    },
+    {
+     "sentence": "If only it stops raining!",
+     "wrong": 3,
+     "answers": [
+      "would stop"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "I wish I could",
+     "right": "fly like a bird."
+    },
+    {
+     "left": "If only I hadn't",
+     "right": "missed the bus this morning."
+    },
+    {
+     "left": "I wish my brother would",
+     "right": "stop playing loud music."
+    },
+    {
+     "left": "She wishes she lived",
+     "right": "closer to the sea."
+    },
+    {
+     "left": "If only we had",
+     "right": "more time for the project."
+    },
+    {
+     "left": "He wishes he hadn't",
+     "right": "said that to his friend."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wortstellung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I wish I knew the answer.",
+    "If only I had listened to my mum.",
+    "I wish you would call me more often.",
+    "She wishes she were taller.",
+    "If only we hadn't lost the match.",
+    "I wish it weren't so cold today."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Worum geht es?",
+   "instruction": "Ist es ein Wunsch für die Gegenwart, Bedauern über die Vergangenheit oder Ärger über etwas?",
+   "categories": [
+    "Wunsch für jetzt (Past)",
+    "Bedauern über früher (Past Perfect)",
+    "Ärger / Bitte (would)"
+   ],
+   "items": [
+    {
+     "text": "I wish I had a dog.",
+     "cat": 0
+    },
+    {
+     "text": "I wish I had gone to the party.",
+     "cat": 1
+    },
+    {
+     "text": "I wish you would listen to me.",
+     "cat": 2
+    },
+    {
+     "text": "If only I were rich.",
+     "cat": 0
+    },
+    {
+     "text": "If only I hadn't told her.",
+     "cat": 1
+    },
+    {
+     "text": "I wish they would stop shouting.",
+     "cat": 2
+    },
+    {
+     "text": "I wish I could swim.",
+     "cat": 0
+    },
+    {
+     "text": "She wishes she had studied more.",
+     "cat": 1
+    },
+    {
+     "text": "I wish it would stop raining.",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Wünsche formulieren",
+   "instruction": "Drücke den Wunsch oder das Bedauern mit wish / if only aus.",
+   "items": [
+    {
+     "task": "I don't have a car. (I wish …)",
+     "answers": [
+      "I wish I had a car."
+     ]
+    },
+    {
+     "task": "I ate too much. (If only …)",
+     "answers": [
+      "If only I hadn't eaten so much.",
+      "If only I hadn't eaten too much."
+     ]
+    },
+    {
+     "task": "You never help me. (I wish …)",
+     "answers": [
+      "I wish you would help me.",
+      "I wish you'd help me."
+     ]
+    },
+    {
+     "task": "I can't play the guitar. (I wish …)",
+     "answers": [
+      "I wish I could play the guitar."
+     ]
+    }
+   ]
+  }
  ]
 }

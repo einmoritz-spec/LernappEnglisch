@@ -515,5 +515,148 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "both, either, neither",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Both of my parents is teachers.",
+     "wrong": 4,
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "I like both apples and oranges and pears.",
+     "wrong": 2,
+     "answers": [
+      "all"
+     ]
+    },
+    {
+     "sentence": "You can have both tea or coffee.",
+     "wrong": 3,
+     "answers": [
+      "either"
+     ]
+    },
+    {
+     "sentence": "Neither my brother nor my sister are at home.",
+     "wrong": 6,
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "I don't like neither of them.",
+     "wrong": 3,
+     "answers": [
+      "either"
+     ]
+    },
+    {
+     "sentence": "Either of them came to the party, so we were alone.",
+     "wrong": 0,
+     "answers": [
+      "Neither"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "Both my sister",
+     "right": "and my brother play the piano."
+    },
+    {
+     "left": "You can either take the bus",
+     "right": "or walk to school."
+    },
+    {
+     "left": "Neither Tom",
+     "right": "nor Lisa was at school today."
+    },
+    {
+     "left": "I don't know",
+     "right": "either of them."
+    },
+    {
+     "left": "Both of them",
+     "right": "are from Scotland."
+    },
+    {
+     "left": "Neither of the films",
+     "right": "was very good."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wortstellung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Both of my grandparents live in Spain.",
+    "You can choose either the red one or the blue one.",
+    "Neither of us wanted to go home.",
+    "I like both pizza and pasta.",
+    "She speaks neither French nor Spanish.",
+    "I don't like either of these shirts."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Was passt?",
+   "instruction": "Welches Wort passt in die Lücke?",
+   "categories": [
+    "both",
+    "either",
+    "neither"
+   ],
+   "items": [
+    {
+     "text": "___ of them came – we were alone.",
+     "cat": 2
+    },
+    {
+     "text": "I like them ___. They're great.",
+     "cat": 0
+    },
+    {
+     "text": "You can sit on ___ side, it doesn't matter.",
+     "cat": 1
+    },
+    {
+     "text": "___ Tom and Ben are 12.",
+     "cat": 0
+    },
+    {
+     "text": "I don't want ___ of them.",
+     "cat": 1
+    },
+    {
+     "text": "___ answer is right – both are wrong.",
+     "cat": 2
+    },
+    {
+     "text": "___ my parents work in a bank.",
+     "cat": 0
+    },
+    {
+     "text": "We can go ___ today or tomorrow.",
+     "cat": 1
+    }
+   ]
+  }
  ]
 }

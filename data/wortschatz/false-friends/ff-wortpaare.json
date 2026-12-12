@@ -512,5 +512,155 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "match",
+   "title": "Wortpaar und Bedeutung",
+   "subtitle": "Wortpaar und Bedeutung",
+   "instruction": "Verbinde jedes Wort mit der richtigen Bedeutung.",
+   "pairs": [
+    {
+     "left": "eventually",
+     "right": "schließlich, irgendwann"
+    },
+    {
+     "left": "finally",
+     "right": "endlich"
+    },
+    {
+     "left": "sensible",
+     "right": "vernünftig"
+    },
+    {
+     "left": "sensitive",
+     "right": "empfindlich, sensibel"
+    },
+    {
+     "left": "historic",
+     "right": "geschichtsträchtig, bedeutend"
+    },
+    {
+     "left": "historical",
+     "right": "geschichtlich, historisch"
+    },
+    {
+     "left": "economic",
+     "right": "wirtschaftlich"
+    },
+    {
+     "left": "economical",
+     "right": "sparsam"
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Welches Wort ist richtig?",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "After three hours, the bus eventually came – at last!",
+     "wrong": 5,
+     "answers": [
+      "finally"
+     ]
+    },
+    {
+     "sentence": "She is very sensible to cold weather.",
+     "wrong": 3,
+     "answers": [
+      "sensitive"
+     ]
+    },
+    {
+     "sentence": "This old car is not very economic.",
+     "wrong": 6,
+     "answers": [
+      "economical"
+     ]
+    },
+    {
+     "sentence": "The moon landing was a historical moment.",
+     "wrong": 5,
+     "answers": [
+      "historic"
+     ]
+    },
+    {
+     "sentence": "Actually she lives in Hamburg, but she might move.",
+     "wrong": 0,
+     "answers": [
+      "Currently",
+      "At the moment"
+     ]
+    },
+    {
+     "sentence": "He gave a very sensitive answer – very reasonable.",
+     "wrong": 4,
+     "answers": [
+      "sensible"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "-ic oder -ical?",
+   "instruction": "Welche Endung passt zur Bedeutung?",
+   "categories": [
+    "-ic",
+    "-ical"
+   ],
+   "items": [
+    {
+     "text": "an econom___ crisis (wirtschaftlich)",
+     "cat": 0
+    },
+    {
+     "text": "an econom___ car (sparsam)",
+     "cat": 1
+    },
+    {
+     "text": "a histor___ day (bedeutend)",
+     "cat": 0
+    },
+    {
+     "text": "histor___ documents (geschichtlich)",
+     "cat": 1
+    },
+    {
+     "text": "the econom___ situation",
+     "cat": 0
+    },
+    {
+     "text": "a histor___ novel",
+     "cat": 1
+    },
+    {
+     "text": "a histor___ victory",
+     "cat": 0
+    },
+    {
+     "text": "econom___ use of water",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Sätze mit Wortpaaren",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Finally, the holidays have started.",
+    "She is a very sensitive person.",
+    "It was a sensible decision.",
+    "This is a very economical car.",
+    "Eventually, they found a solution."
+   ]
+  }
  ]
 }

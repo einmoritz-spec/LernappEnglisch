@@ -501,5 +501,202 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Fragewort wählen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Who bag is this?",
+     "wrong": 0,
+     "answers": [
+      "Whose"
+     ]
+    },
+    {
+     "sentence": "Which old are you? – I'm eleven.",
+     "wrong": 0,
+     "answers": [
+      "How"
+     ]
+    },
+    {
+     "sentence": "What do you live? – In Leeds.",
+     "wrong": 0,
+     "answers": [
+      "Where"
+     ]
+    },
+    {
+     "sentence": "How many money do you have?",
+     "wrong": 0,
+     "answers": [
+      "much"
+     ]
+    },
+    {
+     "sentence": "What far is it to the station? – Two kilometres.",
+     "wrong": 0,
+     "answers": [
+      "How"
+     ]
+    },
+    {
+     "sentence": "When is your favourite colour?",
+     "wrong": 0,
+     "answers": [
+      "What"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Frage und Antwort",
+   "subtitle": "Frage und Antwort",
+   "instruction": "Verbinde jede Frage mit der passenden Antwort.",
+   "pairs": [
+    {
+     "left": "Where do you live?",
+     "right": "In a small village near York."
+    },
+    {
+     "left": "Whose jacket is this?",
+     "right": "It's Mia's."
+    },
+    {
+     "left": "How often do you play tennis?",
+     "right": "Twice a week."
+    },
+    {
+     "left": "Why are you late?",
+     "right": "Because I missed the bus."
+    },
+    {
+     "left": "Who are you talking to?",
+     "right": "To my cousin."
+    },
+    {
+     "left": "How long does the film last?",
+     "right": "About two hours."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wortstellung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Where does your best friend live?",
+    "How many brothers and sisters have you got?",
+    "What time does the film start?",
+    "Who are you waiting for?",
+    "Which bus goes to the station?",
+    "Why didn't you come to school yesterday?"
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Wonach fragt man?",
+   "instruction": "Ordne jedes Fragewort zu: Wonach wird gefragt?",
+   "categories": [
+    "Ort",
+    "Zeit",
+    "Grund",
+    "Person",
+    "Menge"
+   ],
+   "items": [
+    {
+     "text": "where",
+     "cat": 0
+    },
+    {
+     "text": "when",
+     "cat": 1
+    },
+    {
+     "text": "why",
+     "cat": 2
+    },
+    {
+     "text": "who",
+     "cat": 3
+    },
+    {
+     "text": "how much",
+     "cat": 4
+    },
+    {
+     "text": "what time",
+     "cat": 1
+    },
+    {
+     "text": "whose",
+     "cat": 3
+    },
+    {
+     "text": "how many",
+     "cat": 4
+    },
+    {
+     "text": "which country",
+     "cat": 0
+    },
+    {
+     "text": "how come",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "much oder many?",
+   "instruction": "Zählbar oder nicht zählbar?",
+   "categories": [
+    "How much …?",
+    "How many …?"
+   ],
+   "items": [
+    {
+     "text": "money",
+     "cat": 0
+    },
+    {
+     "text": "friends",
+     "cat": 1
+    },
+    {
+     "text": "time",
+     "cat": 0
+    },
+    {
+     "text": "apples",
+     "cat": 1
+    },
+    {
+     "text": "water",
+     "cat": 0
+    },
+    {
+     "text": "hours",
+     "cat": 1
+    },
+    {
+     "text": "homework",
+     "cat": 0
+    },
+    {
+     "text": "people",
+     "cat": 1
+    }
+   ]
+  }
  ]
 }

@@ -504,5 +504,240 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "a, an, Plural",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I want to be a engineer one day.",
+     "wrong": 4,
+     "answers": [
+      "an"
+     ]
+    },
+    {
+     "sentence": "She is an university student.",
+     "wrong": 2,
+     "answers": [
+      "a"
+     ]
+    },
+    {
+     "sentence": "We need three knifes for the picnic.",
+     "wrong": 3,
+     "answers": [
+      "knives"
+     ]
+    },
+    {
+     "sentence": "There are two mouses in the garden.",
+     "wrong": 3,
+     "answers": [
+      "mice"
+     ]
+    },
+    {
+     "sentence": "My little brother has six tooths now.",
+     "wrong": 5,
+     "answers": [
+      "teeth"
+     ]
+    },
+    {
+     "sentence": "The life is beautiful.",
+     "wrong": 0,
+     "answers": [
+      "Life"
+     ]
+    },
+    {
+     "sentence": "I eat an banana every morning.",
+     "wrong": 2,
+     "answers": [
+      "a"
+     ]
+    },
+    {
+     "sentence": "How many childs are in your class?",
+     "wrong": 2,
+     "answers": [
+      "children"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "Can you give me",
+     "right": "an umbrella? It's raining."
+    },
+    {
+     "left": "My uncle is",
+     "right": "an actor in London."
+    },
+    {
+     "left": "She plays",
+     "right": "the piano every evening."
+    },
+    {
+     "left": "We saw two",
+     "right": "sheep on the farm."
+    },
+    {
+     "left": "I'd like",
+     "right": "a glass of water, please."
+    },
+    {
+     "left": "The children",
+     "right": "are playing outside."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Artikel richtig setzen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "She is an honest girl.",
+    "We bought three loaves of bread.",
+    "The women are talking to the police.",
+    "My aunt is a nurse in a big hospital.",
+    "I need two new pairs of jeans.",
+    "The sun is shining today."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "a, an oder kein Artikel?",
+   "instruction": "Welcher Artikel passt? Achte auf den Laut, nicht auf den Buchstaben.",
+   "categories": [
+    "a",
+    "an",
+    "–"
+   ],
+   "items": [
+    {
+     "text": "___ hour",
+     "cat": 1
+    },
+    {
+     "text": "___ uniform",
+     "cat": 0
+    },
+    {
+     "text": "___ apple",
+     "cat": 1
+    },
+    {
+     "text": "___ European city",
+     "cat": 0
+    },
+    {
+     "text": "___ honest answer",
+     "cat": 1
+    },
+    {
+     "text": "___ one-way ticket",
+     "cat": 0
+    },
+    {
+     "text": "___ egg",
+     "cat": 1
+    },
+    {
+     "text": "___ house",
+     "cat": 0
+    },
+    {
+     "text": "___ music (allgemein)",
+     "cat": 2
+    },
+    {
+     "text": "___ breakfast (allgemein)",
+     "cat": 2
+    },
+    {
+     "text": "___ elephant",
+     "cat": 1
+    },
+    {
+     "text": "___ dog",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Wie wird der Plural gebildet?",
+   "instruction": "Ordne jedes Nomen der richtigen Pluralform zu.",
+   "categories": [
+    "-s",
+    "-es",
+    "-ies",
+    "unregelmäßig"
+   ],
+   "items": [
+    {
+     "text": "dog",
+     "cat": 0
+    },
+    {
+     "text": "bus",
+     "cat": 1
+    },
+    {
+     "text": "baby",
+     "cat": 2
+    },
+    {
+     "text": "child",
+     "cat": 3
+    },
+    {
+     "text": "box",
+     "cat": 1
+    },
+    {
+     "text": "city",
+     "cat": 2
+    },
+    {
+     "text": "book",
+     "cat": 0
+    },
+    {
+     "text": "man",
+     "cat": 3
+    },
+    {
+     "text": "watch",
+     "cat": 1
+    },
+    {
+     "text": "party",
+     "cat": 2
+    },
+    {
+     "text": "foot",
+     "cat": 3
+    },
+    {
+     "text": "girl",
+     "cat": 0
+    }
+   ]
+  }
  ]
 }

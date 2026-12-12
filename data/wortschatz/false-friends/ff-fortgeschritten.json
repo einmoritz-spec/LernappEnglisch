@@ -580,5 +580,166 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "match",
+   "title": "Was heißt es wirklich?",
+   "subtitle": "Was heißt es wirklich?",
+   "instruction": "Verbinde jedes englische Wort mit seiner echten Bedeutung.",
+   "pairs": [
+    {
+     "left": "gymnasium",
+     "right": "Turnhalle"
+    },
+    {
+     "left": "receipt",
+     "right": "Kassenbon, Quittung"
+    },
+    {
+     "left": "physician",
+     "right": "Arzt / Ärztin"
+    },
+    {
+     "left": "undertaker",
+     "right": "Bestatter/in"
+    },
+    {
+     "left": "ordinary",
+     "right": "gewöhnlich"
+    },
+    {
+     "left": "engaged",
+     "right": "verlobt"
+    },
+    {
+     "left": "sympathy",
+     "right": "Mitgefühl"
+    },
+    {
+     "left": "billion",
+     "right": "Milliarde"
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Falscher Freund im Satz",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "In Germany, I go to a gymnasium – it's a school for older students.",
+     "wrong": 6,
+     "answers": [
+      "grammar school"
+     ]
+    },
+    {
+     "sentence": "Can I have a recipe, please? I paid 20 euros.",
+     "wrong": 4,
+     "answers": [
+      "receipt"
+     ]
+    },
+    {
+     "sentence": "My uncle is a physicist – he works in a hospital.",
+     "wrong": 4,
+     "answers": [
+      "physician",
+      "doctor"
+     ]
+    },
+    {
+     "sentence": "My dad works for a big undertaker with 500 workers.",
+     "wrong": 6,
+     "answers": [
+      "company",
+      "firm"
+     ]
+    },
+    {
+     "sentence": "I have a lot of sympathy for him – I like him a lot.",
+     "wrong": 5,
+     "answers": [
+      "liking",
+      "affection"
+     ]
+    },
+    {
+     "sentence": "I read about the accident in the daily journal.",
+     "wrong": 8,
+     "answers": [
+      "newspaper",
+      "paper"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Was stimmt im Englischen?",
+   "instruction": "Welche Bedeutung hat das englische Wort wirklich?",
+   "categories": [
+    "englische Bedeutung",
+    "deutsche Bedeutung (falscher Freund)"
+   ],
+   "items": [
+    {
+     "text": "Turnhalle (gymnasium)",
+     "cat": 0
+    },
+    {
+     "text": "Gymnasium (gymnasium)",
+     "cat": 1
+    },
+    {
+     "text": "Arzt (physician)",
+     "cat": 0
+    },
+    {
+     "text": "Physiker (physician)",
+     "cat": 1
+    },
+    {
+     "text": "verlobt (engaged)",
+     "cat": 0
+    },
+    {
+     "text": "engagiert (engaged)",
+     "cat": 1
+    },
+    {
+     "text": "Mitgefühl (sympathy)",
+     "cat": 0
+    },
+    {
+     "text": "Sympathie (sympathy)",
+     "cat": 1
+    },
+    {
+     "text": "Milliarde (billion)",
+     "cat": 0
+    },
+    {
+     "text": "Billion (billion)",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Sätze mit False Friends",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Please keep the receipt.",
+    "My sister got engaged last summer.",
+    "We play basketball in the gymnasium.",
+    "The physician examined the patient.",
+    "It was just an ordinary day."
+   ]
+  }
  ]
 }

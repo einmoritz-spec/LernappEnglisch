@@ -470,5 +470,207 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Verwechselte Wörter",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Can you borrow me your pen?",
+     "wrong": 2,
+     "answers": [
+      "lend"
+     ]
+    },
+    {
+     "sentence": "I always do mistakes in maths.",
+     "wrong": 2,
+     "answers": [
+      "make"
+     ]
+    },
+    {
+     "sentence": "She learned me how to swim.",
+     "wrong": 1,
+     "answers": [
+      "taught"
+     ]
+    },
+    {
+     "sentence": "Can you say me the time?",
+     "wrong": 2,
+     "answers": [
+      "tell"
+     ]
+    },
+    {
+     "sentence": "Please remember me to call grandma.",
+     "wrong": 1,
+     "answers": [
+      "remind"
+     ]
+    },
+    {
+     "sentence": "I have to make my homework first.",
+     "wrong": 3,
+     "answers": [
+      "do"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Wort und Bedeutung",
+   "subtitle": "Wort und Bedeutung",
+   "instruction": "Verbinde jedes Wort mit seiner Bedeutung.",
+   "pairs": [
+    {
+     "left": "lend",
+     "right": "jemandem etwas leihen"
+    },
+    {
+     "left": "borrow",
+     "right": "sich etwas ausleihen"
+    },
+    {
+     "left": "teach",
+     "right": "jemandem etwas beibringen"
+    },
+    {
+     "left": "learn",
+     "right": "etwas lernen"
+    },
+    {
+     "left": "remind",
+     "right": "jemanden erinnern"
+    },
+    {
+     "left": "remember",
+     "right": "sich erinnern"
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wortstellung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Could you lend me your bike?",
+    "My grandpa taught me how to fish.",
+    "Can I borrow your ruler?",
+    "Please remind me to buy milk.",
+    "She always makes the same mistake.",
+    "He told me a funny story."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "make oder do?",
+   "instruction": "Welches Verb passt zu dem Ausdruck?",
+   "categories": [
+    "make",
+    "do"
+   ],
+   "items": [
+    {
+     "text": "a mistake",
+     "cat": 0
+    },
+    {
+     "text": "homework",
+     "cat": 1
+    },
+    {
+     "text": "a cake",
+     "cat": 0
+    },
+    {
+     "text": "the washing-up",
+     "cat": 1
+    },
+    {
+     "text": "a decision",
+     "cat": 0
+    },
+    {
+     "text": "sport",
+     "cat": 1
+    },
+    {
+     "text": "a phone call",
+     "cat": 0
+    },
+    {
+     "text": "your best",
+     "cat": 1
+    },
+    {
+     "text": "friends",
+     "cat": 0
+    },
+    {
+     "text": "a favour",
+     "cat": 1
+    },
+    {
+     "text": "noise",
+     "cat": 0
+    },
+    {
+     "text": "the shopping",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "say oder tell?",
+   "instruction": "Welches Verb passt?",
+   "categories": [
+    "say",
+    "tell"
+   ],
+   "items": [
+    {
+     "text": "___ the truth",
+     "cat": 1
+    },
+    {
+     "text": "___ hello",
+     "cat": 0
+    },
+    {
+     "text": "___ a story",
+     "cat": 1
+    },
+    {
+     "text": "___ sorry",
+     "cat": 0
+    },
+    {
+     "text": "___ a lie",
+     "cat": 1
+    },
+    {
+     "text": "___ something",
+     "cat": 0
+    },
+    {
+     "text": "___ a joke",
+     "cat": 1
+    },
+    {
+     "text": "___ yes or no",
+     "cat": 0
+    }
+   ]
+  }
  ]
 }

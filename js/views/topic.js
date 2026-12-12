@@ -11,7 +11,8 @@ const MODES = [['erklaerung', 'Erklärung'], ['uebungen', 'Sätze ergänzen'], [
 const KINDS = [['saetze-bauen', 'Sätze bauen'], ['umformen', 'Umformen'], ['fehler', 'Fehler finden'], ['zuordnen', 'Zuordnen']];
 function kindOf(set){
   if(set.format === 'order') return 'saetze-bauen';
-  if(set.format === 'sort') return 'zuordnen';
+  if(set.format === 'sort' || set.format === 'match') return 'zuordnen';
+  if(set.format === 'spot') return 'fehler';
   if(set.format === 'free') return /fehler/i.test(set.title || '') ? 'fehler' : 'umformen';
   return 'umformen';
 }
@@ -93,9 +94,13 @@ export async function topicView(entry, mode, level, main){
     const names = roundNames(list.map(m => m.set.subtitle));
     const rounds = list.map((m, j) => ({ id: m.id, anchor: `r${j + 1}`, name: names[j] }));
     R = rounds;
-    const instr = list.find(m => m.set.instruction)?.set.instruction;
-    if(instr) main.append(el(`<p class="instruction">${esc(instr)}</p>`));
-    list.forEach((m, j) => main.append(renderSet(m.set.format, m.set, { id: m.id, anchor: rounds[j].anchor, title: names[j], rule: entry.key, src: entry.key })));
+    // Anweisung: einmal oben, wenn alle Runden dieselbe haben – sonst in jeder Runde
+    const instrs = [...new Set(list.map(m => m.set.instruction).filter(Boolean))];
+    if(instrs.length === 1) main.append(el(`<p class="instruction">${esc(instrs[0])}</p>`));
+    list.forEach((m, j) => {
+      const c = main.appendChild(renderSet(m.set.format, m.set, { id: m.id, anchor: rounds[j].anchor, title: names[j], rule: entry.key, src: entry.key }));
+      if(instrs.length > 1 && m.set.instruction) c.querySelector('.ex-body').insertAdjacentHTML('beforebegin', `<p class="instruction round-instr">${esc(m.set.instruction)}</p>`);
+    });
   }
   if(mode === 'multiple-choice'){
     const sets = data.multipleChoice;

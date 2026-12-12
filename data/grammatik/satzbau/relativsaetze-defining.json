@@ -496,5 +496,193 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Relativpronomen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "My sister, that lives in Rome, is a doctor.",
+     "wrong": 2,
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "The book who I'm reading is great.",
+     "wrong": 2,
+     "answers": [
+      "that",
+      "which"
+     ]
+    },
+    {
+     "sentence": "London, that is the capital of the UK, is huge.",
+     "wrong": 1,
+     "answers": [
+      "which"
+     ]
+    },
+    {
+     "sentence": "The man which helped me was very kind.",
+     "wrong": 2,
+     "answers": [
+      "who",
+      "that"
+     ]
+    },
+    {
+     "sentence": "That's the girl who bike was stolen.",
+     "wrong": 3,
+     "answers": [
+      "whose"
+     ]
+    },
+    {
+     "sentence": "The town which I grew up is very small.",
+     "wrong": 2,
+     "answers": [
+      "where"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "The boy who sits next to me",
+     "right": "is from Poland."
+    },
+    {
+     "left": "Paris, which I visited last year,",
+     "right": "is a beautiful city."
+    },
+    {
+     "left": "The film we saw yesterday",
+     "right": "was really scary."
+    },
+    {
+     "left": "My dad, who is a pilot,",
+     "right": "travels a lot."
+    },
+    {
+     "left": "That's the café where",
+     "right": "we met for the first time."
+    },
+    {
+     "left": "The woman whose car was stolen",
+     "right": "called the police."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wortstellung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The phone I bought last week is broken.",
+    "My aunt, who lives in Canada, is visiting us.",
+    "This is the house where my grandparents live.",
+    "The girl who won the race is my cousin.",
+    "Berlin, which is the capital of Germany, has many museums.",
+    "The people we met on holiday were very friendly."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Mit oder ohne Komma?",
+   "instruction": "Ist der Relativsatz notwendig (defining) oder eine Zusatzinformation (non-defining)?",
+   "categories": [
+    "defining (ohne Komma)",
+    "non-defining (mit Komma)"
+   ],
+   "items": [
+    {
+     "text": "The man who called you is my uncle.",
+     "cat": 0
+    },
+    {
+     "text": "My mother, who is 45, loves jogging.",
+     "cat": 1
+    },
+    {
+     "text": "The book that I lent you is mine.",
+     "cat": 0
+    },
+    {
+     "text": "Big Ben, which is in London, is famous.",
+     "cat": 1
+    },
+    {
+     "text": "The students who passed the test got a prize.",
+     "cat": 0
+    },
+    {
+     "text": "My brother, whose name is Max, is a cook.",
+     "cat": 1
+    },
+    {
+     "text": "I like films that make me laugh.",
+     "cat": 0
+    },
+    {
+     "text": "Hamburg, where I was born, is in the north.",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Contact clauses",
+   "instruction": "Ist das Pronomen Objekt des Relativsatzes, kann es wegfallen.",
+   "categories": [
+    "Relativpronomen kann wegfallen",
+    "Relativpronomen muss bleiben"
+   ],
+   "items": [
+    {
+     "text": "The cake (that) you made was delicious.",
+     "cat": 0
+    },
+    {
+     "text": "The woman (who) lives next door is nice.",
+     "cat": 1
+    },
+    {
+     "text": "The film (which) we watched was long.",
+     "cat": 0
+    },
+    {
+     "text": "The boy (who) I met yesterday is Tom.",
+     "cat": 0
+    },
+    {
+     "text": "The dog (that) bit me was huge.",
+     "cat": 1
+    },
+    {
+     "text": "The song (that) she sang was beautiful.",
+     "cat": 0
+    },
+    {
+     "text": "The bus (that) goes to school is late.",
+     "cat": 1
+    },
+    {
+     "text": "The man (who) phoned you is my teacher.",
+     "cat": 1
+    }
+   ]
+  }
  ]
 }

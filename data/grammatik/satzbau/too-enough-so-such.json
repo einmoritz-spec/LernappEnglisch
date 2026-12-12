@@ -498,5 +498,188 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "too, enough, so, such",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "The soup is to hot to eat.",
+     "wrong": 3,
+     "answers": [
+      "too"
+     ]
+    },
+    {
+     "sentence": "He isn't enough old to drive a car.",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "old enough"
+     ]
+    },
+    {
+     "sentence": "It was so a nice day that we went swimming.",
+     "wrong": 2,
+     "answers": [
+      "such"
+     ]
+    },
+    {
+     "sentence": "There are to many people in this room.",
+     "wrong": 2,
+     "answers": [
+      "too"
+     ]
+    },
+    {
+     "sentence": "She is such tired that she can't work.",
+     "wrong": 2,
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "I haven't got money enough for the trip.",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "enough money"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "The box is too heavy",
+     "right": "for me to carry."
+    },
+    {
+     "left": "It was such a funny film",
+     "right": "that we laughed all the time."
+    },
+    {
+     "left": "She was so tired",
+     "right": "that she fell asleep on the sofa."
+    },
+    {
+     "left": "Are you old enough",
+     "right": "to watch this film?"
+    },
+    {
+     "left": "There aren't enough chairs",
+     "right": "for all the guests."
+    },
+    {
+     "left": "It's too cold",
+     "right": "to go swimming today."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wortstellung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "This jacket is too small for me.",
+    "She isn't tall enough to reach the shelf.",
+    "It was such a long day.",
+    "The film was so boring that I fell asleep.",
+    "We don't have enough time.",
+    "He speaks too fast for me."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "so oder such?",
+   "instruction": "Steht ein Nomen dabei? Dann such, sonst so.",
+   "categories": [
+    "so",
+    "such"
+   ],
+   "items": [
+    {
+     "text": "___ nice",
+     "cat": 0
+    },
+    {
+     "text": "___ a nice day",
+     "cat": 1
+    },
+    {
+     "text": "___ quickly",
+     "cat": 0
+    },
+    {
+     "text": "___ good friends",
+     "cat": 1
+    },
+    {
+     "text": "___ much money",
+     "cat": 0
+    },
+    {
+     "text": "___ a mess",
+     "cat": 1
+    },
+    {
+     "text": "___ beautiful weather",
+     "cat": 1
+    },
+    {
+     "text": "___ tired",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Sätze verbinden",
+   "instruction": "Verbinde die beiden Sätze mit dem Wort in Klammern und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "The coffee is very hot. I can't drink it. (too)",
+     "answers": [
+      "The coffee is too hot to drink.",
+      "The coffee is too hot for me to drink."
+     ]
+    },
+    {
+     "task": "He is not old enough. He can't vote. (too)",
+     "answers": [
+      "He is too young to vote."
+     ]
+    },
+    {
+     "task": "The bag is very heavy. I can't carry it. (enough)",
+     "answers": [
+      "The bag isn't light enough to carry.",
+      "The bag is not light enough for me to carry.",
+      "The bag isn't light enough for me to carry."
+     ]
+    },
+    {
+     "task": "It was a very good film. We watched it twice. (such … that)",
+     "answers": [
+      "It was such a good film that we watched it twice."
+     ]
+    }
+   ]
+  }
  ]
 }

@@ -499,5 +499,152 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "myself, yourself …",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I hurt me when I fell off my bike.",
+     "wrong": 2,
+     "answers": [
+      "myself"
+     ]
+    },
+    {
+     "sentence": "She looked at her in the mirror.",
+     "wrong": 3,
+     "answers": [
+      "herself"
+     ]
+    },
+    {
+     "sentence": "We enjoyed ourself at the party.",
+     "wrong": 2,
+     "answers": [
+      "ourselves"
+     ]
+    },
+    {
+     "sentence": "Tom and Lisa love themselves, they're getting married.",
+     "wrong": 4,
+     "answers": [
+      "each other"
+     ]
+    },
+    {
+     "sentence": "Did you make this cake yourselfs?",
+     "wrong": 5,
+     "answers": [
+      "yourselves"
+     ]
+    },
+    {
+     "sentence": "He taught hisself to play the guitar.",
+     "wrong": 2,
+     "answers": [
+      "himself"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "Help",
+     "right": "yourself to some cake!"
+    },
+    {
+     "left": "The children dressed",
+     "right": "themselves for school."
+    },
+    {
+     "left": "My grandma lives",
+     "right": "by herself."
+    },
+    {
+     "left": "Tom and I always help",
+     "right": "each other with homework."
+    },
+    {
+     "left": "The cat washed",
+     "right": "itself in the sun."
+    },
+    {
+     "left": "I said to",
+     "right": "myself: \"Don't give up!\""
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wortstellung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "She made the dress herself.",
+    "We really enjoyed ourselves at the beach.",
+    "Did you hurt yourself?",
+    "They looked at each other and laughed.",
+    "He introduced himself to the class.",
+    "I cut myself with a knife."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Was passt?",
+   "instruction": "Brauchst du -self, each other oder gar kein Pronomen?",
+   "categories": [
+    "Reflexivpronomen (-self)",
+    "each other",
+    "kein Pronomen"
+   ],
+   "items": [
+    {
+     "text": "They hugged ___ when they met.",
+     "cat": 1
+    },
+    {
+     "text": "She burnt ___ on the hot pan.",
+     "cat": 0
+    },
+    {
+     "text": "I get up at seven and wash ___.",
+     "cat": 2
+    },
+    {
+     "text": "We write to ___ every week.",
+     "cat": 1
+    },
+    {
+     "text": "Enjoy ___ at the party!",
+     "cat": 0
+    },
+    {
+     "text": "He shaved ___ and left.",
+     "cat": 2
+    },
+    {
+     "text": "The baby can feed ___ now.",
+     "cat": 0
+    },
+    {
+     "text": "Tom and Ben help ___ with maths.",
+     "cat": 1
+    },
+    {
+     "text": "I feel ___ much better today.",
+     "cat": 2
+    }
+   ]
+  }
  ]
 }

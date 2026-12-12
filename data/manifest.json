@@ -347,9 +347,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 5
        },
-       "n": 12
+       "n": 17
       },
       {
        "id": "adjektive",
@@ -383,9 +384,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 4
        },
-       "n": 12
+       "n": 16
       },
       {
        "id": "fragewoerter",
@@ -396,9 +398,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 5
        },
-       "n": 12
+       "n": 17
       },
       {
        "id": "adverbien",
@@ -459,9 +462,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 5
        },
-       "n": 12
+       "n": 17
       },
       {
        "id": "adjektive-ed-ing",
@@ -514,9 +518,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 4
        },
-       "n": 12
+       "n": 16
       },
       {
        "id": "adjektiv-reihenfolge",
@@ -541,9 +546,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 5
        },
-       "n": 12
+       "n": 17
       },
       {
        "id": "although-despite",
@@ -554,9 +560,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 5
        },
-       "n": 12
+       "n": 17
       },
       {
        "id": "emphasis-inversion",
@@ -595,9 +602,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 4
        },
-       "n": 12
+       "n": 16
       },
       {
        "id": "modalverben",
@@ -694,9 +702,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 5
        },
-       "n": 12
+       "n": 17
       },
       {
        "id": "conditional-3",
@@ -785,9 +794,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 5
        },
-       "n": 12
+       "n": 17
       },
       {
        "id": "partizipien",
@@ -1416,9 +1426,10 @@
        "parts": {
         "uebungen": 7,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 5
        },
-       "n": 12
+       "n": 17
       },
       {
        "id": "britisch-amerikanisch",
@@ -1515,9 +1526,10 @@
        "parts": {
         "uebungen": 8,
         "lueckentexte": 3,
-        "multiple-choice": 3
+        "multiple-choice": 3,
+        "mehr": 4
        },
-       "n": 14
+       "n": 18
       },
       {
        "id": "ff-fortgeschritten",
@@ -1528,9 +1540,10 @@
        "parts": {
         "uebungen": 10,
         "lueckentexte": 3,
-        "multiple-choice": 3
+        "multiple-choice": 3,
+        "mehr": 4
        },
-       "n": 16
+       "n": 20
       },
       {
        "id": "ff-wortpaare",
@@ -1541,9 +1554,10 @@
        "parts": {
         "uebungen": 8,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 4
        },
-       "n": 13
+       "n": 17
       },
       {
        "id": "zuordnen",
@@ -1606,9 +1620,10 @@
        "parts": {
         "uebungen": 8,
         "lueckentexte": 3,
-        "multiple-choice": 2
+        "multiple-choice": 2,
+        "mehr": 4
        },
-       "n": 13
+       "n": 17
       },
       {
        "id": "formen",

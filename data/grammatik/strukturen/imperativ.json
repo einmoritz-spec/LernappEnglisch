@@ -525,5 +525,161 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Aufforderungen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Opens your books, please.",
+     "wrong": 0,
+     "answers": [
+      "Open"
+     ]
+    },
+    {
+     "sentence": "Don't to run in the corridor!",
+     "wrong": [
+      0,
+      1
+     ],
+     "answers": [
+      "Don't"
+     ]
+    },
+    {
+     "sentence": "Not talk during the test!",
+     "wrong": 0,
+     "answers": [
+      "Don't"
+     ]
+    },
+    {
+     "sentence": "Be not late for the bus!",
+     "wrong": [
+      0,
+      1
+     ],
+     "answers": [
+      "Don't be"
+     ]
+    },
+    {
+     "sentence": "Let's going to the park!",
+     "wrong": [
+      0,
+      1
+     ],
+     "answers": [
+      "Let's go"
+     ]
+    },
+    {
+     "sentence": "No touch the paintings!",
+     "wrong": 0,
+     "answers": [
+      "Don't"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Aufforderungen verbinden",
+   "subtitle": "Aufforderungen verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "Be quiet,",
+     "right": "the baby is sleeping."
+    },
+    {
+     "left": "Don't forget",
+     "right": "your homework!"
+    },
+    {
+     "left": "Let's go",
+     "right": "to the cinema tonight."
+    },
+    {
+     "left": "Turn left",
+     "right": "at the traffic lights."
+    },
+    {
+     "left": "Please close",
+     "right": "the window, it's cold."
+    },
+    {
+     "left": "Don't be",
+     "right": "late for school!"
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wortstellung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Please open your books at page twenty.",
+    "Don't eat in the classroom.",
+    "Let's play football after school.",
+    "Turn off your phones, please.",
+    "Don't be afraid of the dog.",
+    "Take the second street on the right."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Welche Art Aufforderung?",
+   "instruction": "Ordne jede Aufforderung zu.",
+   "categories": [
+    "Bitte / Anweisung",
+    "Verbot",
+    "Vorschlag (Let's)"
+   ],
+   "items": [
+    {
+     "text": "Sit down, please.",
+     "cat": 0
+    },
+    {
+     "text": "Don't shout!",
+     "cat": 1
+    },
+    {
+     "text": "Let's have a break.",
+     "cat": 2
+    },
+    {
+     "text": "Write your name at the top.",
+     "cat": 0
+    },
+    {
+     "text": "Don't use your phone.",
+     "cat": 1
+    },
+    {
+     "text": "Let's meet at six.",
+     "cat": 2
+    },
+    {
+     "text": "Listen carefully.",
+     "cat": 0
+    },
+    {
+     "text": "Don't touch that!",
+     "cat": 1
+    },
+    {
+     "text": "Let's ask the teacher.",
+     "cat": 2
+    }
+   ]
+  }
  ]
 }

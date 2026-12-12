@@ -484,5 +484,188 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "make, let, have, get",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "My mum made me to tidy my room.",
+     "wrong": [
+      4,
+      5
+     ],
+     "answers": [
+      "tidy"
+     ]
+    },
+    {
+     "sentence": "My parents let me to go to the concert.",
+     "wrong": [
+      2,
+      4
+     ],
+     "answers": [
+      "let me"
+     ]
+    },
+    {
+     "sentence": "The teacher let us write the test again – we didn't want to!",
+     "wrong": 2,
+     "answers": [
+      "made"
+     ]
+    },
+    {
+     "sentence": "I had my hair cutted yesterday.",
+     "wrong": 4,
+     "answers": [
+      "cut"
+     ]
+    },
+    {
+     "sentence": "She got her brother repair her bike.",
+     "wrong": 4,
+     "answers": [
+      "to repair"
+     ]
+    },
+    {
+     "sentence": "We had our car wash last week.",
+     "wrong": 4,
+     "answers": [
+      "washed"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "My parents let me",
+     "right": "stay up late on Saturdays."
+    },
+    {
+     "left": "The coach made us",
+     "right": "run ten laps."
+    },
+    {
+     "left": "I'm having my bike",
+     "right": "repaired at the moment."
+    },
+    {
+     "left": "She got her friend",
+     "right": "to help her with the project."
+    },
+    {
+     "left": "Don't make me",
+     "right": "laugh!"
+    },
+    {
+     "left": "We had the windows",
+     "right": "cleaned last week."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wortstellung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "My teacher made me rewrite the essay.",
+    "Will your parents let you come to the party?",
+    "I had my eyes tested yesterday.",
+    "She got her sister to lend her some money.",
+    "They had a new kitchen fitted.",
+    "The film made everybody cry."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Was bedeutet der Satz?",
+   "instruction": "Ordne jeden Satz der passenden Bedeutung zu.",
+   "categories": [
+    "jemanden zwingen (make)",
+    "jemandem erlauben (let)",
+    "machen lassen (have/get sth done)",
+    "jemanden dazu bringen (get sb to)"
+   ],
+   "items": [
+    {
+     "text": "The teacher made us stay after school.",
+     "cat": 0
+    },
+    {
+     "text": "Dad lets me use his laptop.",
+     "cat": 1
+    },
+    {
+     "text": "I had my phone repaired.",
+     "cat": 2
+    },
+    {
+     "text": "I got my brother to carry my bag.",
+     "cat": 3
+    },
+    {
+     "text": "My boss made me work on Sunday.",
+     "cat": 0
+    },
+    {
+     "text": "They let us leave early.",
+     "cat": 1
+    },
+    {
+     "text": "We got the house painted.",
+     "cat": 2
+    },
+    {
+     "text": "She got her dad to drive her to school.",
+     "cat": 3
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Umformen",
+   "instruction": "Forme den Satz mit dem Verb in Klammern um und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Someone cut my hair. (have)",
+     "answers": [
+      "I had my hair cut."
+     ]
+    },
+    {
+     "task": "My parents allowed me to go to the party. (let)",
+     "answers": [
+      "My parents let me go to the party."
+     ]
+    },
+    {
+     "task": "The teacher forced us to do extra homework. (make)",
+     "answers": [
+      "The teacher made us do extra homework."
+     ]
+    },
+    {
+     "task": "A mechanic is repairing our car. (have)",
+     "answers": [
+      "We are having our car repaired.",
+      "We're having our car repaired."
+     ]
+    }
+   ]
+  }
  ]
 }

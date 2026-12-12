@@ -1078,3 +1078,8 @@ body.side-rail .sidebar-open{display:none !important}
 .text-side .rt-prog,.text-side .rt-count{display:none}
 .text-side .rt-bar{padding:8px 12px 0;gap:6px}
 .text-side .rt{padding:9px 8px 12px;font-size:14.5px;gap:6px}
+.round-instr{margin:0 0 14px}
+/* Körbe gleichmäßig verteilen: 4 nebeneinander (schmal 2 × 2), 5 nebeneinander nur wenn Platz, sonst 3 + 2 */
+.sort-cats.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sort-cats.n5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media (max-width:1180px){.sort-cats.n4{grid-template-columns:repeat(2,minmax(0,1fr))}.sort-cats.n5{grid-template-columns:repeat(3,minmax(0,1fr))}}

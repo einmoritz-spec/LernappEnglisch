@@ -533,5 +533,158 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "match",
+   "title": "Was heißt es wirklich?",
+   "subtitle": "Was heißt es wirklich?",
+   "instruction": "Verbinde jedes englische Wort mit seiner echten Bedeutung.",
+   "pairs": [
+    {
+     "left": "become",
+     "right": "werden"
+    },
+    {
+     "left": "gift",
+     "right": "Geschenk"
+    },
+    {
+     "left": "chef",
+     "right": "Koch / Köchin"
+    },
+    {
+     "left": "brave",
+     "right": "mutig"
+    },
+    {
+     "left": "kind",
+     "right": "nett, freundlich"
+    },
+    {
+     "left": "sensible",
+     "right": "vernünftig"
+    },
+    {
+     "left": "eventually",
+     "right": "schließlich, irgendwann"
+    },
+    {
+     "left": "art",
+     "right": "Kunst"
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Falscher Freund im Satz",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I want to become a coffee, please.",
+     "wrong": 3,
+     "answers": [
+      "get",
+      "have"
+     ]
+    },
+    {
+     "sentence": "My chef at work is very strict.",
+     "wrong": 1,
+     "answers": [
+      "boss"
+     ]
+    },
+    {
+     "sentence": "Thanks for the lovely poison!",
+     "wrong": 4,
+     "answers": [
+      "gift",
+      "present"
+     ]
+    },
+    {
+     "sentence": "He is very sensible, he cries at every film.",
+     "wrong": 3,
+     "answers": [
+      "sensitive"
+     ]
+    },
+    {
+     "sentence": "The children were very brave and sat quietly.",
+     "wrong": 4,
+     "answers": [
+      "good",
+      "well-behaved"
+     ]
+    },
+    {
+     "sentence": "I'm learning a new art of sport.",
+     "wrong": 4,
+     "answers": [
+      "kind",
+      "type"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Stimmt die Übersetzung?",
+   "instruction": "Passt die deutsche Bedeutung in Klammern zum Satz?",
+   "categories": [
+    "echte Bedeutung passt",
+    "falscher Freund"
+   ],
+   "items": [
+    {
+     "text": "I'm going to become a doctor. (werden)",
+     "cat": 0
+    },
+    {
+     "text": "I'll become a pizza. (bekommen)",
+     "cat": 1
+    },
+    {
+     "text": "The chef cooked a great meal. (Koch)",
+     "cat": 0
+    },
+    {
+     "text": "My chef is on holiday. (Chef)",
+     "cat": 1
+    },
+    {
+     "text": "She's a kind person. (nett)",
+     "cat": 0
+    },
+    {
+     "text": "What kind of music? (Kind)",
+     "cat": 1
+    },
+    {
+     "text": "He made a sensible decision. (vernünftig)",
+     "cat": 0
+    },
+    {
+     "text": "She's very sensible to noise. (empfindlich)",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Sätze mit False Friends",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I want to become a vet.",
+    "The chef made a delicious soup.",
+    "That was a very sensible idea.",
+    "She was very brave in the dark forest.",
+    "Eventually we found the way home."
+   ]
+  }
  ]
 }

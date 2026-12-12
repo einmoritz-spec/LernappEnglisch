@@ -488,5 +488,178 @@
     }
    ]
   }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Falsche Verbformen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Yesterday I goed to the cinema.",
+     "wrong": 2,
+     "answers": [
+      "went"
+     ]
+    },
+    {
+     "sentence": "She has wrote three letters today.",
+     "wrong": 2,
+     "answers": [
+      "written"
+     ]
+    },
+    {
+     "sentence": "We buyed a new car last week.",
+     "wrong": 1,
+     "answers": [
+      "bought"
+     ]
+    },
+    {
+     "sentence": "Have you ever ate sushi?",
+     "wrong": 3,
+     "answers": [
+      "eaten"
+     ]
+    },
+    {
+     "sentence": "He thinked about the problem.",
+     "wrong": 1,
+     "answers": [
+      "thought"
+     ]
+    },
+    {
+     "sentence": "They have went home already.",
+     "wrong": 2,
+     "answers": [
+      "gone"
+     ]
+    },
+    {
+     "sentence": "I catched the ball.",
+     "wrong": 1,
+     "answers": [
+      "caught"
+     ]
+    },
+    {
+     "sentence": "Last night I drinked a glass of milk.",
+     "wrong": 3,
+     "answers": [
+      "drank"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Verbformen verbinden",
+   "subtitle": "Verbformen verbinden",
+   "instruction": "Verbinde jedes Verb mit seinen Vergangenheitsformen.",
+   "pairs": [
+    {
+     "left": "go",
+     "right": "went – gone"
+    },
+    {
+     "left": "see",
+     "right": "saw – seen"
+    },
+    {
+     "left": "take",
+     "right": "took – taken"
+    },
+    {
+     "left": "write",
+     "right": "wrote – written"
+    },
+    {
+     "left": "buy",
+     "right": "bought – bought"
+    },
+    {
+     "left": "think",
+     "right": "thought – thought"
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wortstellung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I saw a great film yesterday.",
+    "She has never been to London.",
+    "We bought some bread at the bakery.",
+    "Have you finished your homework?",
+    "He took the bus to school.",
+    "They have already eaten lunch."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Welches Muster?",
+   "instruction": "Ordne jedes Verb nach seinem Formenmuster.",
+   "categories": [
+    "alle Formen gleich (cut – cut – cut)",
+    "zweite und dritte gleich (buy – bought – bought)",
+    "alle verschieden (go – went – gone)"
+   ],
+   "items": [
+    {
+     "text": "put",
+     "cat": 0
+    },
+    {
+     "text": "cut",
+     "cat": 0
+    },
+    {
+     "text": "let",
+     "cat": 0
+    },
+    {
+     "text": "hit",
+     "cat": 0
+    },
+    {
+     "text": "buy",
+     "cat": 1
+    },
+    {
+     "text": "bring",
+     "cat": 1
+    },
+    {
+     "text": "think",
+     "cat": 1
+    },
+    {
+     "text": "sleep",
+     "cat": 1
+    },
+    {
+     "text": "go",
+     "cat": 2
+    },
+    {
+     "text": "see",
+     "cat": 2
+    },
+    {
+     "text": "write",
+     "cat": 2
+    },
+    {
+     "text": "take",
+     "cat": 2
+    }
+   ]
+  }
  ]
 }
