@@ -230,7 +230,7 @@ textarea.field:focus{outline:none;border-color:var(--navy-700);background:#fff}
 .tf .opts{flex-shrink:0}
 
 /* Texte (Lesen/Hören) */
-.text-wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(340px,.85fr);gap:28px;align-items:start}
+.text-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(440px,.95fr);gap:28px;align-items:start}
 .reading{font-size:18px;line-height:1.75}
 .reading p{margin:0 0 1em}
 .text-side{min-width:0}
@@ -1046,3 +1046,7 @@ body.side-rail .sidebar-open{display:none !important}
 .tf .opt.bad{background:var(--bad);color:#fff}
 .tf .opt.bad span{text-decoration-color:rgba(255,255,255,.6)}
 @media (max-width:1180px){.rt{padding:9px 8px 12px;font-size:14.5px}.rt-prog{width:80px}}
+
+/* Lesetexte: Antworten in der Seitenspalte immer über die volle Breite */
+.text-side .mc-list.single .mc-q .opt{flex:1 1 100%}
+.text-side .mc-list.single .mc-q .opts:has(.opt[data-o="2"]:last-child) .opt:not(.long){flex:1 1 0;min-width:0}
