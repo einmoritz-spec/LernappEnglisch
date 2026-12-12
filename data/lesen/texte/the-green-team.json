@@ -1,0 +1,123 @@
+{
+ "title": "The Green Team at Our School",
+ "grade": 6,
+ "text": "Hi! My name is Jamal and I'm in Year 7 at Riverside School in Leeds. This year I joined the Green Team. We are twelve pupils and one teacher, Ms Okafor, and we meet every Tuesday at lunchtime. Our job is to make our school greener.\n\nIn September we looked at the bins in the canteen. People threw everything into one bin – paper, plastic bottles and old sandwiches. So we made three new bins with big, colourful signs: blue for paper, yellow for plastic and brown for food. Now we have much less rubbish, and the food waste goes to a farm near our school.\n\nIn October we had an \"Energy Week\". We made small posters that say \"Last one out? Lights off!\" and put them next to every classroom door. We also checked if computers were switched off after school. Ms Okafor says the school now uses about ten percent less electricity.\n\nMy favourite project was the swap shop in November. Pupils brought old books, games and clothes and swapped them for other things. I gave away three comics and got a skateboard! Nothing went in the bin.\n\nNext spring we want to plant a vegetable garden behind the sports hall. We also want more pupils to come to school by bike or on foot. Saving the planet is a big job, but every small step helps – and it's fun to do it together.",
+ "questions": [
+  {
+   "question": "When does the Green Team meet?",
+   "options": [
+    "Every Monday after school",
+    "Every Friday morning",
+    "Every Tuesday at lunchtime",
+    "Once a month"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What was the problem with the bins in the canteen?",
+   "options": [
+    "Everything went into one bin",
+    "There were no bins at all",
+    "The bins were too small",
+    "The bins were dirty"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What happens to the food waste now?",
+   "options": [
+    "It goes into the yellow bin",
+    "The pupils take it home",
+    "It is thrown into the river",
+    "It goes to a farm"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What did the posters in \"Energy Week\" say?",
+   "options": [
+    "Save water!",
+    "Last one out? Lights off!",
+    "Come by bike!",
+    "No plastic, please!"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did Jamal get at the swap shop?",
+   "options": [
+    "Three comics",
+    "A football",
+    "A skateboard",
+    "A computer game"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "There are twelve pupils in the Green Team.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The blue bin is for plastic.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The school now uses about ten percent less electricity.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Jamal's sister also goes to Riverside School.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "The vegetable garden is already finished.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Jamal thinks small steps can help the planet.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "What could your class do to make your school greener? Give two ideas.",
+   "sample": "We could put a box for old paper in every classroom and use both sides of the paper. We could also have a \"No-Car Day\" when everybody comes to school by bike, by bus or on foot."
+  },
+  {
+   "question": "Would you like to go to a swap shop? What would you bring?",
+   "sample": "Yes, I would like to go to a swap shop because I have lots of books I don't read anymore. I would bring two adventure books and a board game, and maybe I could get a new puzzle."
+  }
+ ]
+}

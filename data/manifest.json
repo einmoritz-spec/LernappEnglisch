@@ -1034,6 +1034,22 @@
        "n": 2
       },
       {
+       "id": "umwelt-alltag",
+       "title": "Umwelt & Nachhaltigkeit im Alltag",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/umwelt-alltag.json",
+       "n": 2
+      },
+      {
+       "id": "medien-alltag",
+       "title": "Handy, Computer & Fernsehen",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/medien-alltag.json",
+       "n": 2
+      },
+      {
        "id": "usa",
        "title": "Landeskunde USA",
        "grade": 7,
@@ -1660,6 +1676,14 @@
        "grade": 6,
        "type": "text",
        "file": "lesen/texte/the-new-neighbours.json",
+       "n": 2
+      },
+      {
+       "id": "the-green-team",
+       "title": "The Green Team at Our School",
+       "grade": 6,
+       "type": "text",
+       "file": "lesen/texte/the-green-team.json",
        "n": 2
       },
       {
@@ -2384,6 +2408,15 @@
        "format": "dialog",
        "grade": 6,
        "file": "hoeren/dialoge/im-restaurant.json",
+       "n": 1
+      },
+      {
+       "id": "am-bahnhof",
+       "title": "Am Bahnhof: eine Fahrkarte kaufen",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 6,
+       "file": "hoeren/dialoge/am-bahnhof.json",
        "n": 1
       },
       {

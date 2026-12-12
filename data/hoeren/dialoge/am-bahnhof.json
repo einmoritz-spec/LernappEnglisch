@@ -1,0 +1,104 @@
+{
+ "title": "Am Bahnhof: eine Fahrkarte kaufen",
+ "type": "dialog",
+ "grade": 6,
+ "sets": [
+  {
+   "title": "Am Bahnhof: eine Fahrkarte kaufen",
+   "situation": "Du bist mit deiner Austauschfamilie in Manchester und möchtest allein mit dem Zug nach Liverpool fahren. Du kaufst am Schalter eine Fahrkarte.",
+   "lines": [
+    {
+     "who": "Ticket officer",
+     "text": "Hello! Where would you like to go?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "A ticket to Liverpool, please.",
+      "I go to Liverpool.",
+      "Liverpool, give me."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Ticket officer",
+     "text": "Single or return?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Return, please. I'm coming back this evening.",
+      "Return, please. I came back this evening.",
+      "Yes, please."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Ticket officer",
+     "text": "Are you under sixteen?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, I'm twelve.",
+      "Yes, I have twelve years.",
+      "Yes, I am twelve years."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Ticket officer",
+     "text": "Then that's a child ticket. That's eight pounds fifty."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Can I pay by card, please?",
+      "Can I pay per card, please?",
+      "Can I pay over card, please?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Ticket officer",
+     "text": "Of course. Here's your ticket."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Which platform does the train leave from?",
+      "Where does the train go off?",
+      "Which platform leaves the train?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Ticket officer",
+     "text": "Platform four. The next train is at 10:15."
+    },
+    {
+     "who": "you",
+     "options": [
+      "How long does the journey take?",
+      "How long takes the journey?",
+      "How long is the journey taking?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Ticket officer",
+     "text": "About fifty minutes. Have a good trip!"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you, goodbye!",
+      "Thank you, you too!",
+      "Bye, see you later!"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}
