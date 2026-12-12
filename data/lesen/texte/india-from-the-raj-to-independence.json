@@ -1,0 +1,123 @@
+{
+ "title": "India – From the Raj to Independence",
+ "grade": 11,
+ "text": "At midnight on 15 August 1947, Jawaharlal Nehru, soon to be India's first Prime Minister, spoke to the Constituent Assembly in Delhi. \"At the stroke of the midnight hour,\" he said, \"when the world sleeps, India will awake to life and freedom.\" After almost two hundred years of British rule, India was independent. But the moment of triumph was also the beginning of a tragedy.\n\nBritish influence in India began not with soldiers of the Crown but with a trading company. The East India Company arrived around 1600 to buy spices, cotton and tea. After winning the Battle of Plassey in 1757, it gradually took control of large parts of the subcontinent, with its own army and tax system. After a large-scale uprising in 1857, which the British called the \"Indian Mutiny\" and many Indians call the \"First War of Independence\", the British government took over direct control. The period that followed, until 1947, is known as the British Raj.\n\nThe Raj brought railways, a postal system and English-language universities, and the British liked to present their rule as a civilising mission. Indian historians, however, point out that the colony was run mainly in Britain's interest. Local industries such as cotton weaving were destroyed by cheap British imports, taxes were high, and millions of people died in famines that colonial policies made worse.\n\nIn the twentieth century, the independence movement grew stronger. Its most famous leader, Mahatma Gandhi, developed a strategy of non-violent resistance. In 1930 he led the Salt March, walking almost 400 kilometres to the sea to make salt himself and break the British salt monopoly. Tens of thousands followed his example and were arrested. After the Second World War, Britain was exhausted and could no longer hold on to its empire.\n\nIndependence, however, came with partition. The subcontinent was divided into a mainly Hindu India and a mainly Muslim Pakistan. The borders were drawn in a hurry, and millions of people found themselves on the \"wrong\" side. In one of the largest migrations in history, an estimated 10 to 20 million people fled, and between several hundred thousand and two million were killed in violence between religious groups.\n\nThe legacy of British rule is still visible today. India is the world's largest democracy and a member of the Commonwealth. English remains an official language alongside Hindi and is the language of higher education, business and the courts – and a key reason why Indian professionals are so successful on the global job market. At the same time, debates about the colonial past continue, for example about artefacts in British museums and about whether Britain should apologise for crimes committed under its rule.",
+ "questions": [
+  {
+   "question": "How did British influence in India begin?",
+   "options": [
+    "With a war against the Mughal emperor",
+    "With British missionaries",
+    "With a trading company",
+    "With a royal marriage"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why do many Indians call the events of 1857 the \"First War of Independence\"?",
+   "options": [
+    "Because they see it as a fight against foreign rule",
+    "Because India became independent in 1857",
+    "Because it was the first war in India",
+    "Because the British won it"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What did Gandhi want to achieve with the Salt March?",
+   "options": [
+    "To open a salt factory",
+    "To reach the sea for a holiday",
+    "To support the British economy",
+    "To break the British salt monopoly through non-violent protest"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What happened during partition?",
+   "options": [
+    "India and Pakistan became one country",
+    "Millions fled and many were killed in religious violence",
+    "The British returned to India",
+    "Nehru resigned"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which part of the British legacy is described as an advantage on the global job market?",
+   "options": [
+    "The railway system",
+    "Membership in the Commonwealth",
+    "The English language",
+    "The postal system"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Nehru gave his famous speech at midnight on 15 August 1947.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The East India Company arrived around 1600.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "According to Indian historians, the colony was run mainly in India's interest.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Gandhi walked almost 400 kilometres during the Salt March.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Gandhi was killed in 1948.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Hindi is the only official language of India today.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain why the moment of independence was \"also the beginning of a tragedy\".",
+   "sample": "Independence was combined with partition. Because the borders between India and Pakistan were drawn very quickly, millions of Hindus, Muslims and Sikhs suddenly lived on the \"wrong\" side. Many had to flee, and violence between religious groups killed hundreds of thousands of people."
+  },
+  {
+   "question": "\"Britain should apologise for its colonial past.\" Discuss this demand.",
+   "sample": "Supporters argue that an official apology would recognise the suffering caused by famines, violence and economic exploitation and could improve relations between the two countries. Opponents say that today's generation cannot be responsible for the past and that an apology without concrete action is only symbolic. In my view, an apology together with steps such as returning looted artefacts would be an honest way of dealing with history."
+  }
+ ]
+}

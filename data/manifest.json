@@ -1354,6 +1354,14 @@
        "n": 2
       },
       {
+       "id": "world-of-work",
+       "title": "The World of Work",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/world-of-work.json",
+       "n": 2
+      },
+      {
        "id": "challenges-of-our-time",
        "title": "Challenges of Our Time",
        "grade": 12,
@@ -1383,6 +1391,14 @@
        "grade": 12,
        "type": "vocab",
        "file": "wortschatz/themen/stadt-land.json",
+       "n": 2
+      },
+      {
+       "id": "utopia-dystopia",
+       "title": "Utopia & Dystopia",
+       "grade": 12,
+       "type": "vocab",
+       "file": "wortschatz/themen/utopia-dystopia.json",
        "n": 2
       }
      ]
@@ -2007,6 +2023,22 @@
        "n": 2
       },
       {
+       "id": "will-a-robot-take-my-job",
+       "title": "Will a Robot Take My Job?",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/will-a-robot-take-my-job.json",
+       "n": 2
+      },
+      {
+       "id": "india-from-the-raj-to-independence",
+       "title": "India – From the Raj to Independence",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/india-from-the-raj-to-independence.json",
+       "n": 2
+      },
+      {
        "id": "conformity-and-rebellion-the-uniform",
        "title": "Conformity and Rebellion: The Uniform",
        "grade": 12,
@@ -2060,6 +2092,14 @@
        "grade": 12,
        "type": "text",
        "file": "lesen/texte/designer-babies-should-we-edit-our-genes.json",
+       "n": 2
+      },
+      {
+       "id": "brave-new-worlds",
+       "title": "Brave New Worlds – Why We Love Dystopias",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/brave-new-worlds.json",
        "n": 2
       }
      ]

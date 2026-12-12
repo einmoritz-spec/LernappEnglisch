@@ -1,0 +1,123 @@
+{
+ "title": "Will a Robot Take My Job?",
+ "grade": 11,
+ "text": "Ten years ago, the question sounded like science fiction. Today, many students ask it seriously when they think about their future careers. Machines have been replacing human work since the Industrial Revolution, but artificial intelligence is different: for the first time, technology is not only taking over physical tasks, but also tasks that require language, analysis and even creativity.\n\nIn 2013, two researchers at the University of Oxford, Carl Benedikt Frey and Michael Osborne, published a study that made headlines around the world. They estimated that 47 percent of jobs in the USA were at high risk of being automated within the next two decades. The study was widely criticised – many economists pointed out that machines usually take over individual tasks rather than entire jobs. Still, it started a debate that has become more urgent since AI tools like ChatGPT entered everyday life.\n\nSo who is most affected? For a long time it was assumed that automation would mainly hit low-skilled workers in factories and warehouses. Generative AI has changed that picture. Translators, copywriters, customer service agents and junior programmers now compete with software that works around the clock and does not ask for a salary. At the same time, jobs that require manual skill in unpredictable environments – plumbers, nurses, carers – are much harder to automate than many office jobs.\n\nHistory suggests that technology also creates work. When cash machines spread in the 1970s and 1980s, many people expected bank clerks to disappear. Instead, banks opened more branches, and clerks spent more time advising customers. Reports by the World Economic Forum predict that by 2030 more jobs will be created than lost through new technologies – in areas such as data analysis, renewable energy, health care and education. The problem is that the new jobs are often not in the same places, and not for the same people, as the old ones.\n\nThis is why experts stress the importance of lifelong learning. Skills that machines find difficult – critical thinking, creativity, empathy and the ability to work in teams – are becoming more valuable. Some governments are experimenting with training programmes for workers who lose their jobs, and a few economists even argue for a universal basic income.\n\nPerhaps the better question is not \"Will a robot take my job?\" but \"How will my job change – and how can I make sure I change with it?\"",
+ "questions": [
+  {
+   "question": "What makes artificial intelligence different from earlier technologies, according to the text?",
+   "options": [
+    "It is cheaper than machines",
+    "It only replaces factory work",
+    "It can also do tasks involving language, analysis and creativity",
+    "It cannot be used in offices"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What was the main criticism of the 2013 Oxford study?",
+   "options": [
+    "Machines usually take over tasks rather than whole jobs",
+    "The researchers were not economists",
+    "It only looked at Europe",
+    "It said that no jobs were at risk"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Which jobs are described as hard to automate?",
+   "options": [
+    "Translators and copywriters",
+    "Customer service agents",
+    "Junior programmers",
+    "Jobs that need manual skill in unpredictable environments"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What does the example of cash machines show?",
+   "options": [
+    "Banks closed many branches",
+    "Technology can change jobs instead of destroying them",
+    "Bank clerks lost their jobs",
+    "Cash machines were a failure"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What problem does the text mention about the new jobs created by technology?",
+   "options": [
+    "They are badly paid",
+    "There are too few of them",
+    "They are often not in the same places or for the same people",
+    "They all require a university degree"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The Oxford study estimated that 47 percent of US jobs were at high risk.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Generative AI mainly affects factory workers.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Nurses are easier to replace than many office workers.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The World Economic Forum expects more jobs to be created than lost by 2030.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Germany has already introduced a universal basic income.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Empathy and teamwork are becoming more valuable skills.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Analyse how the author structures the argument of the article.",
+   "sample": "The author starts with a question that many students ask, then presents a famous study and its criticism. After that he contrasts the jobs that are most and least at risk and uses a historical example to show that technology also creates jobs. The text ends by reframing the original question, which leads the reader to a more constructive view."
+  },
+  {
+   "question": "\"Lifelong learning is the answer to automation.\" Comment on this statement.",
+   "sample": "Lifelong learning is certainly an important part of the answer, because workers who keep their skills up to date can move into new roles. However, it cannot solve everything: not everybody has the time or money to retrain, and some regions may lose whole industries. That is why companies and governments also have to take responsibility, for example by paying for training and supporting people in the transition."
+  }
+ ]
+}

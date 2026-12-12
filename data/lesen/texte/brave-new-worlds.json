@@ -1,0 +1,123 @@
+{
+ "title": "Brave New Worlds – Why We Love Dystopias",
+ "grade": 12,
+ "text": "In 1516 the English statesman Thomas More published a short book about an imaginary island where there was no private property, everybody worked only six hours a day and all religions were tolerated. He called the island \"Utopia\" – a clever pun, since the Greek words can mean both \"good place\" and \"no place\". Since then, the word has stood for the dream of a perfect society. Yet in the last hundred years, readers have shown a far greater appetite for its dark twin: the dystopia.\n\nThe two most influential dystopias of the twentieth century were written by Englishmen. In Aldous Huxley's \"Brave New World\" (1932), people are produced in laboratories, sorted into castes and kept happy with consumer goods, entertainment and a drug called soma. Nobody is forced to obey – they simply no longer want anything else. George Orwell's \"Nineteen Eighty-Four\" (1949) paints the opposite picture: a totalitarian state that controls its citizens through constant surveillance, fear and propaganda, summed up in the slogan \"Big Brother is watching you\".\n\nLater dystopias took up new fears. Margaret Atwood's \"The Handmaid's Tale\" (1985) imagines an America in which women have lost all rights. Suzanne Collins's \"The Hunger Games\" (2008) shows a society where poor districts have to send teenagers to fight to the death on live television. Series such as \"Black Mirror\" explore how everyday technology – social media ratings, smart devices, AI – could turn against us.\n\nWhy are these stories so popular, especially with young readers? One reason is that they take our present and push it a little further. A dystopia is less a prediction than a warning: it asks \"What if this continues?\" When readers recognise surveillance cameras, fake news or growing inequality in a fictional world, they start to look at their own world more critically. Another reason is the protagonist: often a young person who begins to see through the system and decides to resist. Their struggle for freedom and identity mirrors the experience of growing up.\n\nSome critics argue that the flood of dystopias also has a downside. If every vision of the future is a nightmare, it may become harder to imagine – and work for – a better one. That is why a new genre, sometimes called \"hopepunk\" or \"solarpunk\", has emerged, telling stories of communities that solve problems such as climate change together.\n\nPerhaps we need both: dystopias to warn us, and utopias to remind us what we are fighting for.",
+ "questions": [
+  {
+   "question": "What is the pun in the word \"Utopia\"?",
+   "options": [
+    "It sounds like the name of a real island",
+    "It can mean both \"good place\" and \"no place\"",
+    "It is More's family name",
+    "It means \"dark place\" in Greek"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How are people controlled in \"Brave New World\"?",
+   "options": [
+    "Through fear and constant surveillance",
+    "Through war",
+    "Through religion",
+    "Through pleasure, consumer goods and a drug"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What do \"Nineteen Eighty-Four\" and \"Brave New World\" have in common?",
+   "options": [
+    "Both are influential dystopias by English authors",
+    "Both were written after 1950",
+    "Both show a society without technology",
+    "Both end with a successful rebellion"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "According to the text, what is a dystopia \"less\" than \"more\"?",
+   "options": [
+    "Less entertainment than education",
+    "Less fiction than history",
+    "Less a prediction than a warning",
+    "Less a novel than a film"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why have genres like \"solarpunk\" emerged?",
+   "options": [
+    "To make dystopias more frightening",
+    "To tell stories of people solving problems together",
+    "To replace science fiction",
+    "Because dystopias are no longer popular"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Thomas More's Utopia is an island without private property.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "In \"Brave New World\", citizens are forced to obey through violence.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "\"The Hunger Games\" was published before \"The Handmaid's Tale\".",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "\"Black Mirror\" deals with the dangers of everyday technology.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "George Orwell also wrote \"Animal Farm\".",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Some critics think too many dystopias make it harder to imagine a better future.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Compare the methods of control in \"Brave New World\" and \"Nineteen Eighty-Four\".",
+   "sample": "In \"Brave New World\" the state controls people through pleasure: they are conditioned from birth, kept busy with consumption and calmed with a drug, so they do not want to rebel. In \"Nineteen Eighty-Four\" control is based on pain and fear – surveillance, propaganda and punishment. Huxley shows a soft, seductive form of control, Orwell a brutal one."
+  },
+  {
+   "question": "Which aspect of today's world could be the starting point for a new dystopia? Explain your choice.",
+   "sample": "A new dystopia could start from AI-generated content. If it becomes impossible to tell real videos from fake ones, a government or company could control what people believe simply by flooding the internet with convincing lies. The story could follow a young journalist who tries to find out what is still true."
+  }
+ ]
+}
