@@ -5,7 +5,7 @@
  "grade": 5,
  "sets": [
   {
-   "title": "Freizeit & Hobbys",
+   "title": "Grundlagen",
    "items": [
     {
      "task": "Meine Schwester spielt gern Gitarre.",
@@ -39,6 +39,110 @@
       "she enjoys relaxing in the garden",
       "she loves relaxing in the garden",
       "she loves to relax in the garden"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Am Wochenende",
+   "items": [
+    {
+     "task": "Am Samstag gehen wir oft ins Kino.",
+     "answers": [
+      "On Saturdays we often go to the cinema",
+      "We often go to the cinema on Saturday",
+      "We often go to the cinema on Saturdays",
+      "On Saturday we often go to the cinema",
+      "We often go to the movies on Saturdays"
+     ]
+    },
+    {
+     "task": "Mein Bruder liest gern Comics.",
+     "answers": [
+      "My brother likes reading comics",
+      "My brother likes to read comics",
+      "My brother enjoys reading comics",
+      "My brother loves reading comics"
+     ]
+    },
+    {
+     "task": "Ich treffe mich nachmittags mit Freunden.",
+     "answers": [
+      "I meet my friends in the afternoon",
+      "I meet friends in the afternoon",
+      "I meet up with friends in the afternoon",
+      "I meet up with my friends in the afternoon",
+      "In the afternoon I meet my friends",
+      "In the afternoon I meet friends"
+     ]
+    },
+    {
+     "task": "Sie tanzt nicht gern.",
+     "answers": [
+      "She doesn't like dancing",
+      "She does not like dancing",
+      "She doesn't like to dance",
+      "She does not like to dance"
+     ]
+    },
+    {
+     "task": "Wir fahren jeden Sommer Fahrrad am See.",
+     "answers": [
+      "We ride our bikes at the lake every summer",
+      "Every summer we ride our bikes at the lake",
+      "We go cycling at the lake every summer",
+      "Every summer we go cycling at the lake",
+      "We ride bikes at the lake every summer",
+      "We cycle at the lake every summer"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sport und Verein",
+   "items": [
+    {
+     "task": "Ich bin in einem Schwimmverein.",
+     "answers": [
+      "I'm in a swimming club",
+      "I am in a swimming club",
+      "I'm a member of a swimming club",
+      "I am a member of a swimming club"
+     ]
+    },
+    {
+     "task": "Wir trainieren zweimal pro Woche.",
+     "answers": [
+      "We train twice a week",
+      "We practise twice a week",
+      "We practice twice a week"
+     ]
+    },
+    {
+     "task": "Er ist der beste Spieler in unserer Mannschaft.",
+     "answers": [
+      "He is the best player in our team",
+      "He's the best player in our team",
+      "He is the best player on our team"
+     ]
+    },
+    {
+     "task": "Hast du Lust, Tennis zu spielen?",
+     "answers": [
+      "Do you want to play tennis?",
+      "Would you like to play tennis?",
+      "Do you feel like playing tennis?",
+      "Do you fancy playing tennis?"
+     ]
+    },
+    {
+     "task": "Am Sonntag haben wir ein wichtiges Spiel.",
+     "answers": [
+      "On Sunday we have an important match",
+      "We have an important match on Sunday",
+      "We have an important game on Sunday",
+      "On Sunday we have an important game",
+      "We've got an important match on Sunday"
      ]
     }
    ]

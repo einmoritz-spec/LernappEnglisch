@@ -14,15 +14,16 @@ export function free(set, ctx){
         const inp = row.querySelector('input');
         const ok = same(inp.value, set.items[i].answers);
         inp.classList.toggle('ok', ok); inp.classList.toggle('bad', !ok);
+        row.classList.toggle('ok', ok); row.classList.toggle('bad', !ok && !!inp.value.trim());
         row.querySelector('.sol').hidden = true;
         if(ok) c++;
       });
       return { correct: c, total: set.items.length };
     },
     solve(){ card.body.querySelectorAll('.free').forEach(row => { if(!row.querySelector('input').classList.contains('ok')) row.querySelector('.sol').hidden = false; }); },
-    reset(){ card.body.querySelectorAll('.free').forEach(row => { const i = row.querySelector('input'); i.value = ''; i.className = 'blank wide'; row.querySelector('.sol').hidden = true; }); }
+    reset(){ card.body.querySelectorAll('.free').forEach(row => { const i = row.querySelector('input'); i.value = ''; i.className = 'blank wide'; row.classList.remove('ok', 'bad'); row.querySelector('.sol').hidden = true; }); }
   });
-  card.body.innerHTML = set.items.map((it, i) => {
+  card.body.innerHTML = `<div class="free-list${set.items.some(it => String(it.task).length > 70) ? ' long' : ''}">` + set.items.map((it, i) => {
     let task;
     if(it.sentence){
       // Wortfamilien: Stammwort + Satz mit Lücke
@@ -38,10 +39,10 @@ export function free(set, ctx){
     }
     const sol = String(it.answers[0]);
     const pretty = sol.charAt(0).toUpperCase() + sol.slice(1);
-    return `<div class="free"><p class="task">${i + 1}. ${task}</p>
+    return `<div class="free"><p class="task"><span class="qn">${i + 1}</span><span>${task}</span></p>
       <input class="blank wide" autocomplete="off" autocapitalize="off" spellcheck="false">
       <div class="sol" hidden>→ ${esc(pretty)}</div></div>`;
-  }).join('');
+  }).join('') + '</div>';
   return card.el;
 }
 

@@ -5,7 +5,7 @@
  "grade": 8,
  "sets": [
   {
-   "title": "Indirekte Rede",
+   "title": "Grundlagen",
    "items": [
     {
      "task": "Sie sagte, sie sei müde.",
@@ -79,6 +79,109 @@
       "she told me that she had lost her phone",
       "she told us she had lost her phone",
       "she said she had lost her mobile"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Aussagen wiedergeben",
+   "items": [
+    {
+     "task": "Er sagte, er sei krank.",
+     "answers": [
+      "He said he was ill",
+      "He said that he was ill",
+      "He said he was sick",
+      "He said that he was sick"
+     ]
+    },
+    {
+     "task": "Sie sagte, sie habe keine Zeit.",
+     "answers": [
+      "She said she had no time",
+      "She said that she had no time",
+      "She said she didn't have time",
+      "She said she didn't have any time",
+      "She said that she didn't have time"
+     ]
+    },
+    {
+     "task": "Tom sagte, er werde morgen kommen.",
+     "answers": [
+      "Tom said he would come the next day",
+      "Tom said that he would come the next day",
+      "Tom said he would come the following day",
+      "Tom said he'd come the next day"
+     ]
+    },
+    {
+     "task": "Meine Freundin erzählte mir, sie sei umgezogen.",
+     "answers": [
+      "My friend told me she had moved",
+      "My friend told me that she had moved",
+      "My girlfriend told me she had moved",
+      "My friend told me she'd moved",
+      "My friend told me she had moved house"
+     ]
+    },
+    {
+     "task": "Der Arzt sagte, ich müsse mich ausruhen.",
+     "answers": [
+      "The doctor said I had to rest",
+      "The doctor said that I had to rest",
+      "The doctor said I must rest",
+      "The doctor said I needed to rest",
+      "The doctor told me I had to rest"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fragen und Bitten",
+   "items": [
+    {
+     "task": "Sie fragte, ob ich Hunger habe.",
+     "answers": [
+      "She asked if I was hungry",
+      "She asked whether I was hungry",
+      "She asked me if I was hungry",
+      "She asked me whether I was hungry"
+     ]
+    },
+    {
+     "task": "Er wollte wissen, wann der Zug abfährt.",
+     "answers": [
+      "He wanted to know when the train left",
+      "He wanted to know when the train was leaving",
+      "He wanted to know when the train would leave",
+      "He wanted to know what time the train left"
+     ]
+    },
+    {
+     "task": "Die Lehrerin fragte uns, was wir gemacht hätten.",
+     "answers": [
+      "The teacher asked us what we had done",
+      "The teacher asked us what we'd done",
+      "The teacher asked what we had done"
+     ]
+    },
+    {
+     "task": "Mein Vater bat mich, den Müll rauszubringen.",
+     "answers": [
+      "My dad asked me to take out the rubbish",
+      "My father asked me to take out the rubbish",
+      "My dad asked me to take the rubbish out",
+      "My father asked me to take the rubbish out",
+      "My dad asked me to take out the trash"
+     ]
+    },
+    {
+     "task": "Sie sagte mir, ich solle nicht so laut sein.",
+     "answers": [
+      "She told me not to be so loud",
+      "She told me not to be so noisy",
+      "She told me I shouldn't be so loud",
+      "She said I shouldn't be so loud"
      ]
     }
    ]

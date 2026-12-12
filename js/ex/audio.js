@@ -56,12 +56,13 @@ export function dictation(set, ctx){
 export function minpairs(set, ctx){
   const done = new Set();
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor });
-  card.body.innerHTML = set.pairs.map((p, i) => `
+  card.body.innerHTML = `<div class="pairs">${set.pairs.map((p, i) => `
     <div class="pair" data-i="${i}">
-      <span class="word"><button class="icon-btn" data-say="${esc(p.a)}">${icon('speaker')}</button><b>${esc(p.a)}</b><small>${esc(p.ade)}</small></span>
-      <span class="word"><button class="icon-btn" data-say="${esc(p.b)}">${icon('speaker')}</button><b>${esc(p.b)}</b><small>${esc(p.bde)}</small></span>
-      <span class="quiz"><button class="btn small" data-test>Hörtest</button></span>
-    </div>`).join('');
+      <span class="word" data-say="${esc(p.a)}"><span class="say-b">${icon('speaker')}</span><b>${esc(p.a)}</b><small>${esc(p.ade)}</small></span>
+      <span class="vs">vs.</span>
+      <span class="word" data-say="${esc(p.b)}"><span class="say-b">${icon('speaker')}</span><b>${esc(p.b)}</b><small>${esc(p.bde)}</small></span>
+      <span class="quiz"><button class="btn small ghost" data-test>${icon('speaker')} Hörtest</button></span>
+    </div>`).join('')}</div><p class="mp-count">0 / ${set.pairs.length} Paare erkannt</p>`;
   card.body.addEventListener('click', e => {
     const s = e.target.closest('[data-say]');
     if(s){ tts.speak(s.dataset.say, 0.8); return; }
@@ -79,8 +80,8 @@ export function minpairs(set, ctx){
     if(g){
       const ok = g.dataset.g === row.dataset.pick;
       g.classList.add(ok ? 'ok' : 'bad');
-      if(ok){ done.add(+row.dataset.i); if(done.size === set.pairs.length){ card.result(done.size, set.pairs.length); toast('Alle Paare richtig erkannt!'); } }
-      setTimeout(() => { row.querySelector('.quiz').innerHTML = '<button class="btn small" data-test>Hörtest</button>'; }, ok ? 700 : 1200);
+      if(ok){ done.add(+row.dataset.i); row.classList.add('won'); card.body.querySelector('.mp-count').textContent = `${done.size} / ${set.pairs.length} Paare erkannt`; if(done.size === set.pairs.length){ card.result(done.size, set.pairs.length); toast('Alle Paare richtig erkannt!'); } }
+      setTimeout(() => { row.querySelector('.quiz').innerHTML = `<button class="btn small ghost" data-test>${icon('speaker')} ${row.classList.contains('won') ? 'Nochmal testen' : 'Hörtest'}</button>`; }, ok ? 700 : 1200);
     }
   });
   return card.el;

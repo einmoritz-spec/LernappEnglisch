@@ -4,7 +4,7 @@
  "grade": 12,
  "sets": [
   {
-   "title": "Wissenschaft und Ethik",
+   "title": "Gemischt",
    "items": [
     {
      "text": "Scientists have developed a technique that allows them to edit genes."
@@ -23,6 +23,52 @@
     },
     {
      "text": "Despite the risks involved, many researchers remain optimistic."
+    }
+   ]
+  },
+  {
+   "title": "Klima und Umwelt",
+   "items": [
+    {
+     "text": "Rising sea levels threaten millions of people in coastal regions."
+    },
+    {
+     "text": "Renewable energy now accounts for a growing share of electricity."
+    },
+    {
+     "text": "The loss of biodiversity is accelerating at an alarming rate."
+    },
+    {
+     "text": "Scientists warn that the window for action is closing."
+    },
+    {
+     "text": "Some countries have committed to becoming carbon neutral by 2050."
+    },
+    {
+     "text": "Individual choices matter, but systemic change is essential."
+    }
+   ]
+  },
+  {
+   "title": "Technik und Ethik",
+   "items": [
+    {
+     "text": "Artificial intelligence raises difficult questions about responsibility."
+    },
+    {
+     "text": "Who should be held accountable if a self-driving car causes an accident?"
+    },
+    {
+     "text": "Personal data has become one of the most valuable resources."
+    },
+    {
+     "text": "Critics fear that surveillance technology could be misused."
+    },
+    {
+     "text": "The development of vaccines was accelerated by international cooperation."
+    },
+    {
+     "text": "Technological progress does not automatically lead to social progress."
     }
    ]
   }

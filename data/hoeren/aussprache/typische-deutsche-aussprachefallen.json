@@ -1,19 +1,101 @@
 {
-  "title": "Typische deutsche Aussprachefallen",
-  "type": "minpairs",
-  "instruction": "Diese Laute (th, v/w, s/th) bereiten deutschen Lernenden besonders oft Schwierigkeiten.",
-  "sets": [
+ "title": "Typische deutsche Aussprachefallen",
+ "type": "minpairs",
+ "instruction": "Diese Laute (th, v/w, s/th) bereiten deutschen Lernenden besonders oft Schwierigkeiten.",
+ "sets": [
+  {
+   "title": "th, w und v",
+   "pairs": [
     {
-      "title": "Typische deutsche Aussprachefallen",
-      "pairs": [
-        {"a": "think", "ade": "denken", "b": "sink", "bde": "sinken/Spüle"},
-        {"a": "three", "ade": "drei", "b": "tree", "bde": "Baum"},
-        {"a": "wet", "ade": "nass", "b": "vet", "bde": "Tierarzt"},
-        {"a": "west", "ade": "Westen", "b": "vest", "bde": "Weste"},
-        {"a": "berry", "ade": "Beere", "b": "very", "bde": "sehr"},
-        {"a": "worse", "ade": "schlimmer", "b": "verse", "bde": "Vers"},
-        {"a": "bath", "ade": "Bad", "b": "bass", "bde": "Bass"}
-      ]
+     "a": "think",
+     "ade": "denken",
+     "b": "sink",
+     "bde": "sinken/Spüle"
+    },
+    {
+     "a": "three",
+     "ade": "drei",
+     "b": "tree",
+     "bde": "Baum"
+    },
+    {
+     "a": "wet",
+     "ade": "nass",
+     "b": "vet",
+     "bde": "Tierarzt"
+    },
+    {
+     "a": "west",
+     "ade": "Westen",
+     "b": "vest",
+     "bde": "Weste"
+    },
+    {
+     "a": "berry",
+     "ade": "Beere",
+     "b": "very",
+     "bde": "sehr"
+    },
+    {
+     "a": "worse",
+     "ade": "schlimmer",
+     "b": "verse",
+     "bde": "Vers"
+    },
+    {
+     "a": "bath",
+     "ade": "Bad",
+     "b": "bass",
+     "bde": "Bass"
     }
-  ]
+   ]
+  },
+  {
+   "title": "th, w, v – weitere Paare",
+   "pairs": [
+    {
+     "a": "thin",
+     "ade": "dünn",
+     "b": "sin",
+     "bde": "Sünde"
+    },
+    {
+     "a": "thank",
+     "ade": "danken",
+     "b": "sank",
+     "bde": "sank"
+    },
+    {
+     "a": "mouth",
+     "ade": "Mund",
+     "b": "mouse",
+     "bde": "Maus"
+    },
+    {
+     "a": "wine",
+     "ade": "Wein",
+     "b": "vine",
+     "bde": "Weinrebe"
+    },
+    {
+     "a": "while",
+     "ade": "während",
+     "b": "vile",
+     "bde": "abscheulich"
+    },
+    {
+     "a": "three",
+     "ade": "drei",
+     "b": "free",
+     "bde": "frei"
+    },
+    {
+     "a": "thought",
+     "ade": "Gedanke",
+     "b": "fought",
+     "bde": "kämpfte"
+    }
+   ]
+  }
+ ]
 }

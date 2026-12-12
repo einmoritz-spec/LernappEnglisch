@@ -4,7 +4,7 @@
  "instruction": "Achte besonders auf das -s am Verb, das im gesprochenen Deutsch keine Entsprechung hat und deshalb leicht vergessen wird.",
  "sets": [
   {
-   "title": "3. Person Singular — das kleine -s",
+   "title": "Alltag",
    "items": [
     {
      "text": "My sister works in a hospital every weekend."
@@ -23,6 +23,52 @@
     },
     {
      "text": "Nobody knows the answer to this question."
+    }
+   ]
+  },
+  {
+   "title": "Familie",
+   "items": [
+    {
+     "text": "My brother plays the drums in a band."
+    },
+    {
+     "text": "Our cat sleeps on my bed every night."
+    },
+    {
+     "text": "Grandma lives in a small house near the sea."
+    },
+    {
+     "text": "Dad never drinks coffee after six o'clock."
+    },
+    {
+     "text": "My aunt teaches English at a primary school."
+    },
+    {
+     "text": "Our dog barks when somebody rings the bell."
+    }
+   ]
+  },
+  {
+   "title": "Fragen und Verneinung",
+   "items": [
+    {
+     "text": "Does your sister like chocolate?"
+    },
+    {
+     "text": "He doesn't go to school on Saturdays."
+    },
+    {
+     "text": "What time does the film start?"
+    },
+    {
+     "text": "She doesn't want to come with us."
+    },
+    {
+     "text": "Where does your best friend live?"
+    },
+    {
+     "text": "It doesn't matter if you are late."
     }
    ]
   }

@@ -2664,7 +2664,7 @@
        "format": "dictation",
        "file": "hoeren/diktat/3-person-singular-das-kleine-s.json",
        "grade": 5,
-       "n": 1
+       "n": 3
       },
       {
        "id": "praesens-present-perfect-kontraktionen",
@@ -2673,7 +2673,7 @@
        "format": "dictation",
        "file": "hoeren/diktat/praesens-present-perfect-kontraktionen.json",
        "grade": 6,
-       "n": 1
+       "n": 3
       },
       {
        "id": "praepositionen-modalverben-signalwoerter",
@@ -2682,7 +2682,7 @@
        "format": "dictation",
        "file": "hoeren/diktat/praepositionen-modalverben-signalwoerter.json",
        "grade": 6,
-       "n": 1
+       "n": 3
       },
       {
        "id": "simple-past-unregelmaessig",
@@ -2691,7 +2691,7 @@
        "format": "dictation",
        "file": "hoeren/diktat/simple-past-unregelmaessig.json",
        "grade": 7,
-       "n": 1
+       "n": 3
       },
       {
        "id": "linking-words-kommas",
@@ -2700,7 +2700,7 @@
        "format": "dictation",
        "file": "hoeren/diktat/linking-words-kommas.json",
        "grade": 8,
-       "n": 1
+       "n": 3
       },
       {
        "id": "diktat-relativsaetze-conditionals",
@@ -2709,7 +2709,7 @@
        "format": "dictation",
        "file": "hoeren/diktat/diktat-relativsaetze-conditionals.json",
        "grade": 9,
-       "n": 1
+       "n": 3
       },
       {
        "id": "nachrichten-diktat",
@@ -2718,7 +2718,7 @@
        "format": "dictation",
        "file": "hoeren/diktat/nachrichten-diktat.json",
        "grade": 10,
-       "n": 1
+       "n": 3
       },
       {
        "id": "diktat-oberstufe-gesellschaft",
@@ -2727,7 +2727,7 @@
        "format": "dictation",
        "file": "hoeren/diktat/diktat-oberstufe-gesellschaft.json",
        "grade": 11,
-       "n": 1
+       "n": 3
       },
       {
        "id": "diktat-oberstufe-wissenschaft",
@@ -2736,7 +2736,7 @@
        "format": "dictation",
        "file": "hoeren/diktat/diktat-oberstufe-wissenschaft.json",
        "grade": 12,
-       "n": 1
+       "n": 3
       }
      ]
     },
@@ -2792,7 +2792,7 @@
        "type": "exercise",
        "format": "minpairs",
        "file": "hoeren/aussprache/kurzer-vs-langer-vokal.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "typische-deutsche-aussprachefallen",
@@ -2800,7 +2800,7 @@
        "type": "exercise",
        "format": "minpairs",
        "file": "hoeren/aussprache/typische-deutsche-aussprachefallen.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "vokale-die-im-deutschen-aehnlich-klingen",
@@ -2808,7 +2808,7 @@
        "type": "exercise",
        "format": "minpairs",
        "file": "hoeren/aussprache/vokale-die-im-deutschen-aehnlich-klingen.json",
-       "n": 1
+       "n": 2
       }
      ]
     }
@@ -3235,7 +3235,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/alltag-einfache-saetze.json",
        "grade": 5,
-       "n": 1
+       "n": 3
       },
       {
        "id": "fragen-stellen",
@@ -3244,7 +3244,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/fragen-stellen.json",
        "grade": 5,
-       "n": 1
+       "n": 3
       },
       {
        "id": "freizeit-hobbys",
@@ -3253,7 +3253,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/freizeit-hobbys.json",
        "grade": 5,
-       "n": 1
+       "n": 3
       },
       {
        "id": "vergangenheit",
@@ -3262,7 +3262,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/vergangenheit.json",
        "grade": 6,
-       "n": 1
+       "n": 3
       },
       {
        "id": "zukunft-going-to",
@@ -3271,7 +3271,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/zukunft-going-to.json",
        "grade": 6,
-       "n": 1
+       "n": 3
       },
       {
        "id": "vergleiche",
@@ -3280,7 +3280,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/vergleiche.json",
        "grade": 7,
-       "n": 1
+       "n": 3
       },
       {
        "id": "modalverben",
@@ -3289,7 +3289,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/modalverben.json",
        "grade": 7,
-       "n": 1
+       "n": 3
       },
       {
        "id": "present-perfect-since-for",
@@ -3298,7 +3298,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/present-perfect-since-for.json",
        "grade": 8,
-       "n": 1
+       "n": 3
       },
       {
        "id": "if-saetze",
@@ -3307,7 +3307,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/if-saetze.json",
        "grade": 9,
-       "n": 1
+       "n": 3
       },
       {
        "id": "passiv",
@@ -3316,7 +3316,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/passiv.json",
        "grade": 9,
-       "n": 1
+       "n": 3
       },
       {
        "id": "indirekte-rede",
@@ -3325,7 +3325,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/indirekte-rede.json",
        "grade": 8,
-       "n": 1
+       "n": 3
       },
       {
        "id": "oberstufe-betonung",
@@ -3334,7 +3334,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/oberstufe-betonung.json",
        "grade": 11,
-       "n": 1
+       "n": 3
       },
       {
        "id": "oberstufe-vermutungen",
@@ -3343,7 +3343,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/oberstufe-vermutungen.json",
        "grade": 11,
-       "n": 1
+       "n": 3
       },
       {
        "id": "oberstufe-sachtexte",
@@ -3352,7 +3352,7 @@
        "format": "free",
        "file": "schreiben/uebersetzen/oberstufe-sachtexte.json",
        "grade": 12,
-       "n": 1
+       "n": 3
       }
      ]
     },

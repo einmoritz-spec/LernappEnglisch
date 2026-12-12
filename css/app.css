@@ -1083,3 +1083,32 @@ body.side-rail .sidebar-open{display:none !important}
 .sort-cats.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .sort-cats.n5{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media (max-width:1180px){.sort-cats.n4{grid-template-columns:repeat(2,minmax(0,1fr))}.sort-cats.n5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Freie Sätze (Übersetzen, Umformen, Korrigieren): Aufgaben als Kästen im Raster */
+.free-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:12px}
+.free-list.long{grid-template-columns:1fr}
+.free-list .free{padding:14px 16px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);transition:border-color .15s,background .15s}
+.free-list .free .task{display:flex;gap:10px;align-items:flex-start;margin:0 0 10px;font-size:16.5px;line-height:1.45}
+.free-list .free .task .qn{margin-top:1px}
+.free-list .free .blank.wide{width:100%;background:#fff}
+.free-list .free.ok{border-color:#a6dcc3;background:#f4fbf7}.free-list .free.ok .qn{background:var(--ok)}
+.free-list .free.bad{border-color:#f0beb5;background:#fff8f6}.free-list .free.bad .qn{background:var(--bad)}
+.free-list .free .sol{margin:8px 0 0 34px}
+
+/* Minimalpaare: Karten im Raster */
+.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.pairs .pair{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;gap:8px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);transition:border-color .15s,background .15s}
+.pairs .pair.won{border-color:#a6dcc3;background:#f4fbf7}
+.pairs .pair .word{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;position:relative;transition:border-color .12s,transform .1s}
+.pairs .pair .word:hover{border-color:var(--navy-700);transform:translateY(-1px)}
+.pairs .pair .word b{font-family:var(--display);font-size:21px;line-height:1.15}
+.pairs .pair .word small{color:var(--muted);font-size:13px}
+.pairs .say-b{position:absolute;right:9px;top:9px;color:var(--faint)}
+.pairs .say-b svg{width:16px;height:16px}
+.pairs .vs{align-self:center;font-size:12px;font-weight:700;color:var(--faint);text-transform:uppercase;letter-spacing:.06em}
+.pairs .pair .quiz{grid-column:1/-1;display:flex;gap:6px;align-items:center;justify-content:center;margin:2px 0 0;min-height:36px}
+.pairs .pair .quiz .opt{flex:1;justify-content:center;font-weight:700}
+.pairs .pair .quiz .btn svg{width:15px;height:15px}
+.mp-count{margin:14px 0 0;font-size:13.5px;color:var(--muted);text-align:right}
+.free-list .free .blank.wide.ok{border-color:var(--ok);background:var(--ok-bg)}
+.free-list .free .blank.wide.bad{border-color:var(--bad);background:var(--bad-bg)}

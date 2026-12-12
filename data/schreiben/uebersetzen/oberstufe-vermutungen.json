@@ -5,7 +5,7 @@
  "grade": 11,
  "sets": [
   {
-   "title": "Oberstufe – Vermutungen und Berichte",
+   "title": "Grundlagen",
    "items": [
     {
      "task": "Sie muss den Zug verpasst haben.",
@@ -68,6 +68,110 @@
       "You need not have bought flowers",
       "You needn't have bought any flowers",
       "You didn't need to buy flowers"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vermutungen über die Vergangenheit",
+   "items": [
+    {
+     "task": "Er muss sehr müde gewesen sein.",
+     "answers": [
+      "He must have been very tired",
+      "He must have been really tired"
+     ]
+    },
+    {
+     "task": "Sie kann den Brief nicht geschrieben haben.",
+     "answers": [
+      "She can't have written the letter",
+      "She cannot have written the letter",
+      "She couldn't have written the letter"
+     ]
+    },
+    {
+     "task": "Vielleicht haben sie den Bus verpasst.",
+     "answers": [
+      "They might have missed the bus",
+      "They may have missed the bus",
+      "They could have missed the bus",
+      "Maybe they missed the bus",
+      "Perhaps they missed the bus"
+     ]
+    },
+    {
+     "task": "Wir hätten früher losfahren sollen.",
+     "answers": [
+      "We should have left earlier",
+      "We ought to have left earlier",
+      "We should have set off earlier"
+     ]
+    },
+    {
+     "task": "Du hättest dich verletzen können!",
+     "answers": [
+      "You could have hurt yourself!",
+      "You could have been hurt!",
+      "You might have hurt yourself!"
+     ]
+    },
+    {
+     "task": "Sie müssen den Weg verloren haben.",
+     "answers": [
+      "They must have got lost",
+      "They must have lost their way",
+      "They must have gotten lost"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unpersönliche Berichte",
+   "items": [
+    {
+     "task": "Man glaubt, dass der Maler in Italien gestorben ist.",
+     "answers": [
+      "The painter is believed to have died in Italy",
+      "It is believed that the painter died in Italy",
+      "It's believed that the painter died in Italy"
+     ]
+    },
+    {
+     "task": "Es wird berichtet, dass zwei Menschen verletzt wurden.",
+     "answers": [
+      "It is reported that two people were injured",
+      "Two people are reported to have been injured",
+      "It's reported that two people were injured",
+      "It is reported that two people were hurt"
+     ]
+    },
+    {
+     "task": "Der Sänger soll sehr reich sein.",
+     "answers": [
+      "The singer is said to be very rich",
+      "The singer is supposed to be very rich",
+      "It is said that the singer is very rich"
+     ]
+    },
+    {
+     "task": "Man nimmt an, dass das Feuer durch einen Unfall entstand.",
+     "answers": [
+      "It is thought that the fire was caused by an accident",
+      "The fire is thought to have been caused by an accident",
+      "It is assumed that the fire was caused by an accident",
+      "The fire is believed to have been caused by an accident",
+      "It is believed that the fire was caused by an accident"
+     ]
+    },
+    {
+     "task": "Die Firma soll 500 Stellen streichen.",
+     "answers": [
+      "The company is said to be cutting 500 jobs",
+      "The company is expected to cut 500 jobs",
+      "The company is reported to be cutting 500 jobs",
+      "The company is supposed to be cutting 500 jobs",
+      "The company is said to be going to cut 500 jobs"
      ]
     }
    ]

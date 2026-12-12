@@ -1,19 +1,101 @@
 {
-  "title": "Kurzer vs. langer Vokal",
-  "type": "minpairs",
-  "instruction": "Höre dir beide Wörter an — der Unterschied liegt oft nur in der Vokallänge. Klicke danach auf 'Testen' und rate, welches Wort abgespielt wurde.",
-  "sets": [
+ "title": "Kurzer vs. langer Vokal",
+ "type": "minpairs",
+ "instruction": "Höre dir beide Wörter an — der Unterschied liegt oft nur in der Vokallänge. Klicke danach auf 'Testen' und rate, welches Wort abgespielt wurde.",
+ "sets": [
+  {
+   "title": "i und ee, u und oo",
+   "pairs": [
     {
-      "title": "Kurzer vs. langer Vokal",
-      "pairs": [
-        {"a": "ship", "ade": "Schiff", "b": "sheep", "bde": "Schaf"},
-        {"a": "live", "ade": "leben", "b": "leave", "bde": "verlassen"},
-        {"a": "bit", "ade": "bisschen", "b": "beat", "bde": "schlagen/Takt"},
-        {"a": "sit", "ade": "sitzen", "b": "seat", "bde": "Sitzplatz"},
-        {"a": "full", "ade": "voll", "b": "fool", "bde": "Narr"},
-        {"a": "pull", "ade": "ziehen", "b": "pool", "bde": "Schwimmbecken"},
-        {"a": "hit", "ade": "treffen", "b": "heat", "bde": "Hitze"}
-      ]
+     "a": "ship",
+     "ade": "Schiff",
+     "b": "sheep",
+     "bde": "Schaf"
+    },
+    {
+     "a": "live",
+     "ade": "leben",
+     "b": "leave",
+     "bde": "verlassen"
+    },
+    {
+     "a": "bit",
+     "ade": "bisschen",
+     "b": "beat",
+     "bde": "schlagen/Takt"
+    },
+    {
+     "a": "sit",
+     "ade": "sitzen",
+     "b": "seat",
+     "bde": "Sitzplatz"
+    },
+    {
+     "a": "full",
+     "ade": "voll",
+     "b": "fool",
+     "bde": "Narr"
+    },
+    {
+     "a": "pull",
+     "ade": "ziehen",
+     "b": "pool",
+     "bde": "Schwimmbecken"
+    },
+    {
+     "a": "hit",
+     "ade": "treffen",
+     "b": "heat",
+     "bde": "Hitze"
     }
-  ]
+   ]
+  },
+  {
+   "title": "Weitere Paare",
+   "pairs": [
+    {
+     "a": "fill",
+     "ade": "füllen",
+     "b": "feel",
+     "bde": "fühlen"
+    },
+    {
+     "a": "chip",
+     "ade": "Chip, Splitter",
+     "b": "cheap",
+     "bde": "billig"
+    },
+    {
+     "a": "still",
+     "ade": "noch, still",
+     "b": "steal",
+     "bde": "stehlen"
+    },
+    {
+     "a": "lick",
+     "ade": "lecken",
+     "b": "leak",
+     "bde": "undicht sein"
+    },
+    {
+     "a": "look",
+     "ade": "schauen",
+     "b": "Luke",
+     "bde": "Luke (Name)"
+    },
+    {
+     "a": "fit",
+     "ade": "fit, passen",
+     "b": "feet",
+     "bde": "Füße"
+    },
+    {
+     "a": "will",
+     "ade": "werden, Wille",
+     "b": "wheel",
+     "bde": "Rad"
+    }
+   ]
+  }
+ ]
 }

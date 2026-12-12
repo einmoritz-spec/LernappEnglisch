@@ -5,7 +5,7 @@
  "grade": 7,
  "sets": [
   {
-   "title": "Simple Past – unregelmäßige Verben",
+   "title": "Gemischt",
    "items": [
     {
      "text": "We bought some bread and ate it in the park."
@@ -24,6 +24,52 @@
     },
     {
      "text": "The children ran home because they were hungry."
+    }
+   ]
+  },
+  {
+   "title": "Ein Ausflug",
+   "items": [
+    {
+     "text": "We went to the zoo last Sunday."
+    },
+    {
+     "text": "My little sister saw a lion for the first time."
+    },
+    {
+     "text": "Dad took a lot of photos."
+    },
+    {
+     "text": "We had lunch near the penguins."
+    },
+    {
+     "text": "I bought a postcard in the shop."
+    },
+    {
+     "text": "We came home tired but happy."
+    }
+   ]
+  },
+  {
+   "title": "Eine spannende Geschichte",
+   "items": [
+    {
+     "text": "Suddenly the lights went out."
+    },
+    {
+     "text": "Somebody knocked on the door three times."
+    },
+    {
+     "text": "I held my breath and stood very still."
+    },
+    {
+     "text": "My brother found a torch in the kitchen."
+    },
+    {
+     "text": "We heard a strange noise in the garden."
+    },
+    {
+     "text": "It was only our neighbour's cat."
     }
    ]
   }

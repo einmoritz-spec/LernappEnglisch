@@ -5,7 +5,7 @@
  "grade": 12,
  "sets": [
   {
-   "title": "Oberstufe – Sachtexte und Kommentare",
+   "title": "Grundlagen",
    "items": [
     {
      "task": "Der Autor behauptet, dass soziale Medien junge Menschen einsam machen.",
@@ -82,6 +82,110 @@
       "It is the citizens, not the state, who have to take the first step",
       "It is not the state but the citizens who have to take the first step",
       "It is the citizens, not the state, who must take the first step"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Analyse",
+   "items": [
+    {
+     "task": "Der Text richtet sich an junge Leser.",
+     "answers": [
+      "The text is aimed at young readers",
+      "The text is directed at young readers",
+      "The text addresses young readers",
+      "The text targets young readers"
+     ]
+    },
+    {
+     "task": "Die Autorin verwendet viele rhetorische Fragen.",
+     "answers": [
+      "The author uses many rhetorical questions",
+      "The author uses a lot of rhetorical questions",
+      "The writer uses many rhetorical questions",
+      "The author makes use of many rhetorical questions"
+     ]
+    },
+    {
+     "task": "Dadurch wird der Leser direkt angesprochen.",
+     "answers": [
+      "In this way the reader is addressed directly",
+      "This way the reader is addressed directly",
+      "As a result the reader is addressed directly",
+      "This addresses the reader directly",
+      "Thus the reader is addressed directly"
+     ]
+    },
+    {
+     "task": "Der Ton des Artikels ist eher ironisch.",
+     "answers": [
+      "The tone of the article is rather ironic",
+      "The article's tone is rather ironic",
+      "The tone of the article is quite ironic",
+      "The tone of the article is fairly ironic"
+     ]
+    },
+    {
+     "task": "Die Statistik soll die Behauptung des Autors belegen.",
+     "answers": [
+      "The statistics are meant to support the author's claim",
+      "The statistics are supposed to support the author's claim",
+      "The statistics are intended to support the author's claim",
+      "The statistic is meant to support the author's claim",
+      "The statistics are meant to prove the author's claim"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kommentar",
+   "items": [
+    {
+     "task": "Zunächst einmal muss man bedenken, dass nicht jeder Zugang zum Internet hat.",
+     "answers": [
+      "First of all, it must be considered that not everyone has access to the internet",
+      "First of all, one has to consider that not everyone has access to the internet",
+      "First of all, we must remember that not everyone has access to the internet",
+      "First of all, it has to be considered that not everyone has access to the internet",
+      "First of all, we have to consider that not everyone has access to the internet"
+     ]
+    },
+    {
+     "task": "Kritiker argumentieren, dass das Gesetz zu weit geht.",
+     "answers": [
+      "Critics argue that the law goes too far"
+     ]
+    },
+    {
+     "task": "Trotz dieser Nachteile überwiegen die Vorteile.",
+     "answers": [
+      "Despite these disadvantages, the advantages outweigh them",
+      "Despite these disadvantages, the advantages prevail",
+      "In spite of these disadvantages, the advantages outweigh them",
+      "Despite these drawbacks, the benefits outweigh them",
+      "Despite these disadvantages, the advantages predominate"
+     ]
+    },
+    {
+     "task": "Es ist höchste Zeit, dass die Politik handelt.",
+     "answers": [
+      "It is high time that politicians acted",
+      "It's high time politicians acted",
+      "It is high time politicians took action",
+      "It is high time that politicians took action",
+      "It's high time that politicians acted"
+     ]
+    },
+    {
+     "task": "Alles in allem bin ich der Meinung, dass das Projekt sinnvoll ist.",
+     "answers": [
+      "All in all, I think that the project makes sense",
+      "All in all, I believe that the project makes sense",
+      "All in all, I am of the opinion that the project is useful",
+      "All things considered, I think the project makes sense",
+      "All in all, I think the project is worthwhile",
+      "All in all, I think the project makes sense"
      ]
     }
    ]

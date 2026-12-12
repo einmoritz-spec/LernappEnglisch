@@ -4,7 +4,7 @@
  "instruction": "Kleine Wörter, große Wirkung: Präpositionen und Modalverben werden oft überhört.",
  "sets": [
   {
-   "title": "Präpositionen & Modalverben — Signalwörter",
+   "title": "Gemischt",
    "items": [
     {
      "text": "You mustn't smoke in this building."
@@ -23,6 +23,52 @@
     },
     {
      "text": "I'm looking forward to the summer holidays."
+    }
+   ]
+  },
+  {
+   "title": "Präpositionen",
+   "items": [
+    {
+     "text": "The keys are on the table next to the door."
+    },
+    {
+     "text": "We're going on holiday in August."
+    },
+    {
+     "text": "She's good at maths but bad at spelling."
+    },
+    {
+     "text": "I waited for the bus for twenty minutes."
+    },
+    {
+     "text": "He was born on the fifth of May."
+    },
+    {
+     "text": "The cat is hiding under the bed."
+    }
+   ]
+  },
+  {
+   "title": "Modalverben",
+   "items": [
+    {
+     "text": "You should take an umbrella with you."
+    },
+    {
+     "text": "Could you open the window, please?"
+    },
+    {
+     "text": "We don't have to wear a uniform at our school."
+    },
+    {
+     "text": "You mustn't use your phone during the test."
+    },
+    {
+     "text": "I can't come to your party, I'm sorry."
+    },
+    {
+     "text": "She might be at home, but I'm not sure."
     }
    ]
   }

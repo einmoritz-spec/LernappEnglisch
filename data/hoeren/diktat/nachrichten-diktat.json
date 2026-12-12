@@ -5,7 +5,7 @@
  "grade": 10,
  "sets": [
   {
-   "title": "Nachrichten – Passiv und Zahlen",
+   "title": "Gemischt",
    "items": [
     {
      "text": "A new bridge will be opened in the city centre next month."
@@ -24,6 +24,52 @@
     },
     {
      "text": "The match had to be cancelled because of heavy snow."
+    }
+   ]
+  },
+  {
+   "title": "Wetter und Verkehr",
+   "items": [
+    {
+     "text": "Heavy rain is expected in the north of England tomorrow."
+    },
+    {
+     "text": "Temperatures will drop to minus five degrees overnight."
+    },
+    {
+     "text": "The motorway was closed for three hours after an accident."
+    },
+    {
+     "text": "Several trains have been delayed because of the snow."
+    },
+    {
+     "text": "Drivers are advised to avoid the city centre."
+    },
+    {
+     "text": "The weather is expected to improve by the weekend."
+    }
+   ]
+  },
+  {
+   "title": "Sport und Kultur",
+   "items": [
+    {
+     "text": "The national team won the match two to one last night."
+    },
+    {
+     "text": "The final will be played in front of 80,000 fans."
+    },
+    {
+     "text": "A painting by Turner was sold for 12 million pounds."
+    },
+    {
+     "text": "The festival is visited by thousands of people every year."
+    },
+    {
+     "text": "The winners will be announced on Friday evening."
+    },
+    {
+     "text": "The museum has been closed for renovation since March."
     }
    ]
   }

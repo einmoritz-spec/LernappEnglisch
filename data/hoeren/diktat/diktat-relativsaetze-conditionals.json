@@ -4,7 +4,7 @@
  "grade": 9,
  "sets": [
   {
-   "title": "Relativsätze und if-Sätze",
+   "title": "Gemischt",
    "items": [
     {
      "text": "If I had known about the party, I would have come."
@@ -23,6 +23,52 @@
     },
     {
      "text": "We would travel more if we had enough money."
+    }
+   ]
+  },
+  {
+   "title": "Relativsätze",
+   "items": [
+    {
+     "text": "The man who lives upstairs is very friendly."
+    },
+    {
+     "text": "This is the café where we first met."
+    },
+    {
+     "text": "The film that we watched yesterday was boring."
+    },
+    {
+     "text": "My cousin, whose father is a pilot, travels a lot."
+    },
+    {
+     "text": "Berlin, which is the capital of Germany, is huge."
+    },
+    {
+     "text": "I lost the ring that my grandma gave me."
+    }
+   ]
+  },
+  {
+   "title": "if-Sätze",
+   "items": [
+    {
+     "text": "If it rains tomorrow, we will stay at home."
+    },
+    {
+     "text": "If I were you, I would apologise."
+    },
+    {
+     "text": "If she had studied harder, she would have passed."
+    },
+    {
+     "text": "What would you do if you found a wallet?"
+    },
+    {
+     "text": "If you heat ice, it melts."
+    },
+    {
+     "text": "Unless you hurry, you will miss the train."
     }
    ]
   }

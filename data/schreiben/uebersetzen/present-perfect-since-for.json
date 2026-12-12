@@ -5,7 +5,7 @@
  "grade": 8,
  "sets": [
   {
-   "title": "Present Perfect mit since und for",
+   "title": "Grundlagen",
    "items": [
     {
      "task": "Ich wohne seit 2015 in Leipzig.",
@@ -73,6 +73,115 @@
       "i've never been to the usa",
       "i have never been to the us",
       "i've never been to the us"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Erfahrungen",
+   "items": [
+    {
+     "task": "Ich habe noch nie Sushi gegessen.",
+     "answers": [
+      "I have never eaten sushi",
+      "I've never eaten sushi",
+      "I have never had sushi",
+      "I've never had sushi"
+     ]
+    },
+    {
+     "task": "Warst du schon einmal in London?",
+     "answers": [
+      "Have you ever been to London?"
+     ]
+    },
+    {
+     "task": "Sie hat ihre Hausaufgaben schon gemacht.",
+     "answers": [
+      "She has already done her homework",
+      "She's already done her homework",
+      "She has done her homework already",
+      "She's done her homework already"
+     ]
+    },
+    {
+     "task": "Wir haben den Film noch nicht gesehen.",
+     "answers": [
+      "We haven't seen the film yet",
+      "We have not seen the film yet",
+      "We haven't watched the film yet"
+     ]
+    },
+    {
+     "task": "Er hat gerade angerufen.",
+     "answers": [
+      "He has just called",
+      "He's just called",
+      "He has just phoned",
+      "He's just phoned",
+      "He has just rung",
+      "He's just rung"
+     ]
+    },
+    {
+     "task": "Ich habe diesen Monat drei Bücher gelesen.",
+     "answers": [
+      "I have read three books this month",
+      "I've read three books this month"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wie lange schon?",
+   "items": [
+    {
+     "task": "Wie lange wartest du schon?",
+     "answers": [
+      "How long have you been waiting?"
+     ]
+    },
+    {
+     "task": "Ich warte seit zwanzig Minuten.",
+     "answers": [
+      "I have been waiting for twenty minutes",
+      "I've been waiting for twenty minutes",
+      "I have been waiting for 20 minutes",
+      "I've been waiting for 20 minutes"
+     ]
+    },
+    {
+     "task": "Sie lernen seit drei Jahren Spanisch.",
+     "answers": [
+      "They have been learning Spanish for three years",
+      "They've been learning Spanish for three years",
+      "They have learned Spanish for three years",
+      "They have been studying Spanish for three years",
+      "They've been studying Spanish for three years"
+     ]
+    },
+    {
+     "task": "Wir sind seit dem Kindergarten befreundet.",
+     "answers": [
+      "We have been friends since kindergarten",
+      "We've been friends since kindergarten",
+      "We have been friends since nursery school",
+      "We've been friends since nursery"
+     ]
+    },
+    {
+     "task": "Seit wann hast du diese Brille?",
+     "answers": [
+      "How long have you had these glasses?",
+      "Since when have you had these glasses?",
+      "How long have you had those glasses?"
+     ]
+    },
+    {
+     "task": "Es schneit seit gestern.",
+     "answers": [
+      "It has been snowing since yesterday",
+      "It's been snowing since yesterday"
      ]
     }
    ]

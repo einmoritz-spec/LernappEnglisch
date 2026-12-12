@@ -5,7 +5,7 @@
  "grade": 7,
  "sets": [
   {
-   "title": "Modalverben",
+   "title": "Grundlagen",
    "items": [
     {
      "task": "Ich kann sehr gut schwimmen.",
@@ -39,6 +39,104 @@
       "you are not allowed to smoke here",
       "you can not smoke here",
       "smoking is not allowed here"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regeln und Erlaubnis",
+   "items": [
+    {
+     "task": "Darf ich das Fenster öffnen?",
+     "answers": [
+      "Can I open the window?",
+      "May I open the window?",
+      "Could I open the window?"
+     ]
+    },
+    {
+     "task": "Im Unterricht dürfen wir kein Handy benutzen.",
+     "answers": [
+      "We mustn't use our phones in class",
+      "We can't use our phones in class",
+      "We aren't allowed to use our phones in class",
+      "We are not allowed to use phones in class",
+      "We mustn't use phones in class",
+      "We can't use phones in class"
+     ]
+    },
+    {
+     "task": "Du musst nicht kommen, wenn du nicht willst.",
+     "answers": [
+      "You don't have to come if you don't want to",
+      "You needn't come if you don't want to",
+      "You don't need to come if you don't want to"
+     ]
+    },
+    {
+     "task": "Ich muss jeden Tag um sechs aufstehen.",
+     "answers": [
+      "I have to get up at six every day",
+      "I must get up at six every day",
+      "Every day I have to get up at six",
+      "I've got to get up at six every day"
+     ]
+    },
+    {
+     "task": "Kannst du mir bitte helfen?",
+     "answers": [
+      "Can you help me, please?",
+      "Could you help me, please?",
+      "Can you please help me?",
+      "Could you please help me?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ratschläge",
+   "items": [
+    {
+     "task": "Du solltest mehr Wasser trinken.",
+     "answers": [
+      "You should drink more water",
+      "You ought to drink more water"
+     ]
+    },
+    {
+     "task": "Wir sollten nicht so viel Zucker essen.",
+     "answers": [
+      "We shouldn't eat so much sugar",
+      "We should not eat so much sugar",
+      "We shouldn't eat that much sugar"
+     ]
+    },
+    {
+     "task": "Solltest du nicht lernen?",
+     "answers": [
+      "Shouldn't you be studying?",
+      "Shouldn't you study?",
+      "Shouldn't you be learning?",
+      "Should you not study?"
+     ]
+    },
+    {
+     "task": "Er könnte heute später kommen.",
+     "answers": [
+      "He might come later today",
+      "He could come later today",
+      "He may come later today",
+      "He might be late today"
+     ]
+    },
+    {
+     "task": "Du musst unbedingt diesen Film sehen!",
+     "answers": [
+      "You must see this film!",
+      "You must watch this film!",
+      "You have to see this film!",
+      "You really must see this film!",
+      "You have to watch this film!"
      ]
     }
    ]

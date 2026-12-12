@@ -5,7 +5,7 @@
  "grade": 6,
  "sets": [
   {
-   "title": "Zukunft (going to)",
+   "title": "Grundlagen",
    "items": [
     {
      "task": "Ich werde morgen meine Oma besuchen.",
@@ -38,6 +38,99 @@
      "answers": [
       "They are going to play football on Sunday",
       "they are going to play football on sunday"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pläne fürs Wochenende",
+   "items": [
+    {
+     "task": "Wir werden am Samstag einen Kuchen backen.",
+     "answers": [
+      "We're going to bake a cake on Saturday",
+      "We are going to bake a cake on Saturday",
+      "On Saturday we're going to bake a cake",
+      "On Saturday we are going to bake a cake"
+     ]
+    },
+    {
+     "task": "Ich werde mein Zimmer aufräumen.",
+     "answers": [
+      "I'm going to tidy my room",
+      "I am going to tidy my room",
+      "I'm going to tidy up my room",
+      "I am going to clean my room",
+      "I'm going to clean my room"
+     ]
+    },
+    {
+     "task": "Was wirst du am Sonntag machen?",
+     "answers": [
+      "What are you going to do on Sunday?"
+     ]
+    },
+    {
+     "task": "Mein Bruder wird ein Fußballspiel anschauen.",
+     "answers": [
+      "My brother is going to watch a football match",
+      "My brother's going to watch a football match",
+      "My brother is going to watch a football game"
+     ]
+    },
+    {
+     "task": "Wir werden nicht lange aufbleiben.",
+     "answers": [
+      "We aren't going to stay up late",
+      "We are not going to stay up late",
+      "We're not going to stay up late",
+      "We aren't going to stay up long",
+      "We're not going to stay up long"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vorhersagen",
+   "items": [
+    {
+     "task": "Schau, die Wolken! Es wird regnen.",
+     "answers": [
+      "Look at the clouds! It's going to rain",
+      "Look at those clouds! It's going to rain",
+      "Look, the clouds! It's going to rain",
+      "Look at the clouds! It is going to rain"
+     ]
+    },
+    {
+     "task": "Pass auf! Du wirst hinfallen.",
+     "answers": [
+      "Be careful! You're going to fall",
+      "Watch out! You're going to fall",
+      "Careful! You're going to fall",
+      "Look out! You are going to fall",
+      "Be careful! You are going to fall",
+      "Watch out! You are going to fall"
+     ]
+    },
+    {
+     "task": "Der Bus ist voll – wir werden keinen Platz bekommen.",
+     "answers": [
+      "The bus is full – we aren't going to get a seat",
+      "The bus is full – we're not going to get a seat",
+      "The bus is full – we are not going to get a seat",
+      "The bus is full, we're not going to get a seat"
+     ]
+    },
+    {
+     "task": "Sie hat nicht gelernt – sie wird den Test nicht bestehen.",
+     "answers": [
+      "She didn't study – she isn't going to pass the test",
+      "She hasn't studied – she isn't going to pass the test",
+      "She didn't study – she's not going to pass the test",
+      "She hasn't learned – she isn't going to pass the test",
+      "She didn't learn – she is not going to pass the test",
+      "She hasn't studied – she's not going to pass the test"
      ]
     }
    ]

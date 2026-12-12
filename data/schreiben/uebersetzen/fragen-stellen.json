@@ -5,7 +5,7 @@
  "grade": 5,
  "sets": [
   {
-   "title": "Fragen stellen",
+   "title": "Grundlagen",
    "items": [
     {
      "task": "Wo wohnst du?",
@@ -33,6 +33,90 @@
      "answers": [
       "When does the film start",
       "when does the film begin"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fragen mit do / does",
+   "items": [
+    {
+     "task": "Spielst du ein Instrument?",
+     "answers": [
+      "Do you play an instrument?",
+      "Do you play a musical instrument?"
+     ]
+    },
+    {
+     "task": "Wohnt deine Oma in Berlin?",
+     "answers": [
+      "Does your grandma live in Berlin?",
+      "Does your grandmother live in Berlin?",
+      "Does your granny live in Berlin?"
+     ]
+    },
+    {
+     "task": "Wann stehst du am Wochenende auf?",
+     "answers": [
+      "When do you get up at the weekend?",
+      "What time do you get up at the weekend?",
+      "When do you get up on the weekend?",
+      "What time do you get up on weekends?"
+     ]
+    },
+    {
+     "task": "Was isst dein Bruder gern?",
+     "answers": [
+      "What does your brother like to eat?",
+      "What does your brother like eating?"
+     ]
+    },
+    {
+     "task": "Warum magst du keine Tomaten?",
+     "answers": [
+      "Why don't you like tomatoes?",
+      "Why do you not like tomatoes?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fragen in der Vergangenheit",
+   "items": [
+    {
+     "task": "Wo warst du gestern?",
+     "answers": [
+      "Where were you yesterday?"
+     ]
+    },
+    {
+     "task": "Hast du gut geschlafen?",
+     "answers": [
+      "Did you sleep well?",
+      "Have you slept well?"
+     ]
+    },
+    {
+     "task": "Was habt ihr am Wochenende gemacht?",
+     "answers": [
+      "What did you do at the weekend?",
+      "What did you do on the weekend?",
+      "What did you do last weekend?"
+     ]
+    },
+    {
+     "task": "Wer hat das Fenster geöffnet?",
+     "answers": [
+      "Who opened the window?",
+      "Who has opened the window?"
+     ]
+    },
+    {
+     "task": "Wie bist du zur Schule gekommen?",
+     "answers": [
+      "How did you get to school?",
+      "How did you come to school?",
+      "How did you go to school?"
      ]
     }
    ]

@@ -4,7 +4,7 @@
  "instruction": "Höre genau hin: Kontraktionen wie 'hasn't' oder 'doesn't' werden im gesprochenen Englisch verschliffen.",
  "sets": [
   {
-   "title": "Präsens & Present Perfect — Kontraktionen",
+   "title": "Gemischt",
    "items": [
     {
      "text": "She hasn't finished her homework yet."
@@ -23,6 +23,52 @@
     },
     {
      "text": "I'm not sure if she's coming tonight."
+    }
+   ]
+  },
+  {
+   "title": "Erfahrungen",
+   "items": [
+    {
+     "text": "I've never been to Scotland."
+    },
+    {
+     "text": "She's lived in this town for ten years."
+    },
+    {
+     "text": "We haven't heard from him since Christmas."
+    },
+    {
+     "text": "Have you ever eaten Indian food?"
+    },
+    {
+     "text": "He's just finished his homework."
+    },
+    {
+     "text": "They haven't decided yet where to go."
+    }
+   ]
+  },
+  {
+   "title": "Gespräche",
+   "items": [
+    {
+     "text": "I don't think that's a good idea."
+    },
+    {
+     "text": "You're right, it isn't easy."
+    },
+    {
+     "text": "We're meeting at the café, aren't we?"
+    },
+    {
+     "text": "She's been waiting for hours."
+    },
+    {
+     "text": "They don't know what's happened."
+    },
+    {
+     "text": "Don't worry, it'll be fine."
     }
    ]
   }

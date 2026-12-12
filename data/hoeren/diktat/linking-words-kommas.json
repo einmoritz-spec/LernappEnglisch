@@ -5,7 +5,7 @@
  "grade": 8,
  "sets": [
   {
-   "title": "Lange Sätze mit Linking Words",
+   "title": "Gemischt",
    "items": [
     {
      "text": "Although it was raining, we decided to go for a walk."
@@ -24,6 +24,52 @@
     },
     {
      "text": "In addition, the hotel has a large swimming pool."
+    }
+   ]
+  },
+  {
+   "title": "Gründe und Folgen",
+   "items": [
+    {
+     "text": "I stayed at home because I had a cold."
+    },
+    {
+     "text": "It was very cold, so we lit a fire."
+    },
+    {
+     "text": "Since it was late, we took a taxi."
+    },
+    {
+     "text": "The road was closed. As a result, we arrived late."
+    },
+    {
+     "text": "She practised every day, which is why she won."
+    },
+    {
+     "text": "Because of the storm, the flight was cancelled."
+    }
+   ]
+  },
+  {
+   "title": "Gegensätze und Reihenfolge",
+   "items": [
+    {
+     "text": "Even though he was tired, he finished the race."
+    },
+    {
+     "text": "On the one hand, the city is exciting. On the other hand, it is noisy."
+    },
+    {
+     "text": "Despite the rain, the match went on."
+    },
+    {
+     "text": "Firstly, read the text. Secondly, answer the questions."
+    },
+    {
+     "text": "In the end, everybody was happy."
+    },
+    {
+     "text": "Nevertheless, we should not give up."
     }
    ]
   }

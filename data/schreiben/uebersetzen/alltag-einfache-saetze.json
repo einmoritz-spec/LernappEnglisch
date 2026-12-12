@@ -5,7 +5,7 @@
  "grade": 5,
  "sets": [
   {
-   "title": "Alltag — einfache Sätze",
+   "title": "Grundlagen",
    "items": [
     {
      "task": "Ich gehe jeden Tag zur Schule.",
@@ -37,6 +37,101 @@
       "He has a dog",
       "he has got a dog",
       "he's got a dog"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zu Hause",
+   "items": [
+    {
+     "task": "Mein Vater kocht jeden Abend.",
+     "answers": [
+      "My dad cooks every evening",
+      "My father cooks every evening",
+      "My dad cooks every night",
+      "My father cooks every night"
+     ]
+    },
+    {
+     "task": "Wir frühstücken um sieben Uhr.",
+     "answers": [
+      "We have breakfast at seven o'clock",
+      "We have breakfast at seven",
+      "We eat breakfast at seven",
+      "We eat breakfast at seven o'clock"
+     ]
+    },
+    {
+     "task": "Meine Schwester hat ein großes Zimmer.",
+     "answers": [
+      "My sister has a big room",
+      "My sister has got a big room",
+      "My sister's got a big room",
+      "My sister has a large room"
+     ]
+    },
+    {
+     "task": "Ich helfe meiner Mutter im Garten.",
+     "answers": [
+      "I help my mum in the garden",
+      "I help my mother in the garden"
+     ]
+    },
+    {
+     "task": "Unsere Katze schläft auf dem Sofa.",
+     "answers": [
+      "Our cat sleeps on the sofa",
+      "Our cat is sleeping on the sofa",
+      "Our cat sleeps on the couch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "In der Schule",
+   "items": [
+    {
+     "task": "Unsere Lehrerin ist sehr nett.",
+     "answers": [
+      "Our teacher is very nice",
+      "Our teacher is very kind",
+      "Our teacher is really nice"
+     ]
+    },
+    {
+     "task": "Ich mag Mathe nicht.",
+     "answers": [
+      "I don't like maths",
+      "I don't like math",
+      "I do not like maths"
+     ]
+    },
+    {
+     "task": "Die Pause beginnt um zehn Uhr.",
+     "answers": [
+      "The break starts at ten o'clock",
+      "The break starts at ten",
+      "Break starts at ten",
+      "Break starts at ten o'clock",
+      "The break begins at ten"
+     ]
+    },
+    {
+     "task": "Tom sitzt neben mir.",
+     "answers": [
+      "Tom sits next to me",
+      "Tom is sitting next to me"
+     ]
+    },
+    {
+     "task": "Wir haben heute keinen Sport.",
+     "answers": [
+      "We don't have PE today",
+      "We haven't got PE today",
+      "We have no PE today",
+      "We don't have sport today",
+      "We have no sport today"
      ]
     }
    ]

@@ -5,7 +5,7 @@
  "grade": 11,
  "sets": [
   {
-   "title": "Oberstufe – Betonung und gehobener Stil",
+   "title": "Grundlagen",
    "items": [
     {
      "task": "Noch nie habe ich so einen Sonnenuntergang gesehen.",
@@ -72,6 +72,111 @@
       "All I want is a little peace",
       "All I want is some peace",
       "All I want is a bit of peace and quiet"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Inversion",
+   "items": [
+    {
+     "task": "Selten habe ich so etwas Schönes gesehen.",
+     "answers": [
+      "Rarely have I seen anything so beautiful",
+      "Seldom have I seen anything so beautiful",
+      "Rarely have I seen something so beautiful",
+      "Seldom have I seen something so beautiful"
+     ]
+    },
+    {
+     "task": "Erst als ich nach Hause kam, bemerkte ich den Fehler.",
+     "answers": [
+      "Only when I got home did I notice the mistake",
+      "Only when I came home did I notice the mistake",
+      "Only when I got home did I realise the mistake",
+      "Not until I got home did I notice the mistake"
+     ]
+    },
+    {
+     "task": "Auf keinen Fall werde ich aufgeben.",
+     "answers": [
+      "On no account will I give up",
+      "Under no circumstances will I give up",
+      "In no way will I give up",
+      "No way will I give up"
+     ]
+    },
+    {
+     "task": "Nicht nur ist sie klug, sie ist auch fleißig.",
+     "answers": [
+      "Not only is she clever, but she is also hard-working",
+      "Not only is she clever, she is also hard-working",
+      "Not only is she smart, but she is also hard-working",
+      "Not only is she clever but she is also hardworking",
+      "Not only is she clever, she's also hard-working"
+     ]
+    },
+    {
+     "task": "Kaum hatte das Spiel begonnen, fiel das erste Tor.",
+     "answers": [
+      "Hardly had the match started when the first goal was scored",
+      "Scarcely had the match started when the first goal was scored",
+      "No sooner had the match started than the first goal was scored",
+      "Hardly had the game started when the first goal was scored",
+      "No sooner had the game started than the first goal was scored"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spaltsätze",
+   "items": [
+    {
+     "task": "Es war Tom, der das Fenster zerbrochen hat.",
+     "answers": [
+      "It was Tom who broke the window",
+      "It was Tom that broke the window"
+     ]
+    },
+    {
+     "task": "Was mich überrascht hat, war ihre Reaktion.",
+     "answers": [
+      "What surprised me was her reaction"
+     ]
+    },
+    {
+     "task": "Es ist nicht das Geld, das mich glücklich macht.",
+     "answers": [
+      "It isn't money that makes me happy",
+      "It is not money that makes me happy",
+      "It's not money that makes me happy",
+      "It isn't the money that makes me happy",
+      "It's not the money that makes me happy"
+     ]
+    },
+    {
+     "task": "Was wir jetzt brauchen, ist ein guter Plan.",
+     "answers": [
+      "What we need now is a good plan"
+     ]
+    },
+    {
+     "task": "Ich habe meine Hausaufgaben wirklich gemacht!",
+     "answers": [
+      "I did do my homework!",
+      "I really did do my homework!",
+      "I did do my homework",
+      "I really did my homework!"
+     ]
+    },
+    {
+     "task": "Es war erst gestern, dass ich davon erfahren habe.",
+     "answers": [
+      "It was only yesterday that I found out about it",
+      "It wasn't until yesterday that I found out about it",
+      "It was only yesterday that I heard about it",
+      "It was only yesterday that I learned about it",
+      "It was only yesterday that I learnt about it"
      ]
     }
    ]

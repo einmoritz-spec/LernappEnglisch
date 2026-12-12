@@ -5,7 +5,7 @@
  "grade": 9,
  "sets": [
   {
-   "title": "if-Sätze",
+   "title": "Grundlagen",
    "items": [
     {
      "task": "Wenn es morgen regnet, bleiben wir zu Hause.",
@@ -88,6 +88,122 @@
       "i'd come if i had time",
       "i would come along if i had the time",
       "i'd come along if i had the time"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Typ I und II",
+   "items": [
+    {
+     "task": "Wenn du Hunger hast, mache ich dir ein Sandwich.",
+     "answers": [
+      "If you're hungry, I'll make you a sandwich",
+      "If you are hungry, I will make you a sandwich",
+      "If you're hungry, I'll make a sandwich for you",
+      "I'll make you a sandwich if you're hungry"
+     ]
+    },
+    {
+     "task": "Wenn ich Zeit habe, rufe ich dich an.",
+     "answers": [
+      "If I have time, I'll call you",
+      "If I have time, I will call you",
+      "If I have time, I'll phone you",
+      "I'll call you if I have time",
+      "If I've got time, I'll call you"
+     ]
+    },
+    {
+     "task": "Wenn ich ein Auto hätte, würde ich dich abholen.",
+     "answers": [
+      "If I had a car, I would pick you up",
+      "If I had a car, I'd pick you up",
+      "I would pick you up if I had a car",
+      "I'd pick you up if I had a car"
+     ]
+    },
+    {
+     "task": "Wenn sie mehr üben würde, würde sie gewinnen.",
+     "answers": [
+      "If she practised more, she would win",
+      "If she practiced more, she would win",
+      "If she practised more, she'd win",
+      "If she trained more, she would win"
+     ]
+    },
+    {
+     "task": "Was würdest du machen, wenn du im Lotto gewinnen würdest?",
+     "answers": [
+      "What would you do if you won the lottery?",
+      "What would you do if you won the lotto?"
+     ]
+    },
+    {
+     "task": "Wenn es nicht so kalt wäre, würden wir schwimmen gehen.",
+     "answers": [
+      "If it wasn't so cold, we would go swimming",
+      "If it weren't so cold, we would go swimming",
+      "If it wasn't so cold, we'd go swimming",
+      "If it weren't so cold, we'd go swimming",
+      "If it was not so cold, we would go swimming"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Typ III – Bedauern",
+   "items": [
+    {
+     "task": "Wenn ich den Wecker gehört hätte, wäre ich nicht zu spät gekommen.",
+     "answers": [
+      "If I had heard the alarm, I wouldn't have been late",
+      "If I'd heard the alarm, I wouldn't have been late",
+      "If I had heard the alarm clock, I wouldn't have been late",
+      "If I had heard the alarm, I would not have been late"
+     ]
+    },
+    {
+     "task": "Wenn sie mich gefragt hätte, hätte ich ihr geholfen.",
+     "answers": [
+      "If she had asked me, I would have helped her",
+      "If she'd asked me, I'd have helped her",
+      "If she had asked me, I'd have helped her",
+      "If she'd asked me, I would have helped her"
+     ]
+    },
+    {
+     "task": "Wir hätten das Spiel gewonnen, wenn Tom gespielt hätte.",
+     "answers": [
+      "We would have won the match if Tom had played",
+      "We'd have won the match if Tom had played",
+      "We would have won the game if Tom had played",
+      "We'd have won the game if Tom had played"
+     ]
+    },
+    {
+     "task": "Wenn du mir die Wahrheit gesagt hättest, wäre ich nicht wütend gewesen.",
+     "answers": [
+      "If you had told me the truth, I wouldn't have been angry",
+      "If you'd told me the truth, I wouldn't have been angry",
+      "If you had told me the truth, I would not have been angry",
+      "If you'd told me the truth, I wouldn't have been mad"
+     ]
+    },
+    {
+     "task": "Was hättest du gemacht, wenn du den Zug verpasst hättest?",
+     "answers": [
+      "What would you have done if you had missed the train?",
+      "What would you have done if you'd missed the train?"
+     ]
+    },
+    {
+     "task": "Wenn es nicht geregnet hätte, hätten wir gegrillt.",
+     "answers": [
+      "If it hadn't rained, we would have had a barbecue",
+      "If it had not rained, we would have had a barbecue",
+      "If it hadn't rained, we'd have had a barbecue",
+      "If it hadn't rained, we would have barbecued"
      ]
     }
    ]

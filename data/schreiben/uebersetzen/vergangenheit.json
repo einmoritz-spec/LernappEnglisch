@@ -5,7 +5,7 @@
  "grade": 6,
  "sets": [
   {
-   "title": "Vergangenheit",
+   "title": "Grundlagen",
    "items": [
     {
      "task": "Gestern habe ich einen Film gesehen.",
@@ -40,6 +40,108 @@
       "he ate all of his breakfast",
       "he ate all his breakfast",
       "he ate his whole breakfast"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ferienerlebnisse",
+   "items": [
+    {
+     "task": "Letzten Sommer sind wir ans Meer gefahren.",
+     "answers": [
+      "Last summer we went to the seaside",
+      "We went to the seaside last summer",
+      "Last summer we went to the sea",
+      "We went to the sea last summer",
+      "Last summer we went to the beach",
+      "We went to the beach last summer"
+     ]
+    },
+    {
+     "task": "Das Wetter war wunderbar.",
+     "answers": [
+      "The weather was wonderful",
+      "The weather was great",
+      "The weather was lovely",
+      "The weather was fantastic"
+     ]
+    },
+    {
+     "task": "Wir haben jeden Tag Eis gegessen.",
+     "answers": [
+      "We ate ice cream every day",
+      "We had ice cream every day",
+      "Every day we ate ice cream",
+      "Every day we had ice cream"
+     ]
+    },
+    {
+     "task": "Mein Vater hat einen Sonnenbrand bekommen.",
+     "answers": [
+      "My dad got sunburnt",
+      "My father got sunburnt",
+      "My dad got a sunburn",
+      "My father got a sunburn",
+      "My dad got sunburned",
+      "My father got sunburned"
+     ]
+    },
+    {
+     "task": "Am letzten Tag haben wir eine Bootsfahrt gemacht.",
+     "answers": [
+      "On the last day we went on a boat trip",
+      "We went on a boat trip on the last day",
+      "On the last day we took a boat trip",
+      "We took a boat trip on the last day",
+      "On the last day we did a boat trip"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ein schlechter Tag",
+   "items": [
+    {
+     "task": "Ich habe meinen Bus verpasst.",
+     "answers": [
+      "I missed my bus",
+      "I missed the bus"
+     ]
+    },
+    {
+     "task": "Ich bin zu spät zur Schule gekommen.",
+     "answers": [
+      "I was late for school",
+      "I came to school late",
+      "I got to school late",
+      "I arrived at school late"
+     ]
+    },
+    {
+     "task": "Ich habe meine Hausaufgaben vergessen.",
+     "answers": [
+      "I forgot my homework",
+      "I've forgotten my homework",
+      "I have forgotten my homework"
+     ]
+    },
+    {
+     "task": "Mein Handy ist runtergefallen.",
+     "answers": [
+      "My phone fell down",
+      "My phone fell on the floor",
+      "I dropped my phone",
+      "My mobile fell down"
+     ]
+    },
+    {
+     "task": "Am Abend ging es mir besser.",
+     "answers": [
+      "In the evening I felt better",
+      "I felt better in the evening",
+      "I was better in the evening",
+      "In the evening I was better"
      ]
     }
    ]

@@ -4,7 +4,7 @@
  "grade": 11,
  "sets": [
   {
-   "title": "Gesellschaft und Politik",
+   "title": "Gemischt",
    "items": [
     {
      "text": "The government has been criticised for its policies on immigration."
@@ -23,6 +23,52 @@
     },
     {
      "text": "It is often said that education is the key to social mobility."
+    }
+   ]
+  },
+  {
+   "title": "Medien und Demokratie",
+   "items": [
+    {
+     "text": "Fake news spreads faster than the truth on social media."
+    },
+    {
+     "text": "Critics argue that the press should be more independent."
+    },
+    {
+     "text": "Voter turnout among young people has risen considerably."
+    },
+    {
+     "text": "Freedom of speech is one of the cornerstones of democracy."
+    },
+    {
+     "text": "The debate was broadcast live on national television."
+    },
+    {
+     "text": "Many citizens no longer trust traditional institutions."
+    }
+   ]
+  },
+  {
+   "title": "Arbeit und Bildung",
+   "items": [
+    {
+     "text": "The gap between rich and poor has widened in recent decades."
+    },
+    {
+     "text": "Education is often seen as the key to social mobility."
+    },
+    {
+     "text": "Employers increasingly expect applicants to be flexible."
+    },
+    {
+     "text": "The minimum wage was raised at the beginning of the year."
+    },
+    {
+     "text": "Unemployment remains particularly high in rural areas."
+    },
+    {
+     "text": "Lifelong learning has become a necessity rather than a luxury."
     }
    ]
   }

@@ -5,7 +5,7 @@
  "grade": 9,
  "sets": [
   {
-   "title": "Passiv",
+   "title": "Grundlagen",
    "items": [
     {
      "task": "Das Haus wurde 1900 gebaut.",
@@ -76,6 +76,118 @@
       "who was elected class president",
       "who was elected class speaker",
       "who was voted class rep"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gegenwart und Vergangenheit",
+   "items": [
+    {
+     "task": "Englisch wird auf der ganzen Welt gesprochen.",
+     "answers": [
+      "English is spoken all over the world",
+      "English is spoken around the world",
+      "English is spoken everywhere in the world",
+      "English is spoken throughout the world"
+     ]
+    },
+    {
+     "task": "Das Buch wurde von J. K. Rowling geschrieben.",
+     "answers": [
+      "The book was written by J. K. Rowling",
+      "The book was written by J.K. Rowling",
+      "The book was written by JK Rowling"
+     ]
+    },
+    {
+     "task": "Die Briefe werden jeden Morgen gebracht.",
+     "answers": [
+      "The letters are delivered every morning",
+      "The letters are brought every morning",
+      "The post is delivered every morning",
+      "The mail is delivered every morning"
+     ]
+    },
+    {
+     "task": "Das Auto wurde gestern gewaschen.",
+     "answers": [
+      "The car was washed yesterday"
+     ]
+    },
+    {
+     "task": "Wo wurden diese Schuhe hergestellt?",
+     "answers": [
+      "Where were these shoes made?",
+      "Where were these shoes produced?",
+      "Where were these shoes manufactured?"
+     ]
+    },
+    {
+     "task": "Mir wurde nichts gesagt.",
+     "answers": [
+      "I wasn't told anything",
+      "I was not told anything",
+      "I was told nothing",
+      "Nobody told me anything",
+      "No one told me anything"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Weitere Zeiten",
+   "items": [
+    {
+     "task": "Die Brücke wird gerade gebaut.",
+     "answers": [
+      "The bridge is being built",
+      "The bridge is being built at the moment",
+      "The bridge is currently being built"
+     ]
+    },
+    {
+     "task": "Das Paket ist schon geliefert worden.",
+     "answers": [
+      "The parcel has already been delivered",
+      "The package has already been delivered",
+      "The parcel has been delivered already"
+     ]
+    },
+    {
+     "task": "Das Konzert wird nächste Woche stattfinden – die Tickets werden morgen verkauft.",
+     "answers": [
+      "The concert will take place next week – the tickets will be sold tomorrow",
+      "The concert is taking place next week – the tickets will be sold tomorrow",
+      "The concert will take place next week, the tickets will be sold tomorrow",
+      "The concert is next week – the tickets will be sold tomorrow",
+      "The concert will be held next week – the tickets will be sold tomorrow"
+     ]
+    },
+    {
+     "task": "Der Kuchen war schon gegessen worden, als wir ankamen.",
+     "answers": [
+      "The cake had already been eaten when we arrived",
+      "The cake had been eaten already when we arrived",
+      "The cake had already been eaten by the time we arrived"
+     ]
+    },
+    {
+     "task": "Dieses Problem kann nicht gelöst werden.",
+     "answers": [
+      "This problem can't be solved",
+      "This problem cannot be solved",
+      "This problem can not be solved",
+      "That problem can't be solved"
+     ]
+    },
+    {
+     "task": "Man muss die Fenster schließen.",
+     "answers": [
+      "The windows must be closed",
+      "The windows have to be closed",
+      "The windows need to be closed",
+      "The windows must be shut"
      ]
     }
    ]
