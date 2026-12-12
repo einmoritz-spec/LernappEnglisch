@@ -1,5 +1,5 @@
 // Gemeinsame Bausteine der Seiten
-import { esc, gradeLabel } from '../util.js';
+import { el, esc, icon, gradeLabel } from '../util.js';
 import { areaById, href, entries } from '../data.js';
 import { store } from '../store.js';
 import { renderSidebar } from '../shell.js';
@@ -35,19 +35,48 @@ export function errorBox(msg){
   return `<div class="card"><h3>Hier ist etwas schiefgelaufen</h3><p class="instruction" style="margin:8px 0 0">${esc(msg)}</p></div>`;
 }
 
-// Runden einklappen: nur die erste offene (nicht erledigte) Runde ist aufgedeckt, die anderen per Klick
-export function collapseRounds(cards, ids){
+// Runden als Reiter: alle Runden einer Seite stecken in einer Karte, oben die Reiter mit Stand-Punkt,
+// rechts der Rundenfortschritt und Bestwert/Abhaken der aktiven Runde. Angezeigt wird die erste offene Runde.
+export function collapseRounds(cards, ids, names){
   if(cards.length < 2) return;
-  let open = ids.findIndex(id => !store.isDone(id)); if(open < 0) open = 0;
-  const done = ids.map(id => store.isDone(id));
-  cards.forEach((c, i) => {
-    c.classList.add('collapsible'); c.classList.toggle('collapsed', i !== open);
-    c.querySelector('.ex-head')?.addEventListener('click', e => { if(e.target.closest('a, button')) return; c.classList.toggle('collapsed'); });
-  });
-  // fertige Runde → nächste aufdecken
-  const upd = () => {
-    if(!cards[0].isConnected) return window.removeEventListener('progress', upd);
-    ids.forEach((id, i) => { const d = store.isDone(id); if(d && !done[i]){ const n = cards[i + 1]; if(n && n.classList.contains('collapsed')) n.classList.remove('collapsed'); } done[i] = d; });
+  names = names || cards.map((c, i) => c.querySelector('.ex-head h3')?.textContent || `Runde ${i + 1}`);
+  const group = el(`<section class="card ex-group"><div class="rt-bar"><nav class="rt-tabs">${names.map((n, i) =>
+      `<button type="button" class="rt" data-r="${i}"><span class="rt-dot"></span>${esc(n)}</button>`).join('')}</nav>
+    <div class="rt-side"><span class="rt-count"></span><span class="rt-prog"><i></i></span><span class="rt-slot"></span></div></div></section>`);
+  cards[0].before(group);
+  const tabs = [...group.querySelectorAll('.rt')], slot = group.querySelector('.rt-slot');
+  const heads = cards.map(c => c.querySelector('.ex-head'));
+  cards.forEach(c => { c.classList.add('in-group'); group.append(c); });
+  let cur = -1;
+  const show = i => {
+    if(i === cur) return;
+    if(cur >= 0 && heads[cur]) cards[cur].prepend(heads[cur]);
+    cur = i;
+    cards.forEach((c, k) => c.hidden = k !== i);
+    tabs.forEach((t, k) => t.classList.toggle('on', k === i));
+    if(heads[i]) slot.append(heads[i]);
+    cards[i].querySelector('.rt-next')?.remove();
   };
-  window.addEventListener('progress', upd);
+  const upd = () => {
+    if(!group.isConnected) return window.removeEventListener('progress', upd);
+    let n = 0;
+    tabs.forEach((t, k) => { const d = store.isDone(ids[k]), r = store.result(ids[k]);
+      if(d) n++; t.classList.toggle('done', d); t.classList.toggle('half', !d && !!(r && r.total)); });
+    group.querySelector('.rt-count').textContent = `${n} / ${ids.length}`;
+    group.querySelector('.rt-prog i').style.width = `${n / ids.length * 100}%`;
+    // Runde geschafft → Knopf zur nächsten offenen Runde
+    const c = cards[cur], nx = ids.findIndex((id, k) => k > cur && !store.isDone(id));
+    if(c && store.isDone(ids[cur]) && nx > 0 && !c.querySelector('.rt-next')){
+      const foot = c.querySelector('.ex-foot') || c.appendChild(el('<div class="ex-foot"></div>'));
+      const b = el(`<button type="button" class="btn rt-next">Weiter: ${esc(names[nx])} ${icon('chev')}</button>`);
+      b.addEventListener('click', () => { show(nx); group.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+      foot.append(b);
+    }
+  };
+  group.querySelector('.rt-tabs').addEventListener('click', e => { const t = e.target.closest('.rt'); if(t) show(+t.dataset.r); });
+  // Sprung von außen (Seitenleiste, Links mit Anker)
+  cards.forEach((c, k) => c.addEventListener('showround', () => show(k)));
+  const first = ids.findIndex(id => !store.isDone(id));
+  show(first < 0 ? 0 : first);
+  window.addEventListener('progress', upd); upd();
 }

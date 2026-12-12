@@ -19,7 +19,7 @@ export function makeCard({ id, title, check, solve, reset, anchor, rule }){
   const scoreEl = card.querySelector('.score');
   const resultEl = card.querySelector('.result');
   const hint = rule && check ? ruleHint(rule) : null;
-  if(hint) card.append(hint);
+  if(hint){ const f = card.querySelector('.ex-foot'); f ? f.before(hint) : card.append(hint); }
 
   const markBtn = card.querySelector('[data-mark]');
   const showScore = () => {

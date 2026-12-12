@@ -1,6 +1,10 @@
 {
  "title": "Britisch oder amerikanisch?",
  "type": "match",
+ "labels": [
+  "Britisch",
+  "Amerikanisch"
+ ],
  "sets": [
   {
    "title": "Alltag",

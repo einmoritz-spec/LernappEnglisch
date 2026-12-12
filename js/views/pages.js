@@ -14,7 +14,7 @@ export async function exerciseView(entry, main){
   sidebarFor(entry, data.sets.length > 1 ? data.sets.map((s, i) => ({ title: s.title || `Teil ${i + 1}`, href: href(entry), anchor: `set-${i}`, done: store.isDone(ids[i]) })) : null);
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry) });
   if(data.instruction) main.append(el(`<p class="instruction">${esc(data.instruction)}</p>`));
-  const cards = data.sets.map((set, i) => main.appendChild(renderSet(data.type, set, { id: ids[i], anchor: `set-${i}`, title: set.title || (data.sets.length > 1 ? `Teil ${i + 1}` : null), src: entry.key })));
+  const cards = data.sets.map((set, i) => main.appendChild(renderSet(data.type, set, { id: ids[i], anchor: `set-${i}`, labels: data.labels, title: data.sets.length > 1 ? (set.title || `Teil ${i + 1}`) : (set.title && set.title !== data.title ? set.title : ''), src: entry.key })));
   if(cards.every(c => c.querySelector('.ex-head:not([hidden])'))) collapseRounds(cards, ids);
 }
 
@@ -55,7 +55,7 @@ export async function vocabView(entry, main){
       else tts.speak(c.dataset.en.replace(/\(.*?\)/g, ''));
     }
   });
-  const m = renderSet('match', { pairs: data.words.map(w => ({ left: w.en, right: w.de })) }, { id, anchor: 'zuordnen', title: 'Zuordnen' });
+  const m = renderSet('match', { pairs: data.words.map(w => ({ left: w.en, right: w.de })) }, { id, anchor: 'zuordnen', title: 'Zuordnen', labels: ['Englisch', 'Deutsch'] });
   main.append(m);
   if(hasEx){
     // Lückensätze: das Wort in [Klammern] wird zur Lücke, die deutsche Bedeutung ist der Hinweis
@@ -116,8 +116,11 @@ export async function textView(entry, main){
       e.target.closest('button').innerHTML = `${icon('eye')} ${r.classList.contains('hidden-text') ? 'Text zeigen' : 'Text verbergen'}`;
     }
   });
-  right.append(renderSet('mc', { items: data.questions }, { id, anchor: 'fragen', title: 'Fragen zum Text', single: true, noMistakes: true }));
-  if(data.trueFalse) right.append(renderSet('mc', { items: data.trueFalse }, { id: idT, anchor: 'richtig-falsch', title: 'Richtig, falsch oder nicht im Text?', single: true, keepOrder: true }));
+  const qc = right.appendChild(renderSet('mc', { items: data.questions }, { id, anchor: 'fragen', title: 'Fragen zum Text', single: true, noMistakes: true }));
+  if(data.trueFalse){
+    const tc = right.appendChild(renderSet('mc', { items: data.trueFalse }, { id: idT, anchor: 'richtig-falsch', title: 'Richtig, falsch oder nicht im Text?', single: true, keepOrder: true }));
+    collapseRounds([qc, tc], [id, idT], ['Fragen', 'Richtig / falsch']);
+  }
   if(data.listening){
     // Lückentext zum Mithören: Abspielen und dabei die fehlenden Wörter eintragen
     const cl = renderSet('gaptext', makeCloze(data.text), { id: idL, anchor: 'hoerluecken', noMistakes: true });
