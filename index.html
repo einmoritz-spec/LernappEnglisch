@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=1280">
+<script>/* Tablets: echte Breite statt fester Desktop-Ansicht (Handys bleiben bei 1280 px) */
+if(Math.min(screen.width, screen.height) >= 600) document.querySelector('meta[name=viewport]').content = 'width=device-width, initial-scale=1';</script>
 <title>Englisch</title>
 <meta name="description" content="Englisch üben von Klasse 5 bis 12: Grammatik, Wortschatz, Lesen, Hören, Schreiben.">
 <meta name="theme-color" content="#0f1b33">
@@ -16,6 +18,14 @@
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></symbol>
+    <symbol id="i-gap" viewBox="0 0 24 24"><path d="M3 7h6M13 7h8M3 12h3M15 12h6M3 17h10M17 17h4"/><path d="M8 12h5" stroke-dasharray="1.5 2"/></symbol>
+    <symbol id="i-mc" viewBox="0 0 24 24"><circle cx="6" cy="7" r="2"/><circle cx="6" cy="17" r="2"/><path d="M11 7h9M11 17h9"/><path d="M5 7l.8.8L7.5 6"/></symbol>
+    <symbol id="i-blocks" viewBox="0 0 24 24"><rect x="3" y="5" width="7" height="5" rx="1.2"/><rect x="12" y="5" width="9" height="5" rx="1.2"/><rect x="3" y="14" width="10" height="5" rx="1.2"/><rect x="15" y="14" width="6" height="5" rx="1.2"/></symbol>
+    <symbol id="i-bug" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M8.5 8.5l4 4M12.5 8.5l-4 4"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6.5l10 11M7 17.5l10-11"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></symbol>
     <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol>
     <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="4" width="13" height="14" rx="2"/><path d="M4 7.5V19a1 1 0 0 0 1 1h11"/></symbol>

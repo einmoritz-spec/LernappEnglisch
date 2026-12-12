@@ -1,5 +1,5 @@
 // Grammatikthema: Erklärung, Lückentexte, Übungssätze (4 Stufen), Multiple Choice
-import { $, el, esc } from '../util.js';
+import { $, el, esc, icon } from '../util.js';
 import { load, href } from '../data.js';
 import { store } from '../store.js';
 import { renderSet } from '../ex/index.js';
@@ -9,6 +9,7 @@ const MODES = [['erklaerung', 'Erklärung'], ['uebungen', 'Sätze ergänzen'], [
 
 // „Mehr Übungen“ nach Art getrennt: Sätze bauen, Umformen, Fehler finden, Zuordnen
 const KINDS = [['saetze-bauen', 'Sätze bauen'], ['umformen', 'Umformen'], ['fehler', 'Fehler finden'], ['zuordnen', 'Zuordnen']];
+const ICONS = { erklaerung: 'book', uebungen: 'pen', lueckentexte: 'gap', 'multiple-choice': 'mc', 'saetze-bauen': 'blocks', umformen: 'swap', fehler: 'bug', zuordnen: 'link' };
 function kindOf(set){
   if(set.format === 'order') return 'saetze-bauen';
   if(set.format === 'sort' || set.format === 'match') return 'zuordnen';
@@ -44,13 +45,23 @@ export async function topicView(entry, mode, level, main){
   const more = (data.more || []).map((set, i) => ({ set, i, kind: kindOf(set), id: `${entry.key}/mehr/${i}` }));
   const kinds = KINDS.filter(([k]) => more.some(m => m.kind === k));
   if(mode === 'mehr' && !kinds.some(([k]) => k === level)) level = kinds[0][0];
-  const subs = [];
+  // Formate als Leiste auf der Seite (statt Seitenleiste): Erklärung | Übungsformate mit Stand
+  const roundIds = m => ids.filter(id => id.startsWith(`${entry.key}/${m}/`));
+  const fmts = [];
   MODES.filter(([m]) => has[m]).forEach(([m, t]) => {
-    if(m === 'mehr') kinds.forEach(([k, kt]) => subs.push({ title: kt, href: href(entry, m, k), active: mode === m && level === k,
-      done: more.filter(x => x.kind === k).every(x => store.isDone(x.id)) }));
-    else subs.push({ title: t, href: href(entry, m), active: m === mode, done: m !== 'erklaerung' && store.prefixDone(`${entry.key}/${m}`) });
+    if(m === 'mehr') kinds.forEach(([k, kt]) => fmts.push({ key: k, title: kt, href: href(entry, m, k), active: mode === m && level === k,
+      ids: more.filter(x => x.kind === k).map(x => x.id) }));
+    else fmts.push({ key: m, title: t, href: href(entry, m), active: m === mode, ids: m === 'erklaerung' ? null : roundIds(m) });
   });
-  sidebarFor(entry, subs);
+  const count = () => fmts.forEach(f => { if(f.ids){ f.done = f.ids.filter(id => store.isDone(id)).length; f.total = f.ids.length; } });
+  const barHtml = () => fmts.map((f, i) => `<a class="fmt ${f.active ? 'active' : ''} ${f.ids ? '' : 'learn'}" href="${f.href}">${icon(ICONS[f.key])}<span class="fmt-t">${esc(f.title)}<small>${
+    !f.ids ? 'Regeln &amp; Beispiele' : f.done === f.total ? '<svg class="fmt-ok"><use href="#i-check"/></svg>geschafft' : `${f.done} / ${f.total} ${f.total === 1 ? 'Runde' : 'Runden'}`}</small></span>${
+    f.total ? `<i class="fmt-p"><b style="width:${f.done / f.total * 100}%"></b></i>` : ''}</a>`).join('');
+  count();
+  sidebarFor(entry, null);
+  const fmtBar = el(`<nav class="fmt-bar" style="--half:${100 / Math.ceil(fmts.length / 2)}%">${barHtml()}</nav>`);
+  const updBar = () => { if(!fmtBar.isConnected) return window.removeEventListener('progress', updBar); count(); fmtBar.innerHTML = barHtml(); };
+  window.addEventListener('progress', updBar);
 
   const pool = mode === 'uebungen' ? data.exercises : mode === 'lueckentexte' ? data.gapTexts : null;
   let levelsHtml = '';
@@ -62,14 +73,23 @@ export async function topicView(entry, mode, level, main){
     levelsHtml = levelSwitch(avail, level, k => href(entry, mode, k));
   }
   const modeTitle = mode === 'mehr' ? kinds.find(([k]) => k === level)[1] : MODES.find(([m]) => m === mode)[1];
-  main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry, mode === 'erklaerung' ? '' : modeTitle), levels: levelsHtml });
+  main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry), levels: levelsHtml });
+  main.querySelector('.page-head').after(fmtBar);
 
   let R = null;
   if(mode === 'erklaerung'){
     const html = await load(entry.file.replace(/[^/]+$/, data.explanation));
     main.append(el(`<article class="card explain">${html}</article>`));
-    const next = MODES.filter(([m]) => has[m] && m !== 'erklaerung');
-    main.append(el(`<div style="display:flex;gap:10px;flex-wrap:wrap">${next.map(([m, t]) => `<a class="btn ${m === 'uebungen' ? '' : 'ghost'}" href="${href(entry, m)}">${t}</a>`).join('')}</div>`));
+    // nach der Erklärung: das nächste offene Format als große Karte
+    const practice = fmts.filter(f => f.ids);
+    const nx = practice.find(f => f.done < f.total) || practice[0];
+    if(nx){
+      const lvN = mode => Object.keys((mode === 'uebungen' ? data.exercises : data.gapTexts) || {}).length;
+      const info = [`${nx.total} ${nx.total === 1 ? 'Runde' : 'Runden'}`, (nx.key === 'uebungen' || nx.key === 'lueckentexte') && lvN(nx.key) > 1 ? `in ${lvN(nx.key)} Stufen` : '',
+        nx.done ? `${nx.done} geschafft` : ''].filter(Boolean).join(' · ');
+      main.append(el(`<a class="next-card" href="${nx.href}"><span class="nc-ic">${icon(ICONS[nx.key])}</span>
+        <span class="nc-t"><small>${nx.done ? 'Weiter üben' : 'Jetzt üben'}</small><b>${esc(nx.title)}</b><span>${info}</span></span>${icon('arrow')}</a>`));
+    }
     // Tabellenköpfe für schmale Bildschirme beschriften
     main.querySelectorAll('.explain table').forEach(t => { const r = t.rows[0]; if(r && r.querySelector('th') && !t.tHead){ const h = t.createTHead(); h.append(r); } });
     return;

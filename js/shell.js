@@ -105,8 +105,9 @@ function onKey(e){
     if(next && next !== nav.area){ e.preventDefault(); location.hash = `#/${nav.tab}/${next}`; }
     return;
   }
-  if((k === 'ArrowUp' || k === 'ArrowDown') && sideState && sideState.length){
-    const subs = $$('.side-sub');
+  if(k === 'ArrowUp' || k === 'ArrowDown'){
+    // Seitenleiste oder – auf Themenseiten – die Format-Leiste unter dem Titel
+    const subs = sideState && sideState.length ? $$('.side-sub') : $$('.fmt-bar .fmt');
     if(subs.length){
       const cur = subs.find(x => x.classList.contains('active')) || null;
       const next = step(subs, cur, k === 'ArrowDown' ? 1 : -1);
