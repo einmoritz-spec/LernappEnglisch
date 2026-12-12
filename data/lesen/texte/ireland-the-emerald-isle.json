@@ -1,0 +1,123 @@
+{
+ "title": "Ireland – The Emerald Isle",
+ "grade": 9,
+ "text": "Ireland is often called \"the Emerald Isle\" because of its green fields and hills. The rain that falls almost every week keeps the grass green all year round. The island is divided into two parts: the Republic of Ireland, an independent country with Dublin as its capital, and Northern Ireland, which belongs to the United Kingdom.\n\nIreland's history with Britain has been difficult. For centuries the island was ruled from London. In the 1840s a terrible famine hit the country when a disease destroyed the potato harvest, the most important food for poor families. About one million people died, and more than a million emigrated, many of them to the USA. That is why around 30 million Americans today say they have Irish roots. After a long fight for freedom, the southern part of Ireland became independent in 1922.\n\nFor a long time Ireland was one of the poorest countries in Western Europe, and many young people left to find work abroad. This changed in the 1990s. Ireland's economy grew so fast that it was nicknamed the \"Celtic Tiger\". Today big tech companies like Google and Meta have their European headquarters in Dublin, and the city has become young and international.\n\nThe Irish are proud of their culture. Irish – also called Gaelic – is the first official language of the Republic, and children learn it at school, even though most people speak English in everyday life. Traditional music with fiddles and drums is played in pubs all over the country, and Irish sports such as hurling and Gaelic football fill big stadiums. On 17 March, St Patrick's Day, people celebrate their national saint not only in Ireland but in cities all over the world – in Chicago the river is even dyed green.\n\nIreland also has a rich literary tradition. Famous writers such as James Joyce, Oscar Wilde and Samuel Beckett came from Dublin, and four Irish writers have won the Nobel Prize for Literature – an impressive number for a country of only about five million people.",
+ "questions": [
+  {
+   "question": "Why is Ireland called \"the Emerald Isle\"?",
+   "options": [
+    "Because emeralds were found there",
+    "Because of its green fields and hills",
+    "Because the sea around it is green",
+    "Because of its flag"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What happened during the famine in the 1840s?",
+   "options": [
+    "Ireland became independent",
+    "Many people moved to Ireland",
+    "The economy grew quickly",
+    "About one million people died and many emigrated"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "Why do around 30 million Americans say they have Irish roots?",
+   "options": [
+    "Many Irish people emigrated to the USA",
+    "They learn Irish at school",
+    "They celebrate St Patrick's Day",
+    "Their companies are in Dublin"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What does the nickname \"Celtic Tiger\" refer to?",
+   "options": [
+    "A famous Irish sports team",
+    "An old Irish legend",
+    "The fast-growing Irish economy in the 1990s",
+    "A wild animal in Ireland"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Which statement about the Irish language is correct?",
+   "options": [
+    "Nobody speaks it any more",
+    "It is the first official language of the Republic",
+    "It is only spoken in Northern Ireland",
+    "It is the same as English"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Northern Ireland is part of the United Kingdom.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Southern Ireland became independent in 1922.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Ireland has always been a rich country.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Google has its European headquarters in Dublin.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Hurling is played with a small ball and a wooden stick.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Ireland has about fifty million inhabitants.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain how the famine of the 1840s still influences the USA today.",
+   "sample": "Because more than a million Irish people emigrated to the USA during and after the famine, there are many Americans with Irish roots today. Irish traditions such as St Patrick's Day are celebrated in many American cities, for example in Chicago."
+  },
+  {
+   "question": "Would you like to spend a school exchange in Ireland? Give reasons.",
+   "sample": "Yes, I would like to go on an exchange in Ireland because I would love to see the green landscape and listen to traditional music in a pub. I could also improve my English and learn a bit of Irish."
+  }
+ ]
+}

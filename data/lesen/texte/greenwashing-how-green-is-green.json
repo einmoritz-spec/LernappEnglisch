@@ -1,0 +1,123 @@
+{
+ "title": "Greenwashing – How Green Is Green?",
+ "grade": 10,
+ "text": "Walk through any supermarket and you will see it everywhere: leaves on packaging, earthy brown colours, and words like \"natural\", \"eco\" or \"planet-friendly\". Being green sells. Surveys show that most young consumers are willing to pay more for products that are better for the environment. But how many of these promises are actually true?\n\nNot as many as you might think. When the European Commission examined green claims on products and websites in 2020, it found that more than half of them were vague, misleading or simply impossible to check. This practice has a name: greenwashing – making a product or a company look more environmentally friendly than it really is.\n\nGreenwashing comes in many forms. Sometimes companies use vague words that sound good but mean nothing, such as \"eco-friendly\" without any explanation. Sometimes they highlight one small green detail – a bottle made of 30 percent recycled plastic – while hiding much bigger problems, such as the huge amount of plastic the company produces every year. Another popular trick is \"carbon offsetting\": a company keeps polluting but pays for trees to be planted elsewhere and then calls its products \"carbon neutral\". Critics point out that many of these projects are badly controlled and that a newly planted tree needs decades to absorb as much CO₂ as a flight produces in a few hours.\n\nFast fashion is a well-known example. Several clothing brands have launched \"conscious\" or \"green\" collections, while at the same time producing billions of cheap items a year, many of which end up in landfills after being worn only a few times.\n\nGovernments are starting to react. The EU has decided that, from 2026, general claims like \"environmentally friendly\" will only be allowed if companies can prove them, and claims based only on offsetting will be banned. Environmental groups welcome this, but they say consumers also need to stay critical.\n\nSo what can you do? Look for independent labels that are checked by outside organisations, ask where and how a product was made, and remember the simplest rule of sustainability: the greenest product is often the one you don't buy at all.",
+ "questions": [
+  {
+   "question": "Why do companies use leaves and brown colours on their packaging?",
+   "options": [
+    "Because these colours are cheaper",
+    "Because the law requires it",
+    "Because being green helps to sell products",
+    "Because the products contain plants"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What did the European Commission find out in 2020?",
+   "options": [
+    "More than half of the green claims were vague, misleading or uncheckable",
+    "Most green claims were true",
+    "Only fashion companies use greenwashing",
+    "Consumers do not care about the environment"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What is the problem with highlighting \"one small green detail\"?",
+   "options": [
+    "It is illegal everywhere",
+    "It makes products more expensive",
+    "It is always a lie",
+    "It hides much bigger environmental problems"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "Why do critics doubt \"carbon neutral\" claims based on planting trees?",
+   "options": [
+    "Because trees do not absorb CO₂",
+    "Because projects are badly controlled and trees need decades to absorb CO₂",
+    "Because no trees are planted at all",
+    "Because planting trees is too expensive"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is the \"simplest rule of sustainability\" according to the text?",
+   "options": [
+    "Always buy products with a green label",
+    "Only buy second-hand clothes",
+    "The greenest product is often the one you don't buy",
+    "Pay more for eco products"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Most young consumers would pay more for greener products.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Greenwashing means cleaning products with green water.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Some clothing brands produce billions of items a year.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "From 2026, the EU wants to ban claims based only on offsetting.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The text names the company with the worst greenwashing.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "The author thinks consumers do not need to be critical any more.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Find an example of a green claim on a product you know. Is it convincing? Explain.",
+   "sample": "My shampoo bottle says \"100% natural\" and has a picture of leaves on it. I don't find this convincing, because it doesn't say which ingredients are natural or how the bottle is produced. Without an independent label, I can't check the claim."
+  },
+  {
+   "question": "\"The greenest product is the one you don't buy.\" Do you agree? Discuss.",
+   "sample": "I partly agree. Buying less is definitely the best way to reduce waste and emissions, especially with clothes and electronics. However, we all need to buy some things, so it also matters which products we choose – for example second-hand, repairable or locally produced ones."
+  }
+ ]
+}

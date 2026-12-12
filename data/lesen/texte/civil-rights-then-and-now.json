@@ -1,0 +1,123 @@
+{
+ "title": "Civil Rights – Then and Now",
+ "grade": 9,
+ "text": "In the 1950s, many states in the south of the USA had laws that kept black and white people apart. Black people had to use different schools, restaurants, toilets and even drinking fountains. This system was called segregation. Officially the facilities were \"separate but equal\", but in reality those for black Americans were almost always worse. In many places black people were also stopped from voting with unfair tests and threats.\n\nThe civil rights movement wanted to end this injustice. Its members used peaceful protest: they marched, boycotted buses and shops and sat at \"whites only\" lunch counters until they were arrested. The most famous leader was Martin Luther King Jr., a Baptist minister. In August 1963 more than 250,000 people came to the March on Washington, where King gave his famous \"I Have a Dream\" speech. He dreamed of a country where his four children \"will not be judged by the colour of their skin but by the content of their character\".\n\nThe movement was successful. The Civil Rights Act of 1964 made segregation illegal, and the Voting Rights Act of 1965 protected the right of black Americans to vote. But the price was high: many activists were beaten or put in prison, and King himself was shot in 1968.\n\nToday, the USA is a very different country. In 2008 Barack Obama became the first black president. However, many people say the fight is not over. Studies show that black Americans still earn less on average and are more likely to be stopped by the police. In 2020, after George Floyd died while a police officer knelt on his neck, millions of people around the world joined protests under the slogan \"Black Lives Matter\".\n\nCivil rights are not only an American topic. They are the basic rights that every citizen should have – the right to vote, to be treated equally and to speak freely. Young people in many countries are still fighting for them today.",
+ "questions": [
+  {
+   "question": "What was \"segregation\"?",
+   "options": [
+    "A peaceful form of protest",
+    "A law that protected the right to vote",
+    "A system that kept black and white people apart",
+    "A famous speech"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How did the civil rights movement protest?",
+   "options": [
+    "Peacefully, with marches and boycotts",
+    "With weapons",
+    "Only by writing letters",
+    "By leaving the USA"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Where did Martin Luther King give his \"I Have a Dream\" speech?",
+   "options": [
+    "In Montgomery",
+    "In a church in Atlanta",
+    "In front of the White House in 1968",
+    "At the March on Washington"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What did the Voting Rights Act of 1965 do?",
+   "options": [
+    "It ended the Civil War",
+    "It protected black Americans' right to vote",
+    "It made Obama president",
+    "It closed all segregated schools"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why do many people say the fight for civil rights is not over?",
+   "options": [
+    "Because segregation is still legal",
+    "Because King's dream was forgotten",
+    "Because black Americans still face inequality",
+    "Because nobody votes any more"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Under segregation, facilities for black people were usually worse.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "More than 250,000 people took part in the March on Washington.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Martin Luther King died in 1964.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Barack Obama took part in the March on Washington.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "The Black Lives Matter protests took place only in the USA.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The text says civil rights are only an American topic.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain in your own words what Martin Luther King meant with his dream about his children.",
+   "sample": "King wanted people to be judged by who they are – whether they are honest, kind or brave – and not by their skin colour. He hoped that his children would grow up in a country without racism."
+  },
+  {
+   "question": "Which civil right do you think is the most important? Give reasons.",
+   "sample": "I think the right to vote is the most important, because it gives people a voice. If everybody can vote, politicians have to listen to all groups in society, and people can change unfair laws peacefully."
+  }
+ ]
+}

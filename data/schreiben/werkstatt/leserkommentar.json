@@ -1,0 +1,19 @@
+{
+ "title": "Online comment – einen Leserkommentar schreiben",
+ "grade": 9,
+ "sourceTitle": "News article: \"Town plans to ban cars from city centre\"",
+ "sourceText": "From next spring, cars will no longer be allowed in the centre of Brookfield, the town council announced yesterday. Only buses, taxis, bikes and delivery vans before 10 am will be able to enter the old town. The council says the plan will make the air cleaner, the streets safer and the centre more attractive for families. However, some shop owners are worried. \"Many of my customers come by car,\" says Sarah Bell, who runs a clothes shop. \"If they can't park near my shop, they will just go to the big shopping centre outside town.\" The council promises cheaper bus tickets and a new car park at the edge of the centre. What do you think? Leave a comment below.",
+ "prompt": "Write a comment under the news article. State your opinion on the plan, give at least two reasons, react to the shop owner's worry and end with a suggestion or a question to other readers.",
+ "wordCount": "120–150 Wörter",
+ "timeLimit": "ca. 25 Minuten",
+ "sampleSolution": "I think banning cars from the city centre is a great idea. First of all, the air in Brookfield is often dirty, especially in the morning when everybody drives to work. Without cars, people could walk and cycle safely, and children could play in the streets again. Secondly, a car-free centre would be quieter and nicer, so more people might actually spend time there.<br><br>I understand Ms Bell's worry, and the council should take it seriously. But in many European cities, shops in car-free areas have more customers, not fewer, because people stay longer when they don't have to hurry back to their car. Cheap buses and a car park close to the centre are a good start.<br><br>Maybe the council could also offer free bike rental for the first year? What do other readers think – would you shop more in a car-free town?",
+ "checklist": [
+  "Meinung gleich am Anfang klar?",
+  "Mindestens zwei Begründungen mit Beispielen?",
+  "Auf das Gegenargument (Ladenbesitzerin) eingegangen?",
+  "Vorschlag oder Frage an andere Leser am Ende?",
+  "Höflicher, sachlicher Ton – keine Beleidigungen?",
+  "Linking words (First of all, However, …)?"
+ ],
+ "guide": "<p>Ein Leserkommentar ist eine kurze Stellungnahme zu einem Zeitungs- oder Online-Artikel. Er ist sachlich, begründet und reagiert auf das, was im Artikel steht.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Meinung</strong></td><td>I (strongly) believe that … / I'm against …</td></tr><tr><td><strong>Gründe</strong></td><td>First of all, … / Secondly, … / What's more, …</td></tr><tr><td><strong>Gegenargument</strong></td><td>I understand that … However, …</td></tr><tr><td><strong>Schluss</strong></td><td>Maybe the council could … / What do other readers think?</td></tr></table>\n<h4>Redemittel</h4><ul class=\"phrases\"><li><em>In my opinion, the plan is …</em></li><li><em>This would mean that …</em></li><li><em>Some people argue that … , but …</em></li><li><em>I would suggest that …</em></li></ul>\n<h4>Tipps</h4><ul><li>Beziehe dich auf Fakten aus dem Artikel.</li><li>Kurze Absätze – online liest man schnell.</li><li>Sachlich bleiben, auch wenn du anderer Meinung bist.</li></ul>"
+}

@@ -1202,6 +1202,14 @@
        "n": 2
       },
       {
+       "id": "englischsprachige-welt",
+       "title": "Die englischsprachige Welt – Irland, Indien, Südafrika & Co.",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/englischsprachige-welt.json",
+       "n": 2
+      },
+      {
        "id": "ehrenamt-engagement",
        "title": "Engagement & Ehrenamt",
        "grade": 10,
@@ -1287,6 +1295,14 @@
        "grade": 10,
        "type": "vocab",
        "file": "wortschatz/themen/reisen-interkulturell.json",
+       "n": 2
+      },
+      {
+       "id": "biodiversitaet-greenwashing",
+       "title": "Biodiversität & Greenwashing",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/biodiversitaet-greenwashing.json",
        "n": 2
       },
       {
@@ -1839,6 +1855,22 @@
        "n": 2
       },
       {
+       "id": "ireland-the-emerald-isle",
+       "title": "Ireland – The Emerald Isle",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/ireland-the-emerald-isle.json",
+       "n": 2
+      },
+      {
+       "id": "civil-rights-then-and-now",
+       "title": "Civil Rights – Then and Now",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/civil-rights-then-and-now.json",
+       "n": 2
+      },
+      {
        "id": "the-rise-of-social-media",
        "title": "The Rise of Social Media",
        "grade": 10,
@@ -1884,6 +1916,22 @@
        "grade": 10,
        "type": "text",
        "file": "lesen/texte/sugar-tax-sweet-success-or-nanny-state.json",
+       "n": 2
+      },
+      {
+       "id": "greenwashing-how-green-is-green",
+       "title": "Greenwashing – How Green Is Green?",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/greenwashing-how-green-is-green.json",
+       "n": 2
+      },
+      {
+       "id": "south-africa-the-rainbow-nation",
+       "title": "South Africa – The Rainbow Nation",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/south-africa-the-rainbow-nation.json",
        "n": 2
       },
       {
@@ -2935,6 +2983,14 @@
        "grade": 9,
        "type": "open",
        "file": "schreiben/werkstatt/application-cv.json",
+       "n": 1
+      },
+      {
+       "id": "leserkommentar",
+       "title": "Online comment – einen Leserkommentar schreiben",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/werkstatt/leserkommentar.json",
        "n": 1
       },
       {

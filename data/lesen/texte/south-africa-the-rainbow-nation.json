@@ -1,0 +1,123 @@
+{
+ "title": "South Africa – The Rainbow Nation",
+ "grade": 10,
+ "text": "When Archbishop Desmond Tutu called South Africa \"the Rainbow Nation\" in 1994, he was expressing a hope. After decades of division, the country was going to be a home for people of all colours, languages and cultures. Today, more than thirty years later, South Africa is still trying to make that hope come true.\n\nSouth Africa lies at the southern tip of the African continent and has around 62 million inhabitants. It is one of the most diverse countries in the world: it has twelve official languages, including Zulu, Xhosa, Afrikaans and English. English is the language of business, politics and the media, and for many South Africans it is a second or third language – a typical example of English as a lingua franca.\n\nThe country's history is marked by colonialism and racism. Dutch settlers arrived in the 17th century, followed by the British, who made South Africa part of their empire. In 1948 the white government introduced apartheid, a system of strict racial separation. Black South Africans, who made up the large majority, were not allowed to vote, had to live in separate areas and went to poorly equipped schools. Anyone who protested risked prison or worse.\n\nThe most famous opponent of apartheid was Nelson Mandela. He spent 27 years in prison, but he never gave up. After his release in 1990, he negotiated with the white government, and in 1994 South Africa held its first free elections. Mandela became the first black president. Instead of seeking revenge, he focused on reconciliation: the Truth and Reconciliation Commission gave victims the chance to tell their stories and offered perpetrators amnesty if they confessed their crimes.\n\nToday South Africa has a strong constitution, a lively democracy and a growing middle class. It is famous for its wildlife, its beaches and cities such as Cape Town and Johannesburg. But the legacy of apartheid is still visible. South Africa is one of the most unequal societies in the world, unemployment among young people is very high, and many townships still lack good housing and schools.\n\nFor young South Africans, the question is how to build on Mandela's vision. Many of them are proud of their country's diversity – and impatient for the economic changes that their parents were promised.",
+ "questions": [
+  {
+   "question": "What did Desmond Tutu express with the term \"Rainbow Nation\"?",
+   "options": [
+    "That South Africa has a lot of rain",
+    "The hope for a country for people of all colours and cultures",
+    "That apartheid was a success",
+    "The beauty of South African landscapes"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which role does English play in South Africa?",
+   "options": [
+    "It is the only official language",
+    "Nobody speaks it any more",
+    "It is spoken only by white people",
+    "It is the language of business, politics and the media"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What was apartheid?",
+   "options": [
+    "A system of strict racial separation",
+    "A political party",
+    "A peace treaty",
+    "A South African language"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What did Nelson Mandela focus on after he became president?",
+   "options": [
+    "Revenge against the former government",
+    "Leaving the country",
+    "Reconciliation",
+    "Building a stronger army"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Which problem still exists in South Africa today?",
+   "options": [
+    "There are no free elections",
+    "Great inequality and high youth unemployment",
+    "English is forbidden",
+    "There is no constitution"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "South Africa has twelve official languages.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The British arrived in South Africa before the Dutch.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Nelson Mandela spent 27 years in prison.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The first free elections took place in 1990.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Nelson Mandela grew up in Johannesburg.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Many young South Africans are proud of their country's diversity.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain why the Truth and Reconciliation Commission was important for South Africa.",
+   "sample": "The commission helped the country to deal with its past without a civil war. Victims could finally tell their stories and be heard, and perpetrators had to admit what they had done. This made it possible for people to live together in a new democracy."
+  },
+  {
+   "question": "\"The Rainbow Nation is still a dream.\" Discuss this statement.",
+   "sample": "On the one hand, South Africa has achieved a lot: there are free elections, a strong constitution and people of all backgrounds have equal rights. On the other hand, the economic gap between rich and poor is still huge and often follows the old racial lines. So I would say the political dream has come true, but the social and economic dream has not yet."
+  }
+ ]
+}
