@@ -1,0 +1,28 @@
+{
+ "title": "Chat- und Sprachnachricht – kurz und passend schreiben",
+ "grade": 7,
+ "tasks": [
+  {
+   "prompt": "Your English friend Sam has invited you to a birthday party on Saturday, but you are visiting your grandparents. Write a chat message: say thank you, explain why you can't come and suggest another day to meet.",
+   "sample": "Hey Sam! 😊 Thanks so much for the invite! Sadly I can't come on Saturday – we're visiting my grandparents in Hamburg. 😕 Have an awesome party! How about cinema next Friday? My treat! 🎬"
+  },
+  {
+   "prompt": "You are late for a meeting with your exchange partner at the station. Write the text for a short voice message (4–5 sentences): say sorry, explain what happened and when you will arrive.",
+   "sample": "Hi Emma, it's me. I'm so sorry, but I'm going to be late. My bus didn't come, so I had to wait for the next one. I think I'll be at the station in about fifteen minutes. Wait for me at the café, okay? See you soon!"
+  },
+  {
+   "prompt": "Your class group chat is planning a picnic. Someone has written: \"Who brings what?\" Answer in one or two sentences and offer to bring something.",
+   "sample": "I can bring a big bowl of pasta salad and some lemonade! 🥗 Should I bring a football, too?"
+  }
+ ],
+ "wordCount": "je 20–50 Wörter",
+ "timeLimit": "ca. 15 Minuten",
+ "checklist": [
+  "Passende, freundliche Anrede?",
+  "Alle Punkte der Aufgabe beantwortet?",
+  "Kurz und klar – keine langen Sätze?",
+  "Lockerer Ton (contractions wie I'm, can't)?",
+  "Bei der Sprachnachricht: so geschrieben, wie man spricht?"
+ ],
+ "guide": "<p>Chat- und Sprachnachrichten sind kurz und locker. Trotzdem sollen sie höflich sein und alle wichtigen Infos enthalten.</p>\n<h4>So geht's</h4><table><tr><td><strong>Begrüßung</strong></td><td>Hey Sam! / Hi everyone!</td></tr><tr><td><strong>Kern</strong></td><td>Was ist los? Was willst du sagen oder fragen?</td></tr><tr><td><strong>Vorschlag / Frage</strong></td><td>How about …? / Shall we …? / Can you …?</td></tr><tr><td><strong>Gruß</strong></td><td>See you! / Bye! / Talk later!</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Absagen</strong></p><ul class=\"phrases\"><li><em>Sorry, I can't make it because …</em></li><li><em>Sadly I'm busy on …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Vorschlagen</strong></p><ul class=\"phrases\"><li><em>How about …? / What about …?</em></li><li><em>Let's meet on …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Entschuldigen</strong></p><ul class=\"phrases\"><li><em>I'm so sorry, but …</em></li><li><em>I'll be there in ten minutes.</em></li></ul>\n<h4>Tipps</h4><ul><li>Kurzformen sind erlaubt: <em>I'm, can't, don't, I'll</em>.</li><li>Emojis passen im Chat, aber nicht zu viele.</li><li>Sprachnachricht: kurz und deutlich – erst sagen, wer spricht.</li></ul>"
+}

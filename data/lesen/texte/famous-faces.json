@@ -1,0 +1,123 @@
+{
+ "title": "Famous Faces from British and American History",
+ "grade": 8,
+ "text": "Some people change the world so much that we still talk about them hundreds of years later. Here are five famous faces from the history of the UK and the USA.\n\nWilliam Shakespeare (1564–1616) is probably the most famous writer in the English language. He wrote about forty plays, for example \"Romeo and Juliet\", \"Hamlet\" and \"Macbeth\", and more than 150 poems. Many words and phrases we use today, such as \"break the ice\", were first written down by him. His plays were performed at the Globe Theatre in London, which you can still visit today – it was rebuilt in 1997.\n\nQueen Victoria (1819–1901) ruled the United Kingdom for almost 64 years. During her time, Britain became the most powerful country in the world, with an empire that stretched across every continent. It was also a time of great change: railways, factories and new cities were built. Many British buildings, streets and even a big lake in Africa are named after her.\n\nAbraham Lincoln (1809–1865) was the 16th President of the United States. He grew up in a poor family and taught himself to read. Lincoln led the country through the Civil War between the northern and the southern states. In 1863 he declared that the slaves in the rebel states were free. Two years later, just after the war ended, he was shot in a theatre in Washington.\n\nRosa Parks (1913–2005) is called \"the mother of the civil rights movement\". In 1955, in Montgomery, Alabama, black people had to give up their seats on the bus to white people. Rosa Parks refused. She was arrested, and black people in Montgomery stopped using the buses for more than a year. In the end, the court decided that the rule was illegal.\n\nAlan Turing (1912–1954) was a British mathematician. During the Second World War, he helped to break the secret codes of the German army. Historians believe this shortened the war by up to two years. Turing is also seen as the father of modern computer science. Today his face is on the British fifty-pound note.",
+ "questions": [
+  {
+   "question": "Why can you still visit the Globe Theatre today?",
+   "options": [
+    "It was never closed",
+    "Shakespeare built it again",
+    "It was rebuilt in 1997",
+    "It is now a museum in Hamlet"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What was Britain like during Queen Victoria's time?",
+   "options": [
+    "It was the most powerful country in the world",
+    "It was a very poor country",
+    "It had no railways yet",
+    "It lost all its colonies"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "How did Abraham Lincoln learn to read?",
+   "options": [
+    "At a famous university",
+    "His parents taught him",
+    "At the Globe Theatre",
+    "He taught himself"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What happened after Rosa Parks was arrested?",
+   "options": [
+    "She left Alabama",
+    "Black people stopped using the buses for over a year",
+    "She became President",
+    "The buses were closed for ever"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why is Alan Turing important for computers?",
+   "options": [
+    "He built the first smartphone",
+    "He broke American codes",
+    "He is seen as the father of modern computer science",
+    "He invented the fifty-pound note"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Shakespeare wrote about forty plays.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Queen Victoria ruled for more than seventy years.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Abraham Lincoln was killed in a theatre.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Rosa Parks was born in Montgomery.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Alan Turing helped to break German codes.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Turing's face is on the British ten-pound note.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Which of the five people would you like to meet? What would you ask them?",
+   "sample": "I would like to meet Rosa Parks. I would ask her if she was afraid when she refused to give up her seat, and what gave her the courage to do it."
+  },
+  {
+   "question": "Choose a famous person from German history and write three sentences about them for an English-speaking friend.",
+   "sample": "Sophie Scholl was a German student who lived from 1921 to 1943. She was part of a group called the White Rose that fought against the Nazis with leaflets. She was arrested and killed, but today many schools in Germany are named after her."
+  }
+ ]
+}

@@ -1138,6 +1138,14 @@
        "n": 2
       },
       {
+       "id": "jugendkultur",
+       "title": "Jugendkultur in UK & USA",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/jugendkultur.json",
+       "n": 2
+      },
+      {
        "id": "umwelt-klimawandel",
        "title": "Umwelt & Klimawandel",
        "grade": 9,
@@ -1719,6 +1727,14 @@
        "n": 2
       },
       {
+       "id": "think-before-you-post",
+       "title": "Think Before You Post",
+       "grade": 7,
+       "type": "text",
+       "file": "lesen/texte/think-before-you-post.json",
+       "n": 2
+      },
+      {
        "id": "a-year-in-canada",
        "title": "A Year in Canada",
        "grade": 8,
@@ -1764,6 +1780,14 @@
        "grade": 8,
        "type": "text",
        "file": "lesen/texte/how-much-screen-time-is-too-much.json",
+       "n": 2
+      },
+      {
+       "id": "famous-faces",
+       "title": "Famous Faces from British and American History",
+       "grade": 8,
+       "type": "text",
+       "file": "lesen/texte/famous-faces.json",
        "n": 2
       },
       {
@@ -2842,11 +2866,35 @@
        "n": 1
       },
       {
+       "id": "chatnachricht",
+       "title": "Chat- und Sprachnachricht – kurz und passend schreiben",
+       "grade": 7,
+       "type": "open",
+       "file": "schreiben/werkstatt/chatnachricht.json",
+       "n": 1
+      },
+      {
        "id": "bericht-schulzeitung",
        "title": "Report – einen Bericht für die Schülerzeitung schreiben",
        "grade": 8,
        "type": "open",
        "file": "schreiben/werkstatt/bericht-schulzeitung.json",
+       "n": 1
+      },
+      {
+       "id": "blogkommentar",
+       "title": "Blog comment – einen Blogkommentar schreiben",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/werkstatt/blogkommentar.json",
+       "n": 1
+      },
+      {
+       "id": "online-formular",
+       "title": "Online-Formular – sich für ein Sommercamp anmelden",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/werkstatt/online-formular.json",
        "n": 1
       },
       {

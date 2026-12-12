@@ -1,0 +1,18 @@
+{
+ "title": "Online-Formular – sich für ein Sommercamp anmelden",
+ "grade": 8,
+ "sourceTitle": "Online registration: Summer Adventure Camp, Lake District (UK)",
+ "sourceHtml": "<table><tr><td><strong>First name / Surname</strong></td><td>…</td></tr><tr><td><strong>Date of birth</strong></td><td>DD/MM/YYYY</td></tr><tr><td><strong>Nationality</strong></td><td>…</td></tr><tr><td><strong>Email address</strong></td><td>…</td></tr><tr><td><strong>Preferred week</strong></td><td>☐ 1–7 August &nbsp; ☐ 8–14 August</td></tr><tr><td><strong>Activities (choose two)</strong></td><td>canoeing · climbing · hiking · mountain biking · photography</td></tr><tr><td><strong>Level of English</strong></td><td>☐ beginner ☐ intermediate ☐ advanced</td></tr><tr><td><strong>Allergies / dietary requirements</strong></td><td>…</td></tr><tr><td><strong>Why do you want to join the camp? (max. 60 words)</strong></td><td>…</td></tr></table>",
+ "prompt": "Fill in the registration form for yourself. Write your answers to each field in English, one per line. For the last field, write a short text of up to 60 words.",
+ "wordCount": "Formular + 40–60 Wörter",
+ "timeLimit": "ca. 15 Minuten",
+ "sampleSolution": "First name / Surname: Lukas Becker<br>Date of birth: 14/03/2012<br>Nationality: German<br>Email address: lukas.becker@example.de<br>Preferred week: 8–14 August<br>Activities: canoeing, climbing<br>Level of English: intermediate<br>Allergies / dietary requirements: I don't eat meat (vegetarian).<br><br>Why do you want to join the camp?<br>I love being outdoors and I have always wanted to try climbing. I also want to improve my English and meet young people from other countries. The Lake District looks beautiful, and I think a week at the camp would be a great adventure.",
+ "checklist": [
+  "Datum im britischen Format (Tag/Monat/Jahr)?",
+  "Nationalität als Adjektiv (German, nicht Germany)?",
+  "Zwei Aktivitäten gewählt?",
+  "Allergien/Essen höflich und klar angegeben?",
+  "Begründung mit ganzen Sätzen, höchstens 60 Wörter?"
+ ],
+ "guide": "<p>In Formularen schreibt man knapp und genau. Nur das freie Feld am Ende braucht ganze Sätze.</p>\n<h4>Wichtige Begriffe</h4><table><tr><td><strong>first name / surname</strong></td><td>Vorname / Nachname</td></tr><tr><td><strong>date of birth</strong></td><td>Geburtsdatum (BE: Tag/Monat/Jahr)</td></tr><tr><td><strong>nationality</strong></td><td>Staatsangehörigkeit: German, Austrian, Swiss …</td></tr><tr><td><strong>dietary requirements</strong></td><td>Essenswünsche: vegetarian, vegan, no nuts …</td></tr><tr><td><strong>emergency contact</strong></td><td>Kontakt für Notfälle</td></tr></table>\n<h4>Redemittel für das freie Feld</h4><ul class=\"phrases\"><li><em>I would like to join the camp because …</em></li><li><em>I have always wanted to …</em></li><li><em>I hope to improve my English and …</em></li></ul>"
+}

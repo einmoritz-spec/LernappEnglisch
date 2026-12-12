@@ -1,0 +1,123 @@
+{
+ "title": "Think Before You Post",
+ "grade": 7,
+ "text": "Last month, fourteen-year-old Chloe from Bristol posted a photo of her friend Mia on a class group chat. In the photo, Mia was asleep on the bus with her mouth open. Chloe thought it was funny and wrote \"Sleeping Beauty lol\". Within an hour, the photo had been shared more than two hundred times. Someone turned it into a meme, and people from other schools started to comment. Mia was so embarrassed that she didn't want to go to school the next day.\n\n\"I didn't mean to hurt her,\" Chloe says. \"It was just a joke. But once a photo is online, you can't control it anymore. I deleted my post, but other people had already saved it.\"\n\nStories like this happen every day. Social networks are a great way to stay in touch with friends, share ideas and have fun. But they also have risks. Here are some simple rules that can help you:\n\nFirst, think before you post. Would you be happy if your teacher, your parents or a future boss saw this photo or comment? If not, don't post it.\n\nSecond, ask before you share a photo of somebody else. Everybody has the right to decide which pictures of them are online.\n\nThird, be kind. Writing something mean is easy when you can't see the other person's face. Ask yourself: Would I say this to them in real life?\n\nFourth, protect your privacy. Don't share your address, your phone number or your passwords, and check who can see your profile.\n\nFinally, if you see someone being bullied online, don't just scroll on. Support the person and talk to an adult you trust.\n\nChloe and Mia are friends again now. \"We talked about it for a long time,\" says Mia. \"Chloe said sorry, and I know she didn't want to hurt me. But I hope other people learn from what happened to us.\"",
+ "questions": [
+  {
+   "question": "Why did Chloe post the photo?",
+   "options": [
+    "She wanted to hurt Mia",
+    "She thought it was funny",
+    "Mia asked her to post it",
+    "She wanted more followers"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What happened within an hour?",
+   "options": [
+    "Mia deleted the photo",
+    "The teacher saw the photo",
+    "Chloe said sorry",
+    "The photo was shared more than 200 times"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "Why couldn't Chloe control the photo after she deleted it?",
+   "options": [
+    "Other people had already saved it",
+    "Her phone was broken",
+    "Mia had shared it, too",
+    "The group chat was closed"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What should you do before you share a photo of another person?",
+   "options": [
+    "Make it funnier",
+    "Show it to your parents",
+    "Ask the person",
+    "Check how many likes it has"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does the text say you should do if you see someone being bullied online?",
+   "options": [
+    "Scroll on quickly",
+    "Support the person and talk to an adult",
+    "Write something mean back",
+    "Delete your account"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Chloe and Mia are in the same class.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Mia didn't want to go to school the next day.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Chloe's parents took away her phone.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "According to the text, social networks only have risks.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "You should not share your passwords online.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Chloe and Mia are still not talking to each other.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Which of the five rules do you think is the most important? Explain why.",
+   "sample": "I think the most important rule is \"be kind\", because many problems online start with mean comments. If everybody asked themselves \"Would I say this in real life?\", there would be much less cyberbullying."
+  },
+  {
+   "question": "Imagine you are Chloe. Write a short message to Mia to say sorry.",
+   "sample": "Hi Mia, I'm really sorry about the photo. I thought it was funny, but I didn't think about how you would feel. I deleted it and I won't do anything like that again. Can we talk tomorrow? Chloe"
+  }
+ ]
+}
