@@ -697,6 +697,69 @@
      "cat": 1
     }
    ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Fragewort-Fehler",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Who bag is this on the chair?",
+     "wrong": 0,
+     "answers": [
+      "Whose"
+     ]
+    },
+    {
+     "sentence": "What is your favourite singer?",
+     "wrong": 0,
+     "answers": [
+      "Who"
+     ]
+    },
+    {
+     "sentence": "When do you live?",
+     "wrong": 0,
+     "answers": [
+      "Where"
+     ]
+    },
+    {
+     "sentence": "How much brothers have you got?",
+     "wrong": 1,
+     "answers": [
+      "many"
+     ]
+    },
+    {
+     "sentence": "Which time does the film start?",
+     "wrong": 0,
+     "answers": [
+      "What"
+     ]
+    },
+    {
+     "sentence": "Why of these two do you prefer?",
+     "wrong": 0,
+     "answers": [
+      "Which"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Fragen bilden",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "how long have you been learning english",
+    "whose jacket is lying on the floor",
+    "what time does the last train leave",
+    "where did you buy those shoes",
+    "how often do you go swimming"
+   ]
   }
  ]
 }

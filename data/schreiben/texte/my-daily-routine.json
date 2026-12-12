@@ -1,15 +1,27 @@
 {
  "title": "My Daily Routine",
  "grade": 5,
- "prompt": "Write about a normal school day. When do you get up? What do you have for breakfast? How do you get to school? What do you do in the afternoon and in the evening?",
- "wordCount": "60–80 Wörter",
+ "wordCount": "je 60–80 Wörter",
  "timeLimit": "ca. 15 Minuten",
- "sampleSolution": "I usually get up at half past six. First I have a shower, then I have breakfast with my family. I often eat cereal and drink a glass of milk.<br><br>At quarter past seven I walk to the bus stop. School starts at eight o'clock. My favourite subjects are English and PE.<br><br>I get home at about one o'clock. In the afternoon I do my homework, and then I play football with my friends. In the evening I watch TV or read a book. I go to bed at nine.",
  "checklist": [
   "Uhrzeiten genannt (at seven o'clock, at half past …)?",
   "Simple Present benutzt – mit -s bei he/she/it?",
   "Häufigkeitswörter wie usually, often, always vor dem Verb?",
   "Reihenfolge-Wörter wie first, then, after that?",
   "Morgen, Schule, Nachmittag und Abend beschrieben?"
+ ],
+ "tasks": [
+  {
+   "prompt": "Write about a normal school day. When do you get up? What do you have for breakfast? How do you get to school? What do you do in the afternoon and in the evening?",
+   "sample": "I usually get up at half past six. First I have a shower, then I have breakfast with my family. I often eat cereal and drink a glass of milk.<br><br>At quarter past seven I walk to the bus stop. School starts at eight o'clock. My favourite subjects are English and PE.<br><br>I get home at about one o'clock. In the afternoon I do my homework, and then I play football with my friends. In the evening I watch TV or read a book. I go to bed at nine."
+  },
+  {
+   "prompt": "Describe your weekend. What do you usually do on Saturday and Sunday? Who do you spend time with? What is your favourite part of the weekend?",
+   "sample": "On Saturday I usually get up at nine o'clock because I don't have to go to school. After breakfast, I play football with my friends in the park. In the afternoon I often help my dad in the garden.<br><br>On Sunday we visit my grandparents. My grandma makes a big lunch, and then I play board games with my cousins. My favourite part of the weekend is Sunday afternoon, because the whole family is together."
+  },
+  {
+   "prompt": "Write about your best friend. What does he or she look like? What do you do together? Why do you like him or her?",
+   "sample": "My best friend is called Lukas. He is twelve years old, and he has short brown hair and green eyes. He is quite tall and very sporty.<br><br>We go to the same class, and after school we often ride our bikes or play computer games. Lukas is funny and always helps me with my homework. I like him because he is honest and never laughs at me."
+  }
  ]
 }

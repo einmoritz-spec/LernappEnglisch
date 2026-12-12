@@ -683,6 +683,70 @@
      "cat": 1
     }
    ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Wer, was, wessen?",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "The girl which lives next door is a pilot.",
+     "wrong": 2,
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "The film who we saw was boring.",
+     "wrong": 2,
+     "answers": [
+      "which"
+     ]
+    },
+    {
+     "sentence": "That is the boy which father is a chef.",
+     "wrong": 4,
+     "answers": [
+      "whose"
+     ]
+    },
+    {
+     "sentence": "I know a shop who sells old records.",
+     "wrong": 4,
+     "answers": [
+      "which"
+     ]
+    },
+    {
+     "sentence": "The woman whose helped me was kind.",
+     "wrong": 2,
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "This is the house who my grandma lives in.",
+     "wrong": 4,
+     "answers": [
+      "which",
+      "that"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Relativsätze bauen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "the book that i borrowed was very funny",
+    "this is the girl whose bike was stolen",
+    "the man who lives upstairs plays the drums",
+    "the restaurant where we had dinner was closed",
+    "that is the film i told you about"
+   ]
   }
  ]
 }

@@ -657,6 +657,69 @@
      "cat": 1
     }
    ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Typische Fehler",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Both my brother or my sister are doctors.",
+     "wrong": 3,
+     "answers": [
+      "and"
+     ]
+    },
+    {
+     "sentence": "I like neither tea and coffee.",
+     "wrong": 3,
+     "answers": [
+      "nor"
+     ]
+    },
+    {
+     "sentence": "You can have both pizza or pasta.",
+     "wrong": 4,
+     "answers": [
+      "either"
+     ]
+    },
+    {
+     "sentence": "She speaks neither French or German.",
+     "wrong": 4,
+     "answers": [
+      "nor"
+     ]
+    },
+    {
+     "sentence": "He didn't want neither of the books.",
+     "wrong": 3,
+     "answers": [
+      "either"
+     ]
+    },
+    {
+     "sentence": "I don't like both of the songs.",
+     "wrong": 3,
+     "answers": [
+      "either"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Sätze mit both, either, neither",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "neither of my brothers plays the piano",
+    "you can either call me or send an email",
+    "both my parents work at the hospital",
+    "i have not read either of these books",
+    "she is neither tall nor short"
+   ]
   }
  ]
 }

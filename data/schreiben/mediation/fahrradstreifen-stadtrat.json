@@ -1,0 +1,16 @@
+{
+ "title": "Neue Radwege – Zeitungsmeldung zusammenfassen",
+ "grade": 9,
+ "germanText": "Stadtrat beschließt Radwege-Offensive\n\nDer Stadtrat hat am Dienstag beschlossen, bis 2030 insgesamt 40 Kilometer neue Radwege zu bauen. Auf mehreren Hauptstraßen soll dafür eine Autospur entfallen. Die Stadt will damit den Anteil des Radverkehrs von derzeit 15 auf 30 Prozent verdoppeln. Befürworter betonen, dass Radfahren gesünder und umweltfreundlicher sei und weniger Platz brauche. Der Einzelhandel befürchtet dagegen Umsatzeinbußen, weil Kunden mit dem Auto schlechter in die Innenstadt kämen. Die Opposition kritisiert zudem die Kosten von rund 25 Millionen Euro. Die ersten Bauarbeiten sollen im Frühjahr beginnen.",
+ "prompt": "Your school's English blog is collecting news from different countries. Write a short summary of this article in English (about 90 words) for readers who do not speak German. Do not translate word for word.",
+ "wordCount": "ca. 90 Wörter",
+ "timeLimit": "ca. 20 Minuten",
+ "sampleSolution": "The city council has decided to build 40 kilometres of new cycle lanes by 2030. On several main roads, one lane for cars will be removed. The city wants to double the share of cycling from 15 to 30 per cent. Supporters say that cycling is healthier, better for the environment and needs less space. Shop owners, however, are afraid of losing money, because customers would find it harder to reach the city centre by car. The opposition also criticises the cost of about 25 million euros. Building work is supposed to start next spring.",
+ "checklist": [
+  "Beschluss, Ziel und Zahlen korrekt?",
+  "Pro- und Contra-Argumente erwähnt?",
+  "Kosten und Baubeginn?",
+  "In eigenen Worten statt Wort-für-Wort-Übersetzung?",
+  "Passende Linking Words (however, also)?"
+ ]
+}

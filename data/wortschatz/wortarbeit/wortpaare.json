@@ -671,6 +671,72 @@
      "cat": 0
     }
    ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Verwechselte Verben",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Can you lend some money from me?",
+     "wrong": 2,
+     "answers": [
+      "borrow"
+     ]
+    },
+    {
+     "sentence": "I'm going to rise my hand.",
+     "wrong": 3,
+     "answers": [
+      "raise"
+     ]
+    },
+    {
+     "sentence": "She learned me how to knit.",
+     "wrong": 1,
+     "answers": [
+      "taught"
+     ]
+    },
+    {
+     "sentence": "Please bring this letter to the post office.",
+     "wrong": 1,
+     "answers": [
+      "take"
+     ]
+    },
+    {
+     "sentence": "I hear to music every day.",
+     "wrong": 1,
+     "answers": [
+      "listen"
+     ]
+    },
+    {
+     "sentence": "I'm looking forward to see you.",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "to seeing"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Sätze mit verwechselten Verben",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "could you lend me your pen for a moment",
+    "she borrowed a book from the library",
+    "i usually take the bus to school",
+    "please bring me a glass of water",
+    "he taught himself how to cook"
+   ]
   }
  ]
 }

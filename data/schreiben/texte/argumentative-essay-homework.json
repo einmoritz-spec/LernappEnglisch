@@ -1,10 +1,8 @@
 {
  "title": "Argumentative Essay: Should Homework Be Abolished?",
  "grade": 10,
- "prompt": "Some people say that homework should be abolished completely. Write an argumentative essay. Present arguments for and against, use linking words, and come to a clear conclusion of your own.",
- "wordCount": "200–250 Wörter",
+ "wordCount": "je 200–250 Wörter",
  "timeLimit": "ca. 45 Minuten",
- "sampleSolution": "Homework has been part of school life for generations. Recently, however, more and more people have questioned whether it is really necessary.<br><br>Supporters of abolishing homework argue that students already spend six or more hours a day at school. After that, they need time to relax, do sports and meet friends. Moreover, not all students get help at home, so homework can make inequality worse. Studies also suggest that too much homework leads to stress and sleep problems.<br><br>On the other hand, homework gives students the chance to practise what they have learned and to work at their own speed. It also teaches important skills such as time management and working independently, which are essential at university and at work. Furthermore, it shows parents what their children are learning.<br><br>Having considered both sides, I believe homework should not be abolished, but it should be changed. Instead of long worksheets, teachers should give short, meaningful tasks, and schools should offer supervised study time for students who need support. In this way, homework would keep its benefits without becoming a burden.",
  "checklist": [
   "Einleitung, die zum Thema hinführt?",
   "Mindestens zwei Argumente dafür und zwei dagegen, jeweils begründet?",
@@ -12,5 +10,19 @@
   "Eigene Meinung im Schluss klar formuliert?",
   "Formeller Stil – keine Kurzformen wie don't, can't?",
   "Absätze für Einleitung, Hauptteil, Schluss?"
+ ],
+ "tasks": [
+  {
+   "prompt": "Some people say that homework should be abolished completely. Write an argumentative essay. Present arguments for and against, use linking words, and come to a clear conclusion of your own.",
+   "sample": "Homework has been part of school life for generations. Recently, however, more and more people have questioned whether it is really necessary.<br><br>Supporters of abolishing homework argue that students already spend six or more hours a day at school. After that, they need time to relax, do sports and meet friends. Moreover, not all students get help at home, so homework can make inequality worse. Studies also suggest that too much homework leads to stress and sleep problems.<br><br>On the other hand, homework gives students the chance to practise what they have learned and to work at their own speed. It also teaches important skills such as time management and working independently, which are essential at university and at work. Furthermore, it shows parents what their children are learning.<br><br>Having considered both sides, I believe homework should not be abolished, but it should be changed. Instead of long worksheets, teachers should give short, meaningful tasks, and schools should offer supervised study time for students who need support. In this way, homework would keep its benefits without becoming a burden."
+  },
+  {
+   "prompt": "“Schools should start later in the morning.” Write an argumentative essay. Discuss arguments for and against and give your own conclusion.",
+   "sample": "Many teenagers are tired in the first lesson, so some people suggest that schools should start later. In this essay, I will look at both sides.<br><br>On the one hand, research shows that young people need more sleep because their body clock changes. Students who start at nine concentrate better and get better marks. On the other hand, a later start means that lessons end later, which leaves less time for sports, hobbies and part-time jobs. In addition, many parents begin work early and cannot drive their children later.<br><br>Weighing up the arguments, I believe that a start at 8.30 would be a sensible compromise: pupils would sleep a little longer, and the afternoon would not be too short."
+  },
+  {
+   "prompt": "“Cities should ban cars from their centres.” Write an argumentative essay with a clear structure.",
+   "sample": "Traffic jams, noise and pollution are problems in almost every big city. Some politicians therefore demand that cars should be banned from city centres. Is this a good idea?<br><br>The main argument in favour is that cleaner air improves people's health, while quiet streets make cities more attractive. Cities like Oslo have shown that shops can profit when more people walk. Opponents, however, point out that older or disabled people depend on cars, and that delivery companies need access to shops.<br><br>In my view, the advantages outweigh the disadvantages, provided that there is good public transport and special permits for people who really need a car."
+  }
  ]
 }

@@ -1,0 +1,16 @@
+{
+ "title": "Gap Year – Pro und Contra für die Eltern",
+ "grade": 11,
+ "germanText": "Is a Gap Year Worth It?\n\nEvery year, thousands of school-leavers delay university to take a gap year. Supporters argue that travelling, volunteering or working helps young people to become more independent and to find out what they really want to study. Some universities even say that students who have taken a year out are more motivated.\n\nCritics, however, warn that a gap year can be expensive and that some people never go back to education. Moreover, the experience is only valuable if it is planned well; a year of doing nothing will not impress employers. Experts therefore recommend setting clear goals – for example learning a language, completing an internship or doing voluntary work – before leaving.",
+ "prompt": "Deine Eltern fragen sich, ob ein Gap Year nach dem Abitur sinnvoll ist. Fasse den englischen Artikel für sie auf Deutsch zusammen (ca. 120 Wörter): Welche Vorteile und Nachteile werden genannt, und welchen Rat geben Fachleute?",
+ "wordCount": "ca. 120 Wörter",
+ "timeLimit": "ca. 25 Minuten",
+ "sampleSolution": "Der Artikel fragt, ob sich ein „Gap Year“ lohnt. Jedes Jahr verschieben viele Schulabgänger ihr Studium, um zu reisen, ehrenamtlich zu arbeiten oder Geld zu verdienen. Befürworter meinen, dass junge Menschen dadurch selbstständiger werden und besser herausfinden, was sie wirklich studieren wollen. Manche Universitäten sagen sogar, dass Studierende nach einer Auszeit motivierter seien.<br><br>Kritiker weisen dagegen darauf hin, dass ein solches Jahr teuer ist und manche danach nicht mehr in die Ausbildung zurückkehren. Außerdem bringe es nur etwas, wenn es gut geplant sei; ein Jahr ohne Ziel beeindrucke Arbeitgeber nicht. Fachleute raten deshalb, sich vorher klare Ziele zu setzen, zum Beispiel eine Sprache zu lernen, ein Praktikum zu machen oder sich freiwillig zu engagieren.",
+ "checklist": [
+  "Vorteile (Selbstständigkeit, Orientierung, Motivation)?",
+  "Nachteile (Kosten, Risiko, nur mit Planung sinnvoll)?",
+  "Rat der Fachleute?",
+  "Sachlicher Stil auf Deutsch, in eigenen Worten?",
+  "Länge eingehalten?"
+ ]
+}

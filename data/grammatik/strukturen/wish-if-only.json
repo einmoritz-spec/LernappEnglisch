@@ -700,6 +700,72 @@
      ]
     }
    ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Wünsche korrigieren",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I wish I have a bigger room.",
+     "wrong": 3,
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "If only he would here now.",
+     "wrong": 3,
+     "answers": [
+      "were"
+     ]
+    },
+    {
+     "sentence": "She wishes she can fly.",
+     "wrong": 3,
+     "answers": [
+      "could"
+     ]
+    },
+    {
+     "sentence": "I wish I didn't eat so much yesterday.",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "hadn't eaten"
+     ]
+    },
+    {
+     "sentence": "If only I knew the answer yesterday.",
+     "wrong": 3,
+     "answers": [
+      "had known"
+     ]
+    },
+    {
+     "sentence": "I wish you will stop talking.",
+     "wrong": 3,
+     "answers": [
+      "would"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wünsche bilden",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "i wish i were taller",
+    "if only we had more time",
+    "she wishes she had never seen the film",
+    "i wish it would stop snowing",
+    "if only they had listened to me"
+   ]
   }
  ]
 }

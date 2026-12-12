@@ -1,15 +1,27 @@
 {
-  "title": "Story: An Unexpected Visitor",
-  "grade": 7,
-  "prompt": "Write a short story that begins with the sentence: “When I opened the door, I couldn't believe my eyes.” Use the simple past and the past progressive, and include at least one piece of direct speech.",
-  "wordCount": "150–180 Wörter",
-  "timeLimit": "ca. 30 Minuten",
-  "sampleSolution": "When I opened the door, I couldn't believe my eyes. A tiny brown dog was sitting on our doormat, and it was holding a red envelope in its mouth.<br><br>It was raining heavily, and the poor animal was shaking. I took the envelope and carefully opened it. Inside, there was a note: “Please look after Biscuit for one day. I'll explain everything tomorrow.”<br><br>“Mum!” I shouted. “Come quickly!” My mother came out of the kitchen and stared at the dog. While she was reading the note, Biscuit ran straight into the living room and jumped onto the sofa.<br><br>We spent the whole evening playing with him. The next morning, our new neighbour rang the doorbell. She had broken her leg the day before and had to stay in hospital for a night. She thanked us a hundred times — and since then, Biscuit has visited us every weekend.",
-  "checklist": [
-    "Beginnt mit dem vorgegebenen Satz?",
-    "Simple Past und Past Progressive richtig benutzt?",
-    "Mindestens eine wörtliche Rede mit Anführungszeichen?",
-    "Klarer Anfang, Höhepunkt und Schluss?",
-    "Wortzahl ungefähr eingehalten?"
-  ]
+ "title": "Story: An Unexpected Visitor",
+ "grade": 7,
+ "wordCount": "je 150–180 Wörter",
+ "timeLimit": "ca. 30 Minuten",
+ "checklist": [
+  "Beginnt mit dem vorgegebenen Satz?",
+  "Simple Past und Past Progressive richtig benutzt?",
+  "Mindestens eine wörtliche Rede mit Anführungszeichen?",
+  "Klarer Anfang, Höhepunkt und Schluss?",
+  "Wortzahl ungefähr eingehalten?"
+ ],
+ "tasks": [
+  {
+   "prompt": "Write a short story that begins with the sentence: “When I opened the door, I couldn't believe my eyes.” Use the simple past and the past progressive, and include at least one piece of direct speech.",
+   "sample": "When I opened the door, I couldn't believe my eyes. A tiny brown dog was sitting on our doormat, and it was holding a red envelope in its mouth.<br><br>It was raining heavily, and the poor animal was shaking. I took the envelope and carefully opened it. Inside, there was a note: “Please look after Biscuit for one day. I'll explain everything tomorrow.”<br><br>“Mum!” I shouted. “Come quickly!” My mother came out of the kitchen and stared at the dog. While she was reading the note, Biscuit ran straight into the living room and jumped onto the sofa.<br><br>We spent the whole evening playing with him. The next morning, our new neighbour rang the doorbell. She had broken her leg the day before and had to stay in hospital for a night. She thanked us a hundred times — and since then, Biscuit has visited us every weekend."
+  },
+  {
+   "prompt": "Write a story that ends with the sentence: “And that was the last time I ever went into that cellar.” Use the simple past, at least two adjectives for atmosphere and one piece of direct speech.",
+   "sample": "It was a grey Sunday afternoon, and I was bored. My grandmother had asked me to fetch some apples from the cellar, so I took a torch and walked down the creaking stairs.<br><br>The air was cold and smelled of earth. Suddenly, I heard a soft noise behind the shelves. \"Hello?\" I whispered. Nobody answered, but something moved in the dark. My heart was beating fast. I lifted the torch and saw two shining eyes. It was only a thin grey cat, but its fur was wet and it was shaking.<br><br>I carried it upstairs, and Grandma gave it some milk. The cat stayed with us for years. And that was the last time I ever went into that cellar."
+  },
+  {
+   "prompt": "Write a story about a day when everything went wrong. Start with: “It was the worst Monday of my life.” Use the past perfect at least twice.",
+   "sample": "It was the worst Monday of my life. My alarm clock hadn't rung, so I woke up at ten to eight. I ran to the bus stop, but the bus had already left.<br><br>When I finally reached school, the first lesson had started, and my teacher was not happy. \"You are late again!\" she said. Then I opened my bag and realised that I had forgotten my homework.<br><br>At lunch I dropped my tray, and spaghetti flew everywhere. I wanted to go home and hide under my blanket. But in the afternoon, my best friend gave me a chocolate bar and said, \"Tomorrow will be better.\" And, to my surprise, she was right."
+  }
+ ]
 }

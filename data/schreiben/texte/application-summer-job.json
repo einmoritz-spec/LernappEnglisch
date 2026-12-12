@@ -1,10 +1,8 @@
 {
  "title": "Application: A Summer Job",
  "grade": 10,
- "prompt": "You have seen this advert: \"Summer camp in Cornwall looking for young helpers (16+) to work with children aged 8–12. Good English essential. Write to Ms Carter, Camp Director.\" Write a letter of application. Say who you are, why you are interested, what experience and skills you have, and when you are available.",
- "wordCount": "150–180 Wörter",
+ "wordCount": "je 150–180 Wörter",
  "timeLimit": "ca. 35 Minuten",
- "sampleSolution": "Dear Ms Carter,<br><br>I am writing to apply for the position of helper at your summer camp in Cornwall, which I saw advertised on your website.<br><br>I am sixteen years old and attend a secondary school in Leipzig, Germany. I have been learning English for eight years and I am confident speaking it every day.<br><br>I have a lot of experience with children. For two years I have been helping to coach a football team for nine-year-olds at my local club, and I often look after my younger cousins. I am patient, reliable and creative, and I love organising games and outdoor activities. In addition, I hold a first-aid certificate.<br><br>Working at your camp would be a great opportunity for me to improve my English and to learn more about working with children, which is something I would like to do in the future.<br><br>I am available from 20 July to 31 August. I look forward to hearing from you.<br><br>Yours sincerely,<br>Lena Schmidt",
  "checklist": [
   "Formelle Anrede (Dear Ms Carter,) und passender Schluss (Yours sincerely,)?",
   "Grund des Schreibens im ersten Satz?",
@@ -12,5 +10,19 @@
   "Eigenschaften genannt (reliable, patient …)?",
   "Verfügbarkeit genannt?",
   "Keine Kurzformen, höflicher Ton?"
+ ],
+ "tasks": [
+  {
+   "prompt": "You have seen this advert: \"Summer camp in Cornwall looking for young helpers (16+) to work with children aged 8–12. Good English essential. Write to Ms Carter, Camp Director.\" Write a letter of application. Say who you are, why you are interested, what experience and skills you have, and when you are available.",
+   "sample": "Dear Ms Carter,<br><br>I am writing to apply for the position of helper at your summer camp in Cornwall, which I saw advertised on your website.<br><br>I am sixteen years old and attend a secondary school in Leipzig, Germany. I have been learning English for eight years and I am confident speaking it every day.<br><br>I have a lot of experience with children. For two years I have been helping to coach a football team for nine-year-olds at my local club, and I often look after my younger cousins. I am patient, reliable and creative, and I love organising games and outdoor activities. In addition, I hold a first-aid certificate.<br><br>Working at your camp would be a great opportunity for me to improve my English and to learn more about working with children, which is something I would like to do in the future.<br><br>I am available from 20 July to 31 August. I look forward to hearing from you.<br><br>Yours sincerely,<br>Lena Schmidt"
+  },
+  {
+   "prompt": "You have seen this advert: “Lifeguard wanted for Sunny Beach Outdoor Pool (age 17+). Must be a good swimmer. Apply to Mr Singh, Pool Manager.” Write a letter of application.",
+   "sample": "Dear Mr Singh,<br><br>I am writing to apply for the position of lifeguard at Sunny Beach Outdoor Pool, which I saw advertised on your website.<br><br>I am 17 years old and a member of a swimming club, where I have trained three times a week for nine years. Last year I passed my lifesaving certificate. I am responsible and calm in stressful situations, and I enjoy working with children.<br><br>I will be available from 1 July until the end of August. I would be very pleased to attend an interview.<br><br>Yours sincerely,<br>Felix Brandt"
+  },
+  {
+   "prompt": "You want to work as a volunteer on an organic farm in Ireland for four weeks. Write an email of application to the farm. Say why you are interested, what you can do and when you can come.",
+   "sample": "Dear Mrs O'Connor,<br><br>I am writing to ask whether I could work on your organic farm as a volunteer this summer. I am very interested in sustainable farming, and I would like to improve my English at the same time.<br><br>I grew up in a village, and I have helped on my uncle's farm for several summers. I can drive a tractor and take care of animals. I am hard-working and happy to do early shifts.<br><br>I could come from 4 July to 1 August. I would be grateful if you could send me more information about accommodation.<br><br>Kind regards,<br>Lena Scholz"
+  }
  ]
 }

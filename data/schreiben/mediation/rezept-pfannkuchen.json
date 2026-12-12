@@ -1,0 +1,15 @@
+{
+ "title": "Ein Rezept für die Gastmutter",
+ "grade": 6,
+ "germanText": "Pfannkuchen für 4 Personen\n\nZutaten: 250 g Mehl, 3 Eier, 1/2 Liter Milch, 1 Prise Salz, 2 Esslöffel Zucker, Butter zum Braten.\n\nMehl, Salz und Zucker in einer Schüssel vermischen. Die Eier und die Milch dazugeben und alles zu einem glatten Teig verrühren. Den Teig 15 Minuten ruhen lassen. Butter in einer Pfanne erhitzen und eine kleine Kelle Teig hineingießen. Wenn die Unterseite goldbraun ist, den Pfannkuchen wenden. Mit Zucker, Marmelade oder Apfelmus essen.",
+ "prompt": "Deine Gastmutter Mrs Hill möchte für die Familie deutsche Pfannkuchen machen. Schreibe ihr das Rezept auf Englisch auf (Zutaten und kurze Anleitung).",
+ "wordCount": "ca. 60–80 Wörter",
+ "timeLimit": "ca. 15 Minuten",
+ "sampleSolution": "Pancakes for four people<br><br>You need: 250 g flour, 3 eggs, half a litre of milk, a pinch of salt, 2 tablespoons of sugar and some butter for frying.<br><br>Mix the flour, salt and sugar in a bowl. Add the eggs and the milk and stir until the batter is smooth. Leave it for 15 minutes. Then heat some butter in a pan and pour in a small ladle of batter. When the bottom is golden brown, turn the pancake over. Eat it with sugar, jam or apple sauce. Enjoy!",
+ "checklist": [
+  "Alle Zutaten mit passenden Mengenangaben?",
+  "Handlungsschritte in der richtigen Reihenfolge?",
+  "Imperativ für die Anleitung?",
+  "Zeitangabe (15 Minuten) enthalten?"
+ ]
+}

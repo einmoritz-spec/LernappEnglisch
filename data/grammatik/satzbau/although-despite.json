@@ -706,6 +706,75 @@
      ]
     }
    ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Although oder despite?",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Despite it was raining, we went out.",
+     "wrong": 0,
+     "answers": [
+      "Although"
+     ]
+    },
+    {
+     "sentence": "Although the rain, we went out.",
+     "wrong": 0,
+     "answers": [
+      "Despite"
+     ]
+    },
+    {
+     "sentence": "She passed the test although her hard work.",
+     "wrong": 4,
+     "answers": [
+      "despite"
+     ]
+    },
+    {
+     "sentence": "He stayed calm in spite he was nervous.",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "in spite of"
+     ]
+    },
+    {
+     "sentence": "Despite of the noise, I fell asleep.",
+     "wrong": [
+      0,
+      1
+     ],
+     "answers": [
+      "Despite"
+     ]
+    },
+    {
+     "sentence": "However he was ill, he went to school.",
+     "wrong": 0,
+     "answers": [
+      "Although"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Gegensätze",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "despite the cold weather we went swimming",
+    "although she was tired she finished the book",
+    "in spite of his injury he won the race",
+    "he failed the exam although he had studied hard",
+    "despite being hungry she didn't eat anything"
+   ]
   }
  ]
 }

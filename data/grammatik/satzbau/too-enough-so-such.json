@@ -680,6 +680,69 @@
      ]
     }
    ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Fehler mit too und enough",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "It was so a cold day that we stayed at home.",
+     "wrong": 2,
+     "answers": [
+      "such"
+     ]
+    },
+    {
+     "sentence": "He is enough old to drive a car.",
+     "wrong": 2,
+     "answers": [
+      "old enough"
+     ]
+    },
+    {
+     "sentence": "The soup is so hot to eat.",
+     "wrong": 3,
+     "answers": [
+      "too"
+     ]
+    },
+    {
+     "sentence": "She was such tired that she fell asleep.",
+     "wrong": 2,
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "We don't have too chairs for everybody.",
+     "wrong": 3,
+     "answers": [
+      "enough"
+     ]
+    },
+    {
+     "sentence": "They are so nice people.",
+     "wrong": 2,
+     "answers": [
+      "such"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Sätze mit so, such, too",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "the box was too heavy for me to carry",
+    "he is old enough to vote",
+    "it was such a good film that we saw it twice",
+    "she ran so fast that nobody could catch her",
+    "there aren't enough chairs for everybody"
+   ]
   }
  ]
 }

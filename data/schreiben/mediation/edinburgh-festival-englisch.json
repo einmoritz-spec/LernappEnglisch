@@ -1,0 +1,16 @@
+{
+ "title": "Englischer Text für die Klassenfahrt",
+ "grade": 10,
+ "germanText": "Edinburgh Festival Fringe – What You Need to Know\n\nEvery August, Edinburgh turns into the biggest arts festival in the world. More than 3,000 shows – from stand-up comedy to street theatre – are performed in hundreds of venues, from pubs to churches. Many shows are cheap or free, but you should book popular ones in advance. The best way to choose is to read the reviews or simply follow the crowds on the Royal Mile. Accommodation is expensive during the festival, so many visitors book months ahead or stay outside the city and take the train. Tip: bring a raincoat – the weather can change within minutes!",
+ "prompt": "Deine Klasse plant für August eine Reise nach Edinburgh. Fasse den englischen Text für deine Mitschüler auf Deutsch zusammen: Was ist das Festival, wie findet man gute Shows und was muss man bei Unterkunft und Wetter beachten? (ca. 100 Wörter)",
+ "wordCount": "ca. 100 Wörter",
+ "timeLimit": "ca. 20 Minuten",
+ "sampleSolution": "Im August wird Edinburgh zum größten Kunstfestival der Welt. Über 3.000 Shows, von Stand-up-Comedy bis Straßentheater, werden an hunderten Orten gespielt, sogar in Pubs und Kirchen. Viele Vorstellungen sind günstig oder kostenlos; beliebte sollte man aber vorab buchen. Wer nicht weiß, was er sehen soll, liest Bewertungen oder folgt einfach den Menschenmengen auf der Royal Mile. Die Unterkünfte sind in dieser Zeit teuer, deshalb buchen viele Monate vorher oder wohnen außerhalb und fahren mit dem Zug in die Stadt. Außerdem sollte man eine Regenjacke einpacken, weil sich das Wetter schnell ändert.",
+ "checklist": [
+  "Was ist das Festival (Größe, Zahl der Shows)?",
+  "Tipps zur Showauswahl und Buchung?",
+  "Hinweis zu Unterkunft und Preisen?",
+  "Wettertipp?",
+  "Flüssiges Deutsch, nicht Wort für Wort übersetzt?"
+ ]
+}

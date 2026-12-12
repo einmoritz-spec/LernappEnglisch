@@ -738,6 +738,69 @@
      "cat": 0
     }
    ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Berufe und Tiere",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "We saw a elephant at the zoo.",
+     "wrong": 2,
+     "answers": [
+      "an"
+     ]
+    },
+    {
+     "sentence": "She wants to be an teacher.",
+     "wrong": 4,
+     "answers": [
+      "a"
+     ]
+    },
+    {
+     "sentence": "There are three childs in the garden.",
+     "wrong": 3,
+     "answers": [
+      "children"
+     ]
+    },
+    {
+     "sentence": "I bought two loafs of bread.",
+     "wrong": 3,
+     "answers": [
+      "loaves"
+     ]
+    },
+    {
+     "sentence": "My mother works as a engineer.",
+     "wrong": 4,
+     "answers": [
+      "an"
+     ]
+    },
+    {
+     "sentence": "Both womans in the picture are doctors.",
+     "wrong": 1,
+     "answers": [
+      "women"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Plural-Sätze",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "she is an honest person",
+    "there are five mice under the table",
+    "we need a university student for the job",
+    "the children are playing in the park",
+    "my sister has two knives and three forks"
+   ]
   }
  ]
 }

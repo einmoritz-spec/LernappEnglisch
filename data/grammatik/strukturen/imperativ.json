@@ -680,6 +680,75 @@
      "cat": 2
     }
    ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Befehle richtig bilden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Not run in the corridor!",
+     "wrong": 0,
+     "answers": [
+      "Don't"
+     ]
+    },
+    {
+     "sentence": "Let's to go home now.",
+     "wrong": [
+      0,
+      1
+     ],
+     "answers": [
+      "Let's go"
+     ]
+    },
+    {
+     "sentence": "Be not late tomorrow!",
+     "wrong": 0,
+     "answers": [
+      "Don't be"
+     ]
+    },
+    {
+     "sentence": "You open the window, please.",
+     "wrong": 0,
+     "answers": [
+      "Open"
+     ]
+    },
+    {
+     "sentence": "Stop to talk, please!",
+     "wrong": [
+      1,
+      2
+     ],
+     "answers": [
+      "talking"
+     ]
+    },
+    {
+     "sentence": "Please are quiet in the library!",
+     "wrong": 1,
+     "answers": [
+      "be"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Anweisungen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "please close the door behind you",
+    "don't forget your homework",
+    "let's meet at six o'clock",
+    "always look both ways before crossing",
+    "never give your password to anyone"
+   ]
   }
  ]
 }

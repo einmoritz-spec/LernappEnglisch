@@ -1,0 +1,15 @@
+{
+ "title": "Wandertag: Infos für den Austauschpartner",
+ "grade": 6,
+ "germanText": "Elterninfo – Wandertag der Klasse 6b\n\nAm Freitag, dem 14. Juni, wandern wir zum Waldsee. Treffpunkt ist um 8:15 Uhr am Haupteingang der Schule. Wir sind gegen 15 Uhr zurück.\n\nBitte mitbringen: festes Schuhwerk, eine Trinkflasche, ein Lunchpaket (keine Glasflaschen!) und eine Regenjacke. Wer möchte, kann eine Badehose und ein Handtuch einpacken. Handys bleiben zu Hause.\n\nBei sehr schlechtem Wetter findet der Wandertag nicht statt. Das entscheiden wir am Donnerstag.",
+ "prompt": "Dein Austauschpartner Jack aus Bristol ist in deiner Klasse zu Besuch und versteht das Infoblatt nicht. Schreibe ihm auf Englisch, was er wissen muss: wann und wo ihr euch trefft, was er mitbringen soll und was passiert, wenn das Wetter schlecht ist.",
+ "wordCount": "ca. 60–80 Wörter",
+ "timeLimit": "ca. 15 Minuten",
+ "sampleSolution": "Hi Jack, on Friday we are going on a hike to the lake. We are meeting at the main entrance of the school at 8.15, and we will be back at about 3 pm. Please bring strong shoes, a water bottle, a packed lunch (no glass bottles!) and a rain jacket. If you like, you can also bring swimming trunks and a towel. Leave your phone at home. If the weather is very bad, we won't go. Our teacher will tell us on Thursday. See you on Friday! Tom",
+ "checklist": [
+  "Treffpunkt und Uhrzeiten?",
+  "Mitbringliste (ohne Glasflaschen, ohne Handy)?",
+  "Regelung bei schlechtem Wetter?",
+  "Nicht wörtlich übersetzt, sondern in kurzen, einfachen Sätzen?"
+ ]
+}

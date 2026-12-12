@@ -645,6 +645,69 @@
      "cat": 2
     }
    ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Fehler im Alltag",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "She cut her with a knife.",
+     "wrong": 2,
+     "answers": [
+      "herself"
+     ]
+    },
+    {
+     "sentence": "We enjoyed ourself at the party.",
+     "wrong": 2,
+     "answers": [
+      "ourselves"
+     ]
+    },
+    {
+     "sentence": "The kids dressed theirselves quickly.",
+     "wrong": 3,
+     "answers": [
+      "themselves"
+     ]
+    },
+    {
+     "sentence": "He looked at him in the mirror.",
+     "wrong": 3,
+     "answers": [
+      "himself"
+     ]
+    },
+    {
+     "sentence": "I taught me to swim last summer.",
+     "wrong": 2,
+     "answers": [
+      "myself"
+     ]
+    },
+    {
+     "sentence": "Please help yourself to some cake, kids!",
+     "wrong": 2,
+     "answers": [
+      "yourselves"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Reflexive Sätze",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "he taught himself to play the guitar",
+    "please help yourselves to some cake",
+    "the cat washed itself in the sun",
+    "i hurt myself while playing football",
+    "we introduced ourselves to the new teacher"
+   ]
   }
  ]
 }

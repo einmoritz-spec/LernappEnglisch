@@ -348,9 +348,9 @@
         "uebungen": 7,
         "lueckentexte": 3,
         "multiple-choice": 2,
-        "mehr": 5
+        "mehr": 7
        },
-       "n": 17
+       "n": 19
       },
       {
        "id": "adjektive",
@@ -385,9 +385,9 @@
         "uebungen": 7,
         "lueckentexte": 3,
         "multiple-choice": 2,
-        "mehr": 4
+        "mehr": 6
        },
-       "n": 16
+       "n": 18
       },
       {
        "id": "fragewoerter",
@@ -399,9 +399,9 @@
         "uebungen": 7,
         "lueckentexte": 3,
         "multiple-choice": 2,
-        "mehr": 5
+        "mehr": 7
        },
-       "n": 17
+       "n": 19
       },
       {
        "id": "adverbien",
@@ -463,9 +463,9 @@
         "uebungen": 7,
         "lueckentexte": 3,
         "multiple-choice": 2,
-        "mehr": 5
+        "mehr": 7
        },
-       "n": 17
+       "n": 19
       },
       {
        "id": "adjektive-ed-ing",
@@ -519,9 +519,9 @@
         "uebungen": 7,
         "lueckentexte": 3,
         "multiple-choice": 2,
-        "mehr": 4
+        "mehr": 6
        },
-       "n": 16
+       "n": 18
       },
       {
        "id": "adjektiv-reihenfolge",
@@ -547,9 +547,9 @@
         "uebungen": 7,
         "lueckentexte": 3,
         "multiple-choice": 2,
-        "mehr": 5
+        "mehr": 7
        },
-       "n": 17
+       "n": 19
       },
       {
        "id": "although-despite",
@@ -561,9 +561,9 @@
         "uebungen": 7,
         "lueckentexte": 3,
         "multiple-choice": 2,
-        "mehr": 5
+        "mehr": 7
        },
-       "n": 17
+       "n": 19
       },
       {
        "id": "emphasis-inversion",
@@ -603,9 +603,9 @@
         "uebungen": 7,
         "lueckentexte": 3,
         "multiple-choice": 2,
-        "mehr": 4
+        "mehr": 6
        },
-       "n": 16
+       "n": 18
       },
       {
        "id": "modalverben",
@@ -703,9 +703,9 @@
         "uebungen": 7,
         "lueckentexte": 3,
         "multiple-choice": 2,
-        "mehr": 5
+        "mehr": 7
        },
-       "n": 17
+       "n": 19
       },
       {
        "id": "conditional-3",
@@ -795,9 +795,9 @@
         "uebungen": 7,
         "lueckentexte": 3,
         "multiple-choice": 2,
-        "mehr": 5
+        "mehr": 7
        },
-       "n": 17
+       "n": 19
       },
       {
        "id": "partizipien",
@@ -1427,9 +1427,9 @@
         "uebungen": 7,
         "lueckentexte": 3,
         "multiple-choice": 2,
-        "mehr": 5
+        "mehr": 7
        },
-       "n": 17
+       "n": 19
       },
       {
        "id": "britisch-amerikanisch",
@@ -3159,6 +3159,22 @@
        "n": 1
       },
       {
+       "id": "wandertag-info",
+       "title": "Wandertag: Infos für den Austauschpartner",
+       "grade": 6,
+       "type": "open",
+       "file": "schreiben/mediation/wandertag-info.json",
+       "n": 1
+      },
+      {
+       "id": "rezept-pfannkuchen",
+       "title": "Ein Rezept für die Gastmutter",
+       "grade": 6,
+       "type": "open",
+       "file": "schreiben/mediation/rezept-pfannkuchen.json",
+       "n": 1
+      },
+      {
        "id": "elternbrief-zusammenfassen",
        "title": "Elternbrief zusammenfassen",
        "grade": 7,
@@ -3183,11 +3199,27 @@
        "n": 1
       },
       {
+       "id": "ferienprogramm-jugendzentrum",
+       "title": "Ferienprogramm des Jugendzentrums",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/mediation/ferienprogramm-jugendzentrum.json",
+       "n": 1
+      },
+      {
        "id": "hausordnung-jugendherberge",
        "title": "Hausordnung der Jugendherberge erklären",
        "grade": 9,
        "type": "open",
        "file": "schreiben/mediation/hausordnung-jugendherberge.json",
+       "n": 1
+      },
+      {
+       "id": "fahrradstreifen-stadtrat",
+       "title": "Neue Radwege – Zeitungsmeldung zusammenfassen",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/mediation/fahrradstreifen-stadtrat.json",
        "n": 1
       },
       {
@@ -3199,11 +3231,27 @@
        "n": 1
       },
       {
+       "id": "edinburgh-festival-englisch",
+       "title": "Englischer Text für die Klassenfahrt",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/mediation/edinburgh-festival-englisch.json",
+       "n": 1
+      },
+      {
        "id": "mediation-ki-im-unterricht",
        "title": "Sprachmittlung – KI im Unterricht",
        "grade": 11,
        "type": "open",
        "file": "schreiben/mediation/mediation-ki-im-unterricht.json",
+       "n": 1
+      },
+      {
+       "id": "gap-year-englisch",
+       "title": "Gap Year – Pro und Contra für die Eltern",
+       "grade": 11,
+       "type": "open",
+       "file": "schreiben/mediation/gap-year-englisch.json",
        "n": 1
       },
       {

@@ -1,16 +1,28 @@
 {
-  "title": "Opinion Essay: Should Students Wear School Uniforms?",
-  "grade": 9,
-  "prompt": "Write an opinion essay about whether students should wear school uniforms. Give at least two arguments for and two arguments against, then state and explain your own opinion.",
-  "wordCount": "150–200 Wörter",
-  "timeLimit": "ca. 30 Minuten",
-  "sampleSolution": "Nowadays, many schools around the world are discussing whether students should wear uniforms. There are good arguments on both sides.<br><br>On the one hand, uniforms can make school more equal, because nobody can tell who has expensive clothes and who doesn't. They can also save time in the morning, since students don't have to choose what to wear.<br><br>On the other hand, uniforms take away students' freedom to express their own style and personality. Some students also say that uniforms are uncomfortable or simply not practical for sports and other activities.<br><br>In my opinion, schools should not force all students to wear the exact same uniform, but they could introduce a simple dress code instead. This way, students would still have some freedom, while extreme differences between rich and poor students would be less visible. A good compromise seems better than either extreme.",
-  "checklist": [
-    "Einleitung mit Thema vorhanden?",
-    "Mindestens zwei Pro-Argumente genannt?",
-    "Mindestens zwei Contra-Argumente genannt?",
-    "Eigene Meinung klar geäußert und begründet?",
-    "Schlusssatz/Fazit vorhanden?",
-    "Verbindungswörter benutzt (on the one hand, however, in my opinion …)?"
-  ]
+ "title": "Opinion Essay: Should Students Wear School Uniforms?",
+ "grade": 9,
+ "wordCount": "je 150–200 Wörter",
+ "timeLimit": "ca. 30 Minuten",
+ "checklist": [
+  "Einleitung mit Thema vorhanden?",
+  "Mindestens zwei Pro-Argumente genannt?",
+  "Mindestens zwei Contra-Argumente genannt?",
+  "Eigene Meinung klar geäußert und begründet?",
+  "Schlusssatz/Fazit vorhanden?",
+  "Verbindungswörter benutzt (on the one hand, however, in my opinion …)?"
+ ],
+ "tasks": [
+  {
+   "prompt": "Write an opinion essay about whether students should wear school uniforms. Give at least two arguments for and two arguments against, then state and explain your own opinion.",
+   "sample": "Nowadays, many schools around the world are discussing whether students should wear uniforms. There are good arguments on both sides.<br><br>On the one hand, uniforms can make school more equal, because nobody can tell who has expensive clothes and who doesn't. They can also save time in the morning, since students don't have to choose what to wear.<br><br>On the other hand, uniforms take away students' freedom to express their own style and personality. Some students also say that uniforms are uncomfortable or simply not practical for sports and other activities.<br><br>In my opinion, schools should not force all students to wear the exact same uniform, but they could introduce a simple dress code instead. This way, students would still have some freedom, while extreme differences between rich and poor students would be less visible. A good compromise seems better than either extreme."
+  },
+  {
+   "prompt": "Write an opinion essay about whether children should have smartphones before the age of 14. Give at least three reasons and use linking words.",
+   "sample": "In my opinion, children should not have their own smartphones before the age of 14.<br><br>Firstly, young children cannot yet judge which content on the internet is dangerous. Secondly, smartphones distract them from homework and sleep. Thirdly, children who spend too much time online often meet friends less in real life.<br><br>However, some people argue that smartphones help parents keep in touch with their children. This is true, but a simple phone without internet access can do the same job.<br><br>To sum up, I believe that children need time to grow up before they get a smartphone."
+  },
+  {
+   "prompt": "Write an opinion essay about whether zoos are a good idea. State your own opinion and consider the opposite view.",
+   "sample": "Zoos are a controversial topic. Personally, I think that modern zoos can be useful, but only if they treat their animals well.<br><br>On the one hand, good zoos protect endangered species and give children the chance to learn about animals. On the other hand, many animals do not have enough space, and some become stressed in captivity.<br><br>Although it is wonderful to see a tiger in real life, nature films can also teach us a lot. In conclusion, I would support zoos that breed endangered animals, but I would close those that keep animals in small cages."
+  }
+ ]
 }

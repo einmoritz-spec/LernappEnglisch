@@ -1,16 +1,28 @@
 {
-  "title": "Formal Email: A Complaint",
-  "grade": 9,
-  "prompt": "Last week you ordered a pair of headphones online. They arrived late, and one side does not work. Write a formal email to the company. Explain the problem, say what you expect them to do and ask for a reply.",
-  "wordCount": "150–200 Wörter",
-  "timeLimit": "ca. 30 Minuten",
-  "sampleSolution": "Dear Sir or Madam,<br><br>I am writing to complain about an order I placed on your website on 2 March (order number 48213).<br><br>I ordered a pair of wireless headphones, which were supposed to arrive within three working days. However, the parcel was only delivered after ten days. Unfortunately, when I tried the headphones, I discovered that the left side does not work at all. I have charged them several times and followed all the instructions in the manual, but the problem has not been solved.<br><br>As you can imagine, I am very disappointed, especially because I bought the headphones as a birthday present. I would therefore be grateful if you could either send me a new pair as soon as possible or refund the full price, including the delivery costs.<br><br>I look forward to hearing from you.<br><br>Yours faithfully,<br>Lena Becker",
-  "checklist": [
-    "Formelle Anrede und passender Schluss (Yours faithfully/sincerely)?",
-    "Grund des Schreibens im ersten Satz genannt?",
-    "Problem genau beschrieben (Was? Wann?)?",
-    "Klare Forderung formuliert?",
-    "Keine Kurzformen und keine Umgangssprache?",
-    "Bitte um Antwort enthalten?"
-  ]
+ "title": "Formal Email: A Complaint",
+ "grade": 9,
+ "wordCount": "je 150–200 Wörter",
+ "timeLimit": "ca. 30 Minuten",
+ "checklist": [
+  "Formelle Anrede und passender Schluss (Yours faithfully/sincerely)?",
+  "Grund des Schreibens im ersten Satz genannt?",
+  "Problem genau beschrieben (Was? Wann?)?",
+  "Klare Forderung formuliert?",
+  "Keine Kurzformen und keine Umgangssprache?",
+  "Bitte um Antwort enthalten?"
+ ],
+ "tasks": [
+  {
+   "prompt": "Last week you ordered a pair of headphones online. They arrived late, and one side does not work. Write a formal email to the company. Explain the problem, say what you expect them to do and ask for a reply.",
+   "sample": "Dear Sir or Madam,<br><br>I am writing to complain about an order I placed on your website on 2 March (order number 48213).<br><br>I ordered a pair of wireless headphones, which were supposed to arrive within three working days. However, the parcel was only delivered after ten days. Unfortunately, when I tried the headphones, I discovered that the left side does not work at all. I have charged them several times and followed all the instructions in the manual, but the problem has not been solved.<br><br>As you can imagine, I am very disappointed, especially because I bought the headphones as a birthday present. I would therefore be grateful if you could either send me a new pair as soon as possible or refund the full price, including the delivery costs.<br><br>I look forward to hearing from you.<br><br>Yours faithfully,<br>Lena Becker"
+  },
+  {
+   "prompt": "You booked a hotel room with a sea view, but you got a room facing a car park, and the air conditioning was broken. Write a formal email of complaint to the hotel manager and ask for a partial refund.",
+   "sample": "Subject: Complaint about my stay in room 214<br><br>Dear Sir or Madam,<br><br>I am writing to complain about my stay at your hotel from 3 to 7 August. When I booked, I paid extra for a room with a sea view. However, I was given a room facing the car park. In addition, the air conditioning did not work, and nobody repaired it, although I reported it twice.<br><br>I was very disappointed, as I had expected a relaxing holiday. I would therefore like to ask for a partial refund of the extra charge.<br><br>I look forward to hearing from you soon.<br><br>Yours faithfully,<br>Jonas Weber"
+  },
+  {
+   "prompt": "You bought a ticket for a concert, but the show was cancelled and nobody told you. Write a formal email to the ticket service and ask for your money back.",
+   "sample": "Subject: Refund for cancelled concert<br><br>Dear Sir or Madam,<br><br>On 12 May, I bought two tickets (order number 48215) for the concert of The Rivers in Leipzig on 20 June. Yesterday I arrived at the venue and found out that the concert had been cancelled two weeks ago. Nobody had informed me, and I had travelled 150 kilometres.<br><br>I would be grateful if you could refund the full price of 84 euros as well as my booking fee. Please transfer the money to the account I used for payment.<br><br>I look forward to your reply.<br><br>Yours faithfully,<br>Hanna Krüger"
+  }
+ ]
 }
