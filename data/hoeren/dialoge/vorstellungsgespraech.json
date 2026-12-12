@@ -4,7 +4,7 @@
  "grade": 10,
  "sets": [
   {
-   "title": "Ein Vorstellungsgespräch",
+   "title": "Ferienpraktikum im Hotel",
    "situation": "Du bewirbst dich um ein Ferienpraktikum in einem Hotel in Edinburgh.",
    "lines": [
     {
@@ -69,6 +69,77 @@
       "Yes – what would a typical day look like for an intern?",
       "No. When do I get the money?",
       "Yes, how is the weather in Edinburgh?"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Bewerbung im Café",
+   "situation": "Du bewirbst dich um einen Ferienjob in einem Café in Dublin.",
+   "lines": [
+    {
+     "who": "Owner",
+     "text": "Hello, and thanks for coming. Why do you want to work here?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I like working with people, and I'd love to practise my English.",
+      "I like to work with people, and I would love practise my English.",
+      "I like people and I want to practice English much."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Owner",
+     "text": "Have you worked in a café before?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "No, but I'm a fast learner and I'm very reliable.",
+      "No, but I'm a fast learner and I'm very reliably.",
+      "No, but I learn fastly and I am reliable."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Owner",
+     "text": "Can you work on weekends?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, I'm available on Saturdays and Sundays.",
+      "Yes, I am available at Saturdays and Sundays.",
+      "Yes, I have free on the weekends."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Owner",
+     "text": "When could you start?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I could start on the first of July.",
+      "I can started on the first of July.",
+      "I start by first July."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Owner",
+     "text": "Great. I'll contact you by the end of the week."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you very much. I look forward to hearing from you.",
+      "Thank you very much. I look forward to hear from you.",
+      "Thank you much. I wait for your answer."
      ],
      "correctIndex": 0
     }

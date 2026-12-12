@@ -4,7 +4,7 @@
  "grade": 9,
  "sets": [
   {
-   "title": "In einer Diskussion höflich widersprechen",
+   "title": "Handyverbot",
    "situation": "In eurer Klasse wird über ein Handyverbot an der Schule diskutiert.",
    "lines": [
     {
@@ -56,6 +56,64 @@
       "Exactly – that way we get the advantages without the distraction.",
       "Exactly – that way we have the advantages without distract.",
       "Yes, I always win discussions."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Schuluniform",
+   "situation": "In eurer Klasse wird darüber diskutiert, ob eine Schuluniform eingeführt werden soll. Du sollst deine Meinung sagen.",
+   "lines": [
+    {
+     "who": "Teacher",
+     "text": "Let's talk about school uniforms. Who would like to start?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'd like to say something. In my opinion, school uniforms are a good idea.",
+      "I want say something. By my opinion, school uniforms are a good idea.",
+      "I would like to say something. For me school uniforms are good idea."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Jake",
+     "text": "Why do you think so?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "First of all, nobody would be teased because of expensive clothes.",
+      "First of all, nobody would tease because of expensive clothes.",
+      "First of all, nobody would be teasing because of clothes expensive."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Jake",
+     "text": "But we'd all look the same. That's boring."
+    },
+    {
+     "who": "you",
+     "options": [
+      "I see your point, but you could still express yourself with hairstyles or accessories.",
+      "I see your point, but you could express you self with hairstyles or accessories.",
+      "I see you point, but you can still express yourself by hairstyles."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Teacher",
+     "text": "Good argument. Does anyone disagree?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I partly agree, but I think students should be allowed to choose their own clothes.",
+      "I partly agree, but I think students should allowed to choose their clothes.",
+      "I partly agree, but I mean students shall choose own clothes."
      ],
      "correctIndex": 0
     }

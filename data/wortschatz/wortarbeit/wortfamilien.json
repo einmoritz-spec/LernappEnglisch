@@ -96,6 +96,100 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Schule & Bildung",
+   "items": [
+    {
+     "task": "EDUCATE",
+     "sentence": "Her ___ was paid for by her parents.",
+     "answers": [
+      "education"
+     ]
+    },
+    {
+     "task": "CREATE",
+     "sentence": "My sister is very ___ and writes songs.",
+     "answers": [
+      "creative"
+     ]
+    },
+    {
+     "task": "KNOW",
+     "sentence": "Reading gives you a lot of ___ about the world.",
+     "answers": [
+      "knowledge"
+     ]
+    },
+    {
+     "task": "PREPARE",
+     "sentence": "Good ___ is the key to a successful exam.",
+     "answers": [
+      "preparation"
+     ]
+    },
+    {
+     "task": "EXPLAIN",
+     "sentence": "Can you give me a clear ___ of the rule?",
+     "answers": [
+      "explanation"
+     ]
+    },
+    {
+     "task": "CONCENTRATE",
+     "sentence": "It is hard to find ___ with all this noise.",
+     "answers": [
+      "concentration"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gesundheit & Alltag",
+   "items": [
+    {
+     "task": "HEALTH",
+     "sentence": "Eating fruit is very ___.",
+     "answers": [
+      "healthy"
+     ]
+    },
+    {
+     "task": "DANGER",
+     "sentence": "Crossing the road without looking is ___.",
+     "answers": [
+      "dangerous"
+     ]
+    },
+    {
+     "task": "ACT",
+     "sentence": "The most important ___ at school is sport.",
+     "answers": [
+      "activity"
+     ]
+    },
+    {
+     "task": "COMFORT",
+     "sentence": "These shoes are very ___ for long walks.",
+     "answers": [
+      "comfortable"
+     ]
+    },
+    {
+     "task": "DIFFER",
+     "sentence": "There is a big ___ between the two cities.",
+     "answers": [
+      "difference"
+     ]
+    },
+    {
+     "task": "HAPPY",
+     "sentence": "Her ___ was clear when she heard the news.",
+     "answers": [
+      "happiness"
+     ]
+    }
+   ]
   }
  ]
 }

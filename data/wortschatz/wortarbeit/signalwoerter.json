@@ -1,21 +1,141 @@
 {
-  "title": "Signalwörter der Zeiten",
-  "type": "match",
-  "sets": [
+ "title": "Signalwörter der Zeiten",
+ "type": "match",
+ "sets": [
+  {
+   "title": "Signalwort → passende Zeit",
+   "pairs": [
     {
-      "title": "Signalwort → passende Zeit",
-      "pairs": [
-        {"left": "every day", "right": "Simple Present"},
-        {"left": "right now / Listen!", "right": "Present Progressive"},
-        {"left": "yesterday", "right": "Simple Past"},
-        {"left": "while … (unterbrochen)", "right": "Past Progressive"},
-        {"left": "since 2019 / for years", "right": "Present Perfect"},
-        {"left": "for two hours (has been …)", "right": "Present Perfect Progressive"},
-        {"left": "by the time", "right": "Past Perfect"},
-        {"left": "tomorrow (schon geplant)", "right": "going to-Future"},
-        {"left": "I think, probably", "right": "will-Future"},
-        {"left": "by next year", "right": "Future Perfect"}
-      ]
+     "left": "every day",
+     "right": "Simple Present"
+    },
+    {
+     "left": "right now / Listen!",
+     "right": "Present Progressive"
+    },
+    {
+     "left": "yesterday",
+     "right": "Simple Past"
+    },
+    {
+     "left": "while … (unterbrochen)",
+     "right": "Past Progressive"
+    },
+    {
+     "left": "since 2019 / for years",
+     "right": "Present Perfect"
+    },
+    {
+     "left": "for two hours (has been …)",
+     "right": "Present Perfect Progressive"
+    },
+    {
+     "left": "by the time",
+     "right": "Past Perfect"
+    },
+    {
+     "left": "tomorrow (schon geplant)",
+     "right": "going to-Future"
+    },
+    {
+     "left": "I think, probably",
+     "right": "will-Future"
+    },
+    {
+     "left": "by next year",
+     "right": "Future Perfect"
     }
-  ]
+   ]
+  },
+  {
+   "title": "Konjunktion → Funktion",
+   "pairs": [
+    {
+     "left": "although",
+     "right": "Gegensatz (obwohl)"
+    },
+    {
+     "left": "because",
+     "right": "Grund (weil)"
+    },
+    {
+     "left": "so that",
+     "right": "Zweck (damit)"
+    },
+    {
+     "left": "while",
+     "right": "Gleichzeitigkeit (während)"
+    },
+    {
+     "left": "unless",
+     "right": "Bedingung, die nicht eintreten darf (es sei denn)"
+    },
+    {
+     "left": "however",
+     "right": "Gegensatz im neuen Satz (jedoch)"
+    },
+    {
+     "left": "therefore",
+     "right": "Folge (deshalb)"
+    },
+    {
+     "left": "in addition",
+     "right": "Ergänzung (außerdem)"
+    },
+    {
+     "left": "as soon as",
+     "right": "sofort danach (sobald)"
+    },
+    {
+     "left": "whereas",
+     "right": "Vergleich von Gegensätzen (wohingegen)"
+    }
+   ]
+  },
+  {
+   "title": "Signalwort → Zeit (Fortgeschritten)",
+   "pairs": [
+    {
+     "left": "this time next week",
+     "right": "Future Progressive"
+    },
+    {
+     "left": "by 2030",
+     "right": "Future Perfect"
+    },
+    {
+     "left": "all day long (until now)",
+     "right": "Present Perfect Progressive"
+    },
+    {
+     "left": "when I was a child (regelmäßig)",
+     "right": "used to / Simple Past"
+    },
+    {
+     "left": "hardly had … when",
+     "right": "Past Perfect (Inversion)"
+    },
+    {
+     "left": "since I got up (still going)",
+     "right": "Present Perfect"
+    },
+    {
+     "left": "at that moment yesterday",
+     "right": "Past Progressive"
+    },
+    {
+     "left": "if + Past Perfect, would have",
+     "right": "Conditional III"
+    },
+    {
+     "left": "at the moment, but only this week",
+     "right": "Present Progressive"
+    },
+    {
+     "left": "as soon as he arrives, I …",
+     "right": "Simple Present + will"
+    }
+   ]
+  }
+ ]
 }

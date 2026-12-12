@@ -4,7 +4,7 @@
  "grade": 5,
  "sets": [
   {
-   "title": "Der erste Schultag",
+   "title": "Neu in der Klasse",
    "situation": "Du bist neu in der Klasse und sprichst mit Emily.",
    "lines": [
     {
@@ -56,6 +56,64 @@
       "Sure, thanks!",
       "Yes, I want sit.",
       "No problem, goodbye!"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Nach der Pause",
+   "situation": "Du fragst deine Banknachbarin Emily nach den Hausaufgaben, weil du krank warst.",
+   "lines": [
+    {
+     "who": "Emily",
+     "text": "Hi! Welcome back. Are you feeling better?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, thanks. I'm much better now.",
+      "Yes, thanks. I am better much.",
+      "Yes, thanks. I have much better."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Emily",
+     "text": "Great! We had a lot of homework yesterday."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Oh no! What did we have to do?",
+      "Oh no! What we had to do?",
+      "Oh no! What have we to do?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Emily",
+     "text": "We have to read page 20 and answer the questions."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Could you show me your notes, please?",
+      "Could you show me you notes, please?",
+      "Can you showing me your notes?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Emily",
+     "text": "Sure. Here you are. You can copy them."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you so much! That's really kind of you.",
+      "Thank you very much! You are kind from you.",
+      "Thanks, I copy it kind."
      ],
      "correctIndex": 0
     }

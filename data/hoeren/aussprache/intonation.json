@@ -96,6 +96,106 @@
      "correctIndex": 0
     }
    ]
+  },
+  {
+   "title": "Aufzählungen und Nachfragen",
+   "items": [
+    {
+     "question": "\"We bought apples, bananas, oranges …\" – Wie klingt die Stimme bei den ersten Wörtern der Aufzählung?",
+     "options": [
+      "Sie steigt leicht (die Liste geht weiter) ↗",
+      "Sie fällt immer ↘",
+      "Sie bleibt gleich"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"We bought apples, bananas and oranges.\" – Wie klingt das letzte Wort?",
+     "options": [
+      "Die Stimme fällt ↘ (Ende der Liste)",
+      "Die Stimme steigt ↗",
+      "Es gibt keine Veränderung"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"Sorry? – What did you say?\" Wie klingt \"Sorry?\", wenn man etwas nicht verstanden hat?",
+     "options": [
+      "Die Stimme steigt ↗",
+      "Die Stimme fällt ↘",
+      "Man betont die erste Silbe sehr stark"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"Thank you very much!\" Wie klingt es, wenn man wirklich dankbar ist?",
+     "options": [
+      "Die Stimme fällt ↘ (warm)",
+      "Die Stimme steigt ↗ (wirkt desinteressiert)",
+      "Es gibt keinen Unterschied"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"You're coming, aren't you?\" Der Sprecher ist sich sicher und möchte nur Zustimmung. Wie klingt das Tag?",
+     "options": [
+      "Die Stimme fällt ↘",
+      "Die Stimme steigt ↗",
+      "Es wird gar nicht betont"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Wortbetonung im Satz",
+   "items": [
+    {
+     "question": "\"I need a cup of tea.\" – Welche Wörter werden normalerweise betont?",
+     "options": [
+      "need, cup, tea (Inhaltswörter)",
+      "I, a, of (Funktionswörter)",
+      "Alle Wörter gleich"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"Can you open the window?\" – Wie spricht man „can“ in diesem Satz?",
+     "options": [
+      "Schwach: /kən/",
+      "Stark: /kæn/ mit viel Nachdruck",
+      "Gar nicht"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"Yes, I CAN swim!\" (Betonung auf can) – Was wird dadurch ausgedrückt?",
+     "options": [
+      "Der Sprecher widerspricht einer Behauptung",
+      "Der Sprecher fragt etwas",
+      "Der Sprecher ist müde"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"She didn't say he stole it.\" Betonung auf SHE: Was ist gemeint?",
+     "options": [
+      "Nicht sie, sondern jemand anderes hat es gesagt.",
+      "Er hat es nicht gestohlen.",
+      "Sie hat es gesagt, aber nicht gemeint."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"I'd like a COFFEE, not a tea.\" Warum ist \"coffee\" betont?",
+     "options": [
+      "Es steht im Gegensatz zu etwas anderem.",
+      "Es ist ein langes Wort.",
+      "Es steht am Satzanfang."
+     ],
+     "correctIndex": 0
+    }
+   ]
   }
  ]
 }

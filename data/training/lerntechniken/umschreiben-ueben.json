@@ -120,6 +120,124 @@
      "correctIndex": 0
     }
    ]
+  },
+  {
+   "title": "Wörter aus Beruf und Schule",
+   "items": [
+    {
+     "question": "It's a person who teaches pupils at school.",
+     "options": [
+      "a teacher",
+      "a doctor",
+      "a driver"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's a room where scientists do experiments.",
+     "options": [
+      "a laboratory",
+      "a library",
+      "a canteen"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's a person who flies planes.",
+     "options": [
+      "a pilot",
+      "a plumber",
+      "a postman"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's a book with words and their meanings.",
+     "options": [
+      "a dictionary",
+      "a diary",
+      "a magazine"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's something you wear on your nose to see better.",
+     "options": [
+      "glasses",
+      "a scarf",
+      "gloves"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's the money you get for your work every month.",
+     "options": [
+      "a salary",
+      "a ticket",
+      "a receipt"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Gefühle, Eigenschaften, Tätigkeiten",
+   "items": [
+    {
+     "question": "It's the feeling when you are afraid of something that might happen.",
+     "options": [
+      "worry",
+      "pride",
+      "boredom"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's a person who always tells the truth.",
+     "options": [
+      "honest",
+      "lazy",
+      "shy"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's what you do when you look for information on the internet.",
+     "options": [
+      "to search",
+      "to deliver",
+      "to bake"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's a word for someone who talks a lot.",
+     "options": [
+      "talkative",
+      "silent",
+      "polite"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's the opposite of \"difficult\".",
+     "options": [
+      "easy",
+      "heavy",
+      "rich"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's when you don't know what to do or say because you feel embarrassed.",
+     "options": [
+      "awkward",
+      "delicious",
+      "enormous"
+     ],
+     "correctIndex": 0
+    }
+   ]
   }
  ]
 }

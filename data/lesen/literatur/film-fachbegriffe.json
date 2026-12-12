@@ -120,6 +120,115 @@
      "correctIndex": 0
     }
    ]
+  },
+  {
+   "title": "Filmgenres und Rollen",
+   "items": [
+    {
+     "question": "A film that tries to make the audience laugh.",
+     "options": [
+      "comedy",
+      "thriller",
+      "documentary"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "A film that tells true events without actors playing characters.",
+     "options": [
+      "documentary",
+      "science fiction",
+      "musical"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The person who decides how the film looks and guides the actors.",
+     "options": [
+      "director",
+      "producer",
+      "editor"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The person who writes the story and the dialogue for a film.",
+     "options": [
+      "screenwriter",
+      "cameraman",
+      "stuntman"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The main person in a story, who the audience follows.",
+     "options": [
+      "protagonist",
+      "extra",
+      "antagonist"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The person who works against the hero.",
+     "options": [
+      "antagonist",
+      "narrator",
+      "extra"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Wirkung von Filmmitteln",
+   "items": [
+    {
+     "question": "A fast series of short cuts – what effect does it have?",
+     "options": [
+      "It creates excitement and speed.",
+      "It makes the scene calm.",
+      "It shows the credits."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Slow, quiet music in a sad scene – what effect?",
+     "options": [
+      "It increases the emotion.",
+      "It makes the scene funny.",
+      "It hides the actors."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "A very dark picture with deep shadows – what effect?",
+     "options": [
+      "It creates a mysterious or threatening mood.",
+      "It shows a sunny day.",
+      "It makes characters look younger."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The camera follows a character through a crowd (tracking shot) – what effect?",
+     "options": [
+      "The audience feels like they are walking with the character.",
+      "The scene appears frozen.",
+      "The audience sees the whole city."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "A close-up of a trembling hand – what effect?",
+     "options": [
+      "It shows the character's nervousness.",
+      "It shows the setting.",
+      "It introduces the next scene."
+     ],
+     "correctIndex": 0
+    }
+   ]
   }
  ]
 }

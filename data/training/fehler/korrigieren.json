@@ -91,6 +91,95 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Präpositionen und Verbformen",
+   "items": [
+    {
+     "task": "I am agree with you.",
+     "answers": [
+      "I agree with you"
+     ]
+    },
+    {
+     "task": "She is interested for music.",
+     "answers": [
+      "She is interested in music"
+     ]
+    },
+    {
+     "task": "We have been to the cinema yesterday.",
+     "answers": [
+      "We went to the cinema yesterday",
+      "We were at the cinema yesterday"
+     ]
+    },
+    {
+     "task": "He suggested to go to the park.",
+     "answers": [
+      "He suggested going to the park"
+     ]
+    },
+    {
+     "task": "I look forward to see you.",
+     "answers": [
+      "I look forward to seeing you"
+     ]
+    },
+    {
+     "task": "She asked me to not make noise.",
+     "answers": [
+      "She asked me not to make noise",
+      "She asked me not to make a noise"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mengen, Vergleiche, Pronomen",
+   "items": [
+    {
+     "task": "There are many informations on the website.",
+     "answers": [
+      "There is a lot of information on the website",
+      "There is much information on the website",
+      "There is lots of information on the website"
+     ]
+    },
+    {
+     "task": "He is more tall than his brother.",
+     "answers": [
+      "He is taller than his brother"
+     ]
+    },
+    {
+     "task": "My sister and me went shopping.",
+     "answers": [
+      "My sister and I went shopping"
+     ]
+    },
+    {
+     "task": "Which one is the most easiest?",
+     "answers": [
+      "Which one is the easiest?"
+     ]
+    },
+    {
+     "task": "She has less friends than I.",
+     "answers": [
+      "She has fewer friends than I",
+      "She has fewer friends than me"
+     ]
+    },
+    {
+     "task": "This is the book who I told you about.",
+     "answers": [
+      "This is the book that I told you about",
+      "This is the book which I told you about",
+      "This is the book I told you about"
+     ]
+    }
+   ]
   }
  ]
 }

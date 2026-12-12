@@ -4,7 +4,7 @@
  "grade": 6,
  "sets": [
   {
-   "title": "Nach dem Weg fragen",
+   "title": "Zum Museum",
    "situation": "Du suchst in York das Museum.",
    "lines": [
     {
@@ -45,6 +45,55 @@
     {
      "who": "Man",
      "text": "You're welcome. Enjoy your visit!"
+    }
+   ]
+  },
+  {
+   "title": "Zum Bahnhof",
+   "situation": "Du bist in Bath und suchst den Bahnhof. Du fragst eine Frau auf der Straße.",
+   "lines": [
+    {
+     "who": "you",
+     "text": "Excuse me, could you tell me the way to the station, please?"
+    },
+    {
+     "who": "Woman",
+     "text": "Of course. Go straight on and take the second street on the left."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Second on the left. And then?",
+      "Second on the left. And then what?",
+      "Second left. And then I go?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Woman",
+     "text": "Then walk past the bank. The station is opposite the park."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Is it far from here?",
+      "It is far from here?",
+      "Is it far to here?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Woman",
+     "text": "No, it's only about five minutes on foot."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Great, thank you very much for your help!",
+      "Great, thank you very much for helping me!",
+      "Great, I thank your help!"
+     ],
+     "correctIndex": 0
     }
    ]
   }

@@ -109,6 +109,120 @@
      "correctIndex": 1
     }
    ]
+  },
+  {
+   "title": "Detail: Speisekarte, Stundenplan, Programm",
+   "mode": "choice",
+   "seconds": 90,
+   "items": [
+    {
+     "text": "Café Sunshine – Menu\nTomato soup £4.50 · Cheese toastie £5.20 · Veggie burger £7.90 · Chips £2.80\nDrinks: tea £2 · coffee £2.50 · fresh orange juice £3.20",
+     "question": "How much does the veggie burger cost?",
+     "options": [
+      "£7.90",
+      "£5.20",
+      "£4.50"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Year 8 – Wednesday\n08.00 Maths (Room 12) · 08.55 English (Room 4) · 09.50 break · 10.10 Chemistry (Lab 2) · 11.05 PE (Gym) · 12.00 lunch",
+     "question": "Where is the English lesson?",
+     "options": [
+      "Room 4",
+      "Room 12",
+      "Lab 2"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Open-Air Cinema – Programme\nFriday 7 pm: The Lion King (family) · Saturday 8.30 pm: Back to the Future · Sunday 6 pm: Frozen II\nTickets £6, children £3. Bring a blanket!",
+     "question": "What time does the Saturday film start?",
+     "options": [
+      "8.30 pm",
+      "7 pm",
+      "6 pm"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Lost Property – Items found this week\nblue umbrella (Bus 14) · red scarf (library) · black rucksack (gym) · water bottle (Room 8) · keys with a green tag (canteen)",
+     "question": "Where was the rucksack found?",
+     "options": [
+      "In the gym",
+      "In the library",
+      "In the canteen"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Car Park Prices\nUp to 1 hour: £2 · up to 3 hours: £5 · all day: £9 · Sundays: free\nMaximum stay: 24 hours",
+     "question": "How much do you pay for three hours?",
+     "options": [
+      "£5",
+      "£2",
+      "£9"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Detail: Texte mit Zahlen und Namen",
+   "mode": "choice",
+   "seconds": 100,
+   "items": [
+    {
+     "text": "The Eiffel Tower was built for the 1889 World's Fair in Paris. It is 330 metres tall and was the tallest structure in the world until 1930. Nearly seven million people visit it every year.",
+     "question": "How many people visit the tower every year?",
+     "options": [
+      "Nearly seven million",
+      "330",
+      "1889"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Marie Curie was born in Warsaw in 1867. She moved to Paris to study and later won two Nobel Prizes – one in physics (1903) and one in chemistry (1911). She died in 1934.",
+     "question": "In which year did she win the Nobel Prize in chemistry?",
+     "options": [
+      "1911",
+      "1903",
+      "1934"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "The Great Barrier Reef lies off the coast of Australia and is about 2,300 kilometres long. It is home to more than 1,500 species of fish. Rising sea temperatures have damaged large parts of it since 2016.",
+     "question": "How many species of fish live there?",
+     "options": [
+      "More than 1,500",
+      "About 2,300",
+      "Exactly 2016"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "The school trip to Wales costs £120. Parents must pay half by 15 March and the rest by 15 April. The coach leaves at 7.30 am from the school car park and returns around 6 pm.",
+     "question": "When must the second payment be made?",
+     "options": [
+      "By 15 April",
+      "By 15 March",
+      "At 7.30 am"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Mount Everest is 8,849 metres high and lies on the border between Nepal and China. The first people to reach the summit were Edmund Hillary and Tenzing Norgay in 1953.",
+     "question": "Who reached the top first, in 1953?",
+     "options": [
+      "Edmund Hillary and Tenzing Norgay",
+      "Marie Curie",
+      "George Mallory"
+     ],
+     "correctIndex": 0
+    }
+   ]
   }
  ]
 }

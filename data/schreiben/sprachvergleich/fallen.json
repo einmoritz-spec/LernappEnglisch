@@ -1,41 +1,145 @@
 {
-  "title": "Typische Übersetzungsfallen",
-  "type": "deen",
-  "instruction": "Korrigiere die wörtliche Übersetzung und erkläre, warum sie nicht funktioniert.",
-  "sets": [
+ "title": "Typische Übersetzungsfallen",
+ "type": "deen",
+ "instruction": "Korrigiere die wörtliche Übersetzung und erkläre, warum sie nicht funktioniert.",
+ "sets": [
+  {
+   "title": "Present Perfect mit Zeitangabe",
+   "items": [
     {
-      "title": "Present Perfect mit Zeitangabe",
-      "items": [
-        {
-          "german": "Ich wohne seit drei Jahren hier.",
-          "wrong": "I live since three years here.",
-          "correctAnswers": ["I have lived here for three years.", "I've lived here for three years."],
-          "explanation": "'seit' + Zeitdauer wird mit 'for' übersetzt, 'seit' + Zeitpunkt mit 'since'. Außerdem braucht ein bis heute andauernder Zustand das Present Perfect statt des Simple Present."
-        },
-        {
-          "german": "Ich kenne ihn seit 2018.",
-          "wrong": "I know him since 2018.",
-          "correctAnswers": ["I have known him since 2018.", "I've known him since 2018."],
-          "explanation": "Ein Zustand, der in der Vergangenheit begann und bis heute andauert, steht im Present Perfect — nicht im Simple Present wie im deutschen Satzbau."
-        }
-      ]
+     "german": "Ich wohne seit drei Jahren hier.",
+     "wrong": "I live since three years here.",
+     "correctAnswers": [
+      "I have lived here for three years.",
+      "I've lived here for three years."
+     ],
+     "explanation": "'seit' + Zeitdauer wird mit 'for' übersetzt, 'seit' + Zeitpunkt mit 'since'. Außerdem braucht ein bis heute andauernder Zustand das Present Perfect statt des Simple Present."
     },
     {
-      "title": "Wortstellung & Präpositionen",
-      "items": [
-        {
-          "german": "Ich interessiere mich für Musik.",
-          "wrong": "I interest me for music.",
-          "correctAnswers": ["I am interested in music.", "I'm interested in music."],
-          "explanation": "Im Englischen gibt es kein reflexives 'sich interessieren' — man ist 'interested IN' etwas (Passiv-Konstruktion mit 'in', nicht 'for')."
-        },
-        {
-          "german": "Gestern bin ich ins Kino gegangen und habe einen tollen Film gesehen.",
-          "wrong": "Yesterday, I go to the cinema and I have seen a great film.",
-          "correctAnswers": ["Yesterday, I went to the cinema and I saw a great film.", "Yesterday I went to the cinema and saw a great film."],
-          "explanation": "'yesterday' ist ein klares Simple-Past-Signalwort — beide Handlungen liegen abgeschlossen in der Vergangenheit, daher 'went' und 'saw', nicht Present-Perfect oder Simple Present."
-        }
-      ]
+     "german": "Ich kenne ihn seit 2018.",
+     "wrong": "I know him since 2018.",
+     "correctAnswers": [
+      "I have known him since 2018.",
+      "I've known him since 2018."
+     ],
+     "explanation": "Ein Zustand, der in der Vergangenheit begann und bis heute andauert, steht im Present Perfect — nicht im Simple Present wie im deutschen Satzbau."
     }
-  ]
+   ]
+  },
+  {
+   "title": "Wortstellung & Präpositionen",
+   "items": [
+    {
+     "german": "Ich interessiere mich für Musik.",
+     "wrong": "I interest me for music.",
+     "correctAnswers": [
+      "I am interested in music.",
+      "I'm interested in music."
+     ],
+     "explanation": "Im Englischen gibt es kein reflexives 'sich interessieren' — man ist 'interested IN' etwas (Passiv-Konstruktion mit 'in', nicht 'for')."
+    },
+    {
+     "german": "Gestern bin ich ins Kino gegangen und habe einen tollen Film gesehen.",
+     "wrong": "Yesterday, I go to the cinema and I have seen a great film.",
+     "correctAnswers": [
+      "Yesterday, I went to the cinema and I saw a great film.",
+      "Yesterday I went to the cinema and saw a great film."
+     ],
+     "explanation": "'yesterday' ist ein klares Simple-Past-Signalwort — beide Handlungen liegen abgeschlossen in der Vergangenheit, daher 'went' und 'saw', nicht Present-Perfect oder Simple Present."
+    }
+   ]
+  },
+  {
+   "title": "Modalverben und „man“",
+   "items": [
+    {
+     "german": "Du musst nicht kommen.",
+     "wrong": "You must not come.",
+     "correctAnswers": [
+      "You don't have to come.",
+      "You needn't come.",
+      "You don't need to come."
+     ],
+     "explanation": "'must not' heißt „nicht dürfen“. Für „nicht müssen“ braucht man 'don't have to' oder 'needn't'."
+    },
+    {
+     "german": "Man darf hier nicht parken.",
+     "wrong": "Man may not park here.",
+     "correctAnswers": [
+      "You mustn't park here.",
+      "You can't park here.",
+      "You are not allowed to park here.",
+      "Parking is not allowed here.",
+      "You may not park here."
+     ],
+     "explanation": "„man“ wird im Englischen meist mit 'you' oder dem Passiv übersetzt, nie mit 'man'."
+    },
+    {
+     "german": "Ich würde gern wissen, wie spät es ist.",
+     "wrong": "I would like to know how late it is.",
+     "correctAnswers": [
+      "I'd like to know what time it is.",
+      "I would like to know what time it is.",
+      "Could you tell me what time it is?"
+     ],
+     "explanation": "„Wie spät ist es?“ heißt 'What time is it?'. 'How late' bedeutet nur „wie spät (im Sinne von verspätet)“."
+    },
+    {
+     "german": "Er kann gut Klavier spielen.",
+     "wrong": "He can well play piano.",
+     "correctAnswers": [
+      "He can play the piano well.",
+      "He is good at playing the piano.",
+      "He plays the piano well."
+     ],
+     "explanation": "Das Adverb 'well' steht hinter dem Objekt, und Instrumente haben im Englischen den Artikel 'the'."
+    }
+   ]
+  },
+  {
+   "title": "Falsche Freunde und Wortwahl",
+   "items": [
+    {
+     "german": "Ich bekomme ein Fahrrad zum Geburtstag.",
+     "wrong": "I become a bike for my birthday.",
+     "correctAnswers": [
+      "I'm getting a bike for my birthday.",
+      "I'm going to get a bike for my birthday.",
+      "I get a bike for my birthday.",
+      "I will get a bike for my birthday."
+     ],
+     "explanation": "'become' heißt „werden“, nicht „bekommen“. „bekommen“ ist 'get' oder 'receive'."
+    },
+    {
+     "german": "Meine Eltern sind sehr sympathisch.",
+     "wrong": "My parents are very sympathetic.",
+     "correctAnswers": [
+      "My parents are very nice.",
+      "My parents are very likeable.",
+      "My parents are really nice."
+     ],
+     "explanation": "'sympathetic' bedeutet „mitfühlend“. „sympathisch“ ist 'nice' oder 'likeable'."
+    },
+    {
+     "german": "Sie hat eine Allergie gegen Nüsse.",
+     "wrong": "She has an allergy against nuts.",
+     "correctAnswers": [
+      "She is allergic to nuts.",
+      "She has an allergy to nuts."
+     ],
+     "explanation": "Nach 'allergic' und 'allergy' steht die Präposition 'to', nicht 'against'."
+    },
+    {
+     "german": "Ich habe das Konzert sehr genossen und werde es nicht vergessen.",
+     "wrong": "I have enjoyed the concert very and will not forget it.",
+     "correctAnswers": [
+      "I enjoyed the concert a lot and I won't forget it.",
+      "I really enjoyed the concert and won't forget it.",
+      "I enjoyed the concert very much and will not forget it."
+     ],
+     "explanation": "'very' steht nur vor Adjektiven und Adverbien. Bei Verben nimmt man 'a lot', 'very much' oder 'really'."
+    }
+   ]
+  }
+ ]
 }

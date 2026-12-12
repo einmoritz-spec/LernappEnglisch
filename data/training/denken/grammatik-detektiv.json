@@ -1,70 +1,170 @@
 {
-  "title": "Grammatik-Detektiv",
-  "type": "mc",
-  "sets": [
+ "title": "Grammatik-Detektiv",
+ "type": "mc",
+ "sets": [
+  {
+   "title": "Present Perfect vs. Simple Past",
+   "items": [
     {
-      "title": "Present Perfect vs. Simple Past",
-      "items": [
-        {
-          "question": "Satz A: 'I have lost my keys.' Satz B: 'I lost my keys yesterday.' Was ist der Unterschied?",
-          "options": [
-            "Satz A betont die gegenwärtige Auswirkung, Satz B nennt nur den vergangenen Zeitpunkt.",
-            "Satz A und Satz B bedeuten genau dasselbe.",
-            "Satz B ist grammatisch falsch."
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Satz A: 'She has lived here for ten years.' Satz B: 'She lived here for ten years.' Was ist der Unterschied?",
-          "options": [
-            "Kein Unterschied, beide sind austauschbar.",
-            "Satz A: Sie wohnt noch heute hier. Satz B: Sie wohnt nicht mehr hier.",
-            "Satz B ist die höflichere Form."
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Satz A: 'Have you ever been to Paris?' Satz B: 'Did you go to Paris last year?' Was ist der Unterschied?",
-          "options": [
-            "Satz A fragt nach Lebenserfahrung ohne festen Zeitpunkt, Satz B fragt nach einem konkreten Ereignis.",
-            "Satz B ist die formellere Frage.",
-            "Es gibt keinen Bedeutungsunterschied."
-          ],
-          "correctIndex": 0
-        }
-      ]
+     "question": "Satz A: 'I have lost my keys.' Satz B: 'I lost my keys yesterday.' Was ist der Unterschied?",
+     "options": [
+      "Satz A betont die gegenwärtige Auswirkung, Satz B nennt nur den vergangenen Zeitpunkt.",
+      "Satz A und Satz B bedeuten genau dasselbe.",
+      "Satz B ist grammatisch falsch."
+     ],
+     "correctIndex": 0
     },
     {
-      "title": "Simple Present vs. Progressive / if-Sätze",
-      "items": [
-        {
-          "question": "Satz A: 'I play football every Saturday.' Satz B: 'I am playing football right now.' Was ist der Unterschied?",
-          "options": [
-            "Satz A beschreibt eine Gewohnheit, Satz B eine Handlung im Moment des Sprechens.",
-            "Beide Sätze beschreiben dieselbe Zeit.",
-            "Satz A ist unhöflich formuliert."
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Satz A: 'If I have time, I will help you.' (Typ I) Satz B: 'If I had time, I would help you.' (Typ II) Was ist der Unterschied?",
-          "options": [
-            "Kein Unterschied — beide sind realistisch gemeint.",
-            "Satz A beschreibt eine realistische Bedingung, Satz B eine unwahrscheinliche/hypothetische.",
-            "Satz B bezieht sich auf die Vergangenheit."
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Satz A: 'She is working in London this year.' Satz B: 'She works in London.' Was ist der Unterschied?",
-          "options": [
-            "Satz A betont, dass es vorübergehend ist, Satz B klingt nach einer dauerhaften Tatsache.",
-            "Satz B ist grammatisch falsch.",
-            "Es gibt keinen Bedeutungsunterschied."
-          ],
-          "correctIndex": 0
-        }
-      ]
+     "question": "Satz A: 'She has lived here for ten years.' Satz B: 'She lived here for ten years.' Was ist der Unterschied?",
+     "options": [
+      "Kein Unterschied, beide sind austauschbar.",
+      "Satz A: Sie wohnt noch heute hier. Satz B: Sie wohnt nicht mehr hier.",
+      "Satz B ist die höflichere Form."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Satz A: 'Have you ever been to Paris?' Satz B: 'Did you go to Paris last year?' Was ist der Unterschied?",
+     "options": [
+      "Satz A fragt nach Lebenserfahrung ohne festen Zeitpunkt, Satz B fragt nach einem konkreten Ereignis.",
+      "Satz B ist die formellere Frage.",
+      "Es gibt keinen Bedeutungsunterschied."
+     ],
+     "correctIndex": 0
     }
-  ]
+   ]
+  },
+  {
+   "title": "Simple Present vs. Progressive / if-Sätze",
+   "items": [
+    {
+     "question": "Satz A: 'I play football every Saturday.' Satz B: 'I am playing football right now.' Was ist der Unterschied?",
+     "options": [
+      "Satz A beschreibt eine Gewohnheit, Satz B eine Handlung im Moment des Sprechens.",
+      "Beide Sätze beschreiben dieselbe Zeit.",
+      "Satz A ist unhöflich formuliert."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'If I have time, I will help you.' (Typ I) Satz B: 'If I had time, I would help you.' (Typ II) Was ist der Unterschied?",
+     "options": [
+      "Kein Unterschied — beide sind realistisch gemeint.",
+      "Satz A beschreibt eine realistische Bedingung, Satz B eine unwahrscheinliche/hypothetische.",
+      "Satz B bezieht sich auf die Vergangenheit."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Satz A: 'She is working in London this year.' Satz B: 'She works in London.' Was ist der Unterschied?",
+     "options": [
+      "Satz A betont, dass es vorübergehend ist, Satz B klingt nach einer dauerhaften Tatsache.",
+      "Satz B ist grammatisch falsch.",
+      "Es gibt keinen Bedeutungsunterschied."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Artikel, Zählbares und Mengen",
+   "items": [
+    {
+     "question": "Satz A: 'I have a few friends.' Satz B: 'I have few friends.' Was ist der Unterschied?",
+     "options": [
+      "Satz A klingt positiv („ein paar“), Satz B klingt negativ („kaum welche“).",
+      "Satz A und B bedeuten genau dasselbe.",
+      "Satz B ist grammatisch falsch."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'The police are here.' Satz B: 'The police is here.' Welcher Satz ist richtig?",
+     "options": [
+      "Satz A – 'police' ist immer Plural.",
+      "Satz B – 'police' ist Singular.",
+      "Beide sind richtig."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'He gave me some advice.' Satz B: 'He gave me an advice.' Welcher Satz ist richtig?",
+     "options": [
+      "Satz A – 'advice' ist nicht zählbar.",
+      "Satz B – 'advice' ist zählbar.",
+      "Beide sind richtig."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'She is in hospital.' Satz B: 'She is in the hospital.' Was ist der Unterschied (britisches Englisch)?",
+     "options": [
+      "A: Sie ist Patientin. B: Sie ist (z. B. als Besucherin) im Gebäude.",
+      "A: Das Krankenhaus ist groß. B: Es ist klein.",
+      "Es gibt keinen Unterschied."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'Much people came.' Satz B: 'Many people came.' Welcher Satz ist richtig?",
+     "options": [
+      "Satz B – 'people' ist zählbar, also 'many'.",
+      "Satz A – 'much' passt zu Personen.",
+      "Beide sind richtig."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Fragen, Passiv und Modalverben",
+   "items": [
+    {
+     "question": "Satz A: 'She must be at home.' Satz B: 'She has to be at home.' Was ist der Unterschied?",
+     "options": [
+      "A: Ich vermute es. B: Sie ist dazu verpflichtet.",
+      "A und B bedeuten dasselbe.",
+      "A ist ein Verbot, B eine Bitte."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'The window was broken by Tom.' Satz B: 'Tom broke the window.' Was ist der Unterschied?",
+     "options": [
+      "Bedeutung gleich, aber A betont das Fenster (Passiv), B betont Tom (Aktiv).",
+      "A ist in der Zukunft, B in der Vergangenheit.",
+      "A ist falsch."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'Who did call you?' Satz B: 'Who called you?' Welcher Satz ist die normale Frage nach dem Subjekt?",
+     "options": [
+      "Satz B – bei Subjektfragen steht kein 'did'.",
+      "Satz A – man braucht immer 'did'.",
+      "Beide sind gleich üblich."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'You should see a doctor.' Satz B: 'You must see a doctor.' Was ist der Unterschied?",
+     "options": [
+      "A ist ein Rat, B ist dringender / eine Pflicht.",
+      "A ist ein Verbot, B ein Rat.",
+      "Kein Unterschied."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Satz A: 'I used to smoke.' Satz B: 'I am used to smoking.' Was ist der Unterschied?",
+     "options": [
+      "A: früher tat ich es regelmäßig. B: ich bin daran gewöhnt.",
+      "A und B bedeuten dasselbe.",
+      "A ist Zukunft, B Vergangenheit."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
 }

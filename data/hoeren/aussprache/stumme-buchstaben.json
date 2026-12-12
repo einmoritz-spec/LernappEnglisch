@@ -115,6 +115,101 @@
      "correctIndex": 1
     }
    ]
+  },
+  {
+   "title": "Noch mehr stumme Buchstaben",
+   "items": [
+    {
+     "question": "psychology",
+     "options": [
+      "p",
+      "s",
+      "y"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "subtle",
+     "options": [
+      "b",
+      "s",
+      "t"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "column",
+     "options": [
+      "n",
+      "l",
+      "c"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "receipt",
+     "options": [
+      "p",
+      "r",
+      "c"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "debt",
+     "options": [
+      "b",
+      "d",
+      "t"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "foreign",
+     "options": [
+      "g",
+      "f",
+      "r"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "sword",
+     "options": [
+      "w",
+      "s",
+      "d"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "wrist",
+     "options": [
+      "w",
+      "r",
+      "s"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "autumn",
+     "options": [
+      "n",
+      "u",
+      "t"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "whistle",
+     "options": [
+      "t",
+      "w",
+      "s"
+     ],
+     "correctIndex": 0
+    }
+   ]
   }
  ]
 }

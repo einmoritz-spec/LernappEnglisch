@@ -4,7 +4,7 @@
  "grade": 8,
  "sets": [
   {
-   "title": "Eine Reklamation",
+   "title": "Defekte Kopfhörer",
    "situation": "Die Kopfhörer, die du gestern gekauft hast, funktionieren nicht.",
    "lines": [
     {
@@ -56,6 +56,64 @@
       "Thanks, that's very kind of you.",
       "Thanks, that's very nice from you.",
       "Finally."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Falsche Größe",
+   "situation": "Du hast online einen Pullover gekauft. Er ist zu klein. Du rufst den Kundenservice an.",
+   "lines": [
+    {
+     "who": "Agent",
+     "text": "Customer service, how can I help you?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Hello. I ordered a jumper last week, but it doesn't fit.",
+      "Hello. I have ordered a jumper last week, but it doesn't fit.",
+      "Hello. I order a jumper last week, but it not fits."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Agent",
+     "text": "I'm sorry to hear that. What size did you order?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I ordered a medium, but it seems to be a small.",
+      "I ordered a medium, but it seems to be small one.",
+      "I ordered medium, but it seems like a small."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Agent",
+     "text": "Would you like a refund or an exchange?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'd prefer an exchange, please. Do you have the same jumper in a large?",
+      "I would prefer an exchange, please. Have you the same jumper in large?",
+      "I prefer exchange. Have you the jumper in large?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Agent",
+     "text": "Yes, we do. I'll send you a return label by email."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you. How long will the exchange take?",
+      "Thank you. How long takes the exchange?",
+      "Thank you. How much time is the exchange?"
      ],
      "correctIndex": 0
     }

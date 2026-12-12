@@ -4,7 +4,7 @@
  "grade": 5,
  "sets": [
   {
-   "title": "Einkaufen beim Bäcker",
+   "title": "Rolls und Kuchen",
    "situation": "Du kaufst in einer Bäckerei in London ein.",
    "lines": [
     {
@@ -56,6 +56,77 @@
       "Thanks, you too!",
       "Thanks, me too!",
       "Yes, I have."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Im Café",
+   "situation": "Du bestellst mit deinem Freund Getränke und einen Snack in einem Café.",
+   "lines": [
+    {
+     "who": "Waiter",
+     "text": "Hi there! Are you ready to order?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, please. I'd like a hot chocolate, please.",
+      "Yes, I want a hot chocolate now.",
+      "Yes, I like hot chocolate, please."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "Of course. Small or large?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "A small one, please.",
+      "Small please one.",
+      "I am small."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "And would you like anything to eat?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, could I have a cheese sandwich, please?",
+      "Yes, give a cheese sandwich.",
+      "Yes, a cheese sandwich, I want."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "Sure. Is that to eat in or take away?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "To eat in, please.",
+      "To eat in, thank you very much me.",
+      "I eat in."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "That's four pounds fifty, please."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Here you are. Thank you!",
+      "Here are you. Thank!",
+      "Thanks, but I have no money."
      ],
      "correctIndex": 0
     }

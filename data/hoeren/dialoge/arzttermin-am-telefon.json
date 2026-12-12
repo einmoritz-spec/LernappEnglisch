@@ -4,7 +4,7 @@
  "grade": 7,
  "sets": [
   {
-   "title": "Am Telefon: einen Termin vereinbaren",
+   "title": "Beim Zahnarzt anrufen",
    "situation": "Du rufst beim Zahnarzt an, weil du Zahnschmerzen hast.",
    "lines": [
     {
@@ -62,6 +62,64 @@
     {
      "who": "Receptionist",
      "text": "Thank you, Ben. See you tomorrow."
+    }
+   ]
+  },
+  {
+   "title": "Termin verschieben",
+   "situation": "Du hast morgen einen Arzttermin, kannst aber nicht kommen. Du rufst in der Praxis an.",
+   "lines": [
+    {
+     "who": "Receptionist",
+     "text": "Good morning, Dr Brown's surgery. How can I help?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Hello, I'm calling because I need to change my appointment.",
+      "Hello, I call because I must change my appointment.",
+      "Hello, I am calling that I change my appointment."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "Of course. Could I have your name and the time of your appointment?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "It's Anna Berg, and the appointment is tomorrow at ten.",
+      "I'm Anna Berg, and the appointment is on tomorrow at ten.",
+      "It is Anna Berg, appointment tomorrow ten o'clock."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "I see. Unfortunately, I don't have anything free tomorrow. How about Thursday afternoon?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thursday afternoon would be fine. What time exactly?",
+      "Thursday afternoon would be fine. At what time exactly?",
+      "Thursday afternoon is fine. Which time is exactly?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "Quarter past three."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Perfect. Thank you very much. Could you confirm that by email?",
+      "Perfect. Thank you very much. Can you confirming that per email?",
+      "Perfect. Thanks. Please you send me a email."
+     ],
+     "correctIndex": 0
     }
    ]
   }

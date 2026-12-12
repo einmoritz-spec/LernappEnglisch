@@ -109,6 +109,110 @@
      "correctIndex": 1
     }
    ]
+  },
+  {
+   "title": "Hauptidee: Berichte und Anzeigen",
+   "mode": "choice",
+   "seconds": 90,
+   "items": [
+    {
+     "text": "Last night, a fire destroyed the old sports hall in Millford. Fire fighters arrived within ten minutes, and nobody was hurt. The cause is not yet clear, but the town has promised to build a new hall by next summer.",
+     "question": "What is the text mainly about?",
+     "options": [
+      "A fire in a sports hall",
+      "A new sports hall",
+      "A town festival"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Wanted: friendly students to help at our Saturday market stall. You will sell fruit and vegetables for four hours. No experience needed. We pay £8 an hour and give you free lunch. Please call Mrs Evans.",
+     "question": "What kind of text is this?",
+     "options": [
+      "A job advertisement",
+      "A letter of complaint",
+      "A weather report"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Dear Sam, thanks for your invitation! Unfortunately I can't come to your party because my grandparents are visiting that weekend. How about going to the cinema next week instead? Let me know! Best wishes, Ben",
+     "question": "What is the main purpose of the text?",
+     "options": [
+      "To decline an invitation and suggest something else",
+      "To invite Sam to a party",
+      "To ask for help with homework"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Many people think that goldfish have a memory of only three seconds. However, tests show that they can remember things for months. In one experiment, fish learned to push a lever to get food and still remembered it half a year later.",
+     "question": "What is the text mainly about?",
+     "options": [
+      "A myth about goldfish",
+      "How to keep fish as pets",
+      "The history of aquariums"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "The new city bus line 12 will start on 1 September. It connects the station with the university and the hospital every ten minutes. A single ticket costs £2, and students can use a monthly pass for £25.",
+     "question": "What is the text mainly about?",
+     "options": [
+      "A new bus line",
+      "A university course",
+      "Hospital opening hours"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Hauptidee: Oberstufe",
+   "mode": "choice",
+   "seconds": 100,
+   "items": [
+    {
+     "text": "Critics of social media argue that platforms are designed to keep users scrolling for as long as possible. Algorithms learn which posts attract attention and show more of them, which can lead to users seeing only opinions that match their own.",
+     "question": "What is the main idea?",
+     "options": [
+      "Algorithms can narrow what users see",
+      "Social media is only used by young people",
+      "Users should post more often"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "For decades, economists measured a country's success mainly by its gross domestic product. Today, more and more experts argue that factors such as health, education and happiness should be included, because money alone does not show how well people live.",
+     "question": "What is the main idea?",
+     "options": [
+      "Success should be measured by more than money",
+      "GDP is the best measure of success",
+      "Happiness cannot be measured at all"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "The idea of a four-day working week has moved from theory to practice. Trials in several countries suggest that employees feel less stressed and that companies lose hardly any productivity. Nevertheless, some employers fear higher costs and say the model cannot work in every industry.",
+     "question": "What is the main idea?",
+     "options": [
+      "Four-day weeks seem promising, but not everyone is convinced",
+      "Every company has introduced a shorter week",
+      "Employees dislike working fewer days"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "text": "Although the first photographs were taken almost two hundred years ago, photography only became popular with ordinary people when cameras became cheap and simple. Today smartphones have made it even easier, and billions of images are shared every day.",
+     "question": "What is the main idea?",
+     "options": [
+      "Technology made photography available to everyone",
+      "Photography is an expensive hobby",
+      "The first photographs were taken by smartphones"
+     ],
+     "correctIndex": 0
+    }
+   ]
   }
  ]
 }

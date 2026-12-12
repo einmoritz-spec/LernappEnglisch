@@ -132,6 +132,96 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Aktiv ↔ Passiv, andere Zeiten",
+   "items": [
+    {
+     "task": "Aktiv → Passiv: They are building a new bridge.",
+     "answers": [
+      "A new bridge is being built"
+     ]
+    },
+    {
+     "task": "Aktiv → Passiv: Someone has stolen my bike.",
+     "answers": [
+      "My bike has been stolen"
+     ]
+    },
+    {
+     "task": "Aktiv → Passiv: The teacher will check the tests tomorrow.",
+     "answers": [
+      "The tests will be checked tomorrow",
+      "The tests will be checked by the teacher tomorrow"
+     ]
+    },
+    {
+     "task": "Passiv → Aktiv: The cake was eaten by the children.",
+     "answers": [
+      "The children ate the cake"
+     ]
+    },
+    {
+     "task": "Aktiv → Passiv: People must not use phones here.",
+     "answers": [
+      "Phones must not be used here"
+     ]
+    },
+    {
+     "task": "Aktiv → Passiv: Nobody told me about the party.",
+     "answers": [
+      "I wasn't told about the party",
+      "I was not told about the party"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Indirekte Rede, Fragen und Bitten",
+   "items": [
+    {
+     "task": "Indirekte Rede: \"I am tired,\" said Tom.",
+     "answers": [
+      "Tom said (that) he was tired"
+     ]
+    },
+    {
+     "task": "Indirekte Rede: \"Where do you live?\" she asked me.",
+     "answers": [
+      "She asked me where I lived"
+     ]
+    },
+    {
+     "task": "Indirekte Rede: \"Close the window, please,\" he said to her.",
+     "answers": [
+      "He asked her to close the window",
+      "He told her to close the window"
+     ]
+    },
+    {
+     "task": "Indirekte Rede: \"We will help you,\" they said.",
+     "answers": [
+      "They said (that) they would help me",
+      "They said they would help me"
+     ]
+    },
+    {
+     "task": "Indirekte Rede: \"Do you like jazz?\" Sam asked.",
+     "answers": [
+      "Sam asked if I liked jazz",
+      "Sam asked whether I liked jazz",
+      "Sam asked me if I liked jazz",
+      "Sam asked me whether I liked jazz"
+     ]
+    },
+    {
+     "task": "Indirekte Rede: \"I have lost my keys,\" she said.",
+     "answers": [
+      "She said (that) she had lost her keys",
+      "She said she had lost her keys"
+     ]
+    }
+   ]
   }
  ]
 }

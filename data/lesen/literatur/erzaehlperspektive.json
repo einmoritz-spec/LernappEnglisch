@@ -102,6 +102,106 @@
      "correctIndex": 1
     }
    ]
+  },
+  {
+   "title": "Perspektive in Kurztexten",
+   "items": [
+    {
+     "question": "\"Mia's heart was racing. She knew that Jack was watching her from the doorway, but she did not turn round.\" – Wer erzählt?",
+     "options": [
+      "third-person limited narrator (Mias Gedanken)",
+      "first-person narrator",
+      "omniscient narrator"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"When I opened the box, I couldn't believe my eyes. There was my grandfather's old watch.\" – Wer erzählt?",
+     "options": [
+      "first-person narrator",
+      "third-person narrator",
+      "omniscient narrator"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"The king slept badly. Little did he know that, in the cellar, his own brother was already planning to take the throne.\" – Wer erzählt?",
+     "options": [
+      "omniscient narrator",
+      "first-person narrator",
+      "limited narrator"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"You walk down the street. A dog barks. You feel a hand on your shoulder.\" – Wer erzählt?",
+     "options": [
+      "second-person narrator (you)",
+      "first-person narrator",
+      "omniscient narrator"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"Ben didn't know what to say. He looked at his shoes and wished the floor would swallow him.\" – Welche Perspektive?",
+     "options": [
+      "third-person limited (Bens Sicht)",
+      "first-person",
+      "omniscient"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Erzählstil und Wirkung",
+   "items": [
+    {
+     "question": "Warum nutzt ein Autor oft einen unzuverlässigen Ich-Erzähler (unreliable narrator)?",
+     "options": [
+      "Der Leser soll hinterfragen, was erzählt wird.",
+      "Damit der Text kürzer wird.",
+      "Damit alle Figuren gleich wirken."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Was bewirkt ein Erzähler im Präsens (\"She opens the door and steps inside.\")?",
+     "options": [
+      "Das Geschehen wirkt unmittelbar und spannend.",
+      "Das Geschehen wirkt abgeschlossen.",
+      "Der Text wird zum Bericht."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Was zeigt eine Rückblende (flashback)?",
+     "options": [
+      "Ein Ereignis aus der Vergangenheit der Handlung",
+      "Das Ende der Geschichte",
+      "Einen Traum der Zukunft"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"The wind howled and the trees bent like old men.\" – Welches Stilmittel steckt darin?",
+     "options": [
+      "simile / personification",
+      "alliteration",
+      "repetition"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Was ist ein Cliffhanger?",
+     "options": [
+      "Ein offenes, spannendes Ende",
+      "Eine lange Beschreibung",
+      "Ein Dialog zwischen zwei Figuren"
+     ],
+     "correctIndex": 0
+    }
+   ]
   }
  ]
 }

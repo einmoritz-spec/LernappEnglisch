@@ -96,6 +96,53 @@
      "bde": "kämpfte"
     }
    ]
+  },
+  {
+   "title": "Stimmhafte und stimmlose Endlaute",
+   "pairs": [
+    {
+     "a": "back",
+     "ade": "Rücken",
+     "b": "bag",
+     "bde": "Tasche"
+    },
+    {
+     "a": "cap",
+     "ade": "Mütze",
+     "b": "cab",
+     "bde": "Taxi"
+    },
+    {
+     "a": "safe",
+     "ade": "sicher",
+     "b": "save",
+     "bde": "sparen"
+    },
+    {
+     "a": "rice",
+     "ade": "Reis",
+     "b": "rise",
+     "bde": "steigen"
+    },
+    {
+     "a": "price",
+     "ade": "Preis",
+     "b": "prize",
+     "bde": "Preis (Gewinn)"
+    },
+    {
+     "a": "ice",
+     "ade": "Eis",
+     "b": "eyes",
+     "bde": "Augen"
+    },
+    {
+     "a": "bus",
+     "ade": "Bus",
+     "b": "buzz",
+     "bde": "Summen"
+    }
+   ]
   }
  ]
 }

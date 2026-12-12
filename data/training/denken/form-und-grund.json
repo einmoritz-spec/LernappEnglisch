@@ -1,85 +1,247 @@
 {
-  "title": "Form und Begründung",
-  "type": "mcreason",
-  "sets": [
+ "title": "Form und Begründung",
+ "type": "mcreason",
+ "sets": [
+  {
+   "title": "Modalverben & Passiv",
+   "items": [
     {
-      "title": "Modalverben & Passiv",
-      "items": [
-        {
-          "question": "You ___ smoke here.",
-          "options": ["mustn't", "don't have to"],
-          "correctIndex": 0,
-          "reasons": ["Verbot — es ist verboten", "keine Notwendigkeit — man muss es nicht, darf es aber"],
-          "correctReasonIndex": 0
-        },
-        {
-          "question": "You ___ come if you don't want to.",
-          "options": ["mustn't", "don't have to"],
-          "correctIndex": 1,
-          "reasons": ["Verbot — es ist verboten", "keine Notwendigkeit — man muss es nicht, darf es aber"],
-          "correctReasonIndex": 1
-        },
-        {
-          "question": "The letter ___ by my grandmother in 1965.",
-          "options": ["was written", "wrote"],
-          "correctIndex": 0,
-          "reasons": ["Passiv — der Brief 'empfängt' die Handlung, der Verfasser wird nicht als Subjekt genannt", "Aktiv — der Brief handelt selbst"],
-          "correctReasonIndex": 0
-        },
-        {
-          "question": "English ___ in many countries around the world.",
-          "options": ["speaks", "is spoken"],
-          "correctIndex": 1,
-          "reasons": ["Aktiv, weil Englisch selbst handelt", "Passiv, weil Englisch von Menschen gesprochen WIRD — 'Englisch' ist nicht der Handelnde"],
-          "correctReasonIndex": 1
-        },
-        {
-          "question": "You ___ wear a seatbelt in a car — it's the law.",
-          "options": ["must", "might"],
-          "correctIndex": 0,
-          "reasons": ["Pflicht/Gesetz — starke Verpflichtung", "Möglichkeit — es könnte sein"],
-          "correctReasonIndex": 0
-        }
-      ]
+     "question": "You ___ smoke here.",
+     "options": [
+      "mustn't",
+      "don't have to"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Verbot — es ist verboten",
+      "keine Notwendigkeit — man muss es nicht, darf es aber"
+     ],
+     "correctReasonIndex": 0
     },
     {
-      "title": "Zeiten",
-      "items": [
-        {
-          "question": "By the time we arrived, the film ___.",
-          "options": ["had already started", "has already started"],
-          "correctIndex": 0,
-          "reasons": [
-            "Past Perfect — die Handlung war VOR einem anderen Zeitpunkt in der Vergangenheit bereits abgeschlossen",
-            "Present Perfect — die Handlung wirkt bis in die Gegenwart"
-          ],
-          "correctReasonIndex": 0
-        },
-        {
-          "question": "I ___ him yesterday at the station.",
-          "options": ["have seen", "saw"],
-          "correctIndex": 1,
-          "reasons": [
-            "Simple Past — abgeschlossene Handlung mit konkreter Zeitangabe in der Vergangenheit ('yesterday')",
-            "Present Perfect — passt zu Signalwörtern wie 'already' oder 'never'"
-          ],
-          "correctReasonIndex": 0
-        },
-        {
-          "question": "She ___ here since 2015.",
-          "options": ["lived", "has lived"],
-          "correctIndex": 1,
-          "reasons": ["Simple Past, weil es um einen einmaligen Vorgang geht", "Present Perfect, weil 'since' einen Zustand beschreibt, der bis heute andauert"],
-          "correctReasonIndex": 1
-        },
-        {
-          "question": "Listen! Somebody ___ at the door right now.",
-          "options": ["knocks", "is knocking"],
-          "correctIndex": 1,
-          "reasons": ["Present Progressive, weil es genau jetzt in diesem Moment passiert", "Simple Present, weil es eine Gewohnheit beschreibt"],
-          "correctReasonIndex": 0
-        }
-      ]
+     "question": "You ___ come if you don't want to.",
+     "options": [
+      "mustn't",
+      "don't have to"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "Verbot — es ist verboten",
+      "keine Notwendigkeit — man muss es nicht, darf es aber"
+     ],
+     "correctReasonIndex": 1
+    },
+    {
+     "question": "The letter ___ by my grandmother in 1965.",
+     "options": [
+      "was written",
+      "wrote"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Passiv — der Brief 'empfängt' die Handlung, der Verfasser wird nicht als Subjekt genannt",
+      "Aktiv — der Brief handelt selbst"
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "English ___ in many countries around the world.",
+     "options": [
+      "speaks",
+      "is spoken"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "Aktiv, weil Englisch selbst handelt",
+      "Passiv, weil Englisch von Menschen gesprochen WIRD — 'Englisch' ist nicht der Handelnde"
+     ],
+     "correctReasonIndex": 1
+    },
+    {
+     "question": "You ___ wear a seatbelt in a car — it's the law.",
+     "options": [
+      "must",
+      "might"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Pflicht/Gesetz — starke Verpflichtung",
+      "Möglichkeit — es könnte sein"
+     ],
+     "correctReasonIndex": 0
     }
-  ]
+   ]
+  },
+  {
+   "title": "Zeiten",
+   "items": [
+    {
+     "question": "By the time we arrived, the film ___.",
+     "options": [
+      "had already started",
+      "has already started"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Past Perfect — die Handlung war VOR einem anderen Zeitpunkt in der Vergangenheit bereits abgeschlossen",
+      "Present Perfect — die Handlung wirkt bis in die Gegenwart"
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "I ___ him yesterday at the station.",
+     "options": [
+      "have seen",
+      "saw"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "Simple Past — abgeschlossene Handlung mit konkreter Zeitangabe in der Vergangenheit ('yesterday')",
+      "Present Perfect — passt zu Signalwörtern wie 'already' oder 'never'"
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "She ___ here since 2015.",
+     "options": [
+      "lived",
+      "has lived"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "Simple Past, weil es um einen einmaligen Vorgang geht",
+      "Present Perfect, weil 'since' einen Zustand beschreibt, der bis heute andauert"
+     ],
+     "correctReasonIndex": 1
+    },
+    {
+     "question": "Listen! Somebody ___ at the door right now.",
+     "options": [
+      "knocks",
+      "is knocking"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "Present Progressive, weil es genau jetzt in diesem Moment passiert",
+      "Simple Present, weil es eine Gewohnheit beschreibt"
+     ],
+     "correctReasonIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Artikel & Mengenwörter",
+   "items": [
+    {
+     "question": "There isn't ___ milk left.",
+     "options": [
+      "much",
+      "many"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Milch ist nicht zählbar",
+      "Milch ist zählbar"
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "How ___ apples do you want?",
+     "options": [
+      "much",
+      "many"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "Äpfel sind nicht zählbar",
+      "Äpfel sind zählbar (Plural)"
+     ],
+     "correctReasonIndex": 1
+    },
+    {
+     "question": "I need ___ information about the trip.",
+     "options": [
+      "some",
+      "an"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "information ist nicht zählbar – kein a/an",
+      "information ist zählbar"
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "She has ___ little free time, so she can't join the club.",
+     "options": [
+      "a",
+      "–"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "a little = ein wenig (positiv)",
+      "little = kaum (negativ, passt zum Satz)"
+     ],
+     "correctReasonIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Konjunktionen & Zeiten",
+   "items": [
+    {
+     "question": "___ it was raining, we played football.",
+     "options": [
+      "Although",
+      "Because"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Gegensatz",
+      "Grund"
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "I will call you ___ I arrive.",
+     "options": [
+      "when",
+      "will arrive"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Nach when steht im Nebensatz Präsens, kein will",
+      "Nach when steht immer will"
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "She ___ here since 2020.",
+     "options": [
+      "lives",
+      "has lived"
+     ],
+     "correctIndex": 1,
+     "reasons": [
+      "since + Zeitpunkt, andauernd → Present Perfect",
+      "since verlangt Simple Past"
+     ],
+     "correctReasonIndex": 0
+    },
+    {
+     "question": "By the time we arrived, the film ___.",
+     "options": [
+      "had started",
+      "started"
+     ],
+     "correctIndex": 0,
+     "reasons": [
+      "Past Perfect – es war schon vor unserer Ankunft passiert",
+      "Simple Past reicht immer aus"
+     ],
+     "correctReasonIndex": 0
+    }
+   ]
+  }
+ ]
 }

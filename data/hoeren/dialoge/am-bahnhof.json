@@ -4,7 +4,7 @@
  "grade": 6,
  "sets": [
   {
-   "title": "Am Bahnhof: eine Fahrkarte kaufen",
+   "title": "Fahrkarte kaufen",
    "situation": "Du bist mit deiner Austauschfamilie in Manchester und möchtest allein mit dem Zug nach Liverpool fahren. Du kaufst am Schalter eine Fahrkarte.",
    "lines": [
     {
@@ -95,6 +95,64 @@
       "Thank you, goodbye!",
       "Thank you, you too!",
       "Bye, see you later!"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Verspätung",
+   "situation": "Dein Zug nach Liverpool hat Verspätung. Du fragst am Informationsschalter nach.",
+   "lines": [
+    {
+     "who": "Assistant",
+     "text": "Good morning. How can I help you?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Hello. I'd like to know what's happening with the train to Liverpool.",
+      "Hello. I would like to know what happens with the Liverpool train.",
+      "Hello. I want know about the train Liverpool."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Assistant",
+     "text": "I'm afraid it's been delayed by about twenty minutes."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Oh dear. Will I still be able to catch my connection in Liverpool?",
+      "Oh dear. Can I still catch my connection in Liverpool?",
+      "Oh dear. Will I can catch my connection?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Assistant",
+     "text": "Yes, you should be fine. The next train leaves half an hour later."
+    },
+    {
+     "who": "you",
+     "options": [
+      "That's good news. Which platform does the train leave from?",
+      "That's good news. From which platform leaves the train?",
+      "That is good news. Which platform is the train?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Assistant",
+     "text": "Platform 6. You can wait in the café over there."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you very much. That's very helpful.",
+      "Thank you very much. That is very helped.",
+      "Thanks, that is helpfully."
      ],
      "correctIndex": 0
     }

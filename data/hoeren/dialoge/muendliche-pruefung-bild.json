@@ -4,7 +4,7 @@
  "grade": 11,
  "sets": [
   {
-   "title": "Mündliche Prüfung: über ein Bild sprechen",
+   "title": "Foto: Klimademo",
    "situation": "In der mündlichen Prüfung sollst du ein Foto beschreiben und mit dem Prüfer darüber diskutieren. Das Foto zeigt Jugendliche, die bei einer Klimademo Plakate hochhalten.",
    "lines": [
     {
@@ -75,6 +75,64 @@
     {
      "who": "Examiner",
      "text": "Thank you, that's all."
+    }
+   ]
+  },
+  {
+   "title": "Foto: Schüler im Klassenzimmer",
+   "situation": "In der mündlichen Prüfung sollst du ein Foto beschreiben. Das Foto zeigt Schüler, die in einem modernen Klassenzimmer mit Tablets arbeiten.",
+   "lines": [
+    {
+     "who": "Examiner",
+     "text": "Please describe the picture and say what you think about it."
+    },
+    {
+     "who": "you",
+     "options": [
+      "The picture shows a group of students working with tablets in a classroom.",
+      "The picture is showing a group of students which work with tablets in a classroom.",
+      "On the picture is a group students and they work with tablets."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Examiner",
+     "text": "What do you think the students are doing?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "They seem to be doing a project together. They look quite focused.",
+      "They seem doing a project together. They look quite focus.",
+      "They doing a project together. They looks focused."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Examiner",
+     "text": "Would you like to learn like this at your school?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, I would. Digital tools can make lessons more interesting.",
+      "Yes, I will. Digital tools can make lessons more interested.",
+      "Yes, I want. Digital tools make lessons interesting more."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Examiner",
+     "text": "Are there any disadvantages?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, students might get distracted, and not everyone can afford a tablet.",
+      "Yes, students could distracted, and not everyone can afford a tablet.",
+      "Yes, students maybe distract and not everyone can afford tablet."
+     ],
+     "correctIndex": 0
     }
    ]
   }

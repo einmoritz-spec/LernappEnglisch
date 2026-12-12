@@ -96,6 +96,47 @@
      "bde": "Nuss"
     }
    ]
+  },
+  {
+   "title": "r, l, sh und ch",
+   "pairs": [
+    {
+     "a": "right",
+     "ade": "rechts",
+     "b": "light",
+     "bde": "Licht"
+    },
+    {
+     "a": "rock",
+     "ade": "Fels",
+     "b": "lock",
+     "bde": "Schloss"
+    },
+    {
+     "a": "sheet",
+     "ade": "Blatt",
+     "b": "cheat",
+     "bde": "betrügen"
+    },
+    {
+     "a": "watch",
+     "ade": "Uhr",
+     "b": "wash",
+     "bde": "waschen"
+    },
+    {
+     "a": "chair",
+     "ade": "Stuhl",
+     "b": "share",
+     "bde": "teilen"
+    },
+    {
+     "a": "chop",
+     "ade": "hacken",
+     "b": "shop",
+     "bde": "Laden"
+    }
+   ]
   }
  ]
 }

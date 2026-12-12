@@ -96,6 +96,53 @@
      "bde": "Rad"
     }
    ]
+  },
+  {
+   "title": "Doppellaute und lange Vokale",
+   "pairs": [
+    {
+     "a": "boat",
+     "ade": "Boot",
+     "b": "boot",
+     "bde": "Stiefel"
+    },
+    {
+     "a": "low",
+     "ade": "niedrig",
+     "b": "law",
+     "bde": "Gesetz"
+    },
+    {
+     "a": "cart",
+     "ade": "Karren",
+     "b": "cat",
+     "bde": "Katze"
+    },
+    {
+     "a": "bed",
+     "ade": "Bett",
+     "b": "bird",
+     "bde": "Vogel"
+    },
+    {
+     "a": "farm",
+     "ade": "Bauernhof",
+     "b": "firm",
+     "bde": "fest, Firma"
+    },
+    {
+     "a": "coat",
+     "ade": "Mantel",
+     "b": "caught",
+     "bde": "fing"
+    },
+    {
+     "a": "now",
+     "ade": "jetzt",
+     "b": "no",
+     "bde": "nein"
+    }
+   ]
   }
  ]
 }

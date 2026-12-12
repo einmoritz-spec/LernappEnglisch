@@ -1455,7 +1455,7 @@
        "type": "exercise",
        "format": "match",
        "file": "wortschatz/wortarbeit/signalwoerter.json",
-       "n": 1
+       "n": 3
       },
       {
        "id": "wortfamilien",
@@ -1463,7 +1463,7 @@
        "type": "exercise",
        "format": "free",
        "file": "wortschatz/wortarbeit/wortfamilien.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "wortarten",
@@ -1655,7 +1655,7 @@
        "type": "exercise",
        "format": "speed",
        "file": "wortschatz/verben/blitzrunde.json",
-       "n": 1
+       "n": 3
       }
      ]
     }
@@ -2164,7 +2164,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "lesen/literatur/erzaehlperspektive.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "film-fachbegriffe",
@@ -2173,7 +2173,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "lesen/literatur/film-fachbegriffe.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "gattungen-sortieren",
@@ -2182,7 +2182,7 @@
        "type": "exercise",
        "format": "sort",
        "file": "lesen/literatur/gattungen-sortieren.json",
-       "n": 1
+       "n": 3
       },
       {
        "id": "dramenszene-analysieren",
@@ -2212,7 +2212,7 @@
        "type": "exercise",
        "format": "gaptext",
        "file": "lesen/uebungen/cloze.json",
-       "n": 2
+       "n": 5
       },
       {
        "id": "ueberschriften",
@@ -2220,7 +2220,7 @@
        "type": "exercise",
        "format": "match",
        "file": "lesen/uebungen/ueberschriften.json",
-       "n": 2
+       "n": 4
       }
      ]
     }
@@ -2535,7 +2535,7 @@
        "format": "dialog",
        "grade": 6,
        "file": "hoeren/dialoge/im-restaurant.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "am-bahnhof",
@@ -2544,7 +2544,7 @@
        "format": "dialog",
        "grade": 6,
        "file": "hoeren/dialoge/am-bahnhof.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "gastfamilie-ankunft",
@@ -2553,7 +2553,7 @@
        "format": "dialog",
        "grade": 9,
        "file": "hoeren/dialoge/gastfamilie-ankunft.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "muendliche-pruefung-bild",
@@ -2562,7 +2562,7 @@
        "format": "dialog",
        "grade": 11,
        "file": "hoeren/dialoge/muendliche-pruefung-bild.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "redemittel-muendlich",
@@ -2577,7 +2577,7 @@
        "format": "dialog",
        "grade": 5,
        "file": "hoeren/dialoge/im-klassenzimmer.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "beim-baecker",
@@ -2586,7 +2586,7 @@
        "format": "dialog",
        "grade": 5,
        "file": "hoeren/dialoge/beim-baecker.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "nach-dem-weg-fragen",
@@ -2595,7 +2595,7 @@
        "format": "dialog",
        "grade": 6,
        "file": "hoeren/dialoge/nach-dem-weg-fragen.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "arzttermin-am-telefon",
@@ -2604,7 +2604,7 @@
        "format": "dialog",
        "grade": 7,
        "file": "hoeren/dialoge/arzttermin-am-telefon.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "reklamation",
@@ -2613,7 +2613,7 @@
        "format": "dialog",
        "grade": 8,
        "file": "hoeren/dialoge/reklamation.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "meinung-in-der-diskussion",
@@ -2622,7 +2622,7 @@
        "format": "dialog",
        "grade": 9,
        "file": "hoeren/dialoge/meinung-in-der-diskussion.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "vorstellungsgespraech",
@@ -2631,7 +2631,7 @@
        "format": "dialog",
        "grade": 10,
        "file": "hoeren/dialoge/vorstellungsgespraech.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "podiumsdiskussion",
@@ -2640,7 +2640,7 @@
        "format": "dialog",
        "grade": 11,
        "file": "hoeren/dialoge/podiumsdiskussion.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "sprachmittlung-gastfamilie",
@@ -2649,7 +2649,7 @@
        "format": "dialog",
        "grade": 12,
        "file": "hoeren/dialoge/sprachmittlung-gastfamilie.json",
-       "n": 1
+       "n": 2
       }
      ]
     },
@@ -2766,7 +2766,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "hoeren/aussprache/stumme-buchstaben.json",
-       "n": 1
+       "n": 2
       },
       {
        "id": "wortbetonung",
@@ -2784,7 +2784,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "hoeren/aussprache/intonation.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "kurzer-vs-langer-vokal",
@@ -2792,7 +2792,7 @@
        "type": "exercise",
        "format": "minpairs",
        "file": "hoeren/aussprache/kurzer-vs-langer-vokal.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "typische-deutsche-aussprachefallen",
@@ -2800,7 +2800,7 @@
        "type": "exercise",
        "format": "minpairs",
        "file": "hoeren/aussprache/typische-deutsche-aussprachefallen.json",
-       "n": 2
+       "n": 3
       },
       {
        "id": "vokale-die-im-deutschen-aehnlich-klingen",
@@ -2808,7 +2808,7 @@
        "type": "exercise",
        "format": "minpairs",
        "file": "hoeren/aussprache/vokale-die-im-deutschen-aehnlich-klingen.json",
-       "n": 2
+       "n": 3
       }
      ]
     }
@@ -3366,7 +3366,7 @@
        "type": "exercise",
        "format": "deen",
        "file": "schreiben/sprachvergleich/fallen.json",
-       "n": 2
+       "n": 4
       }
      ]
     }
@@ -3418,7 +3418,7 @@
        "type": "exercise",
        "format": "free",
        "file": "training/saetze/saetze-verbinden.json",
-       "n": 1
+       "n": 3
       },
       {
        "id": "umformen",
@@ -3426,7 +3426,7 @@
        "type": "exercise",
        "format": "free",
        "file": "training/saetze/umformen.json",
-       "n": 3
+       "n": 5
       }
      ]
     },
@@ -3440,7 +3440,7 @@
        "type": "exercise",
        "format": "free",
        "file": "training/fehler/korrigieren.json",
-       "n": 3
+       "n": 5
       },
       {
        "id": "fehlertypen",
@@ -3456,7 +3456,7 @@
        "type": "exercise",
        "format": "truefalse",
        "file": "training/fehler/richtig-falsch.json",
-       "n": 3
+       "n": 5
       }
      ]
     },
@@ -3500,7 +3500,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "training/denken/grammatik-detektiv.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "form-und-grund",
@@ -3508,7 +3508,7 @@
        "type": "exercise",
        "format": "mcreason",
        "file": "training/denken/form-und-grund.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "grammatik-test",
@@ -3606,7 +3606,7 @@
        "type": "exercise",
        "format": "speed",
        "file": "training/lerntechniken/skimming.json",
-       "n": 1
+       "n": 3
       },
       {
        "id": "scanning",
@@ -3615,7 +3615,7 @@
        "type": "exercise",
        "format": "speed",
        "file": "training/lerntechniken/scanning.json",
-       "n": 1
+       "n": 3
       },
       {
        "id": "umschreiben-ueben",
@@ -3624,7 +3624,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "training/lerntechniken/umschreiben-ueben.json",
-       "n": 2
+       "n": 4
       }
      ]
     }

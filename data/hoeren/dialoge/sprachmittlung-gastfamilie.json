@@ -4,7 +4,7 @@
  "grade": 12,
  "sets": [
   {
-   "title": "Dolmetschen für die Gastfamilie",
+   "title": "Beim Arzt übersetzen",
    "situation": "Deine Gastmutter aus Manchester besucht dich in Deutschland. Du übersetzt für sie beim Arzt. Der Arzt sagt: „Sie sollte die Tabletten dreimal täglich nach dem Essen nehmen und viel trinken. Wenn das Fieber in drei Tagen nicht sinkt, soll sie wiederkommen.“",
    "lines": [
     {
@@ -43,6 +43,64 @@
       "Let me ask the receptionist for you.",
       "Yes, sure, everything is free.",
       "I don't know, it's not my problem."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Auf der Post",
+   "situation": "Deine Gastmutter will in Deutschland ein Paket nach England schicken. Du übersetzt für sie am Schalter. Die Angestellte sagt: „Das Paket kostet 18 Euro und braucht etwa fünf Werktage. Für zwei Euro mehr kommt es in drei Tagen an. Wollen Sie eine Sendungsnummer?“",
+   "lines": [
+    {
+     "who": "Host mum",
+     "text": "What did she say? I didn't understand a word."
+    },
+    {
+     "who": "you",
+     "options": [
+      "She said the parcel costs 18 euros and takes about five working days.",
+      "She said the parcel costs eighteen euro and takes five days of work.",
+      "She says the parcel is costing 18 euros and needs five days working."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "Is there a faster option?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, for two euros more it arrives in three days.",
+      "Yes, for two euros more it will be there in three days.",
+      "Yes, for two euros more it arrives after three days."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "And what is a tracking number?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "It's a number that lets you check online where the parcel is.",
+      "It's a number that you can check online where the parcel is.",
+      "It is a number for check the parcel online."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "Good idea. Please tell her I'll take the faster one with the number."
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'll ask her. (zur Angestellten) Wir nehmen die schnelle Variante mit Sendungsnummer, bitte.",
+      "I ask her. (zur Angestellten) Wir nehmen die schnelle Variante mit Sendungsnummer, bitte.",
+      "I'll ask her. (zur Angestellten) Wir nehmen das billige Paket ohne Nummer, bitte."
      ],
      "correctIndex": 0
     }

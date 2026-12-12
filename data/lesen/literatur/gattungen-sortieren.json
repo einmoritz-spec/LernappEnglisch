@@ -71,6 +71,122 @@
      "cat": 2
     }
    ]
+  },
+  {
+   "title": "Stilmittel erkennen",
+   "categories": [
+    "Bildhafter Vergleich / Bild",
+    "Klang und Wiederholung",
+    "Aufbau und Wirkung"
+   ],
+   "items": [
+    {
+     "text": "simile (\"as brave as a lion\")",
+     "cat": 0
+    },
+    {
+     "text": "metaphor (\"life is a journey\")",
+     "cat": 0
+    },
+    {
+     "text": "personification",
+     "cat": 0
+    },
+    {
+     "text": "symbol",
+     "cat": 0
+    },
+    {
+     "text": "alliteration",
+     "cat": 1
+    },
+    {
+     "text": "repetition",
+     "cat": 1
+    },
+    {
+     "text": "onomatopoeia (\"bang\", \"splash\")",
+     "cat": 1
+    },
+    {
+     "text": "rhyme",
+     "cat": 1
+    },
+    {
+     "text": "climax",
+     "cat": 2
+    },
+    {
+     "text": "contrast",
+     "cat": 2
+    },
+    {
+     "text": "irony",
+     "cat": 2
+    },
+    {
+     "text": "foreshadowing",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "title": "Film und Kamera",
+   "categories": [
+    "Bild",
+    "Ton",
+    "Handlung"
+   ],
+   "items": [
+    {
+     "text": "close-up",
+     "cat": 0
+    },
+    {
+     "text": "long shot",
+     "cat": 0
+    },
+    {
+     "text": "high-angle shot",
+     "cat": 0
+    },
+    {
+     "text": "colour palette",
+     "cat": 0
+    },
+    {
+     "text": "soundtrack",
+     "cat": 1
+    },
+    {
+     "text": "voice-over",
+     "cat": 1
+    },
+    {
+     "text": "sound effect",
+     "cat": 1
+    },
+    {
+     "text": "dialogue",
+     "cat": 1
+    },
+    {
+     "text": "plot twist",
+     "cat": 2
+    },
+    {
+     "text": "flashback",
+     "cat": 2
+    },
+    {
+     "text": "subplot",
+     "cat": 2
+    },
+    {
+     "text": "cliffhanger",
+     "cat": 2
+    }
+   ]
   }
  ]
 }

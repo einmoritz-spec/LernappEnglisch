@@ -49,6 +49,103 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Relativsätze und Partizipien",
+   "items": [
+    {
+     "task": "Verbinde mit einem Relativsatz: I know a girl. She plays the violin.",
+     "answers": [
+      "I know a girl who plays the violin."
+     ]
+    },
+    {
+     "task": "Verbinde mit 'which': This is my new phone. I bought it yesterday.",
+     "answers": [
+      "This is my new phone, which I bought yesterday.",
+      "This is my new phone which I bought yesterday."
+     ]
+    },
+    {
+     "task": "Verbinde mit 'whose': That is the boy. His bike was stolen.",
+     "answers": [
+      "That is the boy whose bike was stolen."
+     ]
+    },
+    {
+     "task": "Verbinde mit 'where': This is the café. We met here last year.",
+     "answers": [
+      "This is the café where we met last year."
+     ]
+    },
+    {
+     "task": "Verbinde mit '-ing': The man stood at the door. He was holding a pizza.",
+     "answers": [
+      "The man standing at the door was holding a pizza.",
+      "The man stood at the door holding a pizza."
+     ]
+    },
+    {
+     "task": "Verbinde mit 'who': My teacher is very strict. She comes from Wales.",
+     "answers": [
+      "My teacher, who comes from Wales, is very strict.",
+      "My teacher who comes from Wales is very strict."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zeit, Folge und Zweck",
+   "items": [
+    {
+     "task": "Verbinde mit 'as soon as': The bell rang. The pupils ran out.",
+     "answers": [
+      "As soon as the bell rang, the pupils ran out.",
+      "The pupils ran out as soon as the bell rang."
+     ]
+    },
+    {
+     "task": "Verbinde mit 'so … that': The soup was hot. I couldn't eat it.",
+     "answers": [
+      "The soup was so hot that I couldn't eat it."
+     ]
+    },
+    {
+     "task": "Verbinde mit 'in order to': She saves money. She wants to buy a laptop.",
+     "answers": [
+      "She saves money in order to buy a laptop.",
+      "She saves money to buy a laptop."
+     ]
+    },
+    {
+     "task": "Verbinde mit 'before': Wash your hands. Then you can eat.",
+     "answers": [
+      "Wash your hands before you eat.",
+      "Before you eat, wash your hands.",
+      "Before eating, wash your hands."
+     ]
+    },
+    {
+     "task": "Verbinde mit 'until': We waited. The rain stopped.",
+     "answers": [
+      "We waited until the rain stopped."
+     ]
+    },
+    {
+     "task": "Verbinde mit 'however': I like pizza. I don't like mushrooms.",
+     "answers": [
+      "I like pizza. However, I don't like mushrooms.",
+      "I like pizza; however, I don't like mushrooms."
+     ]
+    },
+    {
+     "task": "Verbinde mit 'as well as': He plays football. He plays tennis.",
+     "answers": [
+      "He plays football as well as tennis.",
+      "He plays tennis as well as football."
+     ]
+    }
+   ]
   }
  ]
 }
