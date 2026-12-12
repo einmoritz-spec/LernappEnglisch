@@ -119,5 +119,47 @@
    "question": "Choose a famous person from German history and write three sentences about them for an English-speaking friend.",
    "sample": "Sophie Scholl was a German student who lived from 1921 to 1943. She was part of a group called the White Rose that fought against the Nazis with leaflets. She was arrested and killed, but today many schools in Germany are named after her."
   }
+ ],
+ "keywords": [
+  {
+   "en": "ruled",
+   "de": "herrschte"
+  },
+  {
+   "en": "empire",
+   "de": "Weltreich"
+  },
+  {
+   "en": "rebuilt",
+   "de": "wieder aufgebaut"
+  },
+  {
+   "en": "declared",
+   "de": "erklärte"
+  },
+  {
+   "en": "refused",
+   "de": "weigerte sich"
+  },
+  {
+   "en": "arrested",
+   "de": "verhaftet"
+  },
+  {
+   "en": "illegal",
+   "de": "illegal"
+  },
+  {
+   "en": "mathematician",
+   "de": "Mathematiker/in"
+  },
+  {
+   "en": "codes",
+   "de": "Codes, Verschlüsselungen"
+  },
+  {
+   "en": "poems",
+   "de": "Gedichte"
+  }
  ]
 }

@@ -119,5 +119,47 @@
    "question": "Would you like to spend a school exchange in Ireland? Give reasons.",
    "sample": "Yes, I would like to go on an exchange in Ireland because I would love to see the green landscape and listen to traditional music in a pub. I could also improve my English and learn a bit of Irish."
   }
+ ],
+ "keywords": [
+  {
+   "en": "famine",
+   "de": "Hungersnot"
+  },
+  {
+   "en": "harvest",
+   "de": "Ernte"
+  },
+  {
+   "en": "emigrated",
+   "de": "ausgewandert"
+  },
+  {
+   "en": "independent",
+   "de": "unabhängig"
+  },
+  {
+   "en": "economy",
+   "de": "Wirtschaft"
+  },
+  {
+   "en": "headquarters",
+   "de": "Hauptsitz"
+  },
+  {
+   "en": "proud",
+   "de": "stolz"
+  },
+  {
+   "en": "tradition",
+   "de": "Tradition"
+  },
+  {
+   "en": "literary",
+   "de": "literarisch"
+  },
+  {
+   "en": "nicknamed",
+   "de": "mit dem Spitznamen versehen"
+  }
  ]
 }

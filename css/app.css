@@ -1050,3 +1050,5 @@ body.side-rail .sidebar-open{display:none !important}
 /* Lesetexte: Antworten in der Seitenspalte immer über die volle Breite */
 .text-side .mc-list.single .mc-q .opt{flex:1 1 100%}
 .text-side .mc-list.single .mc-q .opts:has(.opt[data-o="2"]:last-child) .opt:not(.long){flex:1 1 0;min-width:0}
+/* Lückentext aus einem Lesetext: Absätze bleiben erhalten */
+#lueckentext .gaptext{white-space:pre-line;line-height:2.1}

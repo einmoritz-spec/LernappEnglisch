@@ -87,13 +87,30 @@ export function makeCloze(text, n = 10){
   return { title: 'Hör-Lückentext', text: out.join(' '), blanks };
 }
 
+// Lückentext aus dem Text selbst: die Schlüsselwörter (einzelne Wörter) werden beim ersten Vorkommen zur Lücke, mit Wortkasten
+function keywordCloze(data){
+  const blanks = [], used = [];
+  const text = data.text.replace(/\n\s*\n/g, "\n");
+  const found = data.keywords.filter(k => !/\s/.test(k.en))
+    .map(k => ({ k: k.en, m: text.match(new RegExp(`(?<![A-Za-z'’-])${k.en}(?![A-Za-z'’-])`)) }))
+    .filter(x => x.m).sort((a, b) => a.m.index - b.m.index);
+  if(found.length < 6) return null;
+  let out = '', pos = 0;
+  found.forEach(x => { out += text.slice(pos, x.m.index) + '___'; pos = x.m.index + x.k.length; blanks.push([x.k]); used.push(x.k); });
+  out += text.slice(pos);
+  return { title: 'Lückentext', text: out, blanks, words: used };
+}
+
 export async function textView(entry, main){
   const data = await load(entry.file);
-  const id = `${entry.key}/fragen`, idT = `${entry.key}/richtig-falsch`, idL = `${entry.key}/hoerluecken`;
-  setTotals(entry.key, [id, ...(data.trueFalse ? [idT] : []), ...(data.listening ? [idL] : [])]);
+  const id = `${entry.key}/fragen`, idT = `${entry.key}/richtig-falsch`, idL = `${entry.key}/hoerluecken`, idK = `${entry.key}/lueckentext`;
+  const kwBlanks = data.keywords ? keywordCloze(data) : null;
+  setTotals(entry.key, [id, ...(data.trueFalse ? [idT] : []), ...(data.listening ? [idL] : []), ...(kwBlanks ? [idK] : [])]);
   const subs = [{ title: data.listening ? 'Hören' : 'Text', href: href(entry), anchor: 'text' }, { title: 'Fragen', href: href(entry), anchor: 'fragen', done: store.isDone(id) }];
   if(data.trueFalse) subs.push({ title: 'Richtig oder falsch?', href: href(entry), anchor: 'richtig-falsch', done: store.isDone(idT) });
   if(data.listening) subs.push({ title: 'Hör-Lückentext', href: href(entry), anchor: 'hoerluecken', done: store.isDone(idL) });
+  if(data.keywords) subs.push({ title: 'Schlüsselwörter', href: href(entry), anchor: 'schluesselwoerter' });
+  if(kwBlanks) subs.push({ title: 'Lückentext', href: href(entry), anchor: 'lueckentext', done: store.isDone(idK) });
   if(data.openQuestions?.length) subs.push({ title: 'Eigene Meinung', href: href(entry), anchor: 'vertiefung' });
   sidebarFor(entry, subs);
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry) });
@@ -127,6 +144,21 @@ export async function textView(entry, main){
     cl.querySelector('.ex-body').insertAdjacentHTML('beforebegin', `<p class="instruction" style="margin:-4px 0 12px">Hör den Text noch einmal (oben auf „Abspielen“) und trage die fehlenden Wörter ein.</p>`);
     left.append(cl);
   }
+  if(data.keywords){
+    const kc = el(`<section class="card" id="schluesselwoerter"><div class="ex-head"><h3>Schlüsselwörter</h3>
+      <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn ghost small" href="#/karteikarten/${entry.area}/${entry.id}">${icon('cards')} Als Karteikarten</a>
+      <button class="btn ghost small" data-all>${icon('plus')} Alle in die Wortliste</button></span></div>
+      <div class="vocab-grid">${data.keywords.map(w => `<div class="vcard" data-en="${esc(w.en)}"><svg class="say"><use href="#i-speaker"/></svg><div class="en">${esc(w.en)}</div><div class="de">${esc(w.de)}</div></div>`).join('')}</div></section>`);
+    kc.addEventListener('click', e => {
+      if(e.target.closest('[data-all]')){
+        let n = 0; data.keywords.forEach(w => { if(store.addWord(w.en, w.de, data.title)) n++; });
+        toast(n ? `${n} Wörter in die Wortliste übernommen` : 'Alle Wörter stehen schon in der Wortliste'); return;
+      }
+      const c = e.target.closest('.vcard'); if(c) tts.speak(c.dataset.en);
+    });
+    right.append(kc);
+  }
+  if(kwBlanks) left.append(renderSet('gaptext', kwBlanks, { id: idK, anchor: 'lueckentext', noMistakes: true }));
   if(data.openQuestions?.length){
     const oq = el(`<section class="card" id="vertiefung"><div class="ex-head"><h3>Eigene Meinung</h3></div>
       ${data.openQuestions.map((q, i) => `<div class="open-q"><p>${i + 1}. ${words(q.question)}</p>
@@ -135,7 +167,7 @@ export async function textView(entry, main){
         <div class="sample" hidden>${words(q.sample)}</div></div>`).join('')}</section>`);
     oq.addEventListener('click', e => { const b = e.target.closest('[data-sample]'); if(b){ const s = b.nextElementSibling; s.hidden = !s.hidden; } });
     oq.addEventListener('input', e => { if(e.target.dataset.draft) store.setDraft(e.target.dataset.draft, e.target.value); });
-    left.append(oq);
+    (data.keywords ? right : left).append(oq);
   }
 }
 

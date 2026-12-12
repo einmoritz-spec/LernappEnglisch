@@ -141,8 +141,8 @@ export async function flashcardsView(main, unitPath){
   renderSidebar(null);
   let words, title = 'Karteikarten', meta = 'Aus deiner Wortliste · Fach 1 kommt am häufigsten dran';
   if(unitPath){
-    const e = entries.find(x => x.key === `wortschatz/${unitPath}`);
-    if(e){ const d = await load(e.file); words = d.words; title = d.title; meta = 'Karteikarten · Themenwortschatz'; }
+    const e = entries.find(x => x.key === `wortschatz/${unitPath}`) || entries.find(x => x.key === `lesen/${unitPath}` || x.key === `hoeren/${unitPath}`);
+    if(e){ const d = await load(e.file); words = d.words || d.keywords; title = d.title; meta = d.words ? 'Karteikarten · Themenwortschatz' : 'Karteikarten · Schlüsselwörter zum Text'; }
   }
   if(!words) words = store.words();
   main.innerHTML = pageHead({ title, meta });

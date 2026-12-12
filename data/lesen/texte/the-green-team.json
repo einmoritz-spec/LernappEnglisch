@@ -119,5 +119,47 @@
    "question": "Would you like to go to a swap shop? What would you bring?",
    "sample": "Yes, I would like to go to a swap shop because I have lots of books I don't read anymore. I would bring two adventure books and a board game, and maybe I could get a new puzzle."
   }
+ ],
+ "keywords": [
+  {
+   "en": "rubbish",
+   "de": "Müll"
+  },
+  {
+   "en": "canteen",
+   "de": "Kantine"
+  },
+  {
+   "en": "waste",
+   "de": "Abfall"
+  },
+  {
+   "en": "electricity",
+   "de": "Strom"
+  },
+  {
+   "en": "swap",
+   "de": "tauschen"
+  },
+  {
+   "en": "planet",
+   "de": "Planet"
+  },
+  {
+   "en": "vegetable garden",
+   "de": "Gemüsegarten"
+  },
+  {
+   "en": "project",
+   "de": "Projekt"
+  },
+  {
+   "en": "posters",
+   "de": "Plakate"
+  },
+  {
+   "en": "step",
+   "de": "Schritt"
+  }
  ]
 }

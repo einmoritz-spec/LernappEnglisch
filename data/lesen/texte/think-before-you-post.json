@@ -119,5 +119,47 @@
    "question": "Imagine you are Chloe. Write a short message to Mia to say sorry.",
    "sample": "Hi Mia, I'm really sorry about the photo. I thought it was funny, but I didn't think about how you would feel. I deleted it and I won't do anything like that again. Can we talk tomorrow? Chloe"
   }
+ ],
+ "keywords": [
+  {
+   "en": "post",
+   "de": "veröffentlichen, posten"
+  },
+  {
+   "en": "embarrassed",
+   "de": "beschämt, peinlich berührt"
+  },
+  {
+   "en": "share",
+   "de": "teilen"
+  },
+  {
+   "en": "privacy",
+   "de": "Privatsphäre"
+  },
+  {
+   "en": "bullied",
+   "de": "gemobbt"
+  },
+  {
+   "en": "risks",
+   "de": "Risiken"
+  },
+  {
+   "en": "passwords",
+   "de": "Passwörter"
+  },
+  {
+   "en": "comment",
+   "de": "Kommentar"
+  },
+  {
+   "en": "deleted",
+   "de": "gelöscht"
+  },
+  {
+   "en": "control",
+   "de": "kontrollieren"
+  }
  ]
 }
