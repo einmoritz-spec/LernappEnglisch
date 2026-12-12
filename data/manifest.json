@@ -75,7 +75,7 @@
       {
        "id": "past-progressive",
        "title": "Past Progressive",
-       "grade": 6,
+       "grade": 7,
        "type": "topic",
        "file": "grammatik/zeiten/past-progressive.json",
        "parts": {
@@ -89,7 +89,7 @@
       {
        "id": "past-contrast",
        "title": "Simple Past vs. Past Progressive",
-       "grade": 6,
+       "grade": 7,
        "type": "topic",
        "file": "grammatik/zeiten/past-contrast.json",
        "parts": {
@@ -201,7 +201,7 @@
       {
        "id": "used-to",
        "title": "used to und would – früher",
-       "grade": 8,
+       "grade": 9,
        "type": "topic",
        "file": "grammatik/zeiten/used-to.json",
        "parts": {
@@ -403,7 +403,7 @@
       {
        "id": "adverbien",
        "title": "Adverbien",
-       "grade": 7,
+       "grade": 6,
        "type": "topic",
        "file": "grammatik/satzbau/adverbien.json",
        "parts": {
@@ -561,7 +561,7 @@
       {
        "id": "emphasis-inversion",
        "title": "Emphasis und Inversion – Betonen und gehobener Stil",
-       "grade": 10,
+       "grade": 9,
        "type": "topic",
        "file": "grammatik/satzbau/emphasis-inversion.json",
        "parts": {
@@ -624,7 +624,7 @@
       {
        "id": "modal-ersatzformen",
        "title": "Ersatzformen der Modalverben",
-       "grade": 7,
+       "grade": 9,
        "type": "topic",
        "file": "grammatik/strukturen/modal-ersatzformen.json",
        "parts": {
@@ -638,7 +638,7 @@
       {
        "id": "conditional-1",
        "title": "if-Sätze Typ I",
-       "grade": 7,
+       "grade": 6,
        "type": "topic",
        "file": "grammatik/strukturen/conditional-1.json",
        "parts": {
@@ -743,7 +743,7 @@
       {
        "id": "indirekte-rede",
        "title": "Indirekte Rede",
-       "grade": 9,
+       "grade": 8,
        "type": "topic",
        "file": "grammatik/strukturen/indirekte-rede.json",
        "parts": {
@@ -1020,7 +1020,7 @@
       {
        "id": "landeskunde-grossbritannien",
        "title": "Landeskunde Großbritannien",
-       "grade": 7,
+       "grade": 6,
        "type": "vocab",
        "file": "wortschatz/themen/landeskunde-grossbritannien.json",
        "n": 2
@@ -1028,7 +1028,7 @@
       {
        "id": "stadt-verkehr",
        "title": "Stadt & Verkehr",
-       "grade": 7,
+       "grade": 6,
        "type": "vocab",
        "file": "wortschatz/themen/stadt-verkehr.json",
        "n": 2
@@ -1180,7 +1180,7 @@
       {
        "id": "ehrenamt-engagement",
        "title": "Engagement & Ehrenamt",
-       "grade": 9,
+       "grade": 10,
        "type": "vocab",
        "file": "wortschatz/themen/ehrenamt-engagement.json",
        "n": 2
@@ -2827,7 +2827,7 @@
       {
        "id": "summary",
        "title": "Summary – einen Text zusammenfassen",
-       "grade": 9,
+       "grade": 8,
        "type": "open",
        "file": "schreiben/werkstatt/summary.json",
        "n": 1
@@ -2923,7 +2923,7 @@
       {
        "id": "speech-writing",
        "title": "Speech – eine Rede schreiben",
-       "grade": 11,
+       "grade": 10,
        "type": "open",
        "file": "schreiben/werkstatt/speech-writing.json",
        "n": 1
@@ -3132,7 +3132,7 @@
        "type": "exercise",
        "format": "free",
        "file": "schreiben/uebersetzen/indirekte-rede.json",
-       "grade": 10,
+       "grade": 8,
        "n": 1
       },
       {
