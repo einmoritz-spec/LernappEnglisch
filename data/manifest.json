@@ -1660,7 +1660,7 @@
        "grade": 5,
        "type": "text",
        "file": "lesen/texte/my-new-pet.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-big-football-match",
@@ -1668,7 +1668,7 @@
        "grade": 5,
        "type": "text",
        "file": "lesen/texte/the-big-football-match.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "a-rainy-day-at-home",
@@ -1676,7 +1676,7 @@
        "grade": 5,
        "type": "text",
        "file": "lesen/texte/a-rainy-day-at-home.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "a-day-on-the-farm",
@@ -1684,7 +1684,7 @@
        "grade": 5,
        "type": "text",
        "file": "lesen/texte/a-day-on-the-farm.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-school-camping-trip",
@@ -1692,7 +1692,7 @@
        "grade": 6,
        "type": "text",
        "file": "lesen/texte/the-school-camping-trip.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-class-trip-to-the-museum",
@@ -1700,7 +1700,7 @@
        "grade": 6,
        "type": "text",
        "file": "lesen/texte/the-class-trip-to-the-museum.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-school-talent-show",
@@ -1708,7 +1708,7 @@
        "grade": 6,
        "type": "text",
        "file": "lesen/texte/the-school-talent-show.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-new-neighbours",
@@ -1716,7 +1716,7 @@
        "grade": 6,
        "type": "text",
        "file": "lesen/texte/the-new-neighbours.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-green-team",
@@ -1724,7 +1724,7 @@
        "grade": 6,
        "type": "text",
        "file": "lesen/texte/the-green-team.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "my-favourite-book",
@@ -1732,7 +1732,7 @@
        "grade": 7,
        "type": "text",
        "file": "lesen/texte/my-favourite-book.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "a-day-without-a-phone",
@@ -1740,7 +1740,7 @@
        "grade": 7,
        "type": "text",
        "file": "lesen/texte/a-day-without-a-phone.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "a-day-in-the-life-of-a-zookeeper",
@@ -1748,7 +1748,7 @@
        "grade": 7,
        "type": "text",
        "file": "lesen/texte/a-day-in-the-life-of-a-zookeeper.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-mystery-of-the-missing-bike",
@@ -1756,7 +1756,7 @@
        "grade": 7,
        "type": "text",
        "file": "lesen/texte/the-mystery-of-the-missing-bike.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "think-before-you-post",
@@ -1764,7 +1764,7 @@
        "grade": 7,
        "type": "text",
        "file": "lesen/texte/think-before-you-post.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "a-year-in-canada",
@@ -1772,7 +1772,7 @@
        "grade": 8,
        "type": "text",
        "file": "lesen/texte/a-year-in-canada.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "where-have-all-the-bees-gone",
@@ -1780,7 +1780,7 @@
        "grade": 8,
        "type": "text",
        "file": "lesen/texte/where-have-all-the-bees-gone.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-girl-who-cleaned-up-the-beach",
@@ -1788,7 +1788,7 @@
        "grade": 8,
        "type": "text",
        "file": "lesen/texte/the-girl-who-cleaned-up-the-beach.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "a-windmill-made-of-scrap",
@@ -1796,7 +1796,7 @@
        "grade": 8,
        "type": "text",
        "file": "lesen/texte/a-windmill-made-of-scrap.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-new-girl",
@@ -1804,7 +1804,7 @@
        "grade": 8,
        "type": "text",
        "file": "lesen/texte/the-new-girl.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "how-much-screen-time-is-too-much",
@@ -1812,7 +1812,7 @@
        "grade": 8,
        "type": "text",
        "file": "lesen/texte/how-much-screen-time-is-too-much.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "famous-faces",
@@ -1820,7 +1820,7 @@
        "grade": 8,
        "type": "text",
        "file": "lesen/texte/famous-faces.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "young-people-and-climate-change",
@@ -1828,7 +1828,7 @@
        "grade": 9,
        "type": "text",
        "file": "lesen/texte/young-people-and-climate-change.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-true-cost-of-fast-fashion",
@@ -1836,7 +1836,7 @@
        "grade": 9,
        "type": "text",
        "file": "lesen/texte/the-true-cost-of-fast-fashion.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "australia-more-than-kangaroos",
@@ -1844,7 +1844,7 @@
        "grade": 9,
        "type": "text",
        "file": "lesen/texte/australia-more-than-kangaroos.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "malala-the-girl-who-spoke-up",
@@ -1852,7 +1852,7 @@
        "grade": 9,
        "type": "text",
        "file": "lesen/texte/malala-the-girl-who-spoke-up.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "christmas-on-the-beach-my-exchange-year-in-australia",
@@ -1860,7 +1860,7 @@
        "grade": 9,
        "type": "text",
        "file": "lesen/texte/christmas-on-the-beach-my-exchange-year-in-australia.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "our-plastic-ocean",
@@ -1868,7 +1868,7 @@
        "grade": 9,
        "type": "text",
        "file": "lesen/texte/our-plastic-ocean.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "ireland-the-emerald-isle",
@@ -1876,7 +1876,7 @@
        "grade": 9,
        "type": "text",
        "file": "lesen/texte/ireland-the-emerald-isle.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "civil-rights-then-and-now",
@@ -1884,7 +1884,7 @@
        "grade": 9,
        "type": "text",
        "file": "lesen/texte/civil-rights-then-and-now.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "the-rise-of-social-media",
@@ -1892,7 +1892,7 @@
        "grade": 10,
        "type": "text",
        "file": "lesen/texte/the-rise-of-social-media.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "can-ai-do-my-homework",
@@ -1900,7 +1900,7 @@
        "grade": 10,
        "type": "text",
        "file": "lesen/texte/can-ai-do-my-homework.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "is-space-tourism-worth-it",
@@ -1908,7 +1908,7 @@
        "grade": 10,
        "type": "text",
        "file": "lesen/texte/is-space-tourism-worth-it.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "votes-at-16-ready-or-not",
@@ -1916,7 +1916,7 @@
        "grade": 10,
        "type": "text",
        "file": "lesen/texte/votes-at-16-ready-or-not.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-speech",
@@ -1924,7 +1924,7 @@
        "grade": 10,
        "type": "text",
        "file": "lesen/texte/the-speech.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "sugar-tax-sweet-success-or-nanny-state",
@@ -1932,7 +1932,7 @@
        "grade": 10,
        "type": "text",
        "file": "lesen/texte/sugar-tax-sweet-success-or-nanny-state.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "greenwashing-how-green-is-green",
@@ -1940,7 +1940,7 @@
        "grade": 10,
        "type": "text",
        "file": "lesen/texte/greenwashing-how-green-is-green.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "south-africa-the-rainbow-nation",
@@ -1948,7 +1948,7 @@
        "grade": 10,
        "type": "text",
        "file": "lesen/texte/south-africa-the-rainbow-nation.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "scotland-a-nation-within-a-nation",
@@ -1956,7 +1956,7 @@
        "grade": 11,
        "type": "text",
        "file": "lesen/texte/scotland-a-nation-within-a-nation.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "is-the-american-dream-still-alive",
@@ -1964,7 +1964,7 @@
        "grade": 11,
        "type": "text",
        "file": "lesen/texte/is-the-american-dream-still-alive.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-letter-she-never-sent",
@@ -1972,7 +1972,7 @@
        "grade": 11,
        "type": "text",
        "file": "lesen/texte/the-letter-she-never-sent.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "elizabeth-i-the-queen-who-made-england-great",
@@ -1980,7 +1980,7 @@
        "grade": 11,
        "type": "text",
        "file": "lesen/texte/elizabeth-i-the-queen-who-made-england-great.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-empire-and-its-long-shadow",
@@ -1988,7 +1988,7 @@
        "grade": 11,
        "type": "text",
        "file": "lesen/texte/the-empire-and-its-long-shadow.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "wales-a-language-comes-back-to-life",
@@ -1996,7 +1996,7 @@
        "grade": 11,
        "type": "text",
        "file": "lesen/texte/wales-a-language-comes-back-to-life.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "northern-ireland-behind-the-peace-walls",
@@ -2004,7 +2004,7 @@
        "grade": 11,
        "type": "text",
        "file": "lesen/texte/northern-ireland-behind-the-peace-walls.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "freedoms-long-road-slavery-and-the-civil-war",
@@ -2012,7 +2012,7 @@
        "grade": 11,
        "type": "text",
        "file": "lesen/texte/freedoms-long-road-slavery-and-the-civil-war.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "1968-the-year-america-came-apart",
@@ -2020,7 +2020,7 @@
        "grade": 11,
        "type": "text",
        "file": "lesen/texte/1968-the-year-america-came-apart.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "will-a-robot-take-my-job",
@@ -2028,7 +2028,7 @@
        "grade": 11,
        "type": "text",
        "file": "lesen/texte/will-a-robot-take-my-job.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "india-from-the-raj-to-independence",
@@ -2036,7 +2036,7 @@
        "grade": 11,
        "type": "text",
        "file": "lesen/texte/india-from-the-raj-to-independence.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "conformity-and-rebellion-the-uniform",
@@ -2044,7 +2044,7 @@
        "grade": 12,
        "type": "text",
        "file": "lesen/texte/conformity-and-rebellion-the-uniform.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "is-school-preparing-us-for-life",
@@ -2052,7 +2052,7 @@
        "grade": 12,
        "type": "text",
        "file": "lesen/texte/is-school-preparing-us-for-life.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-generation-gap-do-parents-still-understand-their-children",
@@ -2060,7 +2060,7 @@
        "grade": 12,
        "type": "text",
        "file": "lesen/texte/the-generation-gap-do-parents-still-understand-their-children.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "same-city-different-worlds",
@@ -2068,7 +2068,7 @@
        "grade": 12,
        "type": "text",
        "file": "lesen/texte/same-city-different-worlds.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "the-last-bus-home",
@@ -2076,7 +2076,7 @@
        "grade": 12,
        "type": "text",
        "file": "lesen/texte/the-last-bus-home.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "who-pays-for-our-coffee-the-north-south-divide",
@@ -2084,7 +2084,7 @@
        "grade": 12,
        "type": "text",
        "file": "lesen/texte/who-pays-for-our-coffee-the-north-south-divide.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "designer-babies-should-we-edit-our-genes",
@@ -2092,7 +2092,7 @@
        "grade": 12,
        "type": "text",
        "file": "lesen/texte/designer-babies-should-we-edit-our-genes.json",
-       "n": 2
+       "n": 4
       },
       {
        "id": "brave-new-worlds",
@@ -2100,7 +2100,7 @@
        "grade": 12,
        "type": "text",
        "file": "lesen/texte/brave-new-worlds.json",
-       "n": 3
+       "n": 4
       }
      ]
     },
@@ -2225,7 +2225,7 @@
        "grade": 5,
        "type": "text",
        "file": "hoeren/texte/a-letter-from-london.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "max-s-weekend",
@@ -2233,7 +2233,7 @@
        "grade": 5,
        "type": "text",
        "file": "hoeren/texte/max-s-weekend.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "a-day-at-the-zoo",
@@ -2241,7 +2241,7 @@
        "grade": 5,
        "type": "text",
        "file": "hoeren/texte/a-day-at-the-zoo.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "at-the-caf",
@@ -2249,7 +2249,7 @@
        "grade": 5,
        "type": "text",
        "file": "hoeren/texte/at-the-caf.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "planning-a-birthday-party",
@@ -2257,7 +2257,7 @@
        "grade": 6,
        "type": "text",
        "file": "hoeren/texte/planning-a-birthday-party.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "the-lost-backpack",
@@ -2265,7 +2265,7 @@
        "grade": 6,
        "type": "text",
        "file": "hoeren/texte/the-lost-backpack.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "my-first-day-at-a-new-school",
@@ -2273,7 +2273,7 @@
        "grade": 6,
        "type": "text",
        "file": "hoeren/texte/my-first-day-at-a-new-school.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "asking-the-way",
@@ -2281,7 +2281,7 @@
        "grade": 6,
        "type": "text",
        "file": "hoeren/texte/asking-the-way.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "cooking-with-grandpa",
@@ -2289,7 +2289,7 @@
        "grade": 7,
        "type": "text",
        "file": "hoeren/texte/cooking-with-grandpa.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "losing-a-football-match",
@@ -2297,7 +2297,7 @@
        "grade": 7,
        "type": "text",
        "file": "hoeren/texte/losing-a-football-match.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "volunteering-at-the-animal-shelter",
@@ -2305,7 +2305,7 @@
        "grade": 7,
        "type": "text",
        "file": "hoeren/texte/volunteering-at-the-animal-shelter.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "school-radio-sports-day",
@@ -2313,7 +2313,7 @@
        "grade": 7,
        "type": "text",
        "file": "hoeren/texte/school-radio-sports-day.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "radio-report-the-school-garden",
@@ -2321,7 +2321,7 @@
        "grade": 8,
        "type": "text",
        "file": "hoeren/texte/radio-report-the-school-garden.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "phone-call-booking-a-trip",
@@ -2329,7 +2329,7 @@
        "grade": 8,
        "type": "text",
        "file": "hoeren/texte/phone-call-booking-a-trip.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "interview-a-junior-firefighter",
@@ -2337,7 +2337,7 @@
        "grade": 8,
        "type": "text",
        "file": "hoeren/texte/interview-a-junior-firefighter.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "radio-phone-in-how-much-pocket-money",
@@ -2345,7 +2345,7 @@
        "grade": 8,
        "type": "text",
        "file": "hoeren/texte/radio-phone-in-how-much-pocket-money.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "tour-guide-edinburgh-castle",
@@ -2353,7 +2353,7 @@
        "grade": 8,
        "type": "text",
        "file": "hoeren/texte/tour-guide-edinburgh-castle.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "an-interview-about-part-time-jobs",
@@ -2361,7 +2361,7 @@
        "grade": 9,
        "type": "text",
        "file": "hoeren/texte/an-interview-about-part-time-jobs.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "a-podcast-about-sleep",
@@ -2369,7 +2369,7 @@
        "grade": 9,
        "type": "text",
        "file": "hoeren/texte/a-podcast-about-sleep.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "podcast-living-without-plastic",
@@ -2377,7 +2377,7 @@
        "grade": 9,
        "type": "text",
        "file": "hoeren/texte/podcast-living-without-plastic.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "interview-a-day-in-the-life-of-a-paramedic",
@@ -2385,7 +2385,7 @@
        "grade": 9,
        "type": "text",
        "file": "hoeren/texte/interview-a-day-in-the-life-of-a-paramedic.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "podcast-english-around-the-world",
@@ -2393,7 +2393,7 @@
        "grade": 9,
        "type": "text",
        "file": "hoeren/texte/podcast-english-around-the-world.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "debate-votes-at-sixteen",
@@ -2401,7 +2401,7 @@
        "grade": 10,
        "type": "text",
        "file": "hoeren/texte/debate-votes-at-sixteen.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "podcast-how-your-memory-works",
@@ -2409,7 +2409,7 @@
        "grade": 10,
        "type": "text",
        "file": "hoeren/texte/podcast-how-your-memory-works.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "radio-feature-a-four-day-school-week",
@@ -2417,7 +2417,7 @@
        "grade": 10,
        "type": "text",
        "file": "hoeren/texte/radio-feature-a-four-day-school-week.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "panel-discussion-is-a-gap-year-a-waste-of-time",
@@ -2425,7 +2425,7 @@
        "grade": 10,
        "type": "text",
        "file": "hoeren/texte/panel-discussion-is-a-gap-year-a-waste-of-time.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "radio-report-street-art-in-bristol",
@@ -2433,7 +2433,7 @@
        "grade": 10,
        "type": "text",
        "file": "hoeren/texte/radio-report-street-art-in-bristol.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "radio-interview-growing-up-in-multicultural-london",
@@ -2441,7 +2441,7 @@
        "grade": 11,
        "type": "text",
        "file": "hoeren/texte/radio-interview-growing-up-in-multicultural-london.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "podcast-friendship-in-the-digital-age",
@@ -2449,7 +2449,7 @@
        "grade": 11,
        "type": "text",
        "file": "hoeren/texte/podcast-friendship-in-the-digital-age.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "radio-feature-the-windrush-generation",
@@ -2457,7 +2457,7 @@
        "grade": 11,
        "type": "text",
        "file": "hoeren/texte/radio-feature-the-windrush-generation.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "interview-the-american-dream-at-ellis-island",
@@ -2465,7 +2465,7 @@
        "grade": 11,
        "type": "text",
        "file": "hoeren/texte/interview-the-american-dream-at-ellis-island.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "debate-should-robots-pay-taxes",
@@ -2473,7 +2473,7 @@
        "grade": 12,
        "type": "text",
        "file": "hoeren/texte/debate-should-robots-pay-taxes.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "interview-choosing-a-path-after-school",
@@ -2481,7 +2481,7 @@
        "grade": 12,
        "type": "text",
        "file": "hoeren/texte/interview-choosing-a-path-after-school.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "debate-who-decides-your-future-you-or-your-parents",
@@ -2489,7 +2489,7 @@
        "grade": 12,
        "type": "text",
        "file": "hoeren/texte/debate-who-decides-your-future-you-or-your-parents.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "report-megacities-life-in-the-urban-century",
@@ -2497,7 +2497,7 @@
        "grade": 12,
        "type": "text",
        "file": "hoeren/texte/report-megacities-life-in-the-urban-century.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "podcast-the-hidden-cost-of-your-smartphone",
@@ -2505,7 +2505,7 @@
        "grade": 12,
        "type": "text",
        "file": "hoeren/texte/podcast-the-hidden-cost-of-your-smartphone.json",
-       "n": 3
+       "n": 4
       }
      ]
     },

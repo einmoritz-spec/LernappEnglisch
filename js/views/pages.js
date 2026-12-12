@@ -101,16 +101,45 @@ function keywordCloze(data){
   return { title: 'Lückentext', text: out, blanks, words: used };
 }
 
+function autoCloze(text){
+  const c = makeCloze(text.replace(/\n\s*\n/g, '\n'), 10);
+  if(c.blanks.length < 5) return null;
+  return { title: 'Lückentext', text: c.text, blanks: c.blanks, words: c.blanks.map(b => b[0]) };
+}
+
+// Reihenfolge: erste Sätze der Absätze, bei Dialogen die Redebeiträge, bei kurzen Texten gleichmäßig verteilte Sätze
+const clip = s => s.length > 170 ? s.slice(0, s.lastIndexOf(' ', 160)) + ' …' : s;
+const spread = (arr, n) => arr.length <= n ? arr : Array.from({ length: n }, (_, k) => arr[Math.round(k * (arr.length - 1) / (n - 1))]);
+const sentencesOf = t => t.replace(/\s+/g, ' ').trim().split(/(?<=[.!?]["”’]?)\s+(?=["“A-Z])/);
+function makeSequence(text){
+  const paras = text.split(/\n\s*\n/).map(p => p.trim()).filter(Boolean);
+  const lines = text.split('\n').map(l => l.trim()).filter(Boolean);
+  let items, title;
+  if(lines.length >= 6 && lines.filter(l => /^[A-Z][\w .'-]{1,24}:\s/.test(l)).length >= lines.length * .6){
+    items = spread(lines, 7); title = 'Bring das Gespräch in die richtige Reihenfolge';
+  } else if(paras.length >= 4){
+    items = spread(paras.map(p => sentencesOf(p)[0]), 7); title = 'In welcher Reihenfolge kommen die Abschnitte?';
+  } else {
+    items = spread(sentencesOf(text), 6); title = 'Was passiert zuerst? Bring die Sätze in die Reihenfolge des Textes';
+  }
+  items = [...new Set(items.map(clip))];
+  return items.length >= 4 ? { title, items } : null;
+}
+
 export async function textView(entry, main){
   const data = await load(entry.file);
   const id = `${entry.key}/fragen`, idT = `${entry.key}/richtig-falsch`, idL = `${entry.key}/hoerluecken`, idK = `${entry.key}/lueckentext`;
-  const kwBlanks = data.keywords ? keywordCloze(data) : null;
-  setTotals(entry.key, [id, ...(data.trueFalse ? [idT] : []), ...(data.listening ? [idL] : []), ...(kwBlanks ? [idK] : [])]);
+  const idR = `${entry.key}/reihenfolge`;
+  // Lückentext: aus den Schlüsselwörtern, sonst automatisch (bei Hörtexten gibt es den Hör-Lückentext)
+  const cloze = data.listening ? null : (data.keywords && keywordCloze(data)) || autoCloze(data.text);
+  const seq = makeSequence(data.text);
+  setTotals(entry.key, [id, ...(data.trueFalse ? [idT] : []), ...(data.listening ? [idL] : []), ...(cloze ? [idK] : []), ...(seq ? [idR] : [])]);
   const subs = [{ title: data.listening ? 'Hören' : 'Text', href: href(entry), anchor: 'text' }, { title: 'Fragen', href: href(entry), anchor: 'fragen', done: store.isDone(id) }];
   if(data.trueFalse) subs.push({ title: 'Richtig oder falsch?', href: href(entry), anchor: 'richtig-falsch', done: store.isDone(idT) });
+  if(seq) subs.push({ title: 'Reihenfolge', href: href(entry), anchor: 'reihenfolge', done: store.isDone(idR) });
   if(data.listening) subs.push({ title: 'Hör-Lückentext', href: href(entry), anchor: 'hoerluecken', done: store.isDone(idL) });
+  if(cloze) subs.push({ title: 'Lückentext', href: href(entry), anchor: 'lueckentext', done: store.isDone(idK) });
   if(data.keywords) subs.push({ title: 'Schlüsselwörter', href: href(entry), anchor: 'schluesselwoerter' });
-  if(kwBlanks) subs.push({ title: 'Lückentext', href: href(entry), anchor: 'lueckentext', done: store.isDone(idK) });
   if(data.openQuestions?.length) subs.push({ title: 'Eigene Meinung', href: href(entry), anchor: 'vertiefung' });
   sidebarFor(entry, subs);
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry) });
@@ -134,10 +163,16 @@ export async function textView(entry, main){
     }
   });
   const qc = right.appendChild(renderSet('mc', { items: data.questions }, { id, anchor: 'fragen', title: 'Fragen zum Text', single: true, noMistakes: true }));
+  const rc = [qc], rid = [id], rn = ['Fragen'];
   if(data.trueFalse){
-    const tc = right.appendChild(renderSet('mc', { items: data.trueFalse }, { id: idT, anchor: 'richtig-falsch', title: 'Richtig, falsch oder nicht im Text?', single: true, keepOrder: true }));
-    collapseRounds([qc, tc], [id, idT], ['Fragen', 'Richtig / falsch']);
+    rc.push(right.appendChild(renderSet('mc', { items: data.trueFalse }, { id: idT, anchor: 'richtig-falsch', title: 'Richtig, falsch oder nicht im Text?', single: true, keepOrder: true })));
+    rid.push(idT); rn.push('Richtig / falsch');
   }
+  if(seq){
+    rc.push(right.appendChild(renderSet('sequence', seq, { id: idR, anchor: 'reihenfolge', title: seq.title })));
+    rid.push(idR); rn.push('Reihenfolge');
+  }
+  if(rc.length > 1) collapseRounds(rc, rid, rn);
   if(data.listening){
     // Lückentext zum Mithören: Abspielen und dabei die fehlenden Wörter eintragen
     const cl = renderSet('gaptext', makeCloze(data.text), { id: idL, anchor: 'hoerluecken', noMistakes: true });
@@ -158,7 +193,7 @@ export async function textView(entry, main){
     });
     right.append(kc);
   }
-  if(kwBlanks) left.append(renderSet('gaptext', kwBlanks, { id: idK, anchor: 'lueckentext', noMistakes: true }));
+  if(cloze) left.insertBefore(renderSet('gaptext', cloze, { id: idK, anchor: 'lueckentext', noMistakes: true }), textCard.nextSibling);
   if(data.openQuestions?.length){
     const oq = el(`<section class="card" id="vertiefung"><div class="ex-head"><h3>Eigene Meinung</h3></div>
       ${data.openQuestions.map((q, i) => `<div class="open-q"><p>${i + 1}. ${words(q.question)}</p>

@@ -10,6 +10,7 @@ import { dictation, minpairs } from './audio.js';
 import { verbtable } from './verbtable.js';
 import { spot } from './spot.js';
 import { dialog } from './dialog.js';
+import { sequence } from './sequence.js';
 import { generator } from './generator.js';
 import { fftrainer } from './fftrainer.js';
 import { adjtrainer } from './adjtrainer.js';
@@ -22,7 +23,7 @@ import { tagstrainer } from '../trainers/tags.js';
 import { praeptrainer } from '../trainers/praep.js';
 import { vokabeltrainer } from '../trainers/vokabel.js';
 
-export const FORMATS = { sentences, gaptext, mc, truefalse, mcreason, match, order, anagram, free, deen, sort, speed, dictation, minpairs, verbtable, spot, dialog, generator, fftrainer, adjtrainer, irrtrainer, satzbautrainer, passivtrainer, reportedtrainer, modaltrainer, tagstrainer, praeptrainer, vokabeltrainer };
+export const FORMATS = { sentences, gaptext, mc, truefalse, mcreason, match, order, anagram, free, deen, sort, speed, dictation, minpairs, verbtable, spot, dialog, sequence, generator, fftrainer, adjtrainer, irrtrainer, satzbautrainer, passivtrainer, reportedtrainer, modaltrainer, tagstrainer, praeptrainer, vokabeltrainer };
 
 export function renderSet(format, set, ctx){
   const fn = FORMATS[format];

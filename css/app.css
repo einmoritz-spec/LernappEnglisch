@@ -1052,3 +1052,29 @@ body.side-rail .sidebar-open{display:none !important}
 .text-side .mc-list.single .mc-q .opts:has(.opt[data-o="2"]:last-child) .opt:not(.long){flex:1 1 0;min-width:0}
 /* Lückentext aus einem Lesetext: Absätze bleiben erhalten */
 #lueckentext .gaptext{white-space:pre-line;line-height:2.1}
+
+/* Reihenfolge herstellen (Absätze ordnen) */
+.seq{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:none}
+.seq-row{display:flex;align-items:center;gap:12px;padding:10px 10px 10px 12px;background:#fff;border:1px solid var(--line);border-radius:11px;box-shadow:0 1px 0 var(--line);cursor:grab;transition:border-color .12s,background .12s,box-shadow .12s,transform .12s;position:relative}
+.seq-row:hover{border-color:var(--line-strong);box-shadow:0 3px 10px rgba(27,43,79,.07)}
+.seq-row.dragging{opacity:.35}
+.seq-row.over-top::before,.seq-row.over-bot::after{content:"";position:absolute;left:8px;right:8px;height:3px;border-radius:3px;background:var(--accent)}
+.seq-row.over-top::before{top:-6px}.seq-row.over-bot::after{bottom:-6px}
+.seq-row.moved{animation:seqIn .25s ease}
+@keyframes seqIn{from{background:#fff7dc}to{background:#fff}}
+.seq-n{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--navy-800);color:#fff;font:700 13px var(--display)}
+.seq-grip{flex:none;display:grid;grid-template-columns:repeat(2,3px);gap:3px;opacity:.35}
+.seq-grip i{width:3px;height:3px;border-radius:50%;background:var(--ink)}
+.seq-grip i:nth-child(1){box-shadow:6px 0 var(--ink)}.seq-grip i:nth-child(2){box-shadow:6px 0 var(--ink)}.seq-grip i:nth-child(3){box-shadow:6px 0 var(--ink)}
+.seq-t{flex:1;min-width:0;font-size:16px;line-height:1.45}
+.seq-mv{flex:none;display:flex;flex-direction:column;gap:2px}
+.seq-mv button{display:grid;place-items:center;width:28px;height:20px;border:1px solid var(--line);border-radius:6px;background:var(--surface-2);color:var(--muted);cursor:pointer;padding:0}
+.seq-mv button:hover:not([disabled]){border-color:var(--ink);color:var(--ink)}
+.seq-mv button[disabled]{opacity:.3;cursor:default}
+.seq-mv svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.seq-row.ok{border-color:#a6dcc3;background:#f4fbf7}.seq-row.ok .seq-n{background:var(--ok)}
+.seq-row.bad{border-color:#f0beb5;background:#fff8f6}.seq-row.bad .seq-n{background:var(--bad)}
+/* Runden-Reiter in der schmalen Textspalte: ohne Fortschrittsbalken, damit alle Reiter in eine Zeile passen */
+.text-side .rt-prog,.text-side .rt-count{display:none}
+.text-side .rt-bar{padding:8px 12px 0;gap:6px}
+.text-side .rt{padding:9px 8px 12px;font-size:14.5px;gap:6px}

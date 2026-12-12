@@ -28,7 +28,7 @@ manifest.tabs.forEach(tab => tab.areas.forEach(area => area.entries.forEach(e =>
   }
   else if(e.type === 'exercise') e.n = d.sets.length;
   else if(e.type === 'vocab') e.n = d.words.some(w => w.example) ? 2 : 1;
-  else if(e.type === 'text') e.n = 1 + (d.trueFalse ? 1 : 0) + (d.listening ? 1 : 0) + (d.keywords ? 1 : 0);
+  else if(e.type === 'text') e.n = 1 + (d.trueFalse ? 1 : 0) + 1 + 1; // Fragen, Richtig/falsch, (Hör-)Lückentext, Reihenfolge
   else if(e.type === 'open') e.n = 1;
   const texts = [];
   const walk = v => { if(typeof v === 'string') texts.push(v); else if(Array.isArray(v)) v.forEach(walk);
